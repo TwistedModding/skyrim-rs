@@ -284,6 +284,7 @@ fn draw_section(input: &overlay::GuestInput) -> Option<overlay::GuestOutput> {
         view: RawView { camera: core::ptr::null(), screen: corners(input.screen) },
         ..RawFrameInput::base()
     };
+    let screen = section.as_ref().is_some_and(|name| is_screen(&owner, name));
     let mut drawn = None;
     let mut draw = |of: &'static str, f: &UiCallback| {
         if drawn.is_none() && of == owner {
@@ -300,7 +301,7 @@ fn draw_section(input: &overlay::GuestInput) -> Option<overlay::GuestOutput> {
     }
     let (painted, platform) = drawn?;
     let (wants_pointer, wants_keyboard) = platform.map_or((false, false), |p| (p.wants_pointer, p.wants_keyboard));
-    Some(overlay::GuestOutput { rect, painted, wants_pointer, wants_keyboard })
+    Some(overlay::GuestOutput { rect, painted, wants_pointer, wants_keyboard, screen })
 }
 
 pub(super) fn show_tab(owner: &'static str) {

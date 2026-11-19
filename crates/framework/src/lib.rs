@@ -639,9 +639,12 @@ impl Tab {
     /// Adds a section named `name` that is drawn on the whole screen: while it is the one shown,
     /// the host's window is not, and `draw` lays out its own areas (`egui::Area`, `egui::Window`)
     /// wherever it wants them, for a menu that must leave the view of the game free. The pointer
-    /// is the plugin's over its areas and over the open screen beside them. The section is listed
-    /// and selected like any other, so the plugin gives the player the way back to the window
-    /// ([`Host::show_section`] with another section's name):
+    /// is the plugin's over its areas and over the open screen beside them, and so are the keys:
+    /// the overlay's close key and its toggle key do not close it here but reach `draw` as an
+    /// Escape press (loader 1.0.43; before it they close the overlay). The section is listed and
+    /// selected like any other, so the plugin gives the player the way back to the window
+    /// ([`Host::show_section`] with another section's name) and to the game
+    /// ([`Host::close_overlay`]):
     ///
     /// ```ignore
     /// host.add_tab("My mod").section("General", general).screen("Photo mode", |ctx| {

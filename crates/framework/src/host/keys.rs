@@ -242,6 +242,7 @@ fn on_key(used: KeyUse) {
         KeyUse::Toggled(key, open) => log!("overlay {} with {key}", if open { "opened" } else { "closed" }),
         KeyUse::Closed(key) => log!("overlay closed with {key}"),
         KeyUse::FocusReleased(key) => log!("{key} released the focused widget; the overlay stays open"),
+        KeyUse::Back(key) => log!("{key} went to the section on the whole screen; the overlay stays open"),
         KeyUse::Captured(key) => {
             let index = CAPTURE_FOR.swap(usize::MAX, Ordering::Relaxed);
             if index != usize::MAX {
