@@ -475,6 +475,13 @@ impl Host {
         call!(self.api, show_section(Str::from(name)));
     }
 
+    /// Closes the overlay, as its toggle key does: for a mod's own key or button that hands the
+    /// screen back to the game from a [`Tab::screen`] section, where the overlay's keys go to the
+    /// section. Nothing happens on a loader without it.
+    pub fn close_overlay(&self) {
+        call!(self.api, close_overlay());
+    }
+
     /// The frame the game drew, as it will be presented without the overlay's windows and HUD
     /// painters: call it from an [`on_frame`](Self::on_frame) callback, which runs at the present
     /// before the overlay draws. The pixels are RGBA rows; a back buffer that is not the game's

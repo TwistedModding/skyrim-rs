@@ -89,6 +89,7 @@ pub(super) fn build(name: &'static str, skse: *const skse::Interface) -> &'stati
         theme: Some(theme),
         window_focus: Some(window_focus),
         add_screen: Some(add_screen),
+        close_overlay: Some(close_overlay),
     }))
 }
 
@@ -207,6 +208,10 @@ unsafe extern "C" fn key_message(_: *const HostApi, index: usize, message: Sink<
 
 unsafe extern "C" fn window_focus(_: *const HostApi) -> bool {
     overlay::window_focus()
+}
+
+unsafe extern "C" fn close_overlay(_: *const HostApi) {
+    overlay::set_open(false);
 }
 
 unsafe extern "C" fn key_held(_: *const HostApi, scan_code: u32) -> bool {
@@ -548,8 +553,8 @@ mod tests {
     #[test]
     fn the_table_keeps_every_versions_offsets() {
         use core::mem::offset_of;
-        let offsets = [offset_of!(HostApi, on_message), offset_of!(HostApi, plugins), offset_of!(HostApi, replace_command), offset_of!(HostApi, hook_patches), offset_of!(HostApi, fonts), offset_of!(HostApi, key_message), offset_of!(HostApi, add_debug), offset_of!(HostApi, theme), offset_of!(HostApi, window_focus), offset_of!(HostApi, add_screen), size_of::<HostApi>()];
-        assert_eq!(offsets, [32, 248, 296, 400, 424, 464, 480, 488, 496, 504, 512]);
+        let offsets = [offset_of!(HostApi, on_message), offset_of!(HostApi, plugins), offset_of!(HostApi, replace_command), offset_of!(HostApi, hook_patches), offset_of!(HostApi, fonts), offset_of!(HostApi, key_message), offset_of!(HostApi, add_debug), offset_of!(HostApi, theme), offset_of!(HostApi, window_focus), offset_of!(HostApi, add_screen), offset_of!(HostApi, close_overlay), size_of::<HostApi>()];
+        assert_eq!(offsets, [32, 248, 296, 400, 424, 464, 480, 488, 496, 504, 512, 520]);
     }
 
     #[test]
