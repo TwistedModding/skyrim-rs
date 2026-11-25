@@ -2554,7 +2554,6 @@ BGSLocAlias.field_50	50
 BGSLocAlias.field_58	58
 BGSLocation.__vftable	0
 BGSLocation.__vftable_30	30
-BGSLocation.field_48	48
 BGSLocation.field_50	50
 BGSLocation.field_58	58
 BGSLocation.field_60	60
@@ -2572,6 +2571,7 @@ BGSLocation.formType	1a
 BGSLocation.inGameFlags	18
 BGSLocation.keywords	38
 BGSLocation.numKeywords	40
+BGSLocation.parentLocation	48
 BGSLocation.sourceFiles	8
 BGSLocationRefType.__vftable	0
 BGSLocationRefType.formFlags	10
@@ -43113,7 +43113,6 @@ TESWorldSpace.field_138	138
 TESWorldSpace.field_140	140
 TESWorldSpace.field_148	148
 TESWorldSpace.field_150	150
-TESWorldSpace.field_158	158
 TESWorldSpace.field_160	160
 TESWorldSpace.field_168	168
 TESWorldSpace.field_170	170
@@ -43165,6 +43164,7 @@ TESWorldSpace.formType	1a
 TESWorldSpace.inGameFlags	18
 TESWorldSpace.m_TESTexture_230	230
 TESWorldSpace.model	38
+TESWorldSpace.parentWorldspace	158
 TESWorldSpace.sourceFiles	8
 TagField.__vftable	0
 TagField.field_10	10

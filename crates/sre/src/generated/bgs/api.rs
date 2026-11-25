@@ -367,12 +367,6 @@ impl core::ops::Deref for crate::BGSLocAlias {
     #[inline]
     fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
 }
-/// `BGSLocation` is laid out from its primary base `TESForm`, so its methods and fields are reachable through it.
-impl core::ops::Deref for crate::BGSLocation {
-    type Target = crate::TESForm;
-    #[inline]
-    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
-}
 /// `BGSLocationRefType` is laid out from its primary base `BGSKeyword`, so its methods and fields are reachable through it.
 impl core::ops::Deref for crate::BGSLocationRefType {
     type Target = crate::BGSKeyword;
@@ -2881,21 +2875,6 @@ impl crate::BGSLocAlias {
     pub fn set_field_40(&mut self, value: u64) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_40_ptr(&self) -> *mut u64 { Self::__member_field_40(core::ptr::from_ref(self)) }
-}
-
-impl crate::BGSLocation {
-    /// The `BGSKeywordForm` base at +0x30.
-    #[inline]
-    pub fn as_bgs_keyword_form(&self) -> &crate::BGSKeywordForm { unsafe { &*core::ptr::from_ref(self).byte_add(0x30).cast() } }
-    /// The `BaseFormComponent` base at +0x20.
-    #[inline]
-    pub fn as_base_form_component(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0x20).cast() } }
-    /// The `BaseFormComponent` base at +0x30.
-    #[inline]
-    pub fn as_base_form_component_2(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0x30).cast() } }
-    /// The `TESFullName` base at +0x20.
-    #[inline]
-    pub fn as_tes_full_name(&self) -> &crate::TESFullName { unsafe { &*core::ptr::from_ref(self).byte_add(0x20).cast() } }
 }
 
 impl crate::BGSMaterialObject {

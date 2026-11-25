@@ -1887,7 +1887,6 @@ id-unverified 36179
 id-unverified 36209
 id-unverified 36215
 id-unverified 36284
-id-unverified 36311
 id-unverified 36315
 id-unverified 36361
 id-unverified 36376
@@ -26972,7 +26971,6 @@ member-unverified bgs::saveload::SaveOperationRequest.info
 member-unverified bgs::saveload::SaveOperationRequest.name
 member-unverified bgs::saveload::SaveOperationRequest.stream
 member-unverified bhkCharProxyController.pointCollector
-member-unverified bhkCharacterController.characterState
 member-unverified bhkCharacterController.hasBumper
 member-unverified bhkCharacterController.shapes
 member-unverified bhkCharacterController.supportLayer

@@ -7,6 +7,30 @@
 
 use core::ffi::{c_char, c_void};
 
+impl crate::BGSLocation {
+    /// `BGSLocation::vfunc_6_sub0` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 18401, rva 0x29c200).
+    /// `undefined8 vfunc_6_sub0(longlong param_1, uint * param_2, uint * param_3)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn vfunc_6_sub0(param_1: i64, param_2: *mut u32, param_3: *mut u32) -> u64 { unsafe { function!(18401, (i64, *mut u32, *mut u32) -> u64)(param_1, param_2, param_3) } }
+    /// `BGSLocation::vfunc_6_sub1` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 18405, rva 0x29c6e0).
+    /// `undefined8 * vfunc_6_sub1(undefined8 * param_1)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn vfunc_6_sub1(param_1: *mut u64) -> *mut u64 { unsafe { function!(18405, (*mut u64) -> *mut u64)(param_1) } }
+    /// `BGSLocation::vfunc_6_sub2` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 20540, rva 0x311120).
+    /// `undefined vfunc_6_sub2(longlong param_1, ulonglong param_2, longlong param_3)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn vfunc_6_sub2(param_1: i64, param_2: u64, param_3: i64) -> u64 { unsafe { function!(20540, (i64, u64, i64) -> u64)(param_1, param_2, param_3) } }
+}
+
 impl crate::TESForm {
     /// `TESForm::dtor` (decompiler signature, tier untiered; ledger callgraph evidence, name high; id 13840, rva 0x1c69e0).
     /// `undefined dtor(TESForm * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
@@ -15,5 +39,71 @@ impl crate::TESForm {
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
     pub unsafe fn dtor_2(&self, param_1: u64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(13840, (*const Self, u64, u64, u64) -> u64)(core::ptr::from_ref(self), param_1, param_2, param_3) } }
+}
+
+impl crate::TESWorldSpace {
+    /// `TESWorldSpace::dtor_sub0` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 20512, rva 0x30f470).
+    /// `undefined dtor_sub0(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn dtor_sub0(param_1: i64, param_2: u64, param_3: u64, param_4: u64) -> u64 { unsafe { function!(20512, (i64, u64, u64, u64) -> u64)(param_1, param_2, param_3, param_4) } }
+    /// `TESWorldSpace::dtor_sub1` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 20522, rva 0x310230).
+    /// `undefined dtor_sub1(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn dtor_sub1(param_1: i64, param_2: u64, param_3: u64, param_4: u64) -> u64 { unsafe { function!(20522, (i64, u64, u64, u64) -> u64)(param_1, param_2, param_3, param_4) } }
+    /// `TESWorldSpace::dtor_sub2` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 20561, rva 0x313250).
+    /// `undefined dtor_sub2(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn dtor_sub2(param_1: i64, param_2: u64, param_3: u64, param_4: u64) -> u64 { unsafe { function!(20561, (i64, u64, u64, u64) -> u64)(param_1, param_2, param_3, param_4) } }
+    /// `TESWorldSpace::dtor_sub3` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 31801, rva 0x515ee0).
+    /// `undefined dtor_sub3(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn dtor_sub3(param_1: i64, param_2: u64, param_3: u64, param_4: u64) -> u64 { unsafe { function!(31801, (i64, u64, u64, u64) -> u64)(param_1, param_2, param_3, param_4) } }
+    /// `TESWorldSpace::vfunc_19_sub0` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 20563, rva 0x3134a0).
+    /// `undefined8 vfunc_19_sub0(longlong * param_1)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn vfunc_19_sub0(param_1: *mut i64) -> u64 { unsafe { function!(20563, (*mut i64) -> u64)(param_1) } }
+    /// `TESWorldSpace::vfunc_19_sub1` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 31800, rva 0x5158e0).
+    /// `undefined1 * vfunc_19_sub1(undefined1 * param_1, longlong * param_2, undefined8 param_3, ulonglong param_4)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn vfunc_19_sub1(param_1: *mut u8, param_2: *mut i64, param_3: u64, param_4: u64) -> *mut u8 { unsafe { function!(31800, (*mut u8, *mut i64, u64, u64) -> *mut u8)(param_1, param_2, param_3, param_4) } }
+    /// `TESWorldSpace::vfunc_54_sub0` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 19097, rva 0x2c4c40).
+    /// `undefined1 vfunc_54_sub0(byte param_1)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn vfunc_54_sub0(param_1: u8) -> u8 { unsafe { function!(19097, (u8) -> u8)(param_1) } }
+    /// `TESWorldSpace::vfunc_6_sub0` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 18214, rva 0x28ffb0).
+    /// `undefined vfunc_6_sub0(longlong param_1, longlong param_2, undefined8 param_3, undefined1 * param_4)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn vfunc_6_sub0(param_1: i64, param_2: i64, param_3: u64, param_4: *mut u8) -> u64 { unsafe { function!(18214, (i64, i64, u64, *mut u8) -> u64)(param_1, param_2, param_3, param_4) } }
+    /// `TESWorldSpace::vfunc_9_sub0` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 19066, rva 0x2c26c0).
+    /// `undefined vfunc_9_sub0(longlong param_1, longlong param_2)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn vfunc_9_sub0(param_1: i64, param_2: i64) -> u64 { unsafe { function!(19066, (i64, i64) -> u64)(param_1, param_2) } }
 }
 

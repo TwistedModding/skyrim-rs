@@ -2397,37 +2397,6 @@ impl crate::TESWordOfPower {
     pub unsafe fn vdtor(&self, param_1: u64, param_2: u64, param_3: u64) -> *mut Self { unsafe { function!(23412, (*const Self, u64, u64, u64) -> *mut Self)(core::ptr::from_ref(self), param_1, param_2, param_3) } }
 }
 
-impl crate::TESWorldSpace {
-    /// `TESWorldSpace::SetFormEditorID` (decompiler signature, tier low; ledger slot_propagation evidence, name high; id 20451, rva 0x30b730).
-    /// `undefined8 SetFormEditorID(TESWorldSpace * this, undefined1 * param_1)`
-    ///
-    /// # Safety
-    /// The decompiler's prototype: nothing checks the arguments or the result.
-    #[inline]
-    pub unsafe fn set_form_editor_id(&self, param_1: *mut u8) -> u64 { unsafe { function!(20451, (*const Self, *mut u8) -> u64)(core::ptr::from_ref(self), param_1) } }
-    /// `TESWorldSpace::ctor` (decompiler signature, tier low; ledger layout_inference evidence, name medium; id 20446, rva 0x30acd0).
-    /// `TESWorldSpace * ctor(TESWorldSpace * this, undefined8 param_1, uint * param_2, longlong * param_3)`
-    ///
-    /// # Safety
-    /// The decompiler's prototype: nothing checks the arguments or the result.
-    #[inline]
-    pub unsafe fn ctor(&self, param_1: u64, param_2: *mut u32, param_3: *mut i64) -> *mut Self { unsafe { function!(20446, (*const Self, u64, *mut u32, *mut i64) -> *mut Self)(core::ptr::from_ref(self), param_1, param_2, param_3) } }
-    /// `TESWorldSpace::dtor` (decompiler signature, tier low; ledger layout_inference evidence, name high; id 20447, rva 0x30afe0).
-    /// `undefined dtor(TESWorldSpace * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    ///
-    /// # Safety
-    /// The decompiler's prototype: nothing checks the arguments or the result.
-    #[inline]
-    pub unsafe fn dtor(&self, param_1: u64, param_2: u64, param_3: *mut u8) -> u64 { unsafe { function!(20447, (*const Self, u64, u64, *mut u8) -> u64)(core::ptr::from_ref(self), param_1, param_2, param_3) } }
-    /// `TESWorldSpace::vdtor` (decompiler signature, tier low; ledger slot_propagation evidence, name medium; id 20592, rva 0x314930).
-    /// `TESWorldSpace * vdtor(TESWorldSpace * this, ulonglong param_1, undefined8 param_2, undefined1 * param_3)`
-    ///
-    /// # Safety
-    /// The decompiler's prototype: nothing checks the arguments or the result.
-    #[inline]
-    pub unsafe fn vdtor(&self, param_1: u64, param_2: u64, param_3: *mut u8) -> *mut Self { unsafe { function!(20592, (*const Self, u64, u64, *mut u8) -> *mut Self)(core::ptr::from_ref(self), param_1, param_2, param_3) } }
-}
-
 impl crate::_anon_7816FE07__TESObjectREFRFactory {
     /// `_anon_7816FE07::TESObjectREFRFactory::vdtor` (decompiler signature, tier low; ledger layout_inference evidence, name medium; id 19493, rva 0x2dd380).
     /// `TESObjectREFRFactory * vdtor(TESObjectREFRFactory * this, uint param_1, undefined8 param_2, undefined8 param_3)`

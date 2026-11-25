@@ -2446,6 +2446,15 @@ impl crate::Calendar {
     /// `float (Calendar* this)`
     #[inline]
     pub fn get_hour(&self) -> f32 { unsafe { function!(36301, (*const Self) -> f32)(core::ptr::from_ref(self)) } }
+    /// `Calendar::GetTimeDateString`: the game's date and time text, "Sundas, 4:12 PM, 17th of Last Seed" and with showYear ", 4E 201" after it, from the localized game settings; the menus pass 0x200 bytes with the year
+    ///
+    /// Semantic, camera pass, high; ledger `Err_BadDay` string evidence, name low; id 36311, rva 0x646170.
+    /// `void (Calendar* this, char* buffer, u32 bufferSize, bool showYear)`
+    ///
+    /// # Safety
+    /// `buffer` must point to what the engine expects.
+    #[inline]
+    pub unsafe fn get_time_date_string(&self, buffer: *mut c_char, bufferSize: u32, showYear: bool) { unsafe { function!(36311, (*const Self, *mut c_char, u32, bool))(core::ptr::from_ref(self), buffer, bufferSize, showYear) } }
     /// `Calendar::Init`: g_Calendar_ptr 0x21a05d0 = this; +0x8..+0x30 = the TESGlobals with form ids 0x35..0x3a (GameYear, GameMonth, GameDay, GameHour, GameDaysPassed, TimeScale); GameDaysPassed += GameHour / 24; +0x38 = 0
     ///
     /// Semantic, camera pass, high; ledger semantic evidence, name high; id 36289, rva 0x645c80.
@@ -9046,16 +9055,6 @@ impl crate::bhkCharacterController {
     /// Semantic field, camera pass, high; `None` while the pointer is null.
     #[inline]
     pub fn orientation_controller(&self) -> Option<&crate::bhkICharOrientationController> { unsafe { { self.orientationController }.as_ref() } }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_characterState(this: *const Self) -> *mut u32 { unsafe { member!(this, "bhkCharacterController.characterState", 0x200, u32) } }
-    /// `bhkCharacterController::characterState`, at +0x200 on 1.7.104.
-    #[inline]
-    pub fn characterState(&self) -> u32 { unsafe { Self::__member_characterState(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_characterState(&mut self, value: u32) { unsafe { Self::__member_characterState(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn characterState_ptr(&self) -> *mut u32 { Self::__member_characterState(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_hasBumper(this: *const Self) -> *mut u8 { unsafe { member!(this, "bhkCharacterController.hasBumper", 0x321, u8) } }

@@ -117462,7 +117462,6 @@ member-unverified bhkBlendController.field_2C
 member-unverified bhkCharProxyController.pointCollector
 member-unverified bhkCharProxyControllerCinfo.field_74
 member-unverified bhkCharRigidBodyControllerCinfo.field_74
-member-unverified bhkCharacterController.characterState
 member-unverified bhkCharacterController.hasBumper
 member-unverified bhkCharacterController.m_BSBound_120
 member-unverified bhkCharacterController.m_BSBound_150

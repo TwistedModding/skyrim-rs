@@ -1703,30 +1703,6 @@ impl crate::TESWordOfPower {
     pub unsafe fn tes_full_name_vdtor(&self) -> u64 { unsafe { function!(23411, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x20)) } }
 }
 
-impl crate::TESWorldSpace {
-    /// `TESWorldSpace::GetFormEditorID` (decompiler signature, tier high; ledger slot_propagation evidence, name high; id 20450, rva 0x30b710).
-    /// `undefined1 * GetFormEditorID(TESWorldSpace * this)`
-    ///
-    /// # Safety
-    /// The decompiler's prototype: nothing checks the arguments or the result.
-    #[inline]
-    pub unsafe fn get_form_editor_id(&self) -> *mut u8 { unsafe { function!(20450, (*const Self) -> *mut u8)(core::ptr::from_ref(self)) } }
-    /// `TESWorldSpace::TESFullName_vdtor` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 20588, rva 0x314840).
-    /// `undefined TESFullName_vdtor(TESWorldSpace * this)`
-    ///
-    /// # Safety
-    /// The decompiler's prototype: nothing checks the arguments or the result.
-    #[inline]
-    pub unsafe fn tes_full_name_vdtor(&self) -> u64 { unsafe { function!(20588, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x20)) } }
-    /// `TESWorldSpace::TESModel_vdtor` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 20589, rva 0x31484c).
-    /// `undefined TESModel_vdtor(TESWorldSpace * this)`
-    ///
-    /// # Safety
-    /// The decompiler's prototype: nothing checks the arguments or the result.
-    #[inline]
-    pub unsafe fn tes_model_vdtor(&self) -> u64 { unsafe { function!(20589, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x30)) } }
-}
-
 impl crate::_anon_7816FE07__TESObjectREFRFactory {
     /// `_anon_7816FE07::TESObjectREFRFactory::dtor` (decompiler signature, tier high; ledger layout_inference evidence, name high; id 19904, rva 0x2f83d0).
     /// `undefined dtor(TESObjectREFRFactory * this)`

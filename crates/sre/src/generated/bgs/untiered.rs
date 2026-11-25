@@ -178,30 +178,6 @@ impl crate::BGSLensFlare {
     pub unsafe fn vfunc_6_sub0(param_1: i64, param_2: i64, param_3: u64, param_4: u64) -> u64 { unsafe { function!(17058, (i64, i64, u64, u64) -> u64)(param_1, param_2, param_3, param_4) } }
 }
 
-impl crate::BGSLocation {
-    /// `BGSLocation::vfunc_6_sub0` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 18401, rva 0x29c200).
-    /// `undefined8 vfunc_6_sub0(longlong param_1, uint * param_2, uint * param_3)`
-    ///
-    /// # Safety
-    /// The decompiler's prototype: nothing checks the arguments or the result.
-    #[inline]
-    pub unsafe fn vfunc_6_sub0(param_1: i64, param_2: *mut u32, param_3: *mut u32) -> u64 { unsafe { function!(18401, (i64, *mut u32, *mut u32) -> u64)(param_1, param_2, param_3) } }
-    /// `BGSLocation::vfunc_6_sub1` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 18405, rva 0x29c6e0).
-    /// `undefined8 * vfunc_6_sub1(undefined8 * param_1)`
-    ///
-    /// # Safety
-    /// The decompiler's prototype: nothing checks the arguments or the result.
-    #[inline]
-    pub unsafe fn vfunc_6_sub1(param_1: *mut u64) -> *mut u64 { unsafe { function!(18405, (*mut u64) -> *mut u64)(param_1) } }
-    /// `BGSLocation::vfunc_6_sub2` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 20540, rva 0x311120).
-    /// `undefined vfunc_6_sub2(longlong param_1, ulonglong param_2, longlong param_3)`
-    ///
-    /// # Safety
-    /// The decompiler's prototype: nothing checks the arguments or the result.
-    #[inline]
-    pub unsafe fn vfunc_6_sub2(param_1: i64, param_2: u64, param_3: i64) -> u64 { unsafe { function!(20540, (i64, u64, i64) -> u64)(param_1, param_2, param_3) } }
-}
-
 impl crate::BGSMaterialObject {
     /// `BGSMaterialObject::BSMaterialObject_vfunc_1_sub0` (decompiler signature, tier untiered; ledger callgraph evidence, name medium; id 20942, rva 0x321760).
     /// `undefined BSMaterialObject_vfunc_1_sub0(longlong param_1, undefined8 param_2, undefined8 param_3, undefined * param_4)`

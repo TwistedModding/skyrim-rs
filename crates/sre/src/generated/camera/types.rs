@@ -6275,8 +6275,7 @@ pub struct bhkCharacterController {
     pub m_hkpCharacterContext_1E0: u64,
     unknown_1E8: [u8; 24],
     /// +0x200 `u32`, semantic; CharacterState of the current Havok character state: 0 on ground, 1 jumping, 2 in air, 3 climbing, 4 flying, 5 swimming (medium)
-    #[doc(hidden)]
-    pub __characterState: [u8; 4],
+    pub characterState: u32,
     unknown_204: [u8; 20],
     /// +0x218 `u32`, semantic; controller flags; bit 24 (byte +0x21b bit 0) = support surface is a stairs material; see the flag rows (high)
     pub flags: u32,
@@ -6400,7 +6399,7 @@ const _: () = assert!(core::mem::offset_of!(bhkCharacterController, field_1C0) =
 const _: () = assert!(core::mem::offset_of!(bhkCharacterController, field_1D0) == 0x1D0);
 const _: () = assert!(core::mem::offset_of!(bhkCharacterController, field_1D4) == 0x1D4);
 const _: () = assert!(core::mem::offset_of!(bhkCharacterController, m_hkpCharacterContext_1E0) == 0x1E0);
-const _: () = assert!(core::mem::offset_of!(bhkCharacterController, __characterState) == 0x200);
+const _: () = assert!(core::mem::offset_of!(bhkCharacterController, characterState) == 0x200);
 const _: () = assert!(core::mem::offset_of!(bhkCharacterController, flags) == 0x218);
 const _: () = assert!(core::mem::offset_of!(bhkCharacterController, field_220) == 0x220);
 const _: () = assert!(core::mem::offset_of!(bhkCharacterController, orientationTimer) == 0x22C);

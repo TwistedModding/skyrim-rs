@@ -104,6 +104,88 @@ const _: () = assert!(core::mem::offset_of!(BGSListForm, forms) == 0x20);
 const _: () = assert!(core::mem::offset_of!(BGSListForm, addedForms) == 0x38);
 const _: () = assert!(core::mem::offset_of!(BGSListForm, field_40) == 0x40);
 
+/// `BGSLocation`: size 0xF0 (exact, medium); primary base `TESForm`.
+/// Meaning: LCTN form: a named location with a parent and keywords (medium, forms pass).
+/// Evidence: runtime: 0xF0 at 1 allocation sites.
+/// Bases: `TESForm`@0x0, `BaseFormComponent`@0x0, `TESFullName`@0x20, `BaseFormComponent`@0x20, `BGSKeywordForm`@0x30, `BaseFormComponent`@0x30.
+#[repr(C)]
+pub struct BGSLocation {
+    /// +0x0 `vtbl:BGSLocation:0`, rtti
+    #[doc(hidden)]
+    pub __vftable: *const crate::raw::vtables::BGSLocation_vtable,
+    /// +0x8 `ptr:TESFileArray`, base TESForm, semantic; array of the files this form was read from; null for runtime-created forms (high)
+    pub sourceFiles: *mut crate::TESFileArray,
+    /// +0x10 `undefined4`, base TESForm, semantic; record flags; see the flag rows (high)
+    pub formFlags: u32,
+    /// +0x14 `undefined4`, base TESForm, semantic; the form id (high)
+    pub formID: u32,
+    /// +0x18 `undefined2`, base TESForm, semantic; 16-bit flag word saved with the form; low 6 bits restored on load (medium)
+    pub inGameFlags: u16,
+    /// +0x1A `undefined1`, base TESForm, semantic; FormType of the record (high)
+    pub formType: u8,
+    pub unknown_1B: [u8; 21],
+    /// +0x30 `vtbl:BGSLocation:30`, rtti
+    #[doc(hidden)]
+    pub __vftable_30: *const crate::raw::vtables::BGSLocation_vtable_30,
+    /// +0x38 `pointer`, base BGSKeywordForm, semantic; BGSKeyword*[numKeywords] (high)
+    pub keywords: *mut c_void,
+    /// +0x40 `undefined4`, base BGSKeywordForm, semantic; number of keywords (high)
+    pub numKeywords: u32,
+    pub unknown_44: [u8; 4],
+    /// +0x48 `ptr:BGSLocation`, semantic; the parent location (PNAM), null at the top (high)
+    pub parentLocation: *mut crate::BGSLocation,
+    /// +0x50 `undefined8`, ctor store
+    pub field_50: u64,
+    /// +0x58 `undefined8`, ctor store
+    pub field_58: u64,
+    /// +0x60 `undefined4`, ctor store
+    pub field_60: u32,
+    /// +0x64 `undefined4`, ctor store
+    pub field_64: u32,
+    /// +0x68 `undefined4`, ctor store
+    pub field_68: u32,
+    pub unknown_6C: [u8; 52],
+    /// +0xA0 `undefined8`, ctor store
+    pub field_A0: u64,
+    /// +0xA8 `undefined8`, ctor store
+    pub field_A8: u64,
+    pub unknown_B0: [u8; 24],
+    /// +0xC8 `undefined4`, ctor store
+    pub field_C8: u32,
+    /// +0xCC `undefined4`, ctor store
+    pub field_CC: u32,
+    pub unknown_D0: [u8; 24],
+    /// +0xE8 `undefined4`, ctor store
+    pub field_E8: u32,
+    /// +0xEC `undefined2`, ctor store
+    pub field_EC: u16,
+    pub unknown_EE: [u8; 2],
+    #[doc(hidden)]
+    pub __engine: crate::Engine,
+}
+const _: () = assert!(size_of::<BGSLocation>() == 0xF0);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, __vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, sourceFiles) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, formFlags) == 0x10);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, formID) == 0x14);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, inGameFlags) == 0x18);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, formType) == 0x1A);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, __vftable_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, keywords) == 0x38);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, numKeywords) == 0x40);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, parentLocation) == 0x48);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, field_60) == 0x60);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, field_64) == 0x64);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, field_68) == 0x68);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, field_A0) == 0xA0);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, field_A8) == 0xA8);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, field_C8) == 0xC8);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, field_CC) == 0xCC);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, field_E8) == 0xE8);
+const _: () = assert!(core::mem::offset_of!(BGSLocation, field_EC) == 0xEC);
+
 /// `BSReadWriteLock`: size 0x8 (exact).
 /// Meaning: recursive reader/writer spin lock (high, forms pass).
 /// Evidence: recursive reader/writer spin lock; 0xce3250/0xce3510 (read) and 0xce32d0/0xce3520 (write) operate on a thread id at +0 and a count at +4 with 0x80000000 marking a writer.
@@ -495,6 +577,250 @@ const _: () = assert!(core::mem::offset_of!(TESGlobal, field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(TESGlobal, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(TESGlobal, valueType) == 0x30);
 const _: () = assert!(core::mem::offset_of!(TESGlobal, value) == 0x34);
+
+/// `TESWorldSpace`: size 0x358 (exact, high); primary base `TESForm`.
+/// Meaning: WRLD form: a worldspace with an optional parent worldspace (high, forms pass).
+/// Evidence: runtime: 0x358 at 2 allocation sites; agrees with the static allocation sites.
+/// Bases: `TESForm`@0x0, `BaseFormComponent`@0x0, `TESFullName`@0x20, `BaseFormComponent`@0x20, `TESModel`@0x30, `BaseFormComponent`@0x30.
+/// Packed: a field lies below its natural alignment.
+#[repr(C, packed)]
+pub struct TESWorldSpace {
+    /// +0x0 `vtbl:TESWorldSpace:0`, rtti
+    #[doc(hidden)]
+    pub __vftable: *const crate::raw::vtables::TESWorldSpace_vtable,
+    /// +0x8 `ptr:TESFileArray`, base TESForm, semantic; array of the files this form was read from; null for runtime-created forms (high)
+    pub sourceFiles: *mut crate::TESFileArray,
+    /// +0x10 `undefined4`, base TESForm, semantic; record flags; see the flag rows (high)
+    pub formFlags: u32,
+    /// +0x14 `undefined4`, base TESForm, semantic; the form id (high)
+    pub formID: u32,
+    /// +0x18 `undefined2`, base TESForm, semantic; 16-bit flag word saved with the form; low 6 bits restored on load (medium)
+    pub inGameFlags: u16,
+    /// +0x1A `undefined1`, base TESForm, semantic; FormType of the record (high)
+    pub formType: u8,
+    unknown_1B: [u8; 5],
+    /// +0x20 `vtbl:TESWorldSpace:20`, rtti
+    #[doc(hidden)]
+    pub __vftable_20: *const crate::raw::vtables::TESWorldSpace_vtable_20,
+    unknown_28: [u8; 8],
+    /// +0x30 `vtbl:TESWorldSpace:30`, rtti
+    #[doc(hidden)]
+    pub __vftable_30: *const crate::raw::vtables::TESWorldSpace_vtable_30,
+    /// +0x38 `class:BSFixedString`, base TESModel, semantic; model path relative to Data\Meshes\ (the loader prepends "Data\\Meshes\\"); the qword is the pooled C string pointer (high)
+    #[doc(hidden)]
+    pub __model: [u8; 8],
+    unknown_40: [u8; 36],
+    /// +0x64 `undefined8`, ctor store
+    #[doc(hidden)]
+    pub __field_64: [u8; 8],
+    /// +0x6C `undefined4`, ctor store
+    pub field_6C: u32,
+    /// +0x70 `undefined8`, ctor store
+    pub field_70: u64,
+    unknown_78: [u8; 8],
+    /// +0x80 `undefined8`, ctor store
+    #[doc(hidden)]
+    pub __field_80: [u8; 8],
+    /// +0x88 `undefined8`, ctor store
+    #[doc(hidden)]
+    pub __field_88: [u8; 8],
+    /// +0x90 `undefined8`, ctor store
+    pub field_90: u64,
+    /// +0x98 `undefined8`, ctor store
+    #[doc(hidden)]
+    pub __field_98: [u8; 8],
+    /// +0xA0 `undefined1`, ctor store
+    pub field_A0: u8,
+    unknown_A1: [u8; 1],
+    /// +0xA2 `undefined2`, ctor store
+    pub field_A2: u16,
+    /// +0xA4 `undefined4`, ctor store
+    pub field_A4: u32,
+    unknown_A8: [u8; 12],
+    /// +0xB4 `undefined8`, ctor store
+    pub field_B4: u64,
+    /// +0xBC `undefined4`, ctor store
+    pub field_BC: u32,
+    /// +0xC0 `undefined8`, ctor store
+    pub field_C0: u64,
+    unknown_C8: [u8; 8],
+    /// +0xD0 `undefined8`, ctor store
+    pub field_D0: u64,
+    unknown_D8: [u8; 24],
+    /// +0xF0 `undefined8`, ctor store
+    pub field_F0: u64,
+    /// +0xF8 `undefined8`, ctor store
+    pub field_F8: u64,
+    unknown_100: [u8; 12],
+    /// +0x10C `undefined8`, ctor store
+    pub field_10C: u64,
+    /// +0x114 `undefined4`, ctor store
+    pub field_114: u32,
+    /// +0x118 `undefined8`, ctor store
+    pub field_118: u64,
+    unknown_120: [u8; 8],
+    /// +0x128 `undefined8`, ctor store
+    pub field_128: u64,
+    /// +0x130 `undefined8`, ctor store
+    pub field_130: u64,
+    /// +0x138 `undefined8`, ctor store
+    #[doc(hidden)]
+    pub __field_138: [u8; 8],
+    /// +0x140 `undefined8`, ctor store
+    pub field_140: u64,
+    /// +0x148 `undefined8`, ctor store
+    pub field_148: u64,
+    /// +0x150 `undefined8`, ctor store
+    pub field_150: u64,
+    /// +0x158 `ptr:TESWorldSpace`, semantic; the parent worldspace (WNAM), null when none (high)
+    pub parentWorldspace: *mut crate::TESWorldSpace,
+    /// +0x160 `undefined8`, ctor store
+    pub field_160: u64,
+    /// +0x168 `undefined8`, ctor store
+    #[doc(hidden)]
+    pub __field_168: [u8; 8],
+    /// +0x170 `undefined8`, ctor store
+    pub field_170: u64,
+    /// +0x178 `undefined4`, ctor store
+    pub field_178: u32,
+    unknown_17C: [u8; 4],
+    /// +0x180 `undefined8`, ctor store
+    #[doc(hidden)]
+    pub __field_180: [u8; 8],
+    /// +0x188 `undefined8`, ctor store
+    #[doc(hidden)]
+    pub __field_188: [u8; 8],
+    /// +0x190 `undefined8`, ctor store
+    #[doc(hidden)]
+    pub __field_190: [u8; 8],
+    /// +0x198 `undefined4`, ctor store (widths [4, 8])
+    #[doc(hidden)]
+    pub __field_198: [u8; 4],
+    /// +0x19C `undefined8`, ctor store
+    #[doc(hidden)]
+    pub __field_19C: [u8; 8],
+    /// +0x1A4 `undefined8`, ctor store
+    #[doc(hidden)]
+    pub __field_1A4: [u8; 8],
+    /// +0x1AC `undefined8`, ctor store
+    #[doc(hidden)]
+    pub __field_1AC: [u8; 8],
+    unknown_1B4: [u8; 4],
+    /// +0x1B8 `undefined8`, ctor store
+    pub field_1B8: u64,
+    /// +0x1C0 `undefined4`, ctor store
+    pub field_1C0: u32,
+    /// +0x1C4 `undefined4`, ctor store
+    pub field_1C4: u32,
+    /// +0x1C8 `undefined4`, ctor store
+    pub field_1C8: u32,
+    /// +0x1CC `undefined4`, ctor store
+    pub field_1CC: u32,
+    unknown_1D0: [u8; 12],
+    /// +0x1DC `undefined8`, ctor store
+    pub field_1DC: u64,
+    /// +0x1E4 `undefined4`, ctor store
+    pub field_1E4: u32,
+    /// +0x1E8 `undefined8`, ctor store
+    pub field_1E8: u64,
+    unknown_1F0: [u8; 8],
+    /// +0x1F8 `undefined8`, ctor store
+    pub field_1F8: u64,
+    /// +0x200 `undefined8`, ctor store
+    pub field_200: u64,
+    /// +0x208 `undefined4`, ctor store
+    pub field_208: u32,
+    unknown_20C: [u8; 4],
+    /// +0x210 `undefined4`, ctor store
+    pub field_210: u32,
+    /// +0x214 `undefined4`, ctor store
+    pub field_214: u32,
+    /// +0x218 `undefined4`, ctor store
+    pub field_218: u32,
+    unknown_21C: [u8; 4],
+    /// +0x220 `undefined8`, ctor store
+    pub field_220: u64,
+    /// +0x228 `undefined8`, ctor store
+    pub field_228: u64,
+    /// +0x230 `class:TESTexture`, member ctor TESTexture
+    #[doc(hidden)]
+    pub __m_TESTexture_230: [u8; 16],
+    unknown_240: [u8; 264],
+    /// +0x348 `undefined4`, ctor store
+    #[doc(hidden)]
+    pub __field_348: [u8; 4],
+    unknown_34C: [u8; 4],
+    /// +0x350 `undefined8`, ctor store
+    pub field_350: u64,
+    #[doc(hidden)]
+    pub __engine: crate::Engine,
+}
+const _: () = assert!(size_of::<TESWorldSpace>() == 0x358);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, sourceFiles) == 0x8);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, formFlags) == 0x10);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, formID) == 0x14);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, inGameFlags) == 0x18);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, formType) == 0x1A);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __vftable_20) == 0x20);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __vftable_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __model) == 0x38);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __field_64) == 0x64);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_6C) == 0x6C);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_70) == 0x70);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __field_80) == 0x80);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __field_88) == 0x88);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_90) == 0x90);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __field_98) == 0x98);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_A0) == 0xA0);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_A2) == 0xA2);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_A4) == 0xA4);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_B4) == 0xB4);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_BC) == 0xBC);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_C0) == 0xC0);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_D0) == 0xD0);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_F0) == 0xF0);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_F8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_10C) == 0x10C);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_114) == 0x114);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_118) == 0x118);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_128) == 0x128);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_130) == 0x130);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __field_138) == 0x138);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_140) == 0x140);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_148) == 0x148);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_150) == 0x150);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, parentWorldspace) == 0x158);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_160) == 0x160);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __field_168) == 0x168);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_170) == 0x170);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_178) == 0x178);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __field_180) == 0x180);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __field_188) == 0x188);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __field_190) == 0x190);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __field_198) == 0x198);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __field_19C) == 0x19C);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __field_1A4) == 0x1A4);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __field_1AC) == 0x1AC);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_1B8) == 0x1B8);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_1C0) == 0x1C0);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_1C4) == 0x1C4);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_1C8) == 0x1C8);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_1CC) == 0x1CC);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_1DC) == 0x1DC);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_1E4) == 0x1E4);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_1E8) == 0x1E8);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_1F8) == 0x1F8);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_200) == 0x200);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_208) == 0x208);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_210) == 0x210);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_214) == 0x214);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_218) == 0x218);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_220) == 0x220);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_228) == 0x228);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __m_TESTexture_230) == 0x230);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, __field_348) == 0x348);
+const _: () = assert!(core::mem::offset_of!(TESWorldSpace, field_350) == 0x350);
 
 /// Record signatures indexed by form type, from `g_FormTypeSignatures` at 0x17f95a0 (string, high).
 /// The `u8` width is the generator's choice for a table of this length; the ledger does not record the field width.

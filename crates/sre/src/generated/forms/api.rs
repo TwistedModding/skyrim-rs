@@ -25,6 +25,12 @@ impl core::ops::Deref for crate::BGSListForm {
     #[inline]
     fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
 }
+/// `BGSLocation` is laid out from its primary base `TESForm`, so its methods and fields are reachable through it.
+impl core::ops::Deref for crate::BGSLocation {
+    type Target = crate::TESForm;
+    #[inline]
+    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
+}
 /// `TESForm` is laid out from its primary base `BaseFormComponent`, so its methods and fields are reachable through it.
 impl core::ops::Deref for crate::TESForm {
     type Target = crate::BaseFormComponent;
@@ -33,6 +39,12 @@ impl core::ops::Deref for crate::TESForm {
 }
 /// `TESGlobal` is laid out from its primary base `TESForm`, so its methods and fields are reachable through it.
 impl core::ops::Deref for crate::TESGlobal {
+    type Target = crate::TESForm;
+    #[inline]
+    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
+}
+/// `TESWorldSpace` is laid out from its primary base `TESForm`, so its methods and fields are reachable through it.
+impl core::ops::Deref for crate::TESWorldSpace {
     type Target = crate::TESForm;
     #[inline]
     fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
@@ -67,6 +79,26 @@ impl crate::BGSListForm {
     /// `uint BGSListForm::GetFormsSize(BGSListForm* this)`
     #[inline]
     pub fn get_forms_size(&self) -> u32 { unsafe { function!(20911, (*const Self) -> u32)(core::ptr::from_ref(self)) } }
+}
+
+impl crate::BGSLocation {
+    /// The `BGSKeywordForm` base at +0x30.
+    #[inline]
+    pub fn as_bgs_keyword_form(&self) -> &crate::BGSKeywordForm { unsafe { &*core::ptr::from_ref(self).byte_add(0x30).cast() } }
+    /// The `BaseFormComponent` base at +0x20.
+    #[inline]
+    pub fn as_base_form_component(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0x20).cast() } }
+    /// The `BaseFormComponent` base at +0x30.
+    #[inline]
+    pub fn as_base_form_component_2(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0x30).cast() } }
+    /// The `TESFullName` base at +0x20.
+    #[inline]
+    pub fn as_tes_full_name(&self) -> &crate::TESFullName { unsafe { &*core::ptr::from_ref(self).byte_add(0x20).cast() } }
+    /// `BGSLocation::parentLocation` at +0x48: the parent location (PNAM), null at the top
+    ///
+    /// Semantic field, forms pass, high; `None` while the pointer is null.
+    #[inline]
+    pub fn parent_location(&self) -> Option<&crate::BGSLocation> { unsafe { { self.parentLocation }.as_ref() } }
 }
 
 impl crate::BSReadWriteLock {
@@ -803,6 +835,203 @@ impl crate::TESFormIDMapEntry {
     pub fn set_next(&mut self, value: *mut c_void) { unsafe { Self::__member_next(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn next_ptr(&self) -> *mut *mut c_void { Self::__member_next(core::ptr::from_ref(self)) }
+}
+
+impl crate::TESWorldSpace {
+    /// The `BaseFormComponent` base at +0x20.
+    #[inline]
+    pub fn as_base_form_component(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0x20).cast() } }
+    /// The `BaseFormComponent` base at +0x30.
+    #[inline]
+    pub fn as_base_form_component_2(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0x30).cast() } }
+    /// The `TESFullName` base at +0x20.
+    #[inline]
+    pub fn as_tes_full_name(&self) -> &crate::TESFullName { unsafe { &*core::ptr::from_ref(self).byte_add(0x20).cast() } }
+    /// The `TESModel` base at +0x30.
+    #[inline]
+    pub fn as_tes_model(&self) -> &crate::TESModel { unsafe { &*core::ptr::from_ref(self).byte_add(0x30).cast() } }
+    /// `TESWorldSpace::ForEachReferenceInRadius`: worldspace part of the walk (grid cells around origin); signature correction: it takes the data pointer as a 7th argument
+    ///
+    /// Semantic, camera pass, high; ledger semantic evidence, name high; id 523544, rva 0x312810.
+    /// `void (TESWorldSpace* ws, const NiPoint3* origin, float radius, const NiPoint3* origin2, float radius2, bool (*callback)(TESObjectREFR*, void*), void* data)`
+    ///
+    /// # Safety
+    /// `callback`, `data` must point to what the engine expects.
+    #[inline]
+    pub unsafe fn for_each_reference_in_radius(&self, origin: *const crate::NiPoint3, radius: f32, origin2: *const crate::NiPoint3, radius2: f32, callback: *const c_void, data: *mut c_void) { unsafe { function!(523544, (*const Self, *const crate::NiPoint3, f32, *const crate::NiPoint3, f32, *const c_void, *mut c_void))(core::ptr::from_ref(self), origin, radius, origin2, radius2, callback, data) } }
+    /// `TESWorldSpace::GetClimate`: the worldspace's climate, walking up the parent worldspace (+0x158) while flag 0x10 of +0xa2 (use parent climate) is set
+    ///
+    /// Semantic, camera pass, high; ledger semantic evidence, name high; id 20468, rva 0x30dad0.
+    /// `TESClimate* (TESWorldSpace* this)`
+    #[inline]
+    pub fn get_climate(&self) -> Option<&'static crate::TESClimate> { unsafe { function!(20468, (*const Self) -> Option<&'static crate::TESClimate>)(core::ptr::from_ref(self)) } }
+    /// `TESWorldSpace::IsNoGrass`: bit 7 of the worldspace flags byte +0xa0; when set the player's cell change disables grass drawing
+    ///
+    /// Semantic, camera pass, high; ledger semantic evidence, name high; id 20482, rva 0x30dde0.
+    /// `bool (TESWorldSpace* this)`
+    #[inline]
+    pub fn is_no_grass(&self) -> bool { unsafe { function!(20482, (*const Self) -> bool)(core::ptr::from_ref(self)) } }
+    /// `TESWorldSpace::parentWorldspace` at +0x158: the parent worldspace (WNAM), null when none
+    ///
+    /// Semantic field, forms pass, high; `None` while the pointer is null.
+    #[inline]
+    pub fn parent_worldspace(&self) -> Option<&crate::TESWorldSpace> { unsafe { { self.parentWorldspace }.as_ref() } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_138(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESWorldSpace.field_138", 0x138, u64) } }
+    /// `TESWorldSpace::field_138`, at +0x138 on 1.7.104.
+    #[inline]
+    pub fn field_138(&self) -> u64 { unsafe { Self::__member_field_138(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_138(&mut self, value: u64) { unsafe { Self::__member_field_138(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_138_ptr(&self) -> *mut u64 { Self::__member_field_138(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_168(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESWorldSpace.field_168", 0x168, u64) } }
+    /// `TESWorldSpace::field_168`, at +0x168 on 1.7.104.
+    #[inline]
+    pub fn field_168(&self) -> u64 { unsafe { Self::__member_field_168(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_168(&mut self, value: u64) { unsafe { Self::__member_field_168(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_168_ptr(&self) -> *mut u64 { Self::__member_field_168(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_180(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESWorldSpace.field_180", 0x180, u64) } }
+    /// `TESWorldSpace::field_180`, at +0x180 on 1.7.104.
+    #[inline]
+    pub fn field_180(&self) -> u64 { unsafe { Self::__member_field_180(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_180(&mut self, value: u64) { unsafe { Self::__member_field_180(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_180_ptr(&self) -> *mut u64 { Self::__member_field_180(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_188(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESWorldSpace.field_188", 0x188, u64) } }
+    /// `TESWorldSpace::field_188`, at +0x188 on 1.7.104.
+    #[inline]
+    pub fn field_188(&self) -> u64 { unsafe { Self::__member_field_188(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_188(&mut self, value: u64) { unsafe { Self::__member_field_188(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_188_ptr(&self) -> *mut u64 { Self::__member_field_188(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_190(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESWorldSpace.field_190", 0x190, u64) } }
+    /// `TESWorldSpace::field_190`, at +0x190 on 1.7.104.
+    #[inline]
+    pub fn field_190(&self) -> u64 { unsafe { Self::__member_field_190(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_190(&mut self, value: u64) { unsafe { Self::__member_field_190(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_190_ptr(&self) -> *mut u64 { Self::__member_field_190(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_198(this: *const Self) -> *mut u32 { unsafe { member!(this, "TESWorldSpace.field_198", 0x198, u32) } }
+    /// `TESWorldSpace::field_198`, at +0x198 on 1.7.104.
+    #[inline]
+    pub fn field_198(&self) -> u32 { unsafe { Self::__member_field_198(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_198(&mut self, value: u32) { unsafe { Self::__member_field_198(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_198_ptr(&self) -> *mut u32 { Self::__member_field_198(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_19C(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESWorldSpace.field_19C", 0x19C, u64) } }
+    /// `TESWorldSpace::field_19C`, at +0x19C on 1.7.104.
+    #[inline]
+    pub fn field_19C(&self) -> u64 { unsafe { Self::__member_field_19C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_19C(&mut self, value: u64) { unsafe { Self::__member_field_19C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_19C_ptr(&self) -> *mut u64 { Self::__member_field_19C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1A4(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESWorldSpace.field_1A4", 0x1A4, u64) } }
+    /// `TESWorldSpace::field_1A4`, at +0x1A4 on 1.7.104.
+    #[inline]
+    pub fn field_1A4(&self) -> u64 { unsafe { Self::__member_field_1A4(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1A4(&mut self, value: u64) { unsafe { Self::__member_field_1A4(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1A4_ptr(&self) -> *mut u64 { Self::__member_field_1A4(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1AC(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESWorldSpace.field_1AC", 0x1AC, u64) } }
+    /// `TESWorldSpace::field_1AC`, at +0x1AC on 1.7.104.
+    #[inline]
+    pub fn field_1AC(&self) -> u64 { unsafe { Self::__member_field_1AC(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1AC(&mut self, value: u64) { unsafe { Self::__member_field_1AC(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1AC_ptr(&self) -> *mut u64 { Self::__member_field_1AC(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_348(this: *const Self) -> *mut u32 { unsafe { member!(this, "TESWorldSpace.field_348", 0x348, u32) } }
+    /// `TESWorldSpace::field_348`, at +0x348 on 1.7.104.
+    #[inline]
+    pub fn field_348(&self) -> u32 { unsafe { Self::__member_field_348(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_348(&mut self, value: u32) { unsafe { Self::__member_field_348(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_348_ptr(&self) -> *mut u32 { Self::__member_field_348(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_64(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESWorldSpace.field_64", 0x64, u64) } }
+    /// `TESWorldSpace::field_64`, at +0x64 on 1.7.104.
+    #[inline]
+    pub fn field_64(&self) -> u64 { unsafe { Self::__member_field_64(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_64(&mut self, value: u64) { unsafe { Self::__member_field_64(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_64_ptr(&self) -> *mut u64 { Self::__member_field_64(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_80(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESWorldSpace.field_80", 0x80, u64) } }
+    /// `TESWorldSpace::field_80`, at +0x80 on 1.7.104.
+    #[inline]
+    pub fn field_80(&self) -> u64 { unsafe { Self::__member_field_80(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_80(&mut self, value: u64) { unsafe { Self::__member_field_80(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_80_ptr(&self) -> *mut u64 { Self::__member_field_80(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_88(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESWorldSpace.field_88", 0x88, u64) } }
+    /// `TESWorldSpace::field_88`, at +0x88 on 1.7.104.
+    #[inline]
+    pub fn field_88(&self) -> u64 { unsafe { Self::__member_field_88(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_88(&mut self, value: u64) { unsafe { Self::__member_field_88(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_88_ptr(&self) -> *mut u64 { Self::__member_field_88(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_98(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESWorldSpace.field_98", 0x98, u64) } }
+    /// `TESWorldSpace::field_98`, at +0x98 on 1.7.104.
+    #[inline]
+    pub fn field_98(&self) -> u64 { unsafe { Self::__member_field_98(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_98(&mut self, value: u64) { unsafe { Self::__member_field_98(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_98_ptr(&self) -> *mut u64 { Self::__member_field_98(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_m_TESTexture_230(this: *const Self) -> *mut crate::TESTexture { unsafe { member!(this, "TESWorldSpace.m_TESTexture_230", 0x230, crate::TESTexture) } }
+    /// `TESWorldSpace::m_TESTexture_230`, at +0x230 on 1.7.104.
+    #[inline]
+    pub fn m_TESTexture_230(&self) -> &crate::TESTexture { unsafe { &*Self::__member_m_TESTexture_230(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn m_TESTexture_230_ptr(&self) -> *mut crate::TESTexture { Self::__member_m_TESTexture_230(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_model(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "TESWorldSpace.model", 0x38, crate::BSFixedString) } }
+    /// `TESWorldSpace::model`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn model(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_model(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn model_ptr(&self) -> *mut crate::BSFixedString { Self::__member_model(core::ptr::from_ref(self)) }
 }
 
 /// `FindFormByEditorID`: returns the form registered under that editor id or null; only the 31 classes overriding slot 50 register

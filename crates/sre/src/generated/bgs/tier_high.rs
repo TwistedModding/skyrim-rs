@@ -575,23 +575,6 @@ impl crate::BGSImpactManager {
     pub unsafe fn bst_event_sink_bgs_combat_impact_event_vdtor(&self) -> u64 { unsafe { function!(36726, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x8)) } }
 }
 
-impl crate::BGSLocation {
-    /// `BGSLocation::BGSKeywordForm_vdtor` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 18419, rva 0x29ccf4).
-    /// `undefined BGSKeywordForm_vdtor(BGSLocation * this)`
-    ///
-    /// # Safety
-    /// The decompiler's prototype: nothing checks the arguments or the result.
-    #[inline]
-    pub unsafe fn bgs_keyword_form_vdtor(&self) -> u64 { unsafe { function!(18419, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x30)) } }
-    /// `BGSLocation::TESFullName_vdtor` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 18418, rva 0x29cce8).
-    /// `undefined TESFullName_vdtor(BGSLocation * this)`
-    ///
-    /// # Safety
-    /// The decompiler's prototype: nothing checks the arguments or the result.
-    #[inline]
-    pub unsafe fn tes_full_name_vdtor(&self) -> u64 { unsafe { function!(18418, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x20)) } }
-}
-
 impl crate::BGSLocationRefType {
     /// `BGSLocationRefType::dtor` (decompiler signature, tier high; ledger layout_inference evidence, name high; id 18464, rva 0x29e620).
     /// `undefined dtor(BGSLocationRefType * this)`
