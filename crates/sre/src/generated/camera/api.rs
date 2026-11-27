@@ -8824,16 +8824,6 @@ impl crate::UICursor {
     pub fn set_bounds(&mut self, value: [u8; 16]) { unsafe { Self::__member_bounds(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn bounds_ptr(&self) -> *mut [u8; 16] { Self::__member_bounds(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_y(this: *const Self) -> *mut f32 { unsafe { member!(this, "UICursor.y", 0x8, f32) } }
-    /// `UICursor::y`, at +0x8 on 1.7.104.
-    #[inline]
-    pub fn y(&self) -> f32 { unsafe { Self::__member_y(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_y(&mut self, value: f32) { unsafe { Self::__member_y(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn y_ptr(&self) -> *mut f32 { Self::__member_y(core::ptr::from_ref(self)) }
 }
 
 impl crate::VATSCameraState {

@@ -116420,7 +116420,6 @@ member-unverified TweenMenuCameraState.pad1c
 member-unverified TweenMenuCameraState.pad4D
 member-unverified TypeNode.name
 member-unverified UICursor.bounds
-member-unverified UICursor.y
 member-unverified UIMessage.isStatic
 member-unverified UIMessage.menuName
 member-unverified UIMessageQueue.dataPool

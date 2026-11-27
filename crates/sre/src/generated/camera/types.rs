@@ -6054,8 +6054,7 @@ pub struct UICursor {
     /// +0x4 `float`, semantic; cursor x in pixels (client area) (high)
     pub x: f32,
     /// +0x8 `float`, semantic; cursor y in pixels (high)
-    #[doc(hidden)]
-    pub __y: [u8; 4],
+    pub y: f32,
     /// +0xC `float[4]`, semantic; min x +0xc, min y +0x10, max x +0x14, max y +0x18 (the clamp) (high)
     #[doc(hidden)]
     pub __bounds: [u8; 16],
@@ -6070,7 +6069,7 @@ pub struct UICursor {
 }
 const _: () = assert!(size_of::<UICursor>() == 0x30);
 const _: () = assert!(core::mem::offset_of!(UICursor, x) == 0x4);
-const _: () = assert!(core::mem::offset_of!(UICursor, __y) == 0x8);
+const _: () = assert!(core::mem::offset_of!(UICursor, y) == 0x8);
 const _: () = assert!(core::mem::offset_of!(UICursor, __bounds) == 0xC);
 const _: () = assert!(core::mem::offset_of!(UICursor, speedScale) == 0x1C);
 const _: () = assert!(core::mem::offset_of!(UICursor, speedScale2) == 0x28);
