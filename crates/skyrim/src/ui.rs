@@ -46,6 +46,7 @@ type MovieSetVariable = unsafe extern "C" fn(this: *mut GFxMovieView, path: *con
 type MovieGetVariable = unsafe extern "C" fn(this: *mut GFxMovieView, out: *mut sre::GFxValue, path: *const c_char) -> bool;
 type MovieInvoke = unsafe extern "C" fn(this: *mut GFxMovieView, path: *const c_char, result: *mut sre::GFxValue, args: *const sre::GFxValue, count: u32) -> bool;
 type MovieRelease = unsafe extern "C" fn(this: *mut GFxMovieView);
+type MovieHitTest = unsafe extern "C" fn(this: *mut GFxMovieView, x: f32, y: f32, test: u32, controller: u32) -> bool;
 
 /// `GFxMovieView_vftable`: the one concrete movie-view vtable. It has no RTTI, so the ledger
 /// carries it as a global and the generator emits no vtable for it.
@@ -463,6 +464,10 @@ pub trait GFxMovieViewExt {
     fn set_variable(&self, path: &str, value: &Value) -> bool;
     /// Calls the method at `path` with `args`; `None` when the path does not resolve.
     fn invoke(&self, path: &str, args: &[Value]) -> Option<Value>;
+    /// Whether the point `x`, `y` (pixels from the viewport origin, the menu cursor's space) is on a
+    /// shape of a visible display object of the movie (slot 48, test type 3, RE `ui.md` request
+    /// IC13 A). A shape with alpha 0 still hits. Main thread, outside the UI step.
+    fn hit_test(&self, x: f32, y: f32) -> bool;
     /// Drops one reference; at zero the view is destroyed.
     ///
     /// # Safety
@@ -535,6 +540,11 @@ impl GFxMovieViewExt for GFxMovieView {
         let mut out = Value::undefined();
         let count = u32::try_from(args.len()).expect("argument count");
         unsafe { movie_slot::<MovieInvoke>(self, sre::slot_index!("NoRTTI_1A2ADE8", 0x0, 23))(movie_ptr(self), path.as_ptr(), out.as_mut_ptr(), args.as_ptr().cast(), count) }.then_some(out)
+    }
+
+    fn hit_test(&self, x: f32, y: f32) -> bool {
+        const VISIBLE_SHAPES: u32 = 3;
+        unsafe { movie_slot::<MovieHitTest>(self, sre::slot_index!("NoRTTI_1A2ADE8", 0x0, 48))(movie_ptr(self), x, y, VISIBLE_SHAPES, 0) }
     }
 
     unsafe fn release(&self) {
