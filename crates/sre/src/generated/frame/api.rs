@@ -2415,7 +2415,7 @@ impl crate::Renderer {
     pub fn request_resize(&self, width: i32, height: i32) { unsafe { function!(524254, (*const Self, i32, i32))(core::ptr::from_ref(self), width, height) } }
     /// `Renderer::SaveRenderTargetToFile`: saves a colour target (0 = the back buffer) to path in format 0 BMP, 1 JPEG, 2 TGA, 3 PNG or 4 DDS; screenshots pass target 0x4c, the screenshot copy
     ///
-    /// Semantic, frame pass, high; ledger `Fmt_ScreenShotFileCreated_sub0` callgraph evidence, name low; id 77316, rva 0x100e6d0.
+    /// Semantic, frame pass, high; ledger semantic evidence, name high; id 77316, rva 0x100e6d0.
     /// `void (Renderer* this, u32 renderTarget, char* path, u32 format)`
     ///
     /// # Safety
@@ -3712,7 +3712,7 @@ pub fn render_world_color(gamePaused: bool) { unsafe { function!(107142, (bool))
 pub fn render_world_depth_prepass(firstPerson: bool, controlDriven: bool) { unsafe { function!(107139, (bool, bool))(firstPerson, controlDriven) } }
 /// `SaveImageToWicFile`: writes one captured image (the record GetImageStorageEntry returns: width +0, height +8, format +0x10, pixels +0x28) to path as the WIC container: BMP, JPEG or PNG as SaveImageToPathByFormat chooses
 ///
-/// Semantic, frame pass, high; ledger `SaveImageFileViaCom` decompiler evidence, name low; id 77612, rva 0x1026a80.
+/// Semantic, frame pass, high; ledger semantic evidence, name high; id 77612, rva 0x1026a80.
 /// `HRESULT (const void* image, u32 flags, const GUID* container, const wchar_t* path)`
 ///
 /// # Safety
@@ -3744,7 +3744,7 @@ pub fn set_refraction_on_node_tree(root: Option<&crate::NiAVObject>, enable: boo
 pub unsafe fn setup_pass_geometry_state(pass: *mut c_void, shader: *mut crate::BSShader, alphaTest: bool, flags: u32) { unsafe { function!(107685, (*mut c_void, *mut crate::BSShader, bool, u32))(pass, shader, alphaTest, flags) } }
 /// `TakeScreenshot`: takes a screenshot of the screenshot copy target (0x4c) into name, or into the next sScreenShotBaseName + iScreenShotIndex file when name is null (then the HUD line, the index bump and the prefs save); format as SaveRenderTargetToFile
 ///
-/// Semantic, frame pass, high; ledger `Fmt_ScreenShotFileCreated` string evidence, name low; id 36853, rva 0x665c30.
+/// Semantic, frame pass, high; ledger semantic evidence, name high; id 36853, rva 0x665c30.
 /// `void (const char* name, u32 format)`
 ///
 /// # Safety

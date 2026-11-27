@@ -7,6 +7,20 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `_anon_025735F6::SinglePackageArgument::vfunc_1_sub0` at 0x9ea3b0 (callgraph, medium); signature (untiered): `ulonglong * vfunc_1_sub0(ulonglong * param_1, longlong param_2, longlong * param_3, undefined8 param_4)`
+pub const _anon_025735F6__SinglePackageArgument__vfunc_1_sub0: u64 = 54089;
+/// `_anon_025735F6::SingleRefAliasFunctionArguments::vfunc_0` at 0x9f0d50 (rtti, high); signature (low): `SingleRefAliasFunctionArguments * vfunc_0(SingleRefAliasFunctionArguments * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+pub const _anon_025735F6__SingleRefAliasFunctionArguments__vfunc_0: u64 = 54391;
+/// `_anon_025735F6::SingleRefAliasFunctionArguments::vfunc_1` at 0x9ef1f0 (rtti, high); signature (low): `undefined8 vfunc_1(SingleRefAliasFunctionArguments * this, longlong * param_1, undefined8 param_2, ulonglong param_3)`
+pub const _anon_025735F6__SingleRefAliasFunctionArguments__vfunc_1: u64 = 54252;
+/// `_anon_025735F6::SingleRefAliasFunctionArguments::vfunc_1_sub0` at 0x9e90e0 (callgraph, medium); signature (untiered): `ulonglong * vfunc_1_sub0(ulonglong * param_1, longlong param_2, longlong * param_3, undefined8 param_4)`
+pub const _anon_025735F6__SingleRefAliasFunctionArguments__vfunc_1_sub0: u64 = 54082;
+/// `_anon_025735F6::SingleSimpleArgument<bool>::vfunc_0` at 0x9f03a0 (rtti, high); signature (low): `SingleSimpleArgument<bool> * vfunc_0(SingleSimpleArgument<bool> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+pub const _anon_025735F6__SingleSimpleArgument_bool__vfunc_0: u64 = 54356;
+/// `_anon_025735F6::SingleSimpleArgument<bool>::vfunc_1` at 0x9edb60 (rtti, high); signature (low): `undefined8 vfunc_1(SingleSimpleArgument<bool> * this, longlong * param_1, undefined8 param_2, ulonglong param_3)`
+pub const _anon_025735F6__SingleSimpleArgument_bool__vfunc_1: u64 = 54232;
+/// `_anon_025735F6::SingleSimpleArgument<float>::vfunc_0` at 0x9f0360 (rtti, high); signature (low): `SingleSimpleArgument<float> * vfunc_0(SingleSimpleArgument<float> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+pub const _anon_025735F6__SingleSimpleArgument_float__vfunc_0: u64 = 54355;
 /// `_anon_025735F6::SingleSimpleArgument<float>::vfunc_1` at 0x9edaa0 (rtti, high); signature (low): `undefined8 vfunc_1(SingleSimpleArgument<float> * this, longlong * param_1, undefined8 param_2, ulonglong param_3)`
 pub const _anon_025735F6__SingleSimpleArgument_float__vfunc_1: u64 = 54231;
 /// `_anon_025735F6::SpellCastArguments::vfunc_0` at 0x9f0e50 (rtti, high); signature (low): `SpellCastArguments * vfunc_0(SpellCastArguments * this, uint param_1, undefined8 param_2, undefined8 param_3)`
@@ -5781,9 +5795,3 @@ pub const bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void
 pub const bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_ed4623535f85: u64 = 446259;
 /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet_std::void_t,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_ec7833b5bfb3ef55e5ada91b58a80c43>_>::vfunc_3` at 0x12cba20 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_ec7833b5bfb3ef55e5ada91b58a80c43>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
 pub const bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_1aa097045ee6: u64 = 446300;
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet_std::void_t,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vfunc_0` at 0x129a590 (rtti, high); signature (low): `ICallableBase * vfunc_0(ICallableBase * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-pub const bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_103aab61d9bc: u64 = 444376;
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet_std::void_t,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vfunc_0` at 0x129a5f0 (rtti, high); signature (low): `ICopyableCallable * vfunc_0(ICopyableCallable * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-pub const bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_7b8fb69f9a67: u64 = 444377;
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_463900ed92a2f8fa13b2115620e21f94>_>::vfunc_0` at 0x12ad2a0 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_463900ed92a2f8fa13b2115620e21f94>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_463900ed92a2f8fa13b2115620e21f94>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-pub const bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_0ccf56988b66: u64 = 445515;

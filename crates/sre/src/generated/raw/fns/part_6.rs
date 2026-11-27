@@ -439,6 +439,10 @@ pub const CalculateMipLevels3D: u64 = 77684;
 pub const Calendar__GetHour: u64 = 36301;
 /// `Calendar::GetHour` as a function pointer type (high).
 pub type Calendar__GetHour_fn = unsafe extern "C" fn(this: *mut crate::Calendar) -> f32;
+/// `Calendar::GetTimeDateString` at 0x646170 (semantic, high); signature (low): `undefined GetTimeDateString(longlong param_1, char * param_2, ulonglong param_3, char param_4)`; semantic: the game's date and time text, "Sundas, 4:12 PM, 17th of Last Seed" and with showYear ", 4E 201" after it, from the localized game settings; the menus pass 0x200 bytes with the year (high); signature `void (Calendar* this, char* buffer, u32 bufferSize, bool showYear)`
+pub const Calendar__GetTimeDateString: u64 = 36311;
+/// `Calendar::GetTimeDateString` as a function pointer type (high).
+pub type Calendar__GetTimeDateString_fn = unsafe extern "C" fn(this: *mut crate::Calendar, buffer: *mut c_char, bufferSize: u32, showYear: bool);
 /// `Calendar::Init` at 0x645c80 (semantic, high); signature (low): `longlong Init(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4)`; semantic: g_Calendar_ptr 0x21a05d0 = this; +0x8..+0x30 = the TESGlobals with form ids 0x35..0x3a (GameYear, GameMonth, GameDay, GameHour, GameDaysPassed, TimeScale); GameDaysPassed += GameHour / 24; +0x38 = 0 (high); signature `Calendar* (Calendar* this)`
 pub const Calendar__Init: u64 = 36289;
 /// `Calendar::Init` as a function pointer type (high).

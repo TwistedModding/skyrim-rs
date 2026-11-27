@@ -2646,6 +2646,7 @@ pub(super) const ROWS: &[Function] = &[
     Function { rva: 0x6460a0, id: 36305, confidence: Confidence::High, name: "GetField38_2" },
     Function { rva: 0x6460b0, id: 36306, confidence: Confidence::Medium, name: "GetDayOfWeek" },
     Function { rva: 0x646160, id: 36310, confidence: Confidence::High, name: "GetField30Field34" },
+    Function { rva: 0x646170, id: 36311, confidence: Confidence::High, name: "Calendar::GetTimeDateString" },
     Function { rva: 0x646550, id: 36313, confidence: Confidence::Medium, name: "Wrap_fmodf_ID_36313" },
     Function { rva: 0x646580, id: 36314, confidence: Confidence::Medium, name: "Papyrus::Utility::GameTimeToString_sub0" },
     Function { rva: 0x646bb0, id: 36317, confidence: Confidence::Medium, name: "FloorField28ValueIntoField3C" },
@@ -3012,6 +3013,7 @@ pub(super) const ROWS: &[Function] = &[
     Function { rva: 0x665880, id: 36847, confidence: Confidence::High, name: "SceneGraph::vfunc_2" },
     Function { rva: 0x665a90, id: 36850, confidence: Confidence::Medium, name: "ComputeTransformToAncestor_2" },
     Function { rva: 0x665ba0, id: 36852, confidence: Confidence::Medium, name: "AccumulateTransformToAncestor" },
+    Function { rva: 0x665c30, id: 36853, confidence: Confidence::High, name: "TakeScreenshot" },
     Function { rva: 0x665f80, id: 36857, confidence: Confidence::High, name: "SetGlobal403755" },
     Function { rva: 0x6660b0, id: 36860, confidence: Confidence::Medium, name: "WriteRgbBufferToBmpFile" },
     Function { rva: 0x666320, id: 36861, confidence: Confidence::Medium, name: "SeenData::ctor" },
@@ -7897,5 +7899,4 @@ pub(super) const ROWS: &[Function] = &[
     Function { rva: 0x7dbdc0, id: 43666, confidence: Confidence::Medium, name: "FreeBufferAndClearGlobal403903" },
     Function { rva: 0x7dc2e0, id: 43668, confidence: Confidence::Medium, name: "TryStartHavokHit" },
     Function { rva: 0x7dc700, id: 43671, confidence: Confidence::High, name: "BSTArrayBase::IAllocatorFunctor::dtor" },
-    Function { rva: 0x7dc720, id: 43673, confidence: Confidence::Medium, name: "BSTArrayAllocatorFunctor<BSTSmallArrayHeapAllocator<160>_>::vdtor" },
 ];

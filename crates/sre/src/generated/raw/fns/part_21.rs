@@ -7,6 +7,12 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet_std::void_t,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vfunc_0` at 0x129a590 (rtti, high); signature (low): `ICallableBase * vfunc_0(ICallableBase * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+pub const bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_103aab61d9bc: u64 = 444376;
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet_std::void_t,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vfunc_0` at 0x129a5f0 (rtti, high); signature (low): `ICopyableCallable * vfunc_0(ICopyableCallable * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+pub const bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_7b8fb69f9a67: u64 = 444377;
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_463900ed92a2f8fa13b2115620e21f94>_>::vfunc_0` at 0x12ad2a0 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_463900ed92a2f8fa13b2115620e21f94>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_463900ed92a2f8fa13b2115620e21f94>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+pub const bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_0ccf56988b66: u64 = 445515;
 /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_463900ed92a2f8fa13b2115620e21f94>_>::vfunc_1` at 0x12b00b0 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_463900ed92a2f8fa13b2115620e21f94>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
 pub const bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_722773e48170: u64 = 445622;
 /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_b74693073e62dfe3900e7755047d3b0e>_>::vfunc_0` at 0x12ad2d0 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_b74693073e62dfe3900e7755047d3b0e>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bool,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_b74693073e62dfe3900e7755047d3b0e>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
@@ -8043,23 +8049,3 @@ pub const hkpConstraintData__vfunc_7: u64 = 60995;
 pub const hkpConstraintData__vfunc_8: u64 = 60994;
 /// `hkpConstraintData::vfunc_9` at 0xb50060 (rtti, medium); signature (low): `undefined1 vfunc_9(void)`
 pub const hkpConstraintData__vfunc_9: u64 = 60992;
-/// `hkpConstraintInstance::ctor` at 0xb51050 (layout_inference, medium); signature (high): `undefined ctor(hkpConstraintInstance * this)`
-pub const hkpConstraintInstance__ctor: u64 = 61127;
-/// `hkpConstraintInstance::ctor` at 0xb63680 (layout_inference, medium); signature (low): `hkpConstraintInstance * ctor(hkpConstraintInstance * this, undefined8 param_1, undefined8 param_2, undefined8 param_3, undefined1 param_4)`
-pub const hkpConstraintInstance__ctor_2: u64 = 61566;
-/// `hkpConstraintInstance::ctor` at 0xb63980 (layout_inference, medium); signature (low): `hkpConstraintInstance * ctor(hkpConstraintInstance * this, undefined1 param_1)`
-pub const hkpConstraintInstance__ctor_3: u64 = 61569;
-/// `hkpConstraintInstance::dtor` at 0xb63740 (layout_inference, high); signature (high): `undefined dtor(hkpConstraintInstance * this)`
-pub const hkpConstraintInstance__dtor: u64 = 61567;
-/// `hkpConstraintInstance::dtor_sub0` at 0xb82400 (callgraph, medium); signature (untiered): `undefined dtor_sub0(longlong param_1)`
-pub const hkpConstraintInstance__dtor_sub0: u64 = 62246;
-/// `hkpConstraintInstance::vdtor` at 0xb51d50 (slot_propagation, medium); signature (low): `hkpConstraintInstance * vdtor(hkpConstraintInstance * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-pub const hkpConstraintInstance__vdtor: u64 = 61209;
-/// `hkpConstraintInstance::vfunc_3` at 0xb642f0 (rtti, medium); signature (low): `undefined vfunc_3(void)`
-pub const hkpConstraintInstance__vfunc_3: u64 = 61583;
-/// `hkpConstraintInstance::vfunc_4` at 0xb64300 (rtti, high); signature (low): `undefined vfunc_4(hkpConstraintInstance * this, longlong param_1)`
-pub const hkpConstraintInstance__vfunc_4: u64 = 61584;
-/// `hkpConstraintInstance::vfunc_5` at 0xb64330 (rtti, medium); signature (low): `undefined vfunc_5(void)`
-pub const hkpConstraintInstance__vfunc_5: u64 = 61585;
-/// `hkpConstraintInstance::vfunc_6` at 0xb52c60 (rtti, high); signature (low): `undefined8 vfunc_6(void)`
-pub const hkpConstraintInstance__vfunc_6: u64 = 61247;

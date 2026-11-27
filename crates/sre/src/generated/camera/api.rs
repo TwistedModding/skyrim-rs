@@ -2448,7 +2448,7 @@ impl crate::Calendar {
     pub fn get_hour(&self) -> f32 { unsafe { function!(36301, (*const Self) -> f32)(core::ptr::from_ref(self)) } }
     /// `Calendar::GetTimeDateString`: the game's date and time text, "Sundas, 4:12 PM, 17th of Last Seed" and with showYear ", 4E 201" after it, from the localized game settings; the menus pass 0x200 bytes with the year
     ///
-    /// Semantic, camera pass, high; ledger `Err_BadDay` string evidence, name low; id 36311, rva 0x646170.
+    /// Semantic, camera pass, high; ledger semantic evidence, name high; id 36311, rva 0x646170.
     /// `void (Calendar* this, char* buffer, u32 bufferSize, bool showYear)`
     ///
     /// # Safety

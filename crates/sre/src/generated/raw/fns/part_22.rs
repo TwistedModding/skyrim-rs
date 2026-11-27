@@ -7,6 +7,26 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `hkpConstraintInstance::ctor` at 0xb51050 (layout_inference, medium); signature (high): `undefined ctor(hkpConstraintInstance * this)`
+pub const hkpConstraintInstance__ctor: u64 = 61127;
+/// `hkpConstraintInstance::ctor` at 0xb63680 (layout_inference, medium); signature (low): `hkpConstraintInstance * ctor(hkpConstraintInstance * this, undefined8 param_1, undefined8 param_2, undefined8 param_3, undefined1 param_4)`
+pub const hkpConstraintInstance__ctor_2: u64 = 61566;
+/// `hkpConstraintInstance::ctor` at 0xb63980 (layout_inference, medium); signature (low): `hkpConstraintInstance * ctor(hkpConstraintInstance * this, undefined1 param_1)`
+pub const hkpConstraintInstance__ctor_3: u64 = 61569;
+/// `hkpConstraintInstance::dtor` at 0xb63740 (layout_inference, high); signature (high): `undefined dtor(hkpConstraintInstance * this)`
+pub const hkpConstraintInstance__dtor: u64 = 61567;
+/// `hkpConstraintInstance::dtor_sub0` at 0xb82400 (callgraph, medium); signature (untiered): `undefined dtor_sub0(longlong param_1)`
+pub const hkpConstraintInstance__dtor_sub0: u64 = 62246;
+/// `hkpConstraintInstance::vdtor` at 0xb51d50 (slot_propagation, medium); signature (low): `hkpConstraintInstance * vdtor(hkpConstraintInstance * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+pub const hkpConstraintInstance__vdtor: u64 = 61209;
+/// `hkpConstraintInstance::vfunc_3` at 0xb642f0 (rtti, medium); signature (low): `undefined vfunc_3(void)`
+pub const hkpConstraintInstance__vfunc_3: u64 = 61583;
+/// `hkpConstraintInstance::vfunc_4` at 0xb64300 (rtti, high); signature (low): `undefined vfunc_4(hkpConstraintInstance * this, longlong param_1)`
+pub const hkpConstraintInstance__vfunc_4: u64 = 61584;
+/// `hkpConstraintInstance::vfunc_5` at 0xb64330 (rtti, medium); signature (low): `undefined vfunc_5(void)`
+pub const hkpConstraintInstance__vfunc_5: u64 = 61585;
+/// `hkpConstraintInstance::vfunc_6` at 0xb52c60 (rtti, high); signature (low): `undefined8 vfunc_6(void)`
+pub const hkpConstraintInstance__vfunc_6: u64 = 61247;
 /// `hkpConstraintListener::dtor` at 0xb516e0 (layout_inference, high); signature (high): `undefined dtor(hkpConstraintListener * this)`
 pub const hkpConstraintListener__dtor: u64 = 61189;
 /// `hkpConstraintListener::dtor` at 0x1050f70 (layout_inference, high); signature (low): `undefined dtor(hkpConstraintListener * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`

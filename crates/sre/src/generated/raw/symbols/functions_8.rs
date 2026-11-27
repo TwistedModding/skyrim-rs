@@ -8,6 +8,9 @@
 use crate::raw::*;
 
 pub(super) const ROWS: &[Function] = &[
+    Function { rva: 0xedcb70, id: 70194, confidence: Confidence::Medium, name: "NiObject::vfunc_32" },
+    Function { rva: 0xedcb80, id: 70195, confidence: Confidence::Medium, name: "NiObject::vfunc_33" },
+    Function { rva: 0xedcb90, id: 70196, confidence: Confidence::Medium, name: "NiObject::vfunc_34" },
     Function { rva: 0xedcba0, id: 70197, confidence: Confidence::Medium, name: "NiObject::vfunc_35" },
     Function { rva: 0xedcbb0, id: 70198, confidence: Confidence::Medium, name: "NiObject::vfunc_36" },
     Function { rva: 0xedcbc0, id: 70199, confidence: Confidence::High, name: "NiObject::ctor" },
@@ -5607,6 +5610,7 @@ pub(super) const ROWS: &[Function] = &[
     Function { rva: 0x100e480, id: 77308, confidence: Confidence::Medium, name: "MapD3DResource" },
     Function { rva: 0x100e4d0, id: 77309, confidence: Confidence::Medium, name: "UnmapD3DResource" },
     Function { rva: 0x100e680, id: 77315, confidence: Confidence::Medium, name: "SaveTextureToFile" },
+    Function { rva: 0x100e6d0, id: 77316, confidence: Confidence::High, name: "Renderer::SaveRenderTargetToFile" },
     Function { rva: 0x100e750, id: 77317, confidence: Confidence::Medium, name: "SaveRenderTargetRegionToFile" },
     Function { rva: 0x100eb40, id: 443435, confidence: Confidence::Medium, name: "SaveRenderTargetToDdsFile" },
     Function { rva: 0x100ecc0, id: 443436, confidence: Confidence::Medium, name: "SaveTextureToDdsFile" },
@@ -5764,6 +5768,7 @@ pub(super) const ROWS: &[Function] = &[
     Function { rva: 0x1026330, id: 77607, confidence: Confidence::Medium, name: "GetComImageMetadataFromFile" },
     Function { rva: 0x10267e0, id: 77610, confidence: Confidence::Medium, name: "SaveComImageToBlob" },
     Function { rva: 0x1026910, id: 77611, confidence: Confidence::Medium, name: "SaveComImagesToBlob" },
+    Function { rva: 0x1026a80, id: 77612, confidence: Confidence::High, name: "SaveImageToWicFile" },
     Function { rva: 0x1026b50, id: 77613, confidence: Confidence::Medium, name: "SaveComImagesToFile" },
     Function { rva: 0x1026c90, id: 77615, confidence: Confidence::Medium, name: "ReleaseComPtr_5" },
     Function { rva: 0x1026cc0, id: 77616, confidence: Confidence::Medium, name: "ReleaseComPtr_6" },

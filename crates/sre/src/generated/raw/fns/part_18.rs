@@ -7,6 +7,20 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `SetByte32OnMatchingNodesRecursive` at 0x1517920 (decompiler, medium); signature (low): `ulonglong SetByte32OnMatchingNodesRecursive(longlong * param_1, undefined8 * param_2)`
+pub const SetByte32OnMatchingNodesRecursive: u64 = 106474;
+/// `SetByte34` at 0x561bf0 (decompiler, high); signature (high): `undefined SetByte34(longlong param_1, undefined1 param_2)`
+pub const SetByte34: u64 = 33241;
+/// `SetByte3DAlongChainUntilSet` at 0x112d510 (decompiler, medium); signature (medium): `undefined SetByte3DAlongChainUntilSet(undefined8 param_1, undefined8 * param_2)`
+pub const SetByte3DAlongChainUntilSet: u64 = 81479;
+/// `SetByte402985` at 0x5e9770 (decompiler, high); signature (high): `undefined SetByte402985(undefined1 param_1)`
+pub const SetByte402985: u64 = 35129;
+/// `SetByte452OfField10` at 0x7025e0 (decompiler, high); signature (low): `undefined SetByte452OfField10(longlong param_1, undefined1 param_2)`
+pub const SetByte452OfField10: u64 = 39605;
+/// `SetByte455OrClearByte456OfField10` at 0x6f1280 (decompiler, medium); signature (medium): `undefined SetByte455OrClearByte456OfField10(longlong param_1, undefined1 param_2)`
+pub const SetByte455OrClearByte456OfField10: u64 = 39259;
+/// `SetByte457OfField10` at 0x6f22b0 (decompiler, high); signature (high): `undefined SetByte457OfField10(longlong param_1, undefined1 param_2)`
+pub const SetByte457OfField10: u64 = 39279;
 /// `SetByte45FOfField10` at 0x6f6400 (decompiler, high); signature (high): `undefined SetByte45FOfField10(longlong param_1, undefined1 param_2)`
 pub const SetByte45FOfField10: u64 = 39383;
 /// `SetByte461OfField10` at 0x703340 (decompiler, high); signature (low): `undefined SetByte461OfField10(longlong param_1, undefined1 param_2)`
@@ -8133,17 +8147,3 @@ pub const TESClass__vdtor: u64 = 24463;
 pub const TESClass__vfunc_18: u64 = 24458;
 /// `TESClass::vfunc_4` at 0x3b2890 (rtti, high); signature (high): `undefined vfunc_4(TESClass * this)`
 pub const TESClass__vfunc_4: u64 = 24446;
-/// `TESClass::vfunc_6` at 0x3b28d0 (rtti, high); signature (low): `undefined8 vfunc_6(TESClass * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-pub const TESClass__vfunc_6: u64 = 24447;
-/// `TESClimate::ctor` at 0x2a5900 (layout_inference, high); signature (low): `TESClimate * ctor(TESClimate * this, undefined8 param_1, uint * param_2, longlong * param_3)`
-pub const TESClimate__ctor: u64 = 18614;
-/// `TESClimate::dtor` at 0x2a5980 (layout_inference, high); signature (high): `undefined dtor(TESClimate * this)`
-pub const TESClimate__dtor: u64 = 18615;
-/// `TESClimate::vdtor` at 0x2a5e70 (layout_inference, medium); signature (low): `TESClimate * vdtor(TESClimate * this, uint param_1)`
-pub const TESClimate__vdtor: u64 = 18620;
-/// `TESClimate::vfunc_4` at 0x2a5c10 (rtti, high); signature (high): `undefined vfunc_4(TESClimate * this)`
-pub const TESClimate__vfunc_4: u64 = 18617;
-/// `TESClimate::vfunc_6` at 0x2a59f0 (rtti, high); signature (low): `undefined8 vfunc_6(TESClimate * this, longlong param_1, undefined8 param_2, TypeDescriptor * param_3)`
-pub const TESClimate__vfunc_6: u64 = 18616;
-/// `TESCombatStyle::ctor` at 0x269bd0 (layout_inference, high); signature (low): `TESCombatStyle * ctor(TESCombatStyle * this, undefined8 param_1, uint * param_2, longlong * param_3)`
-pub const TESCombatStyle__ctor: u64 = 523532;

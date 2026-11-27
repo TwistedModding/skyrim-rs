@@ -2867,6 +2867,8 @@ pub const GFxMovieView__GetVariable: u64 = 83864;
 pub const GFxMovieView__GetVariableArraySize: u64 = 83866;
 /// `GFxMovieView::HandleEvent` at 0xd499d0 (semantic, high); signature (low): `ulonglong HandleEvent(longlong * param_1, int * param_2)`
 pub const GFxMovieView__HandleEvent: u64 = 83874;
+/// `GFxMovieView::HitTest` at 0xd4a660 (semantic, high); signature (untiered): `bool HitTest(GFxMovieView * this, float x, float y, uint type, uint controller)`
+pub const GFxMovieView__HitTest: u64 = 83879;
 /// `GFxMovieView::Invoke` at 0xd4b150 (semantic, high); signature (low): `undefined Invoke(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined4 param_5)`
 pub const GFxMovieView__Invoke: u64 = 83885;
 /// `GFxMovieView::InvokeArgsToString` at 0xd00380 (semantic, high); signature (low): `undefined8 InvokeArgsToString(longlong param_1, longlong param_2, longlong param_3, int param_4)`; semantic: non-virtual Invoke with a GFxValue array, result returned as string (high); signature `const char* (GFxMovieView* this, const char* path, const GFxValue* args, int argCount)`

@@ -7,6 +7,20 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `TESClass::vfunc_6` at 0x3b28d0 (rtti, high); signature (low): `undefined8 vfunc_6(TESClass * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+pub const TESClass__vfunc_6: u64 = 24447;
+/// `TESClimate::ctor` at 0x2a5900 (layout_inference, high); signature (low): `TESClimate * ctor(TESClimate * this, undefined8 param_1, uint * param_2, longlong * param_3)`
+pub const TESClimate__ctor: u64 = 18614;
+/// `TESClimate::dtor` at 0x2a5980 (layout_inference, high); signature (high): `undefined dtor(TESClimate * this)`
+pub const TESClimate__dtor: u64 = 18615;
+/// `TESClimate::vdtor` at 0x2a5e70 (layout_inference, medium); signature (low): `TESClimate * vdtor(TESClimate * this, uint param_1)`
+pub const TESClimate__vdtor: u64 = 18620;
+/// `TESClimate::vfunc_4` at 0x2a5c10 (rtti, high); signature (high): `undefined vfunc_4(TESClimate * this)`
+pub const TESClimate__vfunc_4: u64 = 18617;
+/// `TESClimate::vfunc_6` at 0x2a59f0 (rtti, high); signature (low): `undefined8 vfunc_6(TESClimate * this, longlong param_1, undefined8 param_2, TypeDescriptor * param_3)`
+pub const TESClimate__vfunc_6: u64 = 18616;
+/// `TESCombatStyle::ctor` at 0x269bd0 (layout_inference, high); signature (low): `TESCombatStyle * ctor(TESCombatStyle * this, undefined8 param_1, uint * param_2, longlong * param_3)`
+pub const TESCombatStyle__ctor: u64 = 523532;
 /// `TESCombatStyle::vdtor` at 0x26a890 (layout_inference, medium); signature (low): `TESCombatStyle * vdtor(TESCombatStyle * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
 pub const TESCombatStyle__vdtor: u64 = 17307;
 /// `TESCombatStyle::vfunc_19` at 0x26a160 (rtti, high); signature (high): `undefined vfunc_19(TESCombatStyle * this)`
@@ -3217,6 +3231,10 @@ pub const TakePtrArrayElementAt: u64 = 20677;
 pub const TakeResultWithCodeAt90: u64 = 449280;
 /// `TakeResultWithCodeAt98` at 0x137a0e0 (decompiler, medium); signature (medium): `undefined8 * TakeResultWithCodeAt98(longlong param_1, undefined8 * param_2, undefined8 param_3)`
 pub const TakeResultWithCodeAt98: u64 = 449281;
+/// `TakeScreenshot` at 0x665c30 (semantic, high); signature (low): `undefined TakeScreenshot(char * param_1, int param_2)`; semantic: takes a screenshot of the screenshot copy target (0x4c) into name, or into the next sScreenShotBaseName + iScreenShotIndex file when name is null (then the HUD line, the index bump and the prefs save); format as SaveRenderTargetToFile (high); signature `void (const char* name, u32 format)`
+pub const TakeScreenshot: u64 = 36853;
+/// `TakeScreenshot` as a function pointer type (high).
+pub type TakeScreenshot_fn = unsafe extern "C" fn(name: *const c_char, format: u32);
 /// `TakeValueByKeyFromArrayB8` at 0xb5d770 (decompiler, high); signature (high): `undefined8 * TakeValueByKeyFromArrayB8(longlong param_1, undefined8 * param_2, int param_3)`
 pub const TakeValueByKeyFromArrayB8: u64 = 61480;
 /// `TakeWeightedRandomEntry` at 0x5e2330 (decompiler, medium); signature (low): `undefined8 * TakeWeightedRandomEntry(longlong param_1, undefined8 * param_2)`
@@ -9023,17 +9041,3 @@ pub const _anon_025735F6__SingleObjectRefrHandleArgument__vfunc_1: u64 = 54250;
 pub const _anon_025735F6__SinglePackageArgument__vfunc_0: u64 = 54390;
 /// `_anon_025735F6::SinglePackageArgument::vfunc_1` at 0x9ef130 (rtti, high); signature (low): `undefined8 vfunc_1(SinglePackageArgument * this, longlong * param_1, undefined8 param_2, ulonglong param_3)`
 pub const _anon_025735F6__SinglePackageArgument__vfunc_1: u64 = 54251;
-/// `_anon_025735F6::SinglePackageArgument::vfunc_1_sub0` at 0x9ea3b0 (callgraph, medium); signature (untiered): `ulonglong * vfunc_1_sub0(ulonglong * param_1, longlong param_2, longlong * param_3, undefined8 param_4)`
-pub const _anon_025735F6__SinglePackageArgument__vfunc_1_sub0: u64 = 54089;
-/// `_anon_025735F6::SingleRefAliasFunctionArguments::vfunc_0` at 0x9f0d50 (rtti, high); signature (low): `SingleRefAliasFunctionArguments * vfunc_0(SingleRefAliasFunctionArguments * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-pub const _anon_025735F6__SingleRefAliasFunctionArguments__vfunc_0: u64 = 54391;
-/// `_anon_025735F6::SingleRefAliasFunctionArguments::vfunc_1` at 0x9ef1f0 (rtti, high); signature (low): `undefined8 vfunc_1(SingleRefAliasFunctionArguments * this, longlong * param_1, undefined8 param_2, ulonglong param_3)`
-pub const _anon_025735F6__SingleRefAliasFunctionArguments__vfunc_1: u64 = 54252;
-/// `_anon_025735F6::SingleRefAliasFunctionArguments::vfunc_1_sub0` at 0x9e90e0 (callgraph, medium); signature (untiered): `ulonglong * vfunc_1_sub0(ulonglong * param_1, longlong param_2, longlong * param_3, undefined8 param_4)`
-pub const _anon_025735F6__SingleRefAliasFunctionArguments__vfunc_1_sub0: u64 = 54082;
-/// `_anon_025735F6::SingleSimpleArgument<bool>::vfunc_0` at 0x9f03a0 (rtti, high); signature (low): `SingleSimpleArgument<bool> * vfunc_0(SingleSimpleArgument<bool> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-pub const _anon_025735F6__SingleSimpleArgument_bool__vfunc_0: u64 = 54356;
-/// `_anon_025735F6::SingleSimpleArgument<bool>::vfunc_1` at 0x9edb60 (rtti, high); signature (low): `undefined8 vfunc_1(SingleSimpleArgument<bool> * this, longlong * param_1, undefined8 param_2, ulonglong param_3)`
-pub const _anon_025735F6__SingleSimpleArgument_bool__vfunc_1: u64 = 54232;
-/// `_anon_025735F6::SingleSimpleArgument<float>::vfunc_0` at 0x9f0360 (rtti, high); signature (low): `SingleSimpleArgument<float> * vfunc_0(SingleSimpleArgument<float> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-pub const _anon_025735F6__SingleSimpleArgument_float__vfunc_0: u64 = 54355;

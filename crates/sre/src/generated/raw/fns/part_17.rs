@@ -3043,6 +3043,10 @@ pub type Renderer__PushClearColor_fn = unsafe extern "C" fn(this: *mut crate::Re
 pub const Renderer__RequestResize: u64 = 524254;
 /// `Renderer::RequestResize` as a function pointer type (high).
 pub type Renderer__RequestResize_fn = unsafe extern "C" fn(this: *mut crate::Renderer, width: i32, height: i32);
+/// `Renderer::SaveRenderTargetToFile` at 0x100e6d0 (semantic, high); signature (untiered): `undefined SaveRenderTargetToFile(longlong param_1, ulonglong param_2, undefined8 param_3, undefined4 param_4)`; semantic: saves a colour target (0 = the back buffer) to path in format 0 BMP, 1 JPEG, 2 TGA, 3 PNG or 4 DDS; screenshots pass target 0x4c, the screenshot copy (high); signature `void (Renderer* this, u32 renderTarget, char* path, u32 format)`
+pub const Renderer__SaveRenderTargetToFile: u64 = 77316;
+/// `Renderer::SaveRenderTargetToFile` as a function pointer type (high).
+pub type Renderer__SaveRenderTargetToFile_fn = unsafe extern "C" fn(this: *mut crate::Renderer, renderTarget: u32, path: *mut c_char, format: u32);
 /// `Renderer::SetViewportFromTarget` at 0x1009960 (semantic, high); signature (low): `undefined SetViewportFromTarget(undefined8 param_1, uint param_2, uint param_3, char param_4)`; semantic: viewport = normalised rect * (width, height); with width 0 uses the bound target's size times the dynamic resolution ratios (unless the lock or the flag) (high); signature `void (Renderer* this, u32 width, u32 height, bool ignoreDynamicResolution)`
 pub const Renderer__SetViewportFromTarget: u64 = 77240;
 /// `Renderer::SetViewportFromTarget` as a function pointer type (high).
@@ -7277,6 +7281,10 @@ pub const SaveHCStreamDictionary: u64 = 110078;
 pub const SaveHandleObjectMapAndField38: u64 = 47244;
 /// `SaveHavokPhysicsSnapshot` at 0xb97e50 (decompiler, medium); signature (low): `undefined1 * SaveHavokPhysicsSnapshot(undefined1 * param_1, longlong param_2, longlong param_3, undefined4 param_4, undefined8 param_5, undefined1 param_6)`
 pub const SaveHavokPhysicsSnapshot: u64 = 62434;
+/// `SaveImageToWicFile` at 0x1026a80 (semantic, high); signature (low): `int SaveImageToWicFile(longlong param_1, undefined4 param_2, undefined8 param_3, longlong param_4)`; semantic: writes one captured image (the record GetImageStorageEntry returns: width +0, height +8, format +0x10, pixels +0x28) to path as the WIC container: BMP, JPEG or PNG as SaveImageToPathByFormat chooses (high); signature `HRESULT (const void* image, u32 flags, const GUID* container, const wchar_t* path)`
+pub const SaveImageToWicFile: u64 = 77612;
+/// `SaveImageToWicFile` as a function pointer type (high).
+pub type SaveImageToWicFile_fn = unsafe extern "C" fn(image: *const c_void, flags: u32, container: *const c_void, path: *const u16) -> i32;
 /// `SaveLoadMagicCasterVisitor::dtor` at 0x6badb0 (layout_inference, high); signature (high): `undefined dtor(SaveLoadMagicCasterVisitor * this)`
 pub const SaveLoadMagicCasterVisitor__dtor: u64 = 38150;
 /// `SaveLoadMagicCasterVisitor::dtor` at 0x6bae80 (layout_inference, high); signature (high): `undefined dtor(SaveLoadMagicCasterVisitor * this)`
@@ -9161,17 +9169,3 @@ pub const SetByte324OfField8: u64 = 39997;
 pub const SetByte327OfField8: u64 = 39890;
 /// `SetByte328OfField8` at 0x7265a0 (decompiler, high); signature (low): `undefined SetByte328OfField8(longlong param_1)`
 pub const SetByte328OfField8: u64 = 39947;
-/// `SetByte32OnMatchingNodesRecursive` at 0x1517920 (decompiler, medium); signature (low): `ulonglong SetByte32OnMatchingNodesRecursive(longlong * param_1, undefined8 * param_2)`
-pub const SetByte32OnMatchingNodesRecursive: u64 = 106474;
-/// `SetByte34` at 0x561bf0 (decompiler, high); signature (high): `undefined SetByte34(longlong param_1, undefined1 param_2)`
-pub const SetByte34: u64 = 33241;
-/// `SetByte3DAlongChainUntilSet` at 0x112d510 (decompiler, medium); signature (medium): `undefined SetByte3DAlongChainUntilSet(undefined8 param_1, undefined8 * param_2)`
-pub const SetByte3DAlongChainUntilSet: u64 = 81479;
-/// `SetByte402985` at 0x5e9770 (decompiler, high); signature (high): `undefined SetByte402985(undefined1 param_1)`
-pub const SetByte402985: u64 = 35129;
-/// `SetByte452OfField10` at 0x7025e0 (decompiler, high); signature (low): `undefined SetByte452OfField10(longlong param_1, undefined1 param_2)`
-pub const SetByte452OfField10: u64 = 39605;
-/// `SetByte455OrClearByte456OfField10` at 0x6f1280 (decompiler, medium); signature (medium): `undefined SetByte455OrClearByte456OfField10(longlong param_1, undefined1 param_2)`
-pub const SetByte455OrClearByte456OfField10: u64 = 39259;
-/// `SetByte457OfField10` at 0x6f22b0 (decompiler, high); signature (high): `undefined SetByte457OfField10(longlong param_1, undefined1 param_2)`
-pub const SetByte457OfField10: u64 = 39279;

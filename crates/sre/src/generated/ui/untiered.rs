@@ -171,6 +171,13 @@ impl crate::GFxMovieView {
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
     pub unsafe fn destroy(param_1: *mut c_void, param_2: u64, param_3: u64, param_4: u64) -> *mut c_void { unsafe { function!(83728, (*mut c_void, u64, u64, u64) -> *mut c_void)(param_1, param_2, param_3, param_4) } }
+    /// `GFxMovieView::HitTest` (decompiler signature, tier untiered; ledger semantic evidence, name high; id 83879, rva 0xd4a660).
+    /// `bool HitTest(GFxMovieView * this, float x, float y, uint type, uint controller)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn hit_test(&self, x: f32, y: f32, type_: u32, controller: u32) -> u8 { unsafe { function!(83879, (*const Self, f32, f32, u32, u32) -> u8)(core::ptr::from_ref(self), x, y, type_, controller) } }
 }
 
 impl crate::HUDMenu {

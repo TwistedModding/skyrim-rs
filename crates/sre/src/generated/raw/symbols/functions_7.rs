@@ -8,6 +8,7 @@
 use crate::raw::*;
 
 pub(super) const ROWS: &[Function] = &[
+    Function { rva: 0xb5189c, id: 61194, confidence: Confidence::Medium, name: "hkpConstraintCollisionFilter::hkpRayShapeCollectionFilter_vdtor" },
     Function { rva: 0xb518a8, id: 61195, confidence: Confidence::Medium, name: "hkpConstraintCollisionFilter::hkpRayCollidableFilter_vdtor" },
     Function { rva: 0xb518b4, id: 61196, confidence: Confidence::Medium, name: "hkpConstraintCollisionFilter::hkpConstraintListener_vdtor" },
     Function { rva: 0xb518c0, id: 61197, confidence: Confidence::Medium, name: "hkpPairCollisionFilter::hkpCollidableCollidableFilter_vdtor" },
@@ -5607,6 +5608,7 @@ pub(super) const ROWS: &[Function] = &[
     Function { rva: 0xd49780, id: 83866, confidence: Confidence::High, name: "GFxMovieView::GetVariableArraySize" },
     Function { rva: 0xd499d0, id: 83874, confidence: Confidence::High, name: "GFxMovieView::HandleEvent" },
     Function { rva: 0xd4a1f0, id: 83875, confidence: Confidence::Medium, name: "PeekNextByteBit7" },
+    Function { rva: 0xd4a660, id: 83879, confidence: Confidence::High, name: "GFxMovieView::HitTest" },
     Function { rva: 0xd4aca0, id: 83882, confidence: Confidence::Medium, name: "AllocAndAppendListNode" },
     Function { rva: 0xd4adb0, id: 83883, confidence: Confidence::High, name: "GFxMovieView::InvokeOnLevel" },
     Function { rva: 0xd4b070, id: 83884, confidence: Confidence::High, name: "GFxMovieView::InvokeFmt" },
@@ -8901,7 +8903,4 @@ pub(super) const ROWS: &[Function] = &[
     Function { rva: 0xedca40, id: 70191, confidence: Confidence::High, name: "DeepCopyViaStream" },
     Function { rva: 0xedcb50, id: 70192, confidence: Confidence::Medium, name: "NiObject::vfunc_30" },
     Function { rva: 0xedcb60, id: 70193, confidence: Confidence::Medium, name: "NiObject::vfunc_31" },
-    Function { rva: 0xedcb70, id: 70194, confidence: Confidence::Medium, name: "NiObject::vfunc_32" },
-    Function { rva: 0xedcb80, id: 70195, confidence: Confidence::Medium, name: "NiObject::vfunc_33" },
-    Function { rva: 0xedcb90, id: 70196, confidence: Confidence::Medium, name: "NiObject::vfunc_34" },
 ];
