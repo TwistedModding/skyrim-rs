@@ -2511,6 +2511,8 @@ pub const PlayerCharacter__EnsureMovementController: u64 = 40734;
 pub type PlayerCharacter__EnsureMovementController_fn = unsafe extern "C" fn(this: *mut crate::PlayerCharacter);
 /// `PlayerCharacter::FinishLoad` at 0x750450 (semantic, high); signature (low): `undefined FinishLoad(PlayerCharacter * this, Actor * param_1, Actor * param_2, TypeDescriptor * param_3)`
 pub const PlayerCharacter__FinishLoad: u64 = 40542;
+/// `PlayerCharacter::FixUnplacedFirstPersonPoint` at 0x75bff0 (semantic, high); signature (untiered): `void FixUnplacedFirstPersonPoint(PlayerCharacter * this, NiPoint3 * point)`
+pub const PlayerCharacter__FixUnplacedFirstPersonPoint: u64 = 40687;
 /// `PlayerCharacter::Get3D` at 0x747af0 (semantic, high); signature (high): `undefined Get3D(PlayerCharacter * this)`
 pub const PlayerCharacter__Get3D: u64 = 40462;
 /// `PlayerCharacter::Get3DFor` at 0x747b70 (runtime, high); signature (low): `undefined8 Get3DFor(PlayerCharacter * this, char param_1)`
@@ -2537,6 +2539,8 @@ pub const PlayerCharacter__GetLookOriginAndDirection: u64 = 40505;
 pub type PlayerCharacter__GetLookOriginAndDirection_fn = unsafe extern "C" fn(this: *mut crate::PlayerCharacter, origin: *mut crate::NiPoint3, direction: *mut crate::NiPoint3, addThirdPersonOffset: bool);
 /// `PlayerCharacter::GetProjectileLaunchAngles` at 0x778e20 (semantic, high); signature (low): `undefined GetProjectileLaunchAngles(PlayerCharacter * this, longlong param_1, float * param_2, uint * param_3, undefined8 param_4)`
 pub const PlayerCharacter__GetProjectileLaunchAngles: u64 = 41259;
+/// `PlayerCharacter::GetViewBipedHolder` at 0x748c90 (semantic, high); signature (untiered): `BipedAnim * * GetViewBipedHolder(PlayerCharacter * this)`
+pub const PlayerCharacter__GetViewBipedHolder: u64 = 40473;
 /// `PlayerCharacter::IAnimationGraphManagerHolder_vdtor` at 0x769308 (slot_propagation, medium); signature (low): `undefined IAnimationGraphManagerHolder_vdtor(PlayerCharacter * this, ulonglong param_1, ulonglong param_2, ulonglong param_3)`
 pub const PlayerCharacter__IAnimationGraphManagerHolder_vdtor: u64 = 40933;
 /// `PlayerCharacter::IAnimationGraphManagerHolder_vfunc_4` at 0x761050 (rtti, high); signature (low): `undefined8 IAnimationGraphManagerHolder_vfunc_4(PlayerCharacter * this, longlong param_1)`
@@ -2703,8 +2707,6 @@ pub const PlayerCharacter__vfunc_121: u64 = 40758;
 pub const PlayerCharacter__vfunc_125_sub0: u64 = 20101;
 /// `PlayerCharacter::vfunc_125_sub1` at 0x2fd480 (callgraph, medium); signature (untiered): `undefined8 vfunc_125_sub1(undefined8 param_1, longlong * param_2, undefined8 param_3)`
 pub const PlayerCharacter__vfunc_125_sub1: u64 = 20106;
-/// `PlayerCharacter::vfunc_128` at 0x748c90 (rtti, high); signature (high): `undefined vfunc_128(PlayerCharacter * this)`
-pub const PlayerCharacter__vfunc_128: u64 = 40473;
 /// `PlayerCharacter::vfunc_130` at 0x748fe0 (rtti, high); signature (low): `undefined vfunc_130(PlayerCharacter * this, int param_1, undefined8 param_2, undefined8 param_3)`
 pub const PlayerCharacter__vfunc_130: u64 = 40477;
 /// `PlayerCharacter::vfunc_134` at 0x748750 (rtti, high); signature (low): `undefined vfunc_134(PlayerCharacter * this, float * param_1)`
@@ -2903,8 +2905,6 @@ pub const PlayerCharacter__vfunc_274: u64 = 40627;
 pub const PlayerCharacter__vfunc_275: u64 = 41131;
 /// `PlayerCharacter::vfunc_276` at 0x76f6f0 (rtti, high); signature (low): `undefined4 * vfunc_276(PlayerCharacter * this, undefined4 * param_1)`
 pub const PlayerCharacter__vfunc_276: u64 = 41076;
-/// `PlayerCharacter::vfunc_279` at 0x75bff0 (rtti, high); signature (low): `undefined vfunc_279(PlayerCharacter * this, float * param_1)`
-pub const PlayerCharacter__vfunc_279: u64 = 40687;
 /// `PlayerCharacter::vfunc_280` at 0x749a40 (rtti, high); signature (low): `undefined vfunc_280(PlayerCharacter * this, undefined8 param_1, byte * param_2, byte * param_3)`
 pub const PlayerCharacter__vfunc_280: u64 = 40490;
 /// `PlayerCharacter::vfunc_281` at 0x761470 (rtti, high); signature (low): `undefined * vfunc_281(void)`

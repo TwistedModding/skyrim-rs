@@ -2710,6 +2710,13 @@ impl crate::PlayerCharacter {
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
     pub fn finish_load(&self, buffer: &crate::BGSLoadFormBuffer) { unsafe { virtual_function!(self, 17, (*const Self, *const crate::BGSLoadFormBuffer))(core::ptr::from_ref(self), core::ptr::from_ref(buffer)) } }
+    /// `PlayerCharacter::FixUnplacedFirstPersonPoint`, vtable slot 279: turns a point taken from the first-person skeleton into a world point when that skeleton has not been placed yet: in first person, if the first-person root's world translation is exactly zero, adds the player's position; otherwise leaves it
+    ///
+    /// Semantic, actors pass, high; called through the object's vtable.
+    /// `void (PlayerCharacter* this, NiPoint3* point)`
+    /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
+    #[inline]
+    pub fn fix_unplaced_first_person_point(&self, point: &mut crate::NiPoint3) { unsafe { virtual_function!(self, 279, (*const Self, *mut crate::NiPoint3))(core::ptr::from_ref(self), core::ptr::from_mut(point)) } }
     /// `PlayerCharacter::Get3DFor`, vtable slot 111: the first-person root (+0x900) for true, the third-person root (loadedData->node3D) for false
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
@@ -2769,6 +2776,15 @@ impl crate::PlayerCharacter {
     /// `outPitch`, `outHeading` must point to what the engine expects.
     #[inline]
     pub unsafe fn get_projectile_launch_angles(&self, launchNode: *mut crate::NiAVObject, outPitch: *mut f32, outHeading: *mut f32, launchPos: *mut crate::NiPoint3) { unsafe { virtual_function!(self, 160, (*const Self, *mut crate::NiAVObject, *mut f32, *mut f32, *mut crate::NiPoint3))(core::ptr::from_ref(self), launchNode, outPitch, outHeading, launchPos) } }
+    /// `PlayerCharacter::GetViewBipedHolder`, vtable slot 128: the biped holder of the current view without slot 127's fallback: &firstPersonBiped whenever IsThirdPerson is false, the third-person holder (Character+0x268) otherwise; FireWeapon finds the player's projectile launch node under it
+    ///
+    /// Semantic, actors pass, high; called through the object's vtable.
+    /// `BipedAnim** (PlayerCharacter* this)`
+    ///
+    /// # Safety
+    /// The result is an untyped pointer.
+    #[inline]
+    pub unsafe fn get_view_biped_holder(&self) -> *mut *mut crate::BipedAnim { unsafe { virtual_function!(self, 128, (*const Self) -> *mut *mut crate::BipedAnim)(core::ptr::from_ref(self)) } }
     /// `PlayerCharacter::IsThirdPerson`, vtable slot 113: bit 0 of +0xbeb; Get3D (slot 112) returns the first-person root when this is false
     ///
     /// Semantic, actors pass, high; called through the object's vtable.

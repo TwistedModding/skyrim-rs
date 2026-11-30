@@ -2073,16 +2073,6 @@ impl crate::BipedAnim {
     pub fn set_refCount(&mut self, value: u32) { unsafe { Self::__member_refCount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn refCount_ptr(&self) -> *mut u32 { Self::__member_refCount(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_root(this: *const Self) -> *mut *mut crate::NiNode { unsafe { member!(this, "BipedAnim.root", 0x8, *mut crate::NiNode) } }
-    /// `BipedAnim::root`, at +0x8 on 1.7.104.
-    #[inline]
-    pub fn root(&self) -> *mut crate::NiNode { unsafe { Self::__member_root(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_root(&mut self, value: *mut crate::NiNode) { unsafe { Self::__member_root(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn root_ptr(&self) -> *mut *mut crate::NiNode { Self::__member_root(core::ptr::from_ref(self)) }
 }
 
 impl crate::BipedObject {
@@ -6134,6 +6124,24 @@ impl crate::ProcessLists {
     /// It constructs or destroys an object in place.
     #[inline]
     pub unsafe fn ctor(&self) -> *mut Self { unsafe { function!(41287, (*const Self) -> *mut Self)(core::ptr::from_ref(self)) } }
+}
+
+impl crate::Projectile__LaunchData {
+    /// `Projectile::LaunchData::shooter` at +0x28: the reference that launches it (the player for the player's shots and casts)
+    ///
+    /// Semantic field, camera pass, high; `None` while the pointer is null.
+    #[inline]
+    pub fn shooter(&self) -> Option<&crate::TESObjectREFR> { unsafe { { self.shooter }.as_ref() } }
+    /// `Projectile::LaunchData::spell` at +0x70: the spell (or other magic item) for a cast projectile
+    ///
+    /// Semantic field, camera pass, high; `None` while the pointer is null.
+    #[inline]
+    pub fn spell(&self) -> Option<&crate::MagicItem> { unsafe { { self.spell }.as_ref() } }
+    /// `Projectile::LaunchData::weaponSource` at +0x38: the weapon fired; null for spells
+    ///
+    /// Semantic field, camera pass, high; `None` while the pointer is null.
+    #[inline]
+    pub fn weapon_source(&self) -> Option<&crate::TESObjectWEAP> { unsafe { { self.weaponSource }.as_ref() } }
 }
 
 impl crate::RaceSexCamera {

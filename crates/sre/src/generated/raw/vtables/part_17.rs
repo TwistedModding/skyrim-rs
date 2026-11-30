@@ -7,6 +7,26 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `SkyrimScript::_anon_0B1D96E2::ScriptMessageBoxCallback::vftable` at 0x199b750, id 217737 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct SkyrimScript___anon_0B1D96E2__ScriptMessageBoxCallback_vtable {
+    /// `SkyrimScript::_anon_0B1D96E2::ScriptMessageBoxCallback::vdtor` at 0xa1a600 (layout_inference, medium); signature (low): `ScriptMessageBoxCallback * vdtor(ScriptMessageBoxCallback * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `SkyrimScript::_anon_0B1D96E2::ScriptMessageBoxCallback::Run` at 0xa1a4a0 (semantic, high); signature (low): `undefined Run(ScriptMessageBoxCallback * this, char param_1)`; `Run`: returns Variable{type 3, value button} to the stack via vm->vtbl[0x158/8] (high); semantic signature: `void (ScriptMessageBoxCallback* this, u8 button)`
+    pub slot_1: *const c_void,
+}
+impl SkyrimScript___anon_0B1D96E2__ScriptMessageBoxCallback_vtable {
+    pub const ID: u64 = 217737;
+    pub const SLOT_Run: usize = 1;
+    /// Slot 1 as `SkyrimScript___anon_0B1D96E2__ScriptMessageBoxCallback_vtable_Run`, `None` when the slot is null.
+    #[must_use]
+    pub fn Run(&self) -> Option<SkyrimScript___anon_0B1D96E2__ScriptMessageBoxCallback_vtable_Run> {
+        unsafe { core::mem::transmute::<*const c_void, Option<SkyrimScript___anon_0B1D96E2__ScriptMessageBoxCallback_vtable_Run>>(self.slot_1) }
+    }
+}
+/// `SkyrimScript::_anon_0B1D96E2::ScriptMessageBoxCallback::Run`, slot 1: returns Variable{type 3, value button} to the stack via vm->vtbl[0x158/8] (high).
+pub type SkyrimScript___anon_0B1D96E2__ScriptMessageBoxCallback_vtable_Run = unsafe extern "C" fn(this: *mut c_void, button: u8);
+
 /// `SkyrimScript::_anon_0D8D4B7E::AttachAshPileFunctor::vftable` at 0x19937b8, id 217344 (rtti, high); 7 slots.
 #[repr(C)]
 pub struct SkyrimScript___anon_0D8D4B7E__AttachAshPileFunctor_vtable {

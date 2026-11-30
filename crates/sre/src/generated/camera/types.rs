@@ -1087,8 +1087,7 @@ pub struct BipedAnim {
     pub __refCount: [u8; 4],
     unknown_4: [u8; 4],
     /// +0x8 `ptr:NiNode`, semantic; a named node of the owner's 3D (ctor LookupNamedObject(root, lazy static name)) (medium)
-    #[doc(hidden)]
-    pub __root: [u8; 8],
+    pub root: *mut crate::NiNode,
     /// +0x10 `undefined1`, semantic; BipedObject[42], 0x78 each: 0..31 = BGSBipedObjectForm bits, 32..40 weapons by type, 41 ammo/quiver; the shield/left hand index is the race's +0x138 (high)
     pub objects: [u8; 5040],
     /// +0x13C0 `undefined1`, semantic; second BipedObject[42] (swapped/queued copies) (medium)
@@ -1102,7 +1101,7 @@ pub struct BipedAnim {
 }
 const _: () = assert!(size_of::<BipedAnim>() == 0x2778);
 const _: () = assert!(core::mem::offset_of!(BipedAnim, __refCount) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BipedAnim, __root) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BipedAnim, root) == 0x8);
 const _: () = assert!(core::mem::offset_of!(BipedAnim, objects) == 0x10);
 const _: () = assert!(core::mem::offset_of!(BipedAnim, __bufferedObjects) == 0x13C0);
 const _: () = assert!(core::mem::offset_of!(BipedAnim, ownerHandle) == 0x2770);
@@ -3663,6 +3662,94 @@ const _: () = assert!(core::mem::offset_of!(ProcessLists, middleHighActorHandles
 const _: () = assert!(core::mem::offset_of!(ProcessLists, middleLowActorHandles) == 0x78);
 const _: () = assert!(core::mem::offset_of!(ProcessLists, referenceEffects) == 0x108);
 const _: () = assert!(core::mem::offset_of!(ProcessLists, referenceEffectsLock) == 0x120);
+
+/// `Projectile::LaunchData`: size 0xA8 (exact, high).
+/// Meaning: the launch parameters CreateProjectileByType builds a projectile from (stack object in the launchers) (high, camera pass).
+/// Evidence: camera pass (semantic): request IC14 B: RTTI Projectile::LaunchData (vtable 0x17f63b0, one slot); size: its scalar-deleting destructor 0x1c7300 frees 0xa8 (mov edx,0xa8 before OperatorDelete 0x15a743c); FireWeapon 0x28c450 builds one at rbp+0x30 and LaunchProjectileFromCaster 0x5ce8b0 at rsp+0x70, both passed in rdx to CreateProjectileByType 0x7f9300 (FireWeapon +0xe70, LaunchProjectileFromCaster +0x354).
+#[repr(C)]
+pub struct Projectile__LaunchData {
+    /// +0x0 `vtbl:Projectile::LaunchData:0`, rtti
+    #[doc(hidden)]
+    pub __vftable: *const crate::raw::vtables::Projectile__LaunchData_vtable,
+    /// +0x8 `class:NiPoint3`, semantic; world position the projectile starts at (high)
+    pub origin: crate::NiPoint3,
+    /// +0x14 `float`, ctor store
+    pub field_14: f32,
+    /// +0x18 `float`, ctor store
+    pub field_18: f32,
+    /// +0x1C `float`, ctor store
+    pub field_1C: f32,
+    /// +0x20 `undefined8`, ctor store
+    pub field_20: u64,
+    /// +0x28 `ptr:TESObjectREFR`, semantic; the reference that launches it (the player for the player's shots and casts) (high)
+    pub shooter: *mut crate::TESObjectREFR,
+    /// +0x30 `undefined8`, ctor store
+    pub field_30: u64,
+    /// +0x38 `ptr:TESObjectWEAP`, semantic; the weapon fired; null for spells (high)
+    pub weaponSource: *mut crate::TESObjectWEAP,
+    /// +0x40 `undefined8`, ctor store
+    pub field_40: u64,
+    /// +0x48 `undefined8`, ctor store
+    pub field_48: u64,
+    /// +0x50 `undefined8`, ctor store
+    pub field_50: u64,
+    /// +0x58 `undefined8`, ctor store
+    pub field_58: u64,
+    /// +0x60 `undefined8`, ctor store
+    pub field_60: u64,
+    /// +0x68 `undefined8`, ctor store
+    pub field_68: u64,
+    /// +0x70 `ptr:MagicItem`, semantic; the spell (or other magic item) for a cast projectile (high)
+    pub spell: *mut crate::MagicItem,
+    /// +0x78 `undefined4`, ctor store
+    pub field_78: u32,
+    pub unknown_7C: [u8; 4],
+    /// +0x80 `undefined8`, ctor store
+    pub field_80: u64,
+    /// +0x88 `undefined8`, ctor store
+    pub field_88: u64,
+    /// +0x90 `undefined4`, ctor store
+    pub field_90: u32,
+    /// +0x94 `undefined4`, ctor store
+    pub field_94: u32,
+    /// +0x98 `undefined4`, ctor store
+    pub field_98: u32,
+    /// +0x9C `undefined4`, ctor store
+    pub field_9C: u32,
+    /// +0xA0 `undefined2`, ctor store
+    pub field_A0: u16,
+    /// +0xA2 `undefined1`, ctor store
+    pub field_A2: u8,
+    pub unknown_A3: [u8; 5],
+    #[doc(hidden)]
+    pub __engine: crate::Engine,
+}
+const _: () = assert!(size_of::<Projectile__LaunchData>() == 0xA8);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, __vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, origin) == 0x8);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_14) == 0x14);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_1C) == 0x1C);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_20) == 0x20);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, shooter) == 0x28);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, weaponSource) == 0x38);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_60) == 0x60);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_68) == 0x68);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, spell) == 0x70);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_78) == 0x78);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_80) == 0x80);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_88) == 0x88);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_90) == 0x90);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_94) == 0x94);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_98) == 0x98);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_9C) == 0x9C);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_A0) == 0xA0);
+const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_A2) == 0xA2);
 
 /// `RaceSexCamera`: size 0x58 (exact, medium); primary base `TESCamera`.
 /// Meaning: race menu camera embedded at RaceSexMenu+0xe8: records the scene root's pose and eases it between the body and face targets (high, camera pass).

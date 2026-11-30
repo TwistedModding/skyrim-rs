@@ -2370,7 +2370,6 @@ id-unverified 44071
 id-unverified 44087
 id-unverified 44099
 id-unverified 44100
-id-unverified 44108
 id-unverified 44165
 id-unverified 44184
 id-unverified 44197
@@ -25927,7 +25926,6 @@ member-unverified BeamProjectile.field_D4
 member-unverified BeamProjectile.field_DC
 member-unverified BeamProjectile.source_BeamProjectileImpactEvent
 member-unverified BipedAnim.bufferedObjects
-member-unverified BipedAnim.root
 member-unverified BleedoutCameraState.applyThirdPerson
 member-unverified BleedoutCameraState.followHeading
 member-unverified BleedoutCameraState.keepFreeRotation
@@ -35008,7 +35006,6 @@ size-unverified ProcessListMovementInterface
 size-unverified ProcessLists
 size-unverified ProcessLists::GetActorsFilter
 size-unverified Projectile
-size-unverified Projectile::LaunchData
 size-unverified ProjectilePickCache
 size-unverified QueuedActor
 size-unverified QueuedHead
@@ -37600,12 +37597,14 @@ base-unverified std::basic_ostringstream<char,std::char_traits<char>,std::alloca
 base-unverified std::basic_stringstream<char,std::char_traits<char>,std::allocator<char>_>:std::_Iosb<int>
 base-unverified std::basic_stringstream<char,std::char_traits<char>,std::allocator<char>_>:std::basic_ios<char,std::char_traits<char>_>
 base-unverified std::basic_stringstream<char,std::char_traits<char>,std::allocator<char>_>:std::ios_base
+site 18102 e70 e60 e8cbef5500
 site 19165 7a 7b ff9068040000
 site 26229 0 0 488bc45556
 site 32744 67 67 e804579700
 site 33007 4ba 4ba 488b7c24300fb69d80020000
 site 33007 4ca 4ca 4c8ba598020000
 site 34142 51 51 ff9088030000
+site 34452 354 354 e8b7432200
 site 34913 e1 e1 e8ea1b0000
 site 34913 1f5 1f5 ff90d8010000
 site 35533 77 77 e824e00000
@@ -37632,6 +37631,7 @@ site 40476 c5 c5 83c901 0f1f00
 site 40522 94 94 e817225e00
 site 40522 d7 d7 e8d4215e00
 site 40620 1e7 1d5 e8b6becbff
+site 40687 1a 1a ff9088030000
 site 40846 0 0 4c8bdc5556574154
 site 41996 303 2f4 ff9088030000
 site 42773 cf cf e8bce3f2ff

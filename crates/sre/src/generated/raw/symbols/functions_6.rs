@@ -8,6 +8,8 @@
 use crate::raw::*;
 
 pub(super) const ROWS: &[Function] = &[
+    Function { rva: 0x90fc00, id: 51123, confidence: Confidence::Medium, name: "ItemsPickpocketed::UnregisterSink" },
+    Function { rva: 0x90fc30, id: 51124, confidence: Confidence::High, name: "ContainerMenu::ctor" },
     Function { rva: 0x90fdd0, id: 51125, confidence: Confidence::Medium, name: "ContainerMenu::ctor" },
     Function { rva: 0x90ff70, id: 51126, confidence: Confidence::High, name: "ContainerMenu::vfunc_4" },
     Function { rva: 0x910e50, id: 51127, confidence: Confidence::High, name: "ContainerMenu::vfunc_6" },
@@ -8000,5 +8002,4 @@ pub(super) const ROWS: &[Function] = &[
     Function { rva: 0xb516f0, id: 61190, confidence: Confidence::Medium, name: "FreeArraysAt10To40" },
     Function { rva: 0xb517f0, id: 61191, confidence: Confidence::Medium, name: "hkBaseObject::ctor" },
     Function { rva: 0xb51884, id: 61192, confidence: Confidence::Medium, name: "hkpConstraintCollisionFilter::hkpCollidableCollidableFilter_vdtor" },
-    Function { rva: 0xb51890, id: 61193, confidence: Confidence::Medium, name: "hkpConstraintCollisionFilter::hkpShapeCollectionFilter_vdtor" },
 ];

@@ -4171,23 +4171,6 @@ impl crate::Projectile {
     pub unsafe fn i_animation_graph_manager_holder_vdtor(&self) -> u64 { unsafe { function!(44253, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x38)) } }
 }
 
-impl crate::Projectile__LaunchData {
-    /// `Projectile::LaunchData::ctor` (decompiler signature, tier high; ledger layout_inference evidence, name medium; id 34467, rva 0x5d0030).
-    /// `LaunchData * ctor(LaunchData * this)`
-    ///
-    /// # Safety
-    /// The decompiler's prototype: nothing checks the arguments or the result.
-    #[inline]
-    pub unsafe fn ctor(&self) -> *mut c_void { unsafe { function!(34467, (*const Self) -> *mut c_void)(core::ptr::from_ref(self)) } }
-    /// `Projectile::LaunchData::dtor` (decompiler signature, tier high; ledger layout_inference evidence, name high; id 44082, rva 0x7f71a0).
-    /// `undefined dtor(LaunchData * this)`
-    ///
-    /// # Safety
-    /// The decompiler's prototype: nothing checks the arguments or the result.
-    #[inline]
-    pub unsafe fn dtor(&self) -> u64 { unsafe { function!(44082, (*const Self) -> u64)(core::ptr::from_ref(self)) } }
-}
-
 impl crate::ProjectilePickCache {
     /// `ProjectilePickCache::dtor` (decompiler signature, tier high; ledger layout_inference evidence, name high; id 44070, rva 0x7f6680).
     /// `undefined dtor(ProjectilePickCache * this)`
@@ -15296,3 +15279,17 @@ pub unsafe fn get_client_or_server_string(param_1: i64) -> *mut c_char { unsafe 
 /// The decompiler's prototype: nothing checks the arguments or the result.
 #[inline]
 pub unsafe fn get_color_field20_as_float3(param_1: i64, param_2: *mut f32) -> u64 { unsafe { function!(18288, (i64, *mut f32) -> u64)(param_1, param_2) } }
+/// `GetColorField24AsFloat3` (decompiler signature, tier high; ledger decompiler evidence, name high; id 18290, rva 0x295690).
+/// `undefined GetColorField24AsFloat3(longlong param_1, float * param_2)`
+///
+/// # Safety
+/// The decompiler's prototype: nothing checks the arguments or the result.
+#[inline]
+pub unsafe fn get_color_field24_as_float3(param_1: i64, param_2: *mut f32) -> u64 { unsafe { function!(18290, (i64, *mut f32) -> u64)(param_1, param_2) } }
+/// `GetColorField28AsFloat3` (decompiler signature, tier high; ledger decompiler evidence, name high; id 18296, rva 0x2957a0).
+/// `undefined GetColorField28AsFloat3(longlong param_1, float * param_2)`
+///
+/// # Safety
+/// The decompiler's prototype: nothing checks the arguments or the result.
+#[inline]
+pub unsafe fn get_color_field28_as_float3(param_1: i64, param_2: *mut f32) -> u64 { unsafe { function!(18296, (i64, *mut f32) -> u64)(param_1, param_2) } }

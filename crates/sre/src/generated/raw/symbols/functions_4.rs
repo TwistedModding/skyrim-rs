@@ -5349,7 +5349,7 @@ pub(super) const ROWS: &[Function] = &[
     Function { rva: 0x748650, id: 40470, confidence: Confidence::Medium, name: "CacheMountOrSelfPositionAndSpace" },
     Function { rva: 0x748750, id: 40471, confidence: Confidence::High, name: "PlayerCharacter::vfunc_134" },
     Function { rva: 0x748c50, id: 40472, confidence: Confidence::High, name: "PlayerCharacter::GetCurrentBiped" },
-    Function { rva: 0x748c90, id: 40473, confidence: Confidence::High, name: "PlayerCharacter::vfunc_128" },
+    Function { rva: 0x748c90, id: 40473, confidence: Confidence::High, name: "PlayerCharacter::GetViewBipedHolder" },
     Function { rva: 0x748cd0, id: 40474, confidence: Confidence::High, name: "PlayerCharacter::GetBiped" },
     Function { rva: 0x748cf0, id: 40475, confidence: Confidence::High, name: "IsField8F8Equal" },
     Function { rva: 0x748d10, id: 40476, confidence: Confidence::High, name: "PlayerCharacter::SetFirstPerson" },
@@ -5491,7 +5491,7 @@ pub(super) const ROWS: &[Function] = &[
     Function { rva: 0x75bc40, id: 40683, confidence: Confidence::High, name: "PlayerCharacter::vfunc_253" },
     Function { rva: 0x75bd50, id: 40684, confidence: Confidence::High, name: "PlayerCharacter::vfunc_254" },
     Function { rva: 0x75bf70, id: 40686, confidence: Confidence::High, name: "PlayerCharacter::vfunc_257" },
-    Function { rva: 0x75bff0, id: 40687, confidence: Confidence::High, name: "PlayerCharacter::vfunc_279" },
+    Function { rva: 0x75bff0, id: 40687, confidence: Confidence::High, name: "PlayerCharacter::FixUnplacedFirstPersonPoint" },
     Function { rva: 0x75c0a0, id: 40688, confidence: Confidence::High, name: "PlayerCharacter::vfunc_295" },
     Function { rva: 0x75c140, id: 40689, confidence: Confidence::Medium, name: "CheckLowActorValueTutorials" },
     Function { rva: 0x75c250, id: 40690, confidence: Confidence::High, name: "PlayerCharacter::vfunc_271" },
@@ -7898,5 +7898,4 @@ pub(super) const ROWS: &[Function] = &[
     Function { rva: 0x7dbc30, id: 43664, confidence: Confidence::Medium, name: "BSPassByTargetTriggerModifierInterface::vdtor" },
     Function { rva: 0x7dbdc0, id: 43666, confidence: Confidence::Medium, name: "FreeBufferAndClearGlobal403903" },
     Function { rva: 0x7dc2e0, id: 43668, confidence: Confidence::Medium, name: "TryStartHavokHit" },
-    Function { rva: 0x7dc700, id: 43671, confidence: Confidence::High, name: "BSTArrayBase::IAllocatorFunctor::dtor" },
 ];

@@ -7,20 +7,6 @@
 
 use core::ffi::{c_char, c_void};
 
-/// `GetColorField24AsFloat3` (decompiler signature, tier high; ledger decompiler evidence, name high; id 18290, rva 0x295690).
-/// `undefined GetColorField24AsFloat3(longlong param_1, float * param_2)`
-///
-/// # Safety
-/// The decompiler's prototype: nothing checks the arguments or the result.
-#[inline]
-pub unsafe fn get_color_field24_as_float3(param_1: i64, param_2: *mut f32) -> u64 { unsafe { function!(18290, (i64, *mut f32) -> u64)(param_1, param_2) } }
-/// `GetColorField28AsFloat3` (decompiler signature, tier high; ledger decompiler evidence, name high; id 18296, rva 0x2957a0).
-/// `undefined GetColorField28AsFloat3(longlong param_1, float * param_2)`
-///
-/// # Safety
-/// The decompiler's prototype: nothing checks the arguments or the result.
-#[inline]
-pub unsafe fn get_color_field28_as_float3(param_1: i64, param_2: *mut f32) -> u64 { unsafe { function!(18296, (i64, *mut f32) -> u64)(param_1, param_2) } }
 /// `GetColorField68AsFloat3` (decompiler signature, tier high; ledger decompiler evidence, name high; id 18297, rva 0x295800).
 /// `undefined GetColorField68AsFloat3(longlong param_1, float * param_2)`
 ///
@@ -16345,3 +16331,17 @@ pub unsafe fn set_thread_priority_level_2(param_1: i64, param_2: i32) -> u64 { u
 /// The decompiler's prototype: nothing checks the arguments or the result.
 #[inline]
 pub unsafe fn set_three_shorts(param_1: *mut u16, param_2: u16, param_3: u16, param_4: u16) -> *mut u16 { unsafe { function!(68662, (*mut u16, u16, u16, u16) -> *mut u16)(param_1, param_2, param_3, param_4) } }
+/// `SetValueAtIndex_2` (decompiler signature, tier high; ledger decompiler evidence, name high; id 71412, rva 0xf11850).
+/// `ulonglong SetValueAtIndex_2(longlong param_1, uint param_2, undefined4 param_3)`
+///
+/// # Safety
+/// The decompiler's prototype: nothing checks the arguments or the result.
+#[inline]
+pub unsafe fn set_value_at_index_2(param_1: i64, param_2: u32, param_3: u32) -> u64 { unsafe { function!(71412, (i64, u32, u32) -> u64)(param_1, param_2, param_3) } }
+/// `SetValueForKeyInMap98` (decompiler signature, tier high; ledger decompiler evidence, name high; id 32448, rva 0x538350).
+/// `undefined SetValueForKeyInMap98(longlong param_1, undefined8 param_2, undefined4 param_3)`
+///
+/// # Safety
+/// The decompiler's prototype: nothing checks the arguments or the result.
+#[inline]
+pub unsafe fn set_value_for_key_in_map98(param_1: i64, param_2: u64, param_3: u32) -> u64 { unsafe { function!(32448, (i64, u64, u32) -> u64)(param_1, param_2, param_3) } }

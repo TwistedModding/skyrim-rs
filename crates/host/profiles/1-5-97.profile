@@ -112503,7 +112503,6 @@ member BeamProjectile.refScale 90
 member-unverified BeamProjectile.source_BeamProjectileImpactEvent
 member-unverified BipedAnim.bufferedObjects
 member-unverified BipedAnim.refCount
-member-unverified BipedAnim.root
 member-unverified BipedObject.field_18
 member-unverified BipedObject.graphHolder
 member-unverified BipedObject.model
@@ -136582,7 +136581,6 @@ size-unverified ProcessListMovementInterface
 size-unverified ProcessLists
 size-unverified ProcessLists::GetActorsFilter
 size-unverified Projectile
-size-unverified Projectile::LaunchData
 size-unverified ProjectilePickCache
 size-unverified QueuedActor
 size-unverified QueuedHead
@@ -139667,12 +139665,14 @@ base-unverified std::basic_ostringstream<char,std::char_traits<char>,std::alloca
 base-unverified std::basic_stringstream<char,std::char_traits<char>,std::allocator<char>_>:std::_Iosb<int>
 base-unverified std::basic_stringstream<char,std::char_traits<char>,std::allocator<char>_>:std::basic_ios<char,std::char_traits<char>_>
 base-unverified std::basic_stringstream<char,std::char_traits<char>,std::allocator<char>_>:std::ios_base
+site 18102 e70 e82 e8a9505100
 site 19165 7a 7c ff9068040000
 site 26229 0 0 4c8bdc5556
 site 32744 67 67 e814e68e00
 site-missing 33007 4ba
 site-missing 33007 4ca
 site 34142 51 51 ff9088030000
+site 34452 354 377 e834a71f00
 site 34913 e1 e1 e82a1b0000
 site 34913 1f5 18a ff90d8010000
 site 35533 77 77 e834d80000
@@ -139699,6 +139699,7 @@ site 40476 c5 123 41838ef400000001 0f1f840000000000
 site 40522 94 94 e8171c5b00
 site 40522 d7 d7 e8d41b5b00
 site 40620 1e7 214 e8b7a0cfff
+site 40687 1a 1a ff9088030000
 site 40846 0 0 4c8bdc5556574154
 site 41996 303 2ea ff9088030000
 site 42773 cf cf e8ac26f3ff

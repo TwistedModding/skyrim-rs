@@ -6122,7 +6122,7 @@ pub struct PlayerCharacter_vtable {
     pub slot_126: *const c_void,
     /// `PlayerCharacter::GetCurrentBiped` at 0x748c50 (semantic, high); signature (high): `undefined GetCurrentBiped(PlayerCharacter * this)`; `GetCurrentBiped`: first-person biped while IsThirdPerson is false and it exists, else the third-person one (high); semantic signature: `BipedAnim** (PlayerCharacter* this)`
     pub slot_127: *const c_void,
-    /// `PlayerCharacter::vfunc_128` at 0x748c90 (rtti, high); signature (high): `undefined vfunc_128(PlayerCharacter * this)`
+    /// `PlayerCharacter::GetViewBipedHolder` at 0x748c90 (semantic, high); signature (untiered): `BipedAnim * * GetViewBipedHolder(PlayerCharacter * this)`; `GetViewBipedHolder`: the biped holder of the current view without slot 127's fallback: &firstPersonBiped whenever IsThirdPerson is false, the third-person holder (Character+0x268) otherwise; FireWeapon finds the player's projectile launch node under it (high); semantic signature: `BipedAnim** (PlayerCharacter* this)`
     pub slot_128: *const c_void,
     /// `Character::vfunc_129` at 0x73a770 (rtti, medium); signature (low): `undefined vfunc_129(Character * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
     pub slot_129: *const c_void,
@@ -6424,7 +6424,7 @@ pub struct PlayerCharacter_vtable {
     pub slot_277: *const c_void,
     /// `Actor::RefreshNPCKeywordFlag` at 0x6acb90 (semantic, high); signature (high): `undefined RefreshNPCKeywordFlag(Actor * this)`
     pub slot_278: *const c_void,
-    /// `PlayerCharacter::vfunc_279` at 0x75bff0 (rtti, high); signature (low): `undefined vfunc_279(PlayerCharacter * this, float * param_1)`
+    /// `PlayerCharacter::FixUnplacedFirstPersonPoint` at 0x75bff0 (semantic, high); signature (untiered): `void FixUnplacedFirstPersonPoint(PlayerCharacter * this, NiPoint3 * point)`; `FixUnplacedFirstPersonPoint`: turns a point taken from the first-person skeleton into a world point when that skeleton has not been placed yet: in first person, if the first-person root's world translation is exactly zero, adds the player's position; otherwise leaves it (high); semantic signature: `void (PlayerCharacter* this, NiPoint3* point)`
     pub slot_279: *const c_void,
     /// `PlayerCharacter::vfunc_280` at 0x749a40 (rtti, high); signature (low): `undefined vfunc_280(PlayerCharacter * this, undefined8 param_1, byte * param_2, byte * param_3)`
     pub slot_280: *const c_void,
@@ -6525,6 +6525,12 @@ impl PlayerCharacter_vtable {
     pub fn GetCurrentBiped(&self) -> Option<PlayerCharacter_vtable_GetCurrentBiped> {
         unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_GetCurrentBiped>>(self.slot_127) }
     }
+    pub const SLOT_GetViewBipedHolder: usize = 128;
+    /// Slot 128 as `PlayerCharacter_vtable_GetViewBipedHolder`, `None` when the slot is null.
+    #[must_use]
+    pub fn GetViewBipedHolder(&self) -> Option<PlayerCharacter_vtable_GetViewBipedHolder> {
+        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_GetViewBipedHolder>>(self.slot_128) }
+    }
     pub const SLOT_GetCurrent3DNoFallback: usize = 141;
     /// Slot 141 as `PlayerCharacter_vtable_GetCurrent3DNoFallback`, `None` when the slot is null.
     #[must_use]
@@ -6569,6 +6575,12 @@ impl PlayerCharacter_vtable {
     pub fn UpdateAlpha(&self) -> Option<PlayerCharacter_vtable_UpdateAlpha> {
         unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_UpdateAlpha>>(self.slot_224) }
     }
+    pub const SLOT_FixUnplacedFirstPersonPoint: usize = 279;
+    /// Slot 279 as `PlayerCharacter_vtable_FixUnplacedFirstPersonPoint`, `None` when the slot is null.
+    #[must_use]
+    pub fn FixUnplacedFirstPersonPoint(&self) -> Option<PlayerCharacter_vtable_FixUnplacedFirstPersonPoint> {
+        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_FixUnplacedFirstPersonPoint>>(self.slot_279) }
+    }
     pub const SLOT_SyncRootTransforms: usize = 287;
     /// Slot 287 as `PlayerCharacter_vtable_SyncRootTransforms`, `None` when the slot is null.
     #[must_use]
@@ -6592,6 +6604,8 @@ pub type PlayerCharacter_vtable_IsThirdPerson = unsafe extern "C" fn(this: *mut 
 pub type PlayerCharacter_vtable_GetBiped = unsafe extern "C" fn(this: *mut crate::PlayerCharacter, firstPerson: bool) -> *mut *mut crate::BipedAnim;
 /// `PlayerCharacter::GetCurrentBiped`, slot 127: first-person biped while IsThirdPerson is false and it exists, else the third-person one (high).
 pub type PlayerCharacter_vtable_GetCurrentBiped = unsafe extern "C" fn(this: *mut crate::PlayerCharacter) -> *mut *mut crate::BipedAnim;
+/// `PlayerCharacter::GetViewBipedHolder`, slot 128: the biped holder of the current view without slot 127's fallback: &firstPersonBiped whenever IsThirdPerson is false, the third-person holder (Character+0x268) otherwise; FireWeapon finds the player's projectile launch node under it (high).
+pub type PlayerCharacter_vtable_GetViewBipedHolder = unsafe extern "C" fn(this: *mut crate::PlayerCharacter) -> *mut *mut crate::BipedAnim;
 /// `PlayerCharacter::GetCurrent3DNoFallback`, slot 141: like slot 112 but returns firstPersonRoot (even null) whenever IsThirdPerson is false (high).
 pub type PlayerCharacter_vtable_GetCurrent3DNoFallback = unsafe extern "C" fn(this: *mut crate::PlayerCharacter) -> *mut crate::NiAVObject;
 /// `PlayerCharacter::SetParentCell`, slot 152: the player's cell change: BGSActorCellEvent leave/enter, location change event (TESActorLocationChangeEvent), Actor::SetParentCell, then the camera (PlayerCamera slot via vfunc_152_sub5), the sky climate (TESWorldSpace::GetClimate), grass enable (TESWorldSpace::IsNoGrass), border-region flag (high).
@@ -6606,6 +6620,8 @@ pub type PlayerCharacter_vtable_Update = unsafe extern "C" fn(this: *mut crate::
 pub type PlayerCharacter_vtable_StartVampireFeed = unsafe extern "C" fn(this: *mut crate::PlayerCharacter, target: *mut crate::Actor, targetFurniture: *mut crate::TESObjectREFR);
 /// `PlayerCharacter::UpdateAlpha`, slot 224: Actor::UpdateAlpha, then re-applies slot 226 clamped below by fMagicPlayerMinimumInvisibility through slot 225 (high).
 pub type PlayerCharacter_vtable_UpdateAlpha = unsafe extern "C" fn(this: *mut crate::PlayerCharacter);
+/// `PlayerCharacter::FixUnplacedFirstPersonPoint`, slot 279: turns a point taken from the first-person skeleton into a world point when that skeleton has not been placed yet: in first person, if the first-person root's world translation is exactly zero, adds the player's position; otherwise leaves it (high).
+pub type PlayerCharacter_vtable_FixUnplacedFirstPersonPoint = unsafe extern "C" fn(this: *mut crate::PlayerCharacter, point: *mut crate::NiPoint3);
 /// `PlayerCharacter::SyncRootTransforms`, slot 287: writes both roots' local transforms from the reference: translation = position (+0x54..+0x5c), rotation = z rotation by the heading; the third-person root also gets the char controller's pitch (+0x24c) and roll (+0x250) when non-zero (the mount's controller when mounted) (high).
 pub type PlayerCharacter_vtable_SyncRootTransforms = unsafe extern "C" fn(this: *mut crate::PlayerCharacter);
 
@@ -12575,24 +12591,4 @@ pub struct SkyrimScript__Store_vtable {
 impl SkyrimScript__Store_vtable {
     pub const ID: u64 = 216811;
 }
-
-/// `SkyrimScript::_anon_0B1D96E2::ScriptMessageBoxCallback::vftable` at 0x199b750, id 217737 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct SkyrimScript___anon_0B1D96E2__ScriptMessageBoxCallback_vtable {
-    /// `SkyrimScript::_anon_0B1D96E2::ScriptMessageBoxCallback::vdtor` at 0xa1a600 (layout_inference, medium); signature (low): `ScriptMessageBoxCallback * vdtor(ScriptMessageBoxCallback * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::_anon_0B1D96E2::ScriptMessageBoxCallback::Run` at 0xa1a4a0 (semantic, high); signature (low): `undefined Run(ScriptMessageBoxCallback * this, char param_1)`; `Run`: returns Variable{type 3, value button} to the stack via vm->vtbl[0x158/8] (high); semantic signature: `void (ScriptMessageBoxCallback* this, u8 button)`
-    pub slot_1: *const c_void,
-}
-impl SkyrimScript___anon_0B1D96E2__ScriptMessageBoxCallback_vtable {
-    pub const ID: u64 = 217737;
-    pub const SLOT_Run: usize = 1;
-    /// Slot 1 as `SkyrimScript___anon_0B1D96E2__ScriptMessageBoxCallback_vtable_Run`, `None` when the slot is null.
-    #[must_use]
-    pub fn Run(&self) -> Option<SkyrimScript___anon_0B1D96E2__ScriptMessageBoxCallback_vtable_Run> {
-        unsafe { core::mem::transmute::<*const c_void, Option<SkyrimScript___anon_0B1D96E2__ScriptMessageBoxCallback_vtable_Run>>(self.slot_1) }
-    }
-}
-/// `SkyrimScript::_anon_0B1D96E2::ScriptMessageBoxCallback::Run`, slot 1: returns Variable{type 3, value button} to the stack via vm->vtbl[0x158/8] (high).
-pub type SkyrimScript___anon_0B1D96E2__ScriptMessageBoxCallback_vtable_Run = unsafe extern "C" fn(this: *mut c_void, button: u8);
 

@@ -456,6 +456,23 @@ impl crate::PlayerCameraTransitionState {
     pub unsafe fn begin(&self) -> u64 { unsafe { function!(50892, (*const Self) -> u64)(core::ptr::from_ref(self)) } }
 }
 
+impl crate::Projectile__LaunchData {
+    /// `Projectile::LaunchData::ctor` (decompiler signature, tier high; ledger layout_inference evidence, name medium; id 34467, rva 0x5d0030).
+    /// `LaunchData * ctor(LaunchData * this)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn ctor(&self) -> *mut c_void { unsafe { function!(34467, (*const Self) -> *mut c_void)(core::ptr::from_ref(self)) } }
+    /// `Projectile::LaunchData::dtor` (decompiler signature, tier high; ledger layout_inference evidence, name high; id 44082, rva 0x7f71a0).
+    /// `undefined dtor(LaunchData * this)`
+    ///
+    /// # Safety
+    /// The decompiler's prototype: nothing checks the arguments or the result.
+    #[inline]
+    pub unsafe fn dtor(&self) -> u64 { unsafe { function!(44082, (*const Self) -> u64)(core::ptr::from_ref(self)) } }
+}
+
 impl crate::RaceSexCamera {
     /// `RaceSexCamera::Update` (decompiler signature, tier high; ledger semantic evidence, name high; id 52341, rva 0x9678c0).
     /// `undefined Update(RaceSexCamera * this)`

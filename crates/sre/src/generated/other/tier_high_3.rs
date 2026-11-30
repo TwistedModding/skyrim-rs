@@ -7,20 +7,6 @@
 
 use core::ffi::{c_char, c_void};
 
-/// `SetValueAtIndex_2` (decompiler signature, tier high; ledger decompiler evidence, name high; id 71412, rva 0xf11850).
-/// `ulonglong SetValueAtIndex_2(longlong param_1, uint param_2, undefined4 param_3)`
-///
-/// # Safety
-/// The decompiler's prototype: nothing checks the arguments or the result.
-#[inline]
-pub unsafe fn set_value_at_index_2(param_1: i64, param_2: u32, param_3: u32) -> u64 { unsafe { function!(71412, (i64, u32, u32) -> u64)(param_1, param_2, param_3) } }
-/// `SetValueForKeyInMap98` (decompiler signature, tier high; ledger decompiler evidence, name high; id 32448, rva 0x538350).
-/// `undefined SetValueForKeyInMap98(longlong param_1, undefined8 param_2, undefined4 param_3)`
-///
-/// # Safety
-/// The decompiler's prototype: nothing checks the arguments or the result.
-#[inline]
-pub unsafe fn set_value_for_key_in_map98(param_1: i64, param_2: u64, param_3: u32) -> u64 { unsafe { function!(32448, (i64, u64, u32) -> u64)(param_1, param_2, param_3) } }
 /// `SetValueInStringMap158` (decompiler signature, tier high; ledger decompiler evidence, name high; id 57992, rva 0xabe150).
 /// `undefined SetValueInStringMap158(longlong param_1, byte * param_2, undefined8 param_3)`
 ///

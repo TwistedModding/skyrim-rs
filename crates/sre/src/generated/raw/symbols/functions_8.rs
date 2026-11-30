@@ -8,6 +8,7 @@
 use crate::raw::*;
 
 pub(super) const ROWS: &[Function] = &[
+    Function { rva: 0xedcb60, id: 70193, confidence: Confidence::Medium, name: "NiObject::vfunc_31" },
     Function { rva: 0xedcb70, id: 70194, confidence: Confidence::Medium, name: "NiObject::vfunc_32" },
     Function { rva: 0xedcb80, id: 70195, confidence: Confidence::Medium, name: "NiObject::vfunc_33" },
     Function { rva: 0xedcb90, id: 70196, confidence: Confidence::Medium, name: "NiObject::vfunc_34" },

@@ -8,6 +8,7 @@
 use crate::raw::*;
 
 pub(super) const ROWS: &[Function] = &[
+    Function { rva: 0x7dc700, id: 43671, confidence: Confidence::High, name: "BSTArrayBase::IAllocatorFunctor::dtor" },
     Function { rva: 0x7dc720, id: 43673, confidence: Confidence::Medium, name: "BSTArrayAllocatorFunctor<BSTSmallArrayHeapAllocator<160>_>::vdtor" },
     Function { rva: 0x7dc750, id: 43674, confidence: Confidence::High, name: "BSTArrayAllocatorFunctor<BSTSmallArrayHeapAllocator<160>_>::vfunc_0" },
     Function { rva: 0x7dc8f0, id: 43676, confidence: Confidence::High, name: "BSTArrayAllocatorFunctor<BSTSmallArrayHeapAllocator<160>_>::vfunc_2" },
@@ -6437,6 +6438,4 @@ pub(super) const ROWS: &[Function] = &[
     Function { rva: 0x90fb70, id: 51120, confidence: Confidence::Medium, name: "ChestsLooted::RegisterSink" },
     Function { rva: 0x90fba0, id: 51121, confidence: Confidence::Medium, name: "ChestsLooted::UnregisterSink" },
     Function { rva: 0x90fbd0, id: 51122, confidence: Confidence::Medium, name: "ItemsPickpocketed::RegisterSink" },
-    Function { rva: 0x90fc00, id: 51123, confidence: Confidence::Medium, name: "ItemsPickpocketed::UnregisterSink" },
-    Function { rva: 0x90fc30, id: 51124, confidence: Confidence::High, name: "ContainerMenu::ctor" },
 ];

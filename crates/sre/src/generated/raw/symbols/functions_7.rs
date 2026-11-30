@@ -8,6 +8,7 @@
 use crate::raw::*;
 
 pub(super) const ROWS: &[Function] = &[
+    Function { rva: 0xb51890, id: 61193, confidence: Confidence::Medium, name: "hkpConstraintCollisionFilter::hkpShapeCollectionFilter_vdtor" },
     Function { rva: 0xb5189c, id: 61194, confidence: Confidence::Medium, name: "hkpConstraintCollisionFilter::hkpRayShapeCollectionFilter_vdtor" },
     Function { rva: 0xb518a8, id: 61195, confidence: Confidence::Medium, name: "hkpConstraintCollisionFilter::hkpRayCollidableFilter_vdtor" },
     Function { rva: 0xb518b4, id: 61196, confidence: Confidence::Medium, name: "hkpConstraintCollisionFilter::hkpConstraintListener_vdtor" },
@@ -8902,5 +8903,4 @@ pub(super) const ROWS: &[Function] = &[
     Function { rva: 0xedca00, id: 70190, confidence: Confidence::Medium, name: "NiObject::vfunc_29" },
     Function { rva: 0xedca40, id: 70191, confidence: Confidence::High, name: "DeepCopyViaStream" },
     Function { rva: 0xedcb50, id: 70192, confidence: Confidence::Medium, name: "NiObject::vfunc_30" },
-    Function { rva: 0xedcb60, id: 70193, confidence: Confidence::Medium, name: "NiObject::vfunc_31" },
 ];
