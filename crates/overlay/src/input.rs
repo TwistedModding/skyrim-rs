@@ -122,6 +122,8 @@ pub enum KeyUse {
     Closed(Hotkey),
     /// The close key released the focused widget; the overlay stays open.
     FocusReleased(Hotkey),
+    /// The close key or the toggle key went to the guest that has the whole screen; the overlay stays open.
+    Back(Hotkey),
     /// The key pressed while [`capture_next_key`] was armed.
     Captured(Hotkey),
 }
@@ -408,12 +410,14 @@ pub(crate) fn cursor_shape(at: Pos2, game: Option<(egui::TextureId, Vec2)>) -> e
     egui::Shape::convex_polygon(points, egui::Color32::WHITE, egui::Stroke::new(1.0, egui::Color32::BLACK))
 }
 
-/// What the guest drew last frame: its rect and whether it wanted the pointer and the keyboard.
+/// What the guest drew last frame: its rect, whether it wanted the pointer and the keyboard, and
+/// whether it had the whole screen.
 #[derive(Clone, Copy, Debug)]
 pub(crate) struct Claim {
     pub rect: egui::Rect,
     pub pointer: bool,
     pub keyboard: bool,
+    pub screen: bool,
 }
 
 /// The pointer across frames: where it is, the buttons down, and whether the guest has them.
@@ -480,7 +484,7 @@ impl Router {
                     routed.host.push(event.clone());
                     routed.guest.push(event);
                 }
-                _ if claim.keyboard => routed.guest.push(event),
+                _ if claim.keyboard || claim.screen => routed.guest.push(event),
                 _ => routed.host.push(event),
             }
         }
@@ -499,6 +503,21 @@ pub(crate) fn window_at(ctx: &egui::Context, p: Pos2) -> bool {
 }
 
 struct Gate;
+
+/// The close key's press with the overlay open, or the toggle key's over a guest on the whole
+/// screen: the focused widget lets go, a guest on the whole screen gets an Escape press whatever
+/// the key is, and otherwise the overlay closes.
+fn close(hotkey: Hotkey, focus: bool, events: &mut Vec<Event>) -> KeyUse {
+    if focus {
+        KeyUse::FocusReleased(hotkey)
+    } else if crate::guest_has_screen() {
+        events.push(Event::Key { key: Key::Escape, physical_key: None, pressed: true, repeat: false, modifiers: Modifiers::NONE });
+        KeyUse::Back(hotkey)
+    } else {
+        crate::set_open(false);
+        KeyUse::Closed(hotkey)
+    }
+}
 
 /// Sends `PlayerControls` an empty list for a list the overlay stopped. It zeroes its look and move
 /// input at the start of every list it is sent, so a frame it never saw would keep the last mouse
@@ -534,16 +553,11 @@ impl EventSink<InputEventList> for Gate {
                     let used = if keys.capturing && !is_modifier(b.idCode) {
                         keys.capturing = false;
                         Some(KeyUse::Captured(hotkey))
-                    } else if keys.toggle == Some(hotkey) {
+                    } else if keys.toggle == Some(hotkey) && !(open && crate::guest_has_screen()) {
                         crate::set_open(!open);
                         Some(KeyUse::Toggled(hotkey, !open))
-                    } else if open && keys.close == Some(hotkey) {
-                        if focus {
-                            Some(KeyUse::FocusReleased(hotkey))
-                        } else {
-                            crate::set_open(false);
-                            Some(KeyUse::Closed(hotkey))
-                        }
+                    } else if open && (keys.close == Some(hotkey) || keys.toggle == Some(hotkey)) {
+                        Some(close(hotkey, focus && keys.close == Some(hotkey), &mut p.events))
                     } else {
                         None
                     };
@@ -840,7 +854,7 @@ mod tests {
 
     /// The guest's rect is x 100..200; the overlay's own window covers x 0..300.
     fn claim(pointer: bool, keyboard: bool) -> Claim {
-        Claim { rect: egui::Rect::from_min_max(egui::pos2(100.0, 0.0), egui::pos2(200.0, 100.0)), pointer, keyboard }
+        Claim { rect: egui::Rect::from_min_max(egui::pos2(100.0, 0.0), egui::pos2(200.0, 100.0)), pointer, keyboard, screen: false }
     }
 
     fn window(p: Pos2) -> bool {
@@ -891,6 +905,8 @@ mod tests {
         assert_eq!((focused.guest.len(), focused.host.len()), (3, 0));
         let unfocused = router.route(vec![key(true), Event::Text("a".to_owned())], Some(claim(false, false)), window);
         assert_eq!((unfocused.guest.len(), unfocused.host.len()), (0, 2));
+        let screen = router.route(vec![key(true), key(false)], Some(Claim { screen: true, ..claim(false, false) }), window);
+        assert_eq!((screen.guest.len(), screen.host.len()), (2, 0), "a guest on the whole screen has no window beside it to take them");
         let alone = router.route(vec![button(150.0, true), key(true)], None, window);
         assert_eq!((alone.guest.len(), alone.host.len()), (0, 2), "without a guest everything is the window's");
     }

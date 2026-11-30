@@ -14,7 +14,7 @@ use std::sync::Mutex;
 use sre::raw::globals;
 use windows::Win32::Foundation::GENERIC_WRITE;
 use windows::Win32::Graphics::Direct3D11::{D3D11_CPU_ACCESS_READ, D3D11_MAP_READ, D3D11_MAPPED_SUBRESOURCE, D3D11_RENDER_TARGET_VIEW_DESC, D3D11_TEXTURE2D_DESC, D3D11_USAGE_STAGING, ID3D11Device, ID3D11DeviceContext, ID3D11RenderTargetView, ID3D11Texture2D};
-use windows::Win32::Graphics::Dxgi::Common::{DXGI_FORMAT_R8G8B8A8_UNORM, DXGI_FORMAT_UNKNOWN};
+use windows::Win32::Graphics::Dxgi::Common::{DXGI_FORMAT_R8G8B8A8_UNORM, DXGI_FORMAT_R10G10B10A2_UNORM, DXGI_FORMAT_UNKNOWN};
 use windows::Win32::Graphics::Imaging::{CLSID_WICImagingFactory, GUID_ContainerFormatPng, GUID_WICPixelFormat24bppBGR, GUID_WICPixelFormat32bppRGBA, IWICImagingFactory, WICBitmapDitherTypeNone, WICBitmapEncoderNoCache, WICBitmapPaletteTypeCustom};
 use windows::Win32::System::Com::{CLSCTX_INPROC_SERVER, COINIT_APARTMENTTHREADED, CoCreateInstance, CoInitializeEx};
 use windows::core::{HSTRING, Interface};
@@ -101,8 +101,9 @@ impl Frame {
 
 /// Copies the back buffer through a staging texture. Call on the thread that presents, after the
 /// overlay drew (from a detour on `PresentFrame`'s entry, or through [`save_next_frame`]). The
-/// game creates its swap chain as `R8G8B8A8_UNORM` and keeps it on a resize (RE `camera.md` IC8 N),
-/// so any other format means something replaced the swap chain and is refused.
+/// game creates its swap chain as `R8G8B8A8_UNORM` and keeps it on a resize (RE `camera.md` IC8 N);
+/// a graphics mod's swap chain may be `R10G10B10A2_UNORM`, which is read with the top eight bits of
+/// each colour, and any other format is refused.
 pub fn read_back() -> Result<Frame, String> {
     read_target(back_buffer_view().ok_or("no back buffer")?)
 }
@@ -126,9 +127,11 @@ fn read_target(rtv: *mut core::ffi::c_void) -> Result<Frame, String> {
     let mut view = D3D11_RENDER_TARGET_VIEW_DESC::default();
     unsafe { rtv.GetDesc(&raw mut view) };
     let format = if view.Format == DXGI_FORMAT_UNKNOWN { desc.Format } else { view.Format };
-    if format != DXGI_FORMAT_R8G8B8A8_UNORM {
-        return Err(format!("the back buffer's format {} is not R8G8B8A8_UNORM", format.0));
-    }
+    let ten_bit = match format {
+        DXGI_FORMAT_R8G8B8A8_UNORM => false,
+        DXGI_FORMAT_R10G10B10A2_UNORM => true,
+        _ => return Err(format!("the back buffer's format {} is neither R8G8B8A8_UNORM nor R10G10B10A2_UNORM", format.0)),
+    };
     if desc.SampleDesc.Count > 1 {
         return Err(format!("the back buffer is multisampled ({}x)", desc.SampleDesc.Count));
     }
@@ -143,10 +146,17 @@ fn read_target(rtv: *mut core::ffi::c_void) -> Result<Frame, String> {
     let rows = unsafe { core::slice::from_raw_parts(mapped.pData.cast::<u8>(), pitch * height) };
     let mut rgba = Vec::with_capacity(width * height * 4);
     for y in 0..height {
-        rgba.extend_from_slice(&rows[y * pitch..y * pitch + width * 4]);
+        let row = &rows[y * pitch..y * pitch + width * 4];
+        if ten_bit { rgba.extend(row.as_chunks::<4>().0.iter().flat_map(|px| from_ten_bit(u32::from_le_bytes(*px)))) } else { rgba.extend_from_slice(row) }
     }
     unsafe { context.Unmap(&staging, 0) };
     Ok(Frame { width, height, rgba })
+}
+
+/// An `R10G10B10A2_UNORM` pixel as opaque 8-bit RGBA: the top eight bits of each colour.
+#[allow(clippy::cast_possible_truncation)]
+fn from_ten_bit(px: u32) -> [u8; 4] {
+    [(px >> 2) as u8, (px >> 12) as u8, (px >> 22) as u8, 255]
 }
 
 /// The WIC factory; a thread without COM gets an apartment first.
@@ -175,7 +185,13 @@ mod tests {
     use windows::Win32::Graphics::Imaging::{GUID_WICPixelFormat32bppRGBA, WICBitmapDitherTypeNone, WICBitmapPaletteTypeCustom, WICDecodeMetadataCacheOnDemand};
     use windows::core::HSTRING;
 
-    use super::{Frame, wic};
+    use super::{Frame, from_ten_bit, wic};
+
+    #[test]
+    fn a_ten_bit_pixel_keeps_the_top_eight_bits_of_each_colour() {
+        assert_eq!(from_ten_bit(0x3FF | 0x200 << 10 | 0x004 << 20 | 0x1 << 30), [255, 128, 1, 255]);
+        assert_eq!(from_ten_bit(0), [0, 0, 0, 255]);
+    }
 
     fn frame() -> Frame {
         let rgba = [[255, 0, 0, 255], [0, 255, 0, 255], [0, 0, 255, 255], [10, 20, 30, 0], [1, 2, 3, 255], [200, 100, 50, 255]].concat();

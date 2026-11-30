@@ -11,7 +11,8 @@
 //! already patched that call, it detours `PresentFrame`'s entry and draws only while `RenderFrame`
 //! runs on the calling thread) and, once the input
 //! manager exists, puts a sink at the front of the input source. The toggle key (F11) opens and
-//! closes the overlay and the close key (Escape) closes it once no widget has the focus; neither
+//! closes the overlay and the close key (Escape) closes it once no widget has the focus; over a
+//! guest that has the whole screen both go to the guest, which backs out by itself; neither
 //! key's press nor its release reaches the game while the overlay uses it. While the overlay is
 //! open the sink turns the frame's keys, characters, mouse moves, buttons and wheel steps into
 //! `egui` events and ends the walk, so neither the game's handlers nor other plugins' sinks see
@@ -136,6 +137,7 @@ static FREED: Mutex<Vec<TextureId>> = Mutex::new(Vec::new());
 static FONTS: OnceLock<Option<(egui::FontDefinitions, String)>> = OnceLock::new();
 static CURSOR: OnceLock<Result<vanilla::Cursor, String>> = OnceLock::new();
 static KEYBOARD_FOCUS: AtomicBool = AtomicBool::new(false);
+static GUEST_SCREEN: AtomicBool = AtomicBool::new(false);
 
 /// Installs the overlay. Call it once from `SKSEPlugin_Load`, after `skyrim::init`, before the
 /// first frame is drawn: the call site is patched in place.
@@ -216,11 +218,13 @@ pub struct GuestInput {
 
 /// What the guest drew in `rect` (in points; its popups may leave it) and whether it wants the
 /// pointer (over one of its areas, or a drag in progress) and the keyboard (a widget focused).
+/// With `screen` it drew on the whole screen in place of the overlay's windows.
 pub struct GuestOutput {
     pub rect: Rect,
     pub painted: Painted,
     pub wants_pointer: bool,
     pub wants_keyboard: bool,
+    pub screen: bool,
 }
 
 /// Draws the guest after the windows, or returns `None` when the windows left no rect for one.
@@ -229,8 +233,9 @@ pub type GuestFn = fn(&GuestInput) -> Option<GuestOutput>;
 /// Runs `f` on the main thread every frame the overlay is open, after its windows: UI another
 /// context draws over them. Pointer events go to the guest inside its rect, while it wants the
 /// pointer, over no window of the overlay, and until the buttons pressed there are released;
-/// keyboard events while it wants the keyboard. The overlay's windows get none of those, and the
-/// guest sees every pointer move. The first call sets it for the life of the game.
+/// keyboard events while it wants the keyboard or has the whole screen, where the close key and
+/// the toggle key reach it as an Escape press and the overlay stays open. The overlay's windows get none of
+/// those, and the guest sees every pointer move. The first call sets it for the life of the game.
 pub fn on_guest(f: GuestFn) {
     let _ = GUEST.set(f);
 }
@@ -268,6 +273,10 @@ fn game_data() -> Option<std::path::PathBuf> {
 #[must_use]
 pub fn keyboard_focus() -> bool {
     KEYBOARD_FOCUS.load(Ordering::Relaxed)
+}
+
+fn guest_has_screen() -> bool {
+    GUEST_SCREEN.load(Ordering::Relaxed)
 }
 
 #[must_use]
@@ -393,7 +402,8 @@ fn draw(rtv: *mut core::ffi::c_void) {
     *added = windows;
     drop(added);
     let guest = GUEST.get().filter(|_| open).and_then(|f| f(&GuestInput { events: routed.guest, modifiers, time, screen, pixels_per_point: ppp, focused: !routed.host_pressed }));
-    state.claim = guest.as_ref().map(|g| input::Claim { rect: g.rect, pointer: g.wants_pointer, keyboard: g.wants_keyboard });
+    state.claim = guest.as_ref().map(|g| input::Claim { rect: g.rect, pointer: g.wants_pointer, keyboard: g.wants_keyboard, screen: g.screen });
+    GUEST_SCREEN.store(state.claim.is_some_and(|c| c.screen), Ordering::Relaxed);
     KEYBOARD_FOCUS.store(state.ctx.egui_wants_keyboard_input() || state.claim.is_some_and(|c| c.keyboard), Ordering::Relaxed);
     let mut textures = core::mem::take(&mut drawn.textures);
     textures.append(output.textures_delta);

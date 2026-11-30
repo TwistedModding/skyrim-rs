@@ -475,6 +475,13 @@ impl Host {
         call!(self.api, show_section(Str::from(name)));
     }
 
+    /// Closes the overlay, as its toggle key does: for a mod's own key or button that hands the
+    /// screen back to the game from a [`Tab::screen`] section, where the overlay's keys go to the
+    /// section. Nothing happens on a loader without it.
+    pub fn close_overlay(&self) {
+        call!(self.api, close_overlay());
+    }
+
     /// The frame the game drew, as it will be presented without the overlay's windows and HUD
     /// painters: call it from an [`on_frame`](Self::on_frame) callback, which runs at the present
     /// before the overlay draws. The pixels are RGBA rows; a back buffer that is not the game's
@@ -639,9 +646,12 @@ impl Tab {
     /// Adds a section named `name` that is drawn on the whole screen: while it is the one shown,
     /// the host's window is not, and `draw` lays out its own areas (`egui::Area`, `egui::Window`)
     /// wherever it wants them, for a menu that must leave the view of the game free. The pointer
-    /// is the plugin's over its areas and over the open screen beside them. The section is listed
-    /// and selected like any other, so the plugin gives the player the way back to the window
-    /// ([`Host::show_section`] with another section's name):
+    /// is the plugin's over its areas and over the open screen beside them, and so are the keys:
+    /// the overlay's close key and its toggle key do not close it here but reach `draw` as an
+    /// Escape press (loader 1.0.43; before it they close the overlay). The section is listed and
+    /// selected like any other, so the plugin gives the player the way back to the window
+    /// ([`Host::show_section`] with another section's name) and to the game
+    /// ([`Host::close_overlay`]):
     ///
     /// ```ignore
     /// host.add_tab("My mod").section("General", general).screen("Photo mode", |ctx| {
