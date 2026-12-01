@@ -127,7 +127,7 @@ fn nothing_becomes_an_accessor_without_a_differing_file() {
     assert_eq!(none.replace("1.6.1170, ", ""), unchanged, "an all-same file changes only the provisional line");
     assert!(none.contains("pub health: f32,"));
     assert!(!none.contains("member!(") && !none.contains("slot_at!(") && !none.contains("base_at!("));
-    assert!(none.contains("provisional: no difference file yet for 1.5.97, 1.6.353, 1.6.640, 1.6.1170, 1.6.1179"));
+    assert!(none.contains("provisional: no difference file yet for 1.5.97, 1.6.353, 1.6.640, 1.6.659, 1.6.1170, 1.6.1179"));
 }
 
 #[test]
