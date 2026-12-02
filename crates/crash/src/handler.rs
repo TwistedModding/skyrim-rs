@@ -111,6 +111,7 @@ pub(crate) fn install(options: &Options, log_dir: &str, game: GameAddresses) -> 
     if done.is_null() {
         return Err(Error::Event(unsafe { GetLastError() }));
     }
+    live::resolve_thread_description();
     CRASH_EVENT.store(crash as isize, Ordering::Release);
     DONE_EVENT.store(done as isize, Ordering::Release);
     SYMBOL_PROCESS.store(unsafe { OpenProcess(PROCESS_QUERY_INFORMATION | PROCESS_VM_READ, 0, GetCurrentProcessId()) } as isize, Ordering::Release);

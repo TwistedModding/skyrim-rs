@@ -7,14 +7,15 @@
 //! crashing thread's frames through the unwinder, every other thread's top frames from a paused
 //! context, the thread names, and the game's state through guarded reads.
 
-use core::sync::atomic::{AtomicU32, Ordering};
+use core::sync::atomic::{AtomicU32, AtomicUsize, Ordering};
 
 use windows_sys::Win32::Foundation::{CloseHandle, GetLastError, LocalFree, SYSTEMTIME};
 use windows_sys::Win32::Storage::FileSystem::{GetFileVersionInfoSizeW, GetFileVersionInfoW, VS_FIXEDFILEINFO, VerQueryValueW};
 use windows_sys::Win32::System::Diagnostics::Debug::{CONTEXT, CONTEXT_FULL_AMD64, EXCEPTION_RECORD, GetThreadContext, RtlLookupFunctionEntry, RtlVirtualUnwind};
 use windows_sys::Win32::System::Diagnostics::ToolHelp::{CreateToolhelp32Snapshot, TH32CS_SNAPTHREAD, THREADENTRY32, Thread32First, Thread32Next};
 use windows_sys::Win32::System::SystemInformation::GetLocalTime;
-use windows_sys::Win32::System::Threading::{GetCurrentProcessId, GetThreadDescription, OpenThread, ResumeThread, SuspendThread, THREAD_GET_CONTEXT, THREAD_QUERY_INFORMATION, THREAD_SUSPEND_RESUME};
+use windows_sys::Win32::System::LibraryLoader::{GetModuleHandleA, GetProcAddress};
+use windows_sys::Win32::System::Threading::{GetCurrentProcessId, OpenThread, ResumeThread, SuspendThread, THREAD_GET_CONTEXT, THREAD_QUERY_INFORMATION, THREAD_SUSPEND_RESUME};
 
 use crate::mem::{Live, Source, stack_extent};
 use crate::record::{Exception, Frame, Game, MAX_MODULES, MAX_THREADS, Module, NAME_LEN, PATH_LEN, Record, Registers, THREAD_FRAMES, Thread};
@@ -70,11 +71,32 @@ fn noted_name(thread: u32, out: &mut [u8; NAME_LEN]) -> usize {
     0
 }
 
+type GetThreadDescriptionFn = unsafe extern "system" fn(windows_sys::Win32::Foundation::HANDLE, *mut *mut u16) -> i32;
+
+/// `GetThreadDescription`, or 0. Windows 10 1607 added it, and importing it keeps the DLL from
+/// loading on Windows 8.1, so it is looked up at install, outside the crash path.
+static GET_THREAD_DESCRIPTION: AtomicUsize = AtomicUsize::new(0);
+
+pub(crate) fn resolve_thread_description() {
+    let kernel32 = unsafe { GetModuleHandleA(c"kernel32.dll".as_ptr().cast()) };
+    if kernel32.is_null() {
+        return;
+    }
+    if let Some(f) = unsafe { GetProcAddress(kernel32, c"GetThreadDescription".as_ptr().cast()) } {
+        GET_THREAD_DESCRIPTION.store(f as usize, Ordering::Release);
+    }
+}
+
 /// The thread's description (`SetThreadDescription`, which Rust's `thread::Builder::name` uses)
 /// or the name an exception gave it.
 fn thread_name(handle: isize, thread: u32, out: &mut [u8; NAME_LEN]) -> usize {
     let mut description: *mut u16 = core::ptr::null_mut();
-    if handle != 0 && unsafe { GetThreadDescription(handle as _, &raw mut description) } >= 0 && !description.is_null() {
+    let get = GET_THREAD_DESCRIPTION.load(Ordering::Acquire);
+    if handle != 0
+        && get != 0
+        && unsafe { core::mem::transmute::<usize, GetThreadDescriptionFn>(get)(handle as _, &raw mut description) } >= 0
+        && !description.is_null()
+    {
         let mut len = 0;
         while len < 256 && unsafe { *description.add(len) } != 0 {
             len += 1;
