@@ -88,12 +88,12 @@ pub(super) fn tab(ui: &mut egui::Ui) {
     });
     egui::CentralPanel::no_frame().frame(egui::Frame::NONE.inner_margin(egui::Margin { left: 28, right: 8, top: 4, bottom: 0 })).show(ui, |ui| match page(&shown) {
         Page::Loads => {
-            egui::ScrollArea::vertical().id_salt("load times").auto_shrink(false).show(ui, loads);
+            egui::ScrollArea::both().id_salt("load times").auto_shrink(false).show(ui, loads);
         }
         Page::Files => files(ui, &mut shown.by_time),
         Page::Logs => logs(ui, &mut shown.log),
         Page::System => {
-            egui::ScrollArea::vertical().id_salt("system").auto_shrink(false).show(ui, system_page);
+            egui::ScrollArea::both().id_salt("system").auto_shrink(false).show(ui, system_page);
         }
         Page::Plugins => plugin_page(ui, &plugins[selected(&shown)]),
     });

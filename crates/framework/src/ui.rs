@@ -478,7 +478,7 @@ fn section(api: Api, id: egui::Id, mut draw: impl FnMut(&mut egui::Ui) + Send + 
             egui::Area::new(id).fixed_pos(rect.min).constrain(false).fade_in(false).show(ctx, |ui| {
                 ui.set_max_size(rect.size());
                 ui.set_min_size(rect.size());
-                egui::ScrollArea::vertical().id_salt(id).auto_shrink(false).show(ui, &mut draw);
+                egui::ScrollArea::both().id_salt(id).auto_shrink(false).show(ui, &mut draw);
             });
         });
     }))

@@ -785,7 +785,7 @@ fn draw(ctx: &egui::Context) {
             Tab::Mods => mods_tab(ui, &mods, selected),
             Tab::Debug => debug::tab(ui),
             _ => {
-                egui::ScrollArea::vertical().id_salt(TABS.iter().position(|(t, _)| *t == tab)).auto_shrink(false).show(ui, |ui| match tab {
+                egui::ScrollArea::both().id_salt(TABS.iter().position(|(t, _)| *t == tab)).auto_shrink(false).show(ui, |ui| match tab {
                     Tab::Plugins => plugins_tab(ui),
                     Tab::Legacy => legacy_tab(ui),
                     _ => settings_tab(ui),
@@ -916,6 +916,34 @@ mod tests {
         let away = egui::Event::PointerMoved(over + vec2(200.0, 100.0));
         assert!(!hover_text(&[away], 8.0 / 60.0) && !hover_text(&[], 9.0 / 60.0), "gone when the pointer leaves the marker");
         assert_eq!(remove("gui-test-hover"), (1, 0, 0));
+    }
+
+    #[test]
+    fn a_row_too_wide_for_its_section_is_cut_at_the_edge_and_scrolls_sideways() {
+        let _turn = DRAWING.lock().unwrap_or_else(PoisonError::into_inner);
+        let rect = egui::Rect::from_min_size(egui::pos2(400.0, 200.0), vec2(600.0, 400.0));
+        let rows = Arc::new(Mutex::new([egui::Rect::NOTHING; 2]));
+        let drawn_at = rows.clone();
+        assert!(ui::add_section(Api(super::super::api::build("gui-test-wide", core::ptr::null())), "Main", move |ui| {
+            let row = |ui: &mut egui::Ui| (0..30).map(|_| ui.button("A setting").rect).reduce(egui::Rect::union).unwrap();
+            *drawn_at.lock().unwrap() = [ui.horizontal_wrapped(row).inner, ui.horizontal(row).inner];
+        }));
+        frame("gui-test-wide", rect, &[], true, 0.0);
+        let (primitives, _, _) = frame("gui-test-wide", rect, &[], true, 0.1);
+        let [wrapped, wide] = *rows.lock().unwrap();
+        assert!(wrapped.right() <= rect.right() && wide.right() > rect.right(), "a row that can wrap does, the other is wider than the page");
+        let seen = primitives.iter().filter_map(|p| if let Primitive::Mesh(m) = &p.primitive { Some(p.clip_rect.intersect(m.calc_bounds())) } else { None });
+        assert!(seen.filter(egui::Rect::is_positive).all(|seen| rect.expand(4.0).contains_rect(seen)), "nothing is drawn past the page's edge");
+
+        let over = egui::Event::PointerMoved(rect.center());
+        let shift = egui::Modifiers { shift: true, ..egui::Modifiers::NONE };
+        let wheel = egui::Event::MouseWheel { unit: egui::MouseWheelUnit::Line, delta: vec2(0.0, -3.0), phase: egui::TouchPhase::Move, source: egui::MouseWheelSource::Wheel, modifiers: shift };
+        frame("gui-test-wide", rect, &[over, wheel], true, 0.2);
+        for i in 0..30 {
+            frame("gui-test-wide", rect, &[], true, 0.3 + f64::from(i) / 60.0);
+        }
+        assert!(rows.lock().unwrap()[1].left() < wide.left(), "Shift and the wheel bring the rest of the row in");
+        assert_eq!(remove("gui-test-wide"), (1, 0, 0));
     }
 
     #[test]
