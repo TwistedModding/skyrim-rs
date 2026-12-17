@@ -110,7 +110,7 @@ pub fn read_back() -> Result<Frame, String> {
 
 /// The render target view of the game window's back buffer.
 pub(crate) fn back_buffer_view() -> Option<*mut core::ffi::c_void> {
-    Some(skyrim::render::game_window().backBufferRTV).filter(|p| !p.is_null())
+    skyrim::render::game_window().map(|w| w.backBufferRTV).filter(|p| !p.is_null())
 }
 
 fn read_target(rtv: *mut core::ffi::c_void) -> Result<Frame, String> {

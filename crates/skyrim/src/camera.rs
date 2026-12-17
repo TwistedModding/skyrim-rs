@@ -82,7 +82,7 @@ pub fn set_fov_offset(offset: f32) {
 #[must_use]
 #[allow(clippy::cast_ptr_alignment)]
 pub fn hands_fov() -> f32 {
-    unsafe { (*sre::g_first_person_view_params().cast::<sre::FirstPersonRenderContext>()).firstPersonFOV }
+    unsafe { *field!(&*sre::g_first_person_view_params().cast::<sre::FirstPersonRenderContext>(), "FirstPersonRenderContext.firstPersonFOV", f32) }
 }
 
 /// Creates, disabled, a detour on `TESCamera::Update` (id 33025), the per-frame camera update on
@@ -185,7 +185,7 @@ impl PlayerCameraExt for PlayerCamera {
 
     fn state_object(&self, state: CameraState) -> Option<&TESCameraState> {
         let i = state as usize * 8;
-        let p = usize::from_le_bytes(self.cameraStates[i..i + 8].try_into().unwrap()) as *const TESCameraState;
+        let p = usize::from_le_bytes(unsafe { &*field!(self, "PlayerCamera.cameraStates", [u8; 104]) }[i..i + 8].try_into().unwrap()) as *const TESCameraState;
         unsafe { p.as_ref() }
     }
 
@@ -232,18 +232,18 @@ impl TESCameraStateExt for TESCameraState {
     }
 
     fn as_third_person(&self) -> Option<&ThirdPersonState> {
-        matches!(CameraState::from_u32(self.id), Some(CameraState::ThirdPerson | CameraState::ThirdPersonAlt)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<ThirdPersonState>() })
+        matches!(CameraState::from_u32(unsafe { *field!(self, "TESCameraState.id", u32) }), Some(CameraState::ThirdPerson | CameraState::ThirdPersonAlt)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<ThirdPersonState>() })
     }
 
     fn as_first_person(&self) -> Option<&FirstPersonState> {
-        (CameraState::from_u32(self.id) == Some(CameraState::FirstPerson)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<FirstPersonState>() })
+        (CameraState::from_u32(unsafe { *field!(self, "TESCameraState.id", u32) }) == Some(CameraState::FirstPerson)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<FirstPersonState>() })
     }
 
     fn as_free(&self) -> Option<&FreeCameraState> {
-        (CameraState::from_u32(self.id) == Some(CameraState::Free)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<FreeCameraState>() })
+        (CameraState::from_u32(unsafe { *field!(self, "TESCameraState.id", u32) }) == Some(CameraState::Free)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<FreeCameraState>() })
     }
 
     fn as_furniture(&self) -> Option<&FurnitureCameraState> {
-        (CameraState::from_u32(self.id) == Some(CameraState::Furniture)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<FurnitureCameraState>() })
+        (CameraState::from_u32(unsafe { *field!(self, "TESCameraState.id", u32) }) == Some(CameraState::Furniture)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<FurnitureCameraState>() })
     }
 }

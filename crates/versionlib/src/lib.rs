@@ -45,6 +45,46 @@ impl From<io::Error> for Error {
     }
 }
 
+/// [`VersionDb::format`] of the text file VR Address Library for SKSEVR ships for Skyrim VR 1.4.15,
+/// `version-1-4-15-0.csv`; the binary formats are 1, 2 and 5.
+pub const FORMAT_CSV: u32 = 0x100;
+
+const CSV_HEADER: &[u8] = b"id,offset";
+
+/// The rows of a VR Address Library CSV: the line `id,offset`, then `<row count>,<library version>`,
+/// then one `<SE id>,<offset in hex>` per row. Returned in id order; a repeated id is an error.
+///
+/// Some rows are keyed by an SE 1.5.97 address (`0x140000000` and up, as `5370397616`) instead of an
+/// id, for code the Address Library has no id for. Ids never reach that range, and this reader is
+/// only asked for ids, so those rows are counted and left out.
+fn parse_csv(bytes: &[u8]) -> Result<Vec<(u32, u32)>, Error> {
+    let text = core::str::from_utf8(bytes).map_err(|_| Error::Format("csv: not text"))?;
+    let mut lines = text.trim_start_matches('\u{FEFF}').lines().map(str::trim).filter(|l| !l.is_empty());
+    if lines.next() != Some("id,offset") {
+        return Err(Error::Format("csv: no id,offset header"));
+    }
+    let count: usize = lines.next().and_then(|l| l.split(',').next()).and_then(|n| n.trim().parse().ok()).ok_or(Error::Format("csv: no row count"))?;
+    let mut rows = Vec::with_capacity(count);
+    let mut seen = 0;
+    for line in lines {
+        let (id, offset) = line.split_once(',').ok_or(Error::Format("csv: a row without a comma"))?;
+        let id: u64 = id.trim().parse().map_err(|_| Error::Format("csv: an id that is not a number"))?;
+        let offset = u32::from_str_radix(offset.trim().trim_start_matches("0x"), 16).map_err(|_| Error::Format("csv: an offset that is not hex"))?;
+        seen += 1;
+        if let Ok(id) = u32::try_from(id) {
+            rows.push((id, offset));
+        }
+    }
+    if seen != count {
+        return Err(Error::Format("csv: the row count does not match the rows"));
+    }
+    rows.sort_unstable_by_key(|&(id, _)| id);
+    if rows.windows(2).any(|w| w[0].0 == w[1].0) {
+        return Err(Error::Format("csv: an id appears twice"));
+    }
+    Ok(rows)
+}
+
 enum Table {
     Sorted(Vec<(u32, u32)>),
     Dense { start: usize, count: usize },
@@ -65,6 +105,10 @@ impl VersionDb {
     }
 
     fn from_map(map: Mmap) -> Result<Self, Error> {
+        if map.strip_prefix(b"\xEF\xBB\xBF").unwrap_or(&map).starts_with(CSV_HEADER) {
+            let table = Table::Sorted(parse_csv(&map)?);
+            return Ok(Self { map, format: FORMAT_CSV, version: [1, 4, 15, 0], table });
+        }
         let mut r = Reader { bytes: &map, pos: 0 };
         let format = r.u32()?;
         let version = [r.u32()?, r.u32()?, r.u32()?, r.u32()?];
@@ -149,10 +193,42 @@ impl VersionDb {
     }
 }
 
-/// Base address of the executable that started this process.
+/// Base address of the executable that started this process, or of the game image an offline
+/// test mapped (see [`emulate`]).
 #[must_use]
 pub fn module_base() -> usize {
+    if let Some(emulated) = EMULATED.get() {
+        return emulated.base;
+    }
     unsafe { GetModuleHandleW(core::ptr::null()) as usize }
+}
+
+/// The game executable's file: this process's, or the one an offline test emulates.
+pub fn executable() -> io::Result<PathBuf> {
+    EMULATED.get().map_or_else(std::env::current_exe, |emulated| Ok(emulated.executable.clone()))
+}
+
+/// The game an offline test stands in for: where it mapped the image and the executable file.
+struct Emulated {
+    base: usize,
+    executable: PathBuf,
+}
+
+static EMULATED: OnceLock<Emulated> = OnceLock::new();
+
+/// For an offline test, never in a game: from here on this process answers as the game whose image
+/// the test mapped at `base` (laid out by rva, as the loader maps it), with `executable` as its file,
+/// the profile file `profile` and the Address Library file `library`. Fails once anything has
+/// opened the running game, and on a second call.
+#[doc(hidden)]
+pub fn emulate(base: usize, executable: &Path, profile: &Path, library: &Path) -> Result<&'static Running, Error> {
+    let leak = |e: String| Error::Profile(Box::leak(format!("{}: {e}", profile.display()).into_boxed_str()));
+    let text = std::fs::read_to_string(profile)?;
+    let profile = profile::emulate(profile::parse(&text).map_err(leak)?).map_err(leak)?;
+    EMULATED.set(Emulated { base, executable: executable.to_owned() }).map_err(|_| Error::Profile("a game is already emulated"))?;
+    let db = VersionDb::open(library)?;
+    RUNNING.set(Running { db, base, path: library.to_owned(), profile }).map_err(|_| Error::Profile("the running game was opened before the emulation"))?;
+    Ok(RUNNING.get().expect("set above"))
 }
 
 /// The file of the module whose image holds `address`.
@@ -215,7 +291,11 @@ impl Running {
     /// the file does not hold it.
     #[must_use]
     pub fn offset(&self, ae_id: u64) -> Option<u64> {
-        self.db.offset(match self.profile.id(u32::try_from(ae_id).ok()?) {
+        let ae_id32 = u32::try_from(ae_id).ok()?;
+        if let Some(fixed) = self.profile.fixed_offset(ae_id32) {
+            return Some(u64::from(fixed));
+        }
+        self.db.offset(match self.profile.id(ae_id32) {
             Row::Same => ae_id,
             Row::Here(id) => u64::from(id),
             Row::Missing | Row::Unverified => return None,
@@ -232,6 +312,9 @@ impl Running {
     /// which an `id-address` row also serves; `None` otherwise as for [`Self::offset`].
     #[must_use]
     pub fn location(&self, ae_id: u64) -> Option<usize> {
+        if let Some(fixed) = self.profile.fixed_offset(u32::try_from(ae_id).ok()?) {
+            return Some(self.base + usize::try_from(fixed).ok()?);
+        }
         let id = match self.profile.address_id(u32::try_from(ae_id).ok()?) {
             Row::Same => ae_id,
             Row::Here(id) => u64::from(id),
@@ -354,6 +437,20 @@ fn decode_entries(r: &mut Reader<'_>, count: usize, pointer_size: u64) -> Result
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn vr_csv_rows_parse_in_id_order() {
+        let text = "\u{FEFF}id,offset\r\n4,0.312.0\r\n5115,0089dc0\r\n12,0x10\r\n5370397616,01ac0e0\r\n7,ABC\r\n";
+        assert_eq!(parse_csv(text.as_bytes()).unwrap(), vec![(7, 0xABC), (12, 0x10), (5115, 0x89DC0)], "the address-keyed row is counted, not kept");
+    }
+
+    #[test]
+    fn vr_csv_rejects_bad_files() {
+        assert!(parse_csv(b"id,offset\n2,v\n1,10\n").is_err(), "a short file");
+        assert!(parse_csv(b"id,offset\n2,v\n1,10\n1,20\n").is_err(), "a repeated id");
+        assert!(parse_csv(b"id,offset\n1,v\n1,zz\n").is_err(), "an offset that is not hex");
+        assert!(parse_csv(b"offset,id\n1,v\n1,10\n").is_err(), "no header");
+    }
 
     #[test]
     fn delta_codes_decode() {

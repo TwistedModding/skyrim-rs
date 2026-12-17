@@ -74,6 +74,11 @@ pub trait ButtonEventExt {
     /// of the input source, before `MenuControls` and `PlayerControls` read it; sinks that read the
     /// device and key still see the event.
     fn skip(&self);
+    /// How far the button is pressed, 0 when released (+0x28 on SE and AE, +0x30 on Skyrim VR, whose
+    /// button events carry a controller field first).
+    fn value(&self) -> f32;
+    /// How long the button has been held, in seconds.
+    fn held_secs(&self) -> f32;
 }
 
 impl ButtonEventExt for ButtonEvent {
@@ -84,6 +89,14 @@ impl ButtonEventExt for ButtonEvent {
     fn skip(&self) {
         let mut blank = BSFixedString::new("");
         unsafe { core::ptr::swap(core::ptr::from_ref(&self.userEvent).cast_mut().cast::<BSFixedString>(), &raw mut blank) };
+    }
+
+    fn value(&self) -> f32 {
+        unsafe { *field!(self, "ButtonEvent.value", f32) }
+    }
+
+    fn held_secs(&self) -> f32 {
+        unsafe { *field!(self, "ButtonEvent.heldDownSecs", f32) }
     }
 }
 

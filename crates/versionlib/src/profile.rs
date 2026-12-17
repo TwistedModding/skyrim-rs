@@ -41,6 +41,9 @@ pub struct Profile {
     /// Ids whose address is good and whose signature was not compared, with the number the library
     /// holds them under when it differs. To [`Self::id`] these are unverified.
     addresses: BTreeMap<u32, Option<u32>>,
+    /// Ids the Address Library file does not hold, at a module offset found by hand on this
+    /// runtime: an `id-offset` row. Skyrim VR's file covers only part of SE's ids.
+    offsets: BTreeMap<u32, u32>,
     members: BTreeMap<String, Row<u32>>,
     slots: BTreeMap<(String, u32, u32), Row<u32>>,
     sizes: BTreeMap<String, Row<u32>>,
@@ -51,7 +54,7 @@ pub struct Profile {
 
 impl Profile {
     fn new(runtime: u32, address_library: String, se_database: bool) -> Self {
-        Self { runtime, address_library, se_database, ids: BTreeMap::new(), addresses: BTreeMap::new(), members: BTreeMap::new(), slots: BTreeMap::new(), sizes: BTreeMap::new(), bases: BTreeMap::new(), sites: BTreeMap::new(), enums: BTreeMap::new() }
+        Self { runtime, address_library, se_database, ids: BTreeMap::new(), addresses: BTreeMap::new(), offsets: BTreeMap::new(), members: BTreeMap::new(), slots: BTreeMap::new(), sizes: BTreeMap::new(), bases: BTreeMap::new(), sites: BTreeMap::new(), enums: BTreeMap::new() }
     }
 
     /// The runtime the file describes, packed with store 0.
@@ -100,6 +103,13 @@ impl Profile {
             Some(None) => Row::Same,
             None => self.id(ae_id),
         }
+    }
+
+    /// The module offset an `id-offset` row gives an AE id the Address Library file does not hold.
+    /// Where it is `Some`, it answers instead of [`Self::id`] and the file.
+    #[must_use]
+    pub fn fixed_offset(&self, ae_id: u32) -> Option<u32> {
+        self.offsets.get(&ae_id).copied()
     }
 
     /// The offset of `Class.member`.
@@ -157,6 +167,7 @@ impl Profile {
             ["id-unverified", ae] => put(&mut self.ids, decimal(ae)?, Row::Unverified),
             ["id-address", ae] => self.add_address(decimal(ae)?, None),
             ["id-address", ae, here] => self.add_address(decimal(ae)?, Some(decimal(here)?)),
+            ["id-offset", ae, offset] => put(&mut self.offsets, decimal(ae)?, hex(offset)?),
             ["member", key, offset] => put(&mut self.members, member_key(key)?, Row::Here(hex(offset)?)),
             ["member-missing", key] => put(&mut self.members, member_key(key)?, Row::Missing),
             ["member-unverified", key] => put(&mut self.members, member_key(key)?, Row::Unverified),
@@ -285,6 +296,12 @@ fn load(runtime: u32, plugins: &Path) -> Result<Profile, String> {
 }
 
 static CURRENT: OnceLock<Result<Profile, String>> = OnceLock::new();
+
+/// For an offline test: makes `profile` the one [`current`] answers, as `crate::emulate` does.
+pub(crate) fn emulate(profile: Profile) -> Result<&'static Profile, String> {
+    CURRENT.set(Ok(profile)).map_err(|_| "a profile is already current".to_owned())?;
+    current().map_err(str::to_owned)
+}
 
 /// For a unit test, whose process is no game and has no profile: every lookup answers as on 1.7.104.
 #[doc(hidden)]
@@ -463,6 +480,21 @@ mod tests {
         std::fs::write(profiles.join("1-7-104.profile"), "skyrim-rs-profile 9\n").unwrap();
         assert!(load(runtime::CANONICAL, &dir).unwrap_err().contains("newer"));
         std::fs::remove_dir_all(dir).unwrap();
+    }
+
+    #[test]
+    fn id_offset_rows_place_ids_the_file_lacks() {
+        use crate::manifest::{Record, lacking};
+        let vr = "skyrim-rs-profile 1\nruntime 1.4.15\naddress-library version-1-4-15-0.csv\ndatabase se\n";
+        let p = with(vr, "id 12331 12203\nid-offset 69164 c28a40\n").unwrap();
+        assert_eq!(p.fixed_offset(69164), Some(0x00C2_8A40));
+        assert_eq!(p.fixed_offset(12331), None);
+        assert_eq!(p.id(12331), Row::Here(12203));
+        assert!(with(vr, "id-offset 69164 c28a40\nid-offset 69164 1\n").is_err(), "a repeated id-offset row");
+        assert!(with(vr, "id-offset 69164 zz\n").is_err());
+        let records = [Record::Id(69164), Record::AddressId(69164), Record::Id(70000)];
+        let lacks: Vec<_> = lacking(&records, &p).into_iter().map(|(r, _)| r.clone()).collect();
+        assert_eq!(lacks, [Record::Id(70000)], "only the id with neither row lacks");
     }
 
     #[test]

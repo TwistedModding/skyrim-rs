@@ -336,9 +336,9 @@ impl Reported {
         for event in list.iter() {
             match (InputDevice::from_engine(event.device), event.as_button(), event.as_mouse_move()) {
                 (Some(InputDevice::Mouse), _, Some(m)) => self.mouse.moved(m.dx.cast_signed(), m.dy.cast_signed()),
-                (Some(InputDevice::Mouse), Some(b), _) => self.mouse.button(b.idCode, b.value, b.heldDownSecs),
-                (Some(InputDevice::Keyboard), Some(b), _) => self.key(b.idCode, b.value, b.heldDownSecs),
-                (Some(InputDevice::Gamepad), Some(b), _) => self.pad.button(b.idCode, b.value, b.heldDownSecs),
+                (Some(InputDevice::Mouse), Some(b), _) => self.mouse.button(b.idCode, b.value(), b.held_secs()),
+                (Some(InputDevice::Keyboard), Some(b), _) => self.key(b.idCode, b.value(), b.held_secs()),
+                (Some(InputDevice::Gamepad), Some(b), _) => self.pad.button(b.idCode, b.value(), b.held_secs()),
                 (Some(InputDevice::Gamepad), _, _) => {
                     if let Some(s) = event.as_thumbstick() {
                         self.pad.stick(s.idCode, s.x, s.y);
@@ -545,7 +545,7 @@ impl EventSink<InputEventList> for Gate {
             let mut to_egui = crate::is_open();
             if let Some(b) = key {
                 let code = b.idCode as usize & 0xFF;
-                let released = !b.is_pressed() && b.value == 0.0;
+                let released = !b.is_pressed() && b.value() == 0.0;
                 let mut took = false;
                 if b.is_pressed() {
                     let hotkey = Hotkey::held(b.idCode, p.modifiers);
@@ -597,7 +597,7 @@ impl EventSink<InputEventList> for Gate {
                 let held = &mut p.game_held[b.idCode as usize & 0xFF];
                 if b.is_pressed() {
                     *held = true;
-                } else if b.value == 0.0 {
+                } else if b.value() == 0.0 {
                     *held = false;
                 }
             }
@@ -642,7 +642,7 @@ impl Pending {
             }
         } else if let Some(b) = event.as_button() {
             let pressed = b.is_pressed();
-            if !pressed && b.value != 0.0 {
+            if !pressed && b.value() != 0.0 {
                 return;
             }
             match InputDevice::from_engine(event.device) {
@@ -673,10 +673,13 @@ impl Pending {
 
 /// Client pixels per mouse count, the factor `CursorMenu::MoveCursorByMouse` moves the game's menu
 /// cursor by, so the overlay's pointer keeps the menus' speed; 1 before the UI exists.
+#[allow(clippy::cast_ptr_alignment)]
 fn menu_cursor_speed() -> f32 {
     let Some(cursor) = sre::UICursor::singleton() else { return 1.0 };
     let setting = unsafe { skyrim::render::setting_value::<f32>(sre::ini_pref_setting_f_mouse_cursor_speed_interface()).read_volatile() };
-    let speed = cursor.speedScale2 * cursor.speedScale * setting;
+    // At the running game's offsets: Skyrim VR's cursor has a float more before them.
+    let at = |offset: usize| unsafe { core::ptr::from_ref(cursor).cast::<u8>().add(offset).cast::<f32>().read() };
+    let speed = at(sre::member_offset!("UICursor.speedScale2")) * at(sre::member_offset!("UICursor.speedScale")) * setting;
     if speed.is_finite() && speed > 0.0 { speed } else { 1.0 }
 }
 
@@ -689,7 +692,7 @@ fn is_modifier(scan_code: u32) -> bool {
 /// window lost the focus while Alt was down) leaves no modifier stuck.
 fn held_modifiers(list: &InputEventList) -> Modifiers {
     let mut m = Modifiers::NONE;
-    let down = list.iter().filter(|e| InputDevice::from_engine(e.device) == Some(InputDevice::Keyboard)).filter_map(|e| e.as_button()).filter(|b| b.value != 0.0);
+    let down = list.iter().filter(|e| InputDevice::from_engine(e.device) == Some(InputDevice::Keyboard)).filter_map(|e| e.as_button()).filter(|b| b.value() != 0.0);
     for b in down {
         match b.idCode {
             0x2A | 0x36 => m.shift = true,

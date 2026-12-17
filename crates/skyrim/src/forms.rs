@@ -173,11 +173,20 @@ impl TESDataHandlerExt for TESDataHandler {
     }
 
     fn compiled_files(&self) -> &[Option<&TESFile>] {
+        if crate::is_vr() {
+            return match vr::collection() {
+                Some(collection) => unsafe { ptr_slice(collection.files.data, collection.files.size) },
+                None => vr::loaded_mods(self),
+            };
+        }
         let files = &self.compiledFiles;
         unsafe { ptr_slice(files.data, files.size) }
     }
 
     fn light_files(&self) -> &[Option<&TESFile>] {
+        if crate::is_vr() {
+            return vr::collection().map_or(&[], |collection| unsafe { ptr_slice(collection.light_files.data, collection.light_files.size) });
+        }
         unsafe { ptr_slice(self.lightFiles.data, self.lightFiles.size) }
     }
 
@@ -229,5 +238,51 @@ mod tests {
         assert_eq!(local_form_id(0x0000_081A), 0x81A);
         assert_eq!(local_form_id(0x0A01_2345), 0x01_2345);
         assert_eq!(local_form_id(0xFE01_2805), 0x805);
+    }
+}
+
+/// Skyrim VR's loaded files. VR's `TESDataHandler` has no file collection where SE and AE keep
+/// theirs (+0xD70): it has the count of regular files there (a `u32`) and an array of 0xFF
+/// `TESFile` pointers at +0xD78, with no light files. `SkyrimVRESL` adds light files and keeps a
+/// collection laid out as SE's, which its `GetCompiledFileCollectionExtern` export returns; the
+/// collection is preferred where `SkyrimVRESL` is loaded, as `CommonLibSSE-NG` does.
+mod vr {
+    use std::sync::OnceLock;
+
+    use sre::{BSTArray, TESDataHandler, TESFile};
+    use windows_sys::Win32::System::LibraryLoader::{GetModuleHandleW, GetProcAddress};
+
+    /// SE's `TESFileCollection`: the regular files, then the light files.
+    #[repr(C)]
+    pub(super) struct Collection {
+        pub(super) files: BSTArray,
+        pub(super) light_files: BSTArray,
+    }
+
+    const LOADED_MOD_COUNT: usize = 0xD70;
+    const LOADED_MODS: usize = 0xD78;
+
+    /// `SkyrimVRESL`'s collection, `None` without `SkyrimVRESL` or before it has one.
+    pub(super) fn collection() -> Option<&'static Collection> {
+        type Getter = unsafe extern "C" fn() -> *const Collection;
+        static GETTER: OnceLock<Option<Getter>> = OnceLock::new();
+        let getter = (*GETTER.get_or_init(|| {
+            let name: Vec<u16> = "skyrimvresl".encode_utf16().chain([0]).collect();
+            let module = unsafe { GetModuleHandleW(name.as_ptr()) };
+            if module.is_null() {
+                return None;
+            }
+            unsafe { GetProcAddress(module, c"GetCompiledFileCollectionExtern".as_ptr().cast()) }.map(|f| unsafe { core::mem::transmute::<unsafe extern "system" fn() -> isize, Getter>(f) })
+        }))?;
+        let collection = unsafe { getter() };
+        (collection as usize > 0x10000 && (collection as usize).is_multiple_of(align_of::<Collection>())).then(|| unsafe { &*collection })
+    }
+
+    /// The regular files from VR's own array, the count capped at its 0xFF slots.
+    #[allow(clippy::cast_ptr_alignment)]
+    pub(super) fn loaded_mods(handler: &TESDataHandler) -> &[Option<&TESFile>] {
+        let base = core::ptr::from_ref(handler).cast::<u8>();
+        let count = unsafe { base.add(LOADED_MOD_COUNT).cast::<u32>().read() }.min(0xFF);
+        unsafe { super::ptr_slice(base.add(LOADED_MODS).cast(), count) }
     }
 }

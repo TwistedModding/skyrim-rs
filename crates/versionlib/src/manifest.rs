@@ -142,6 +142,8 @@ fn lack<T>(row: &Row<T>) -> Option<Lack> {
 
 fn profile_lack(record: &Record, profile: &Profile) -> Option<Lack> {
     match record {
+        // An `id-offset` row places the id itself, with no Address Library row needed.
+        Record::Id(id) | Record::AddressId(id) if profile.fixed_offset(*id).is_some() => None,
         Record::Id(id) => lack(&profile.id(*id)),
         Record::Member(member) => lack(&profile.member(member)),
         Record::Slot { class, vtable_offset, index } => lack(&profile.slot(class, *vtable_offset, *index)),
@@ -152,7 +154,7 @@ fn profile_lack(record: &Record, profile: &Profile) -> Option<Lack> {
         Record::AddressId(id) => lack(&profile.address_id(*id)),
         Record::OptionalSite { id, offset } => match profile.site(*id, *offset) {
             Row::Missing => None,
-            site => lack(&site).or_else(|| lack(&profile.address_id(*id))),
+            site => lack(&site).or_else(|| if profile.fixed_offset(*id).is_some() { None } else { lack(&profile.address_id(*id)) }),
         },
     }
 }
@@ -170,6 +172,8 @@ pub fn lacking_in<'a>(records: impl IntoIterator<Item = &'a Record>, profile: &P
         .into_iter()
         .filter_map(|record| {
             let lacks = profile_lack(record, profile).or_else(|| match (record, db) {
+                (Record::Id(id) | Record::AddressId(id), Some(_)) if profile.fixed_offset(*id).is_some() => None,
+                (Record::OptionalSite { id, .. }, Some(_)) if profile.fixed_offset(*id).is_some() => None,
                 (Record::Id(id) | Record::AddressId(id), Some(db)) => {
                     let row = if matches!(record, Record::Id(_)) { profile.id(*id) } else { profile.address_id(*id) };
                     let here = if let Row::Here(here) = row { here } else { *id };

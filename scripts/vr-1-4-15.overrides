@@ -1,0 +1,100 @@
+# Skyrim VR 1.4.15 rows checked against SkyrimVR.exe, read by scripts/vr_profile.py.
+#
+# Each row is a profile row and replaces what the script would write for its key: the SE id row, or
+# "<kind>-unverified" for a ledger member, size, slot or base. Say on each row how it was checked.
+# id-offset <ae id> <hex offset> places an id that version-1-4-15-0.csv does not hold.
+
+# Ids version-1-4-15-0.csv lacks, placed from the decrypted image of a running SkyrimVR.exe 1.4.15.0.
+# "Window" means the csv's neighbouring SE ids bound the place and the code between them was counted.
+id-offset 14258 197fe0   # TESForm::GetKeywordForm (SE 14150): 1st of the 10 functions after 14149; formType switch returning the keyword component
+id-offset 14621 1a4320   # TESForm::GetFile (SE 14465): window; reads sourceFiles at +8, clamps the index, returns the entry
+id-offset 69164 c6dc70   # BSFixedString::release (SE 67822): 3rd function after the ctor 67819; tail-jumps to the pool release
+id-offset 70510 ca6080   # NiObjectNET::GetExtraData (SE 69149): 5th of 11 in the window; binary search by name; HIGGS/activeragdoll use 0xCA6080
+id-offset 70951 cb87a0   # BSDynamicTriShape::LockDynamicVertices (SE 69567): locks +0x1A8, returns +0x1A0 (AE +0x168/+0x160)
+id-offset 70952 cb87d0   # BSDynamicTriShape::UnlockDynamicVertices (SE 69568): releases the +0x1A8 lock
+id-offset 403437 2feb76b # g_GamePaused (SE 516935): byte set from UI+0x160 > 0 at 0x5babda
+id-offset 404442 3000b80 # g_ProcessListsHandleLock (SE 517926): write-locked by the process-list add/remove functions (SE 40281, 40282), in the window
+id-offset 411391 317e7f8 # g_D3D11Context (SE 524771): the immediate context; 298 uses, VSSetConstantBuffers/PSSetConstantBuffers through it; outside the SE window, VR keeps the renderer globals elsewhere
+id-offset 20140 2b5f80   # BSTEventSource<BSAnimationGraphEvent>::AddEventSink (SE 19745): the only AddEventSink body in the window
+id-offset 36271 5acbd0   # BSTEventSource<InputEvent*>::AddEventSink (SE 35383): the only AddEventSink body in the window
+id-offset 40850 6e0e50   # TESObjectREFR::GetAnimationGraphEventSource (SE 39747): via +0x38 holder; its visitor collects graph+0x68 (the BSAnimationGraphEvent source)
+id-offset 51109 886dc0   # ConsoleLog::Print (SE 50179): last function before VPrint 50180; varargs wrapper calling it, 827 callers
+id-offset 361087 1e75500 # g_ScriptKeywordTable (SE 668141): 0x50-byte entries Begin (0x10) .. Reference (0x1f)
+id-offset 368071 1e8cac0 # g_ScriptParamTypeInfo (SE 501801): 0x54 entries, +0 == index, numeric set for 1, 2, 0x17, 0x48; in the window
+id-offset 389600 1ecfc00 # INIPrefSetting fMouseCursorSpeed:Interface (SE 512531): the setting whose name is that string; in the window
+id-offset 403592 2febdd0 # g_ControlMap (SE 517068): the object ControlMap's singleton (SE 514705) points at; in the window; 0x150 bytes in VR, 0x130 on SE
+
+# Layout rows, checked in SkyrimVR.exe 1.4.15 code (addresses are VR module offsets).
+member Actor.field_268 260                  # the biped pointer (SE +0x260): released just before the 0x2778-byte BipedAnim is freed, at 4 sites
+member BipedAnim.objects 10                 # 0x78-stride slot loads read +0x10, +0x20, +0x30 (item, addon, clone); second array at +0x13C0
+member NiPoint3.x 0                         # a plain float triple
+member NiPoint3.y 4
+member NiPoint3.z 8
+member ProcessLists.highActorHandles 30     # the list-add function 0x6fa320 picks one of four list pointers at +0x90, which follows four 0x18-byte arrays from +0x30
+size BipedObject 78                         # 99 imul ..., 0x78 slot strides
+size FlatBone 80                            # BSFlattenedBoneTree copy 0xcaf460 steps 0x80 (count +0x150, array +0x158 in VR; +0x128/+0x130 on AE)
+size NiSkinData::BoneData 70                # DIFFERS: NiSkinData::LoadBinary 0xcc8720 allocates bones * 0x70 (0x58 on SE/AE); VR adds 0x1C bytes after the bound
+size NiSkinPartition::Partition 50          # NiSkinPartition::LoadBinary 0xcc1b90 sizes partitions as n*5<<4
+member ParamInfo.name 0                     # GetActorValue/SetActorValue parameter records: name +0, type +8, optional +0xC, 0x10 apart
+member ParamInfo.typeCode 8
+member ParamInfo.optional c
+size ParamInfo 10
+size ScriptParamTypeInfo 8                  # g_ScriptParamTypeInfo entries
+member Setting.value 8                      # fMouseCursorSpeed:Interface at 0x1ecfc00: value 1.0 at +8, name at +0x10
+size UserEventMapping 18                    # unchanged in CommonLibSSE-NG's VR build; VR's InputContext is 10 such arrays (0xF0) instead of 4
+slot BSScript::NF_util::NativeFunctionBase[0].0 0   # VR vtable 0x18e4f38 has the same 23 slots
+slot BSScript::NF_util::NativeFunctionBase[0].1 1
+slot BSScript::NF_util::NativeFunctionBase[0].2 2
+slot BSScript::NF_util::NativeFunctionBase[0].3 3
+slot BSScript::NF_util::NativeFunctionBase[0].4 4
+slot BSScript::NF_util::NativeFunctionBase[0].5 5
+slot BSScript::NF_util::NativeFunctionBase[0].6 6
+slot BSScript::NF_util::NativeFunctionBase[0].7 7
+slot BSScript::NF_util::NativeFunctionBase[0].8 8
+slot BSScript::NF_util::NativeFunctionBase[0].9 9
+slot BSScript::NF_util::NativeFunctionBase[0].a a
+slot BSScript::NF_util::NativeFunctionBase[0].b b
+slot BSScript::NF_util::NativeFunctionBase[0].c c
+slot BSScript::NF_util::NativeFunctionBase[0].d d
+slot BSScript::NF_util::NativeFunctionBase[0].e e
+slot BSScript::NF_util::NativeFunctionBase[0].f f
+slot BSScript::NF_util::NativeFunctionBase[0].10 10
+slot BSScript::NF_util::NativeFunctionBase[0].11 11
+slot BSScript::NF_util::NativeFunctionBase[0].12 12
+slot BSScript::NF_util::NativeFunctionBase[0].13 13
+slot BSScript::NF_util::NativeFunctionBase[0].14 14
+slot BSScript::NF_util::NativeFunctionBase[0].15 15
+slot BSScript::NF_util::NativeFunctionBase[0].16 16
+slot BSTEventSink<MenuOpenCloseEvent>[0].0 0   # VR vtable 0x1616e48: dtor, ProcessEvent
+slot BSTEventSink<MenuOpenCloseEvent>[0].1 1
+enum InputContext.count 15                  # VR's ControlMap ctor 0xc4d6b0 clears 0xA8 bytes of context pointers: 21 contexts (17 on SE)
+enum InputContext.none 16
+enum-missing InputDevice.MotionGestureEvent # VR numbers its devices 0..9 (3-8 VR controllers, 9 virtual keyboard); SE/AE values 3, 5/7, 8 would name controllers
+enum-missing InputDevice.None
+enum-missing InputDevice.KinectEvent
+
+# Members SE and AE agree on, which SRE read as plain struct fields and now reads through the profile
+# because Skyrim VR moves them (found by compiling SRE with every generated field deprecated).
+member NiAVObject.flags 10c                 # VR code does 755 bit operations on +0x10C, none on +0xF4
+member NiNode.children 138                  # the child count (+0x12 into the array) is read at +0x14A 441 times, never at +0x122
+member BSFlattenedBoneTree.boneCount 150    # +0x28 with NiAVObject (checked for SBP earlier)
+member BSFlattenedBoneTree.bones 158
+member BSGeometry.shaderProperty 168        # CommonLibSSE-NG: geometry runtime data at +0x160 in VR (+0x120 SE), after VR's model bound box
+member NiPointLight.diffuse 144             # CommonLibSSE-NG: NiLight data at +0x138 in VR (+0x110 SE), the NiAVObject shift
+member NiPointLight.radius 150
+member NiPointLight.fade 15c
+member ShadowSceneNode.lights 158           # CommonLibSSE-NG: runtime data at +0x150 in VR (+0x128 SE), the NiNode shift
+member ShadowSceneNode.shadowLights 170
+member BSShadowDirectionalLight.lightCamera 5d8  # CommonLibSSE-NG: runtime data at +0x5C0 in VR (+0x560 SE)
+member PlayerCamera.worldFOV 158            # code through the camera singleton reads floats at +0x158/+0x15C, never +0x13C/+0x140
+member ButtonEvent.value 30                 # VR ButtonEvent::IsPressed 0xc514e0 tests +0x30 and +0x34 (a VRWandEvent field comes first)
+member ButtonEvent.heldDownSecs 34
+member UICursor.speedScale 20               # VR 0xf33a70 multiplies +0x2C by +0x20 by fMouseCursorSpeed (SE +0x28, +0x1C)
+member UICursor.speedScale2 2c
+member TESDataHandler.formArrays 10         # CommonLibSSE-NG: formArrays at +0x10 on every runtime
+id 411349 524730                            # g_CurrentRenderWindow: VR PresentFrame presents [0x317e7a0]+0x18 (swap chain) through vtable +0x40 (Present)
+member-missing TESDataHandler.compiledFiles # VR keeps a u32 count at +0xD70 and 0xFF TESFile pointers at +0xD78; skyrim::forms reads those (or SkyrimVRESL's collection) on VR
+member-missing TESDataHandler.lightFiles
+# Left unverified, so a DLL that uses them is refused on VR instead of misreading: VR's
+# PlayerCamera.cameraStates holds more states and VR numbers them differently (TESCameraState.id 9 is
+# the VR state, third person is 10); VR's ShadowMapData is 0x108 bytes; FirstPersonRenderContext is unchecked.

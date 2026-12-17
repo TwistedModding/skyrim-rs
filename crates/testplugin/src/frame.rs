@@ -202,7 +202,7 @@ fn accumulators() -> Result<String, String> {
 }
 
 fn window() -> Result<String, String> {
-    let w = skyrim::render::game_window();
+    let w = skyrim::render::game_window().ok_or("no game window")?;
     let (width, height, hwnd) = (w.width, w.height, w.hwnd);
     check(width > 0 && height > 0 && hwnd != 0, &format!("window {width}x{height} hwnd {hwnd:#x}"))?;
     check(!w.swapChain.is_null() && !w.backBufferRTV.is_null(), "the swap chain or the back buffer view is null")?;

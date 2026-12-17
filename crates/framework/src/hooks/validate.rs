@@ -265,7 +265,7 @@ fn preferred_base() -> Option<usize> {
 }
 
 fn read_file(offset: usize) -> Option<Bytes> {
-    let mut file = File::open(std::env::current_exe().ok()?).ok()?;
+    let mut file = File::open(versionlib::executable().ok()?).ok()?;
     file.seek(SeekFrom::Start(offset as u64)).ok()?;
     let mut bytes = [0; LEN];
     file.read_exact(&mut bytes).ok()?;

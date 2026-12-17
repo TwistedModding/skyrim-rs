@@ -15,6 +15,20 @@
 use std::fmt;
 use std::sync::OnceLock;
 
+/// `*mut $ty` of the member `$name` ("Class.field") of `$this`, at the running game's offset: the
+/// profile places it and the DLL's manifest records it. For members SE and AE agree on that Skyrim VR
+/// moves, which the generated struct would read at the SE/AE offset.
+#[allow(unused_macros)]
+macro_rules! field {
+    ($this:expr, $name:literal, $ty:ty) => {
+        {
+            #[allow(clippy::cast_ptr_alignment)]
+            let at = core::ptr::from_ref($this).cast::<u8>().wrapping_add(sre::member_offset!($name)).cast::<$ty>().cast_mut();
+            at
+        }
+    };
+}
+
 #[cfg(feature = "actors")]
 pub mod actors;
 #[cfg(feature = "animation")]
@@ -110,6 +124,16 @@ pub fn init(_: &skse::Interface) -> Result<(), Error> {
     Ok(())
 }
 
+/// For an offline test after `versionlib::emulate`: opens the emulated game as [`init`] does, with
+/// no script extender interface and no manifest check.
+#[doc(hidden)]
+pub fn init_emulated() -> Result<(), Error> {
+    if RELOC.get().is_none() {
+        let _ = RELOC.set(hook::Reloc::open()?);
+    }
+    Ok(())
+}
+
 /// This DLL's path and bytes.
 fn own_file() -> Result<(std::path::PathBuf, Vec<u8>), Error> {
     sre::declare_manifest!();
@@ -173,6 +197,14 @@ pub fn store<T: Copy>(field: &T, value: T) {
 /// `data` must point to `len` pointers that stay readable and unchanged for `'a`, each null or
 /// pointing to a live `T`.
 #[cfg(any(feature = "actors", feature = "animation", feature = "forms", feature = "render", feature = "save"))]
+/// Whether the running game is Skyrim VR. Where VR lays a class out in a way no profile row can
+/// say (a member SE and AE have that VR replaces with something else), the code asks this.
+#[must_use]
+pub fn is_vr() -> bool {
+    static VR: OnceLock<bool> = OnceLock::new();
+    *VR.get_or_init(|| versionlib::profile::current().is_ok_and(|p| skse::runtime::is_vr(p.runtime())))
+}
+
 pub(crate) unsafe fn ptr_slice<'a, T>(data: *const core::ffi::c_void, len: u32) -> &'a [Option<&'a T>] {
     if data.is_null() || len == 0 {
         return &[];

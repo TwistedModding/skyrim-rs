@@ -154,7 +154,7 @@ unsafe extern "system" fn get_proc_address(module: HMODULE, name: PCSTR) -> FARP
     wrap_load(found as usize, &file_name(module)).map_or(real, |stub| Some(unsafe { core::mem::transmute::<usize, unsafe extern "system" fn() -> isize>(stub) }))
 }
 
-/// The modules that load plugins: the script extender's `skse64_*.dll` and a `dinput8.dll` beside the
+/// The modules that load plugins: the script extender's `skse64_*.dll` (`sksevr_*.dll` on VR) and a `dinput8.dll` beside the
 /// executable (the standalone loader, or another proxy, whose other lookups pass through unchanged).
 fn loaders() -> Vec<(HMODULE, String)> {
     let process = unsafe { GetCurrentProcess() };
@@ -172,7 +172,7 @@ fn loaders() -> Vec<(HMODULE, String)> {
         .filter_map(|m| {
             let path = module_path(m);
             let name = path.file_name()?.to_string_lossy().to_ascii_lowercase();
-            (name.starts_with("skse64_") || (name == "dinput8.dll" && path.parent().map(Path::to_path_buf) == exe_dir)).then_some((m, name))
+            (name.starts_with("skse64_") || name.starts_with("sksevr_") || (name == "dinput8.dll" && path.parent().map(Path::to_path_buf) == exe_dir)).then_some((m, name))
         })
         .collect()
 }

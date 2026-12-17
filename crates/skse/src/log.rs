@@ -30,10 +30,9 @@ fn documents() -> io::Result<PathBuf> {
 }
 
 /// `<Documents>\My Games\Skyrim Special Edition\SKSE`, where the Steam SE and AE loaders write
-/// their logs, or `Skyrim Special Edition GOG` on GOG, where its loader writes them.
+/// their logs, `Skyrim Special Edition GOG` on GOG, or `Skyrim VR` on VR, where those loaders write them.
 pub fn dir(packed_runtime: u32) -> io::Result<PathBuf> {
-    let game = if crate::runtime::is_gog(packed_runtime) { "Skyrim Special Edition GOG" } else { "Skyrim Special Edition" };
-    Ok(documents()?.join("My Games").join(game).join("SKSE"))
+    Ok(documents()?.join("My Games").join(crate::runtime::user_folder(packed_runtime)).join("SKSE"))
 }
 
 /// Creates (truncates) `<name>.log` in the SKSE log folder.

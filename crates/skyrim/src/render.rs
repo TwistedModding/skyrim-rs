@@ -50,11 +50,19 @@ pub fn frame_counter() -> u32 {
     unsafe { AtomicU32::from_ptr(sre::g_render_frame_counter()).load(Ordering::Relaxed) }
 }
 
-/// The game window's record, the renderer's first window.
+/// The game window's record: the renderer's first window on SE and AE; on Skyrim VR the window
+/// `g_CurrentRenderWindow` (id 411349) points at, the desktop mirror whose swap chain `PresentFrame`
+/// presents, since VR's renderer keeps its window array elsewhere. `None` on VR before the game sets it.
 #[must_use]
 #[allow(clippy::cast_ptr_alignment)]
-pub fn game_window() -> &'static sre::RenderWindow {
-    unsafe { &*sre::g_renderer().windows.as_ptr().cast::<sre::RenderWindow>() }
+pub fn game_window() -> Option<&'static sre::RenderWindow> {
+    if crate::is_vr() {
+        // Resolved at run time rather than through the generated accessor, whose manifest record
+        // would make SE and AE refuse the DLL (their profiles leave this id unverified).
+        let at = crate::reloc().address(411_349).ok()?;
+        return unsafe { (*(at as *const *const sre::RenderWindow)).as_ref() };
+    }
+    Some(unsafe { &*sre::g_renderer().windows.as_ptr().cast::<sre::RenderWindow>() })
 }
 
 /// Creates, disabled, a detour on `NiAVObject::Cull` (id 70267), the per-node gate of every
@@ -87,7 +95,10 @@ pub unsafe fn hook_render_world(detour: RenderWorldFn) -> Result<hook::Hook<Rend
 
 /// Creates, disabled, a detour on `PresentFrame` (id 77246): the swap chain present, called by the
 /// frame, the Bink movie loop and the loading screen thread; `g_RenderFrameCounter` is incremented
-/// inside it, so the detour runs on more than one thread.
+/// inside it, so the detour runs on more than one thread. On Skyrim VR it takes two arguments
+/// (`rcx` a renderer object, `dl` a flag that skips two of its calls around the present) that this
+/// type does not name: a detour that runs code before calling the original must pass them on
+/// through a two-argument type of its own, as the overlay does.
 ///
 /// # Safety
 /// Same as [`hook::Hook::create`].
@@ -162,7 +173,7 @@ pub fn depth_shift_far() -> f32 {
 /// frame's first depth shift.
 pub fn set_near_plane(near: f32) {
     set_near_distance(near);
-    let fov = sre::PlayerCamera::singleton().map_or(0.0, |c| c.worldFOV) + crate::camera::fov_offset();
+    let fov = sre::PlayerCamera::singleton().map_or(0.0, |c| unsafe { *field!(c, "PlayerCamera.worldFOV", f32) }) + crate::camera::fov_offset();
     if let Some(graph) = sre::g_scene_graph() {
         graph.set_field_of_view(fov, true, None, true);
     }
@@ -596,7 +607,7 @@ impl NiAVObjectExt for NiAVObject {
     }
 
     fn set_hidden(&self, hidden: bool) {
-        let flags = unsafe { AtomicU32::from_ptr((&raw const self.flags).cast_mut()) };
+        let flags = unsafe { AtomicU32::from_ptr(field!(self, "NiAVObject.flags", u32)) };
         if hidden {
             flags.fetch_or(HIDDEN, Ordering::Relaxed);
         } else {
@@ -605,7 +616,7 @@ impl NiAVObjectExt for NiAVObject {
     }
 
     fn is_hidden(&self) -> bool {
-        unsafe { AtomicU32::from_ptr((&raw const self.flags).cast_mut()) }.load(Ordering::Relaxed) & HIDDEN != 0
+        unsafe { AtomicU32::from_ptr(field!(self, "NiAVObject.flags", u32)) }.load(Ordering::Relaxed) & HIDDEN != 0
     }
 
     fn local_transform(&self) -> Transform {
@@ -662,7 +673,7 @@ impl NiAVObjectExt for NiAVObject {
         let data = core::ptr::from_ref(data).cast::<c_void>();
         let mut found = false;
         self.for_each(&mut |object| {
-            found |= object.cast::<BSGeometry>().and_then(|g| unsafe { g.shaderProperty.as_ref() }).is_some_and(|p| core::ptr::eq(p.effectOverlay.cast_const(), data));
+            found |= object.cast::<BSGeometry>().and_then(|g| unsafe { (*field!(g, "BSGeometry.shaderProperty", *mut sre::BSShaderProperty)).as_ref() }).is_some_and(|p| core::ptr::eq(p.effectOverlay.cast_const(), data));
         });
         found
     }
@@ -688,7 +699,7 @@ pub trait NiNodeExt {
 
 impl NiNodeExt for NiNode {
     fn children(&self) -> &[Option<&NiAVObject>] {
-        let b = &self.children;
+        let b = unsafe { &*field!(self, "NiNode.children", [u8; 24]) };
         let data = usize::from_le_bytes(b[8..16].try_into().unwrap()) as *const c_void;
         let size = u16::from_le_bytes([b[18], b[19]]);
         unsafe { ptr_slice(data, u32::from(size)) }
@@ -715,8 +726,11 @@ impl NiSkinInstanceExt for NiSkinInstance {
     fn rewind_palette(&self, frame: u32) -> bool {
         use windows_sys::Win32::System::Threading::{CRITICAL_SECTION, EnterCriticalSection, LeaveCriticalSection};
         const { assert!(size_of::<CRITICAL_SECTION>() == 40) };
-        let lock = (&raw const self.paletteLock).cast::<CRITICAL_SECTION>().cast_mut();
-        unsafe { EnterCriticalSection(lock) };
+        // Skyrim VR's skin instance has no palette lock (it is 0x68 bytes, 0x88 on SE and AE).
+        let lock = (!crate::is_vr()).then(|| (&raw const self.paletteLock).cast::<CRITICAL_SECTION>().cast_mut());
+        if let Some(lock) = lock {
+            unsafe { EnterCriticalSection(lock) };
+        }
         let built = unsafe { (&raw const self.paletteFrame).read_volatile() } == frame;
         if built {
             crate::store(&self.paletteFrame, frame.wrapping_sub(1));
@@ -724,7 +738,9 @@ impl NiSkinInstanceExt for NiSkinInstance {
             crate::store(&self.palette, previous);
             crate::store(&self.previousPalette, current);
         }
-        unsafe { LeaveCriticalSection(lock) };
+        if let Some(lock) = lock {
+            unsafe { LeaveCriticalSection(lock) };
+        }
         built
     }
 }
@@ -741,11 +757,13 @@ pub trait BSFlattenedBoneTreeExt {
 
 impl BSFlattenedBoneTreeExt for BSFlattenedBoneTree {
     fn bones(&self) -> &[FlatBone] {
-        if self.bones.is_null() {
+        let bones = unsafe { *field!(self, "BSFlattenedBoneTree.bones", *mut FlatBone) };
+        if bones.is_null() {
             return &[];
         }
         sre::fixed_size!("FlatBone", FlatBone);
-        unsafe { core::slice::from_raw_parts(self.bones.cast::<FlatBone>(), self.boneCount as usize) }
+        let count = unsafe { *field!(self, "BSFlattenedBoneTree.boneCount", u32) };
+        unsafe { core::slice::from_raw_parts(bones, count as usize) }
     }
 
     #[allow(clippy::cast_ptr_alignment)]
@@ -807,13 +825,13 @@ impl BSCullingProcessExt for BSCullingProcess {
     fn is_shadow_pass(&self) -> bool {
         let Some(scene) = shadow_scene_node(0) else { return false };
         let camera = self.camera.cast_const();
-        scene.sun_shadow_light().is_some_and(|sun| core::ptr::eq(sun.lightCamera, camera) || sun.owns_camera(camera))
+        scene.sun_shadow_light().is_some_and(|sun| core::ptr::eq(light_camera(sun), camera) || sun.owns_camera(camera))
             || scene.shadow_lights().iter().flatten().any(|l| l.owns_camera(camera))
     }
 
     fn is_sun_list_walk(&self) -> bool {
         crate::class_of(self).is_some_and(|c| c.id == sre::id!(vtables::BSGeometryListCullingProcess_vtable::ID))
-            && shadow_scene_node(0).and_then(ShadowSceneNode::sun_shadow_light).is_some_and(|sun| core::ptr::eq(sun.lightCamera, self.camera))
+            && shadow_scene_node(0).and_then(ShadowSceneNode::sun_shadow_light).is_some_and(|sun| core::ptr::eq(light_camera(sun), self.camera))
     }
 }
 
@@ -826,11 +844,17 @@ pub trait ShadowSceneNodeExt {
 
 impl ShadowSceneNodeExt for ShadowSceneNode {
     fn lights(&self) -> &[Option<&BSLight>] {
-        unsafe { ptr_slice(self.lights.data, self.lights.size) }
+        unsafe {
+            let lights = &*field!(self, "ShadowSceneNode.lights", sre::BSTArray);
+            ptr_slice(lights.data, lights.size)
+        }
     }
 
     fn shadow_lights(&self) -> &[Option<&BSShadowLight>] {
-        unsafe { ptr_slice(self.shadowLights.data, self.shadowLights.size) }
+        unsafe {
+            let lights = &*field!(self, "ShadowSceneNode.shadowLights", sre::BSTArray);
+            ptr_slice(lights.data, lights.size)
+        }
     }
 }
 
@@ -963,17 +987,32 @@ pub trait NiPointLightExt {
 
 impl NiPointLightExt for NiPointLight {
     fn values(&self) -> LightValues {
-        LightValues { color: [self.diffuse.r, self.diffuse.g, self.diffuse.b], fade: self.fade, radius: self.radius.x }
+        let (diffuse, fade, radius) = light_fields(self);
+        unsafe { LightValues { color: [(*diffuse).r, (*diffuse).g, (*diffuse).b], fade: *fade, radius: (*radius).x } }
     }
 
     #[allow(clippy::cast_possible_truncation, clippy::cast_sign_loss)]
     fn set_values(&self, values: LightValues) {
         let [r, g, b] = values.color;
-        for (field, value) in [(core::ptr::from_ref(&self.diffuse.r).cast_mut(), r), (core::ptr::from_ref(&self.diffuse.g).cast_mut(), g), (core::ptr::from_ref(&self.diffuse.b).cast_mut(), b), (core::ptr::from_ref(&self.radius.x).cast_mut(), values.radius), (core::ptr::from_ref(&self.radius.y).cast_mut(), values.radius), (core::ptr::from_ref(&self.radius.z).cast_mut(), values.radius), (core::ptr::from_ref(&self.fade).cast_mut(), values.fade)] {
-            unsafe { field.write_volatile(value) };
+        let (diffuse, fade, radius) = light_fields(self);
+        unsafe {
+            for (field, value) in [(&raw mut (*diffuse).r, r), (&raw mut (*diffuse).g, g), (&raw mut (*diffuse).b, b), (&raw mut (*radius).x, values.radius), (&raw mut (*radius).y, values.radius), (&raw mut (*radius).z, values.radius), (fade, values.fade)] {
+                field.write_volatile(value);
+            }
         }
         sre::apply_light_attenuation_settings(self, values.radius.max(0.0) as u32);
     }
+}
+
+/// The light's diffuse color, fade and radius, at the running game's offsets (Skyrim VR's
+/// `NiAVObject` is 0x28 bytes longer, so every `NiLight` member sits 0x28 further).
+fn light_fields(light: &NiPointLight) -> (*mut sre::NiColor, *mut f32, *mut sre::NiPoint3) {
+    (field!(light, "NiPointLight.diffuse", sre::NiColor), field!(light, "NiPointLight.fade", f32), field!(light, "NiPointLight.radius", sre::NiPoint3))
+}
+
+/// The sun's light camera, at the running game's offset.
+fn light_camera(sun: &sre::BSShadowDirectionalLight) -> *const sre::NiCamera {
+    unsafe { *field!(sun, "BSShadowDirectionalLight.lightCamera", *mut sre::NiCamera) }.cast_const()
 }
 
 pub trait TESObjectLIGHExt {

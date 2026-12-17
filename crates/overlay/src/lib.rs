@@ -39,7 +39,6 @@ pub use egui;
 use egui::epaint::{ClippedShape, textures::TexturesDelta};
 use egui::{ClippedPrimitive, Context, Event, Modifiers, Pos2, RawInput, Rect, TextureId, ViewportId, ViewportInfo};
 use sre::raw::{fns, globals};
-use skyrim::render::PresentFn;
 use windows::core::Interface;
 
 mod adapter;
@@ -117,6 +116,10 @@ struct State {
 
 /// `RenderFrame` forwarded with all four argument registers: its untiered signature has four.
 type RenderFrameFn = unsafe extern "C" fn(usize, usize, usize, usize);
+/// `PresentFrame` as the detour takes it: Skyrim VR's takes a renderer object and a flag (`rcx`,
+/// `dl`; the flag skips two of the object's calls around the present), so the detour passes both
+/// through; SE's and AE's take none and ignore them.
+type PresentFn = unsafe extern "C" fn(usize, usize);
 
 static PRESENT: OnceLock<PresentFn> = OnceLock::new();
 /// Set only when the overlay sits on `PresentFrame`'s entry.
@@ -316,11 +319,11 @@ unsafe extern "C" fn render_frame_detour(a: usize, b: usize, c: usize, d: usize)
     IN_RENDER_FRAME.set(false);
 }
 
-unsafe extern "C" fn present_detour() {
+unsafe extern "C" fn present_detour(renderer: usize, flag: usize) {
     if RENDER_FRAME.get().is_none() || IN_RENDER_FRAME.get() {
         before_present();
     }
-    unsafe { PRESENT.get().expect("stored before the hook was enabled")() }
+    unsafe { PRESENT.get().expect("stored before the hook was enabled")(renderer, flag) }
 }
 
 fn before_present() {

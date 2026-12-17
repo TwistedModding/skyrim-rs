@@ -88,3 +88,19 @@ fn ae_ids_are_stable_across_1_6_and_1_7() {
     let shared = new.iter().filter(|&(id, _)| old.offset(id).is_some()).count();
     assert!(shared > new.len() / 2, "only {shared} ids shared");
 }
+
+#[test]
+fn vr_1_4_15_csv() {
+    let Some(db) = open("version-1-4-15-0.csv") else { return };
+    assert_eq!(db.format(), versionlib::FORMAT_CSV);
+    assert_eq!(db.version(), [1, 4, 15, 0]);
+    assert!(db.len() > 20_000);
+    let mut last = None;
+    for (id, offset) in db.iter() {
+        assert!(last.is_none_or(|l| l < id), "ids out of order at {id}");
+        assert!(offset < 0x4000_0000, "offset {offset:#x} for id {id} is outside any Skyrim image");
+        last = Some(id);
+    }
+    // The first row of VR Address Library 0.312.0's file.
+    assert_eq!(db.offset(5115), Some(0x0008_9DC0));
+}

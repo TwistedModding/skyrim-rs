@@ -34,33 +34,63 @@ pub const fn is_canonical(packed: u32) -> bool {
     packed >> 4 == CANONICAL >> 4
 }
 
+/// Skyrim VR, 1.4.x. SKSE VR 2.0.12 reports 1.4.15 as `010400F1`: its low nibble is 1 but it is no
+/// GOG release, so [`is_gog`] leaves VR out.
+#[must_use]
+pub const fn is_vr(packed: u32) -> bool {
+    packed >> 16 == 0x0104
+}
+
 /// The GOG release, whose user folder is `My Games\Skyrim Special Edition GOG`.
 #[must_use]
 pub const fn is_gog(packed: u32) -> bool {
-    packed & 0xF == 1
+    packed & 0xF == 1 && !is_vr(packed)
 }
 
-/// 1.5.x is Special Edition; 1.6 and later are Anniversary Edition.
+/// 1.5.x is Special Edition, and VR (1.4.x) shares its Address Library ids; 1.6 and later are
+/// Anniversary Edition.
 #[must_use]
 pub const fn is_se(packed: u32) -> bool {
     packed >> 16 <= 0x0105
 }
 
+/// The user folder under `My Games` that the game and its script extender write to.
+#[must_use]
+pub const fn user_folder(packed: u32) -> &'static str {
+    if is_vr(packed) {
+        "Skyrim VR"
+    } else if is_gog(packed) {
+        "Skyrim Special Edition GOG"
+    } else {
+        "Skyrim Special Edition"
+    }
+}
+
 /// Address Library file name for a runtime: the SE files are `version-M-m-b-0.bin`, the AE files
 /// `versionlib-M-m-b-0.bin` (the 1.7.104 SKSE DLL carries the format string
-/// `Data\SKSE\Plugins\versionlib-%d-%d-%d-%d.bin`).
+/// `Data\SKSE\Plugins\versionlib-%d-%d-%d-%d.bin`), and VR's is the text file
+/// `version-1-4-15-0.csv` from VR Address Library for SKSEVR, which holds SE ids.
 #[must_use]
 pub fn versionlib_name(packed: u32) -> String {
     let [major, minor, build, _] = unpack(packed);
     let prefix = if is_se(packed) { "version" } else { "versionlib" };
-    format!("{prefix}-{major}-{minor}-{build}-0.bin")
+    let extension = if is_vr(packed) { "csv" } else { "bin" };
+    format!("{prefix}-{major}-{minor}-{build}-0.{extension}")
 }
 
-/// Whether the script extender's DLL for a runtime (`skse64_M_m_b.dll`, as in the game folder) is loaded in this process.
+/// The file-name prefix of a runtime's script extender DLL: `sksevr_` on VR, `skse64_` otherwise.
+#[must_use]
+pub const fn script_extender_prefix(packed: u32) -> &'static str {
+    if is_vr(packed) { "sksevr_" } else { "skse64_" }
+}
+
+/// Whether the script extender's DLL for a runtime (`skse64_M_m_b.dll`, or `sksevr_1_4_15.dll` on
+/// VR, as in the game folder) is loaded in this process.
 #[must_use]
 pub fn script_extender_loaded(packed: u32) -> bool {
     let [major, minor, build, _] = unpack(packed);
-    let name: Vec<u16> = format!("skse64_{major}_{minor}_{build}.dll").encode_utf16().chain([0]).collect();
+    let prefix = script_extender_prefix(packed);
+    let name: Vec<u16> = format!("{prefix}{major}_{minor}_{build}.dll").encode_utf16().chain([0]).collect();
     !unsafe { windows_sys::Win32::System::LibraryLoader::GetModuleHandleW(name.as_ptr()) }.is_null()
 }
 
@@ -118,6 +148,7 @@ pub struct Runtime {
 }
 
 pub const RUNTIMES: &[Runtime] = &[
+    Runtime { file_version: [1, 4, 15, 0], packed: pack(1, 4, 15, 1), name: "VR 1.4.15", versionlib: "version-1-4-15-0.csv", v5: false },
     Runtime { file_version: [1, 5, 97, 0], packed: pack(1, 5, 97, 0), name: "SE 1.5.97", versionlib: "version-1-5-97-0.bin", v5: false },
     Runtime { file_version: [1, 6, 353, 0], packed: pack(1, 6, 353, 0), name: "AE 1.6.353", versionlib: "versionlib-1-6-353-0.bin", v5: false },
     Runtime { file_version: [1, 6, 640, 0], packed: pack(1, 6, 640, 0), name: "AE 1.6.640", versionlib: "versionlib-1-6-640-0.bin", v5: false },
@@ -146,6 +177,20 @@ mod tests {
         assert_eq!(pack(1, 6, 659, 1), 0x0106_2931);
         assert_eq!(pack(1, 6, 1179, 1), 0x0106_49B1);
         assert!(is_gog(0x0106_49B1) && !is_gog(0x0106_4920));
+    }
+
+    #[test]
+    fn vr_is_its_own_runtime() {
+        let vr = pack(1, 4, 15, 1);
+        assert_eq!(vr, 0x0104_00F1, "SKSE VR 2.0.12's Interface +4");
+        assert!(is_vr(vr) && is_se(vr) && !is_gog(vr));
+        assert!(!is_vr(pack(1, 5, 97, 0)) && !is_vr(pack(1, 6, 1179, 1)));
+        assert_eq!(versionlib_name(vr), "version-1-4-15-0.csv");
+        assert_eq!(user_folder(vr), "Skyrim VR");
+        assert_eq!(user_folder(pack(1, 6, 1179, 1)), "Skyrim Special Edition GOG");
+        assert_eq!(user_folder(pack(1, 5, 97, 0)), "Skyrim Special Edition");
+        assert_eq!(script_extender_prefix(vr), "sksevr_");
+        assert_eq!(script_extender_prefix(pack(1, 7, 104, 0)), "skse64_");
     }
 
     #[test]
