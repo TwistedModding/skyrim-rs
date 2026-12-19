@@ -27,12 +27,14 @@ use super::reload::{self, Request, Status};
 use super::{HOSTED_BY, NAME, keys, plugins, refused, skse_plugins, support};
 use crate::abi::{Record, Sink, read_sized, size};
 use crate::settings::{self, Setting, Value};
-use crate::ui::{RawEvent, RawFrameInput, RawFrameOutput, RawMesh, RawPlatformOutput, RawTexture, RawView, UiCallback, corners, raw_modifiers};
+use crate::ui::{CURSORS, RawEvent, RawFrameInput, RawFrameOutput, RawMesh, RawPlatformOutput, RawTexture, RawView, UiCallback, corners, raw_modifiers};
 
 mod debug;
 
 /// The host setting holding the capture rule: `focus` (the default) or `all`.
 const CAPTURE: &str = "overlay.capture";
+/// The host setting for the pointer Windows draws, on unless it is `false`.
+const POINTER: &str = "overlay.windows-pointer";
 /// The window's size until the player drags its corner, and the smallest it gets.
 const DEFAULT_SIZE: egui::Vec2 = vec2(1120.0, 680.0);
 const MIN_SIZE: egui::Vec2 = vec2(820.0, 500.0);
@@ -300,8 +302,9 @@ fn draw_section(input: &overlay::GuestInput) -> Option<overlay::GuestOutput> {
         None => DEBUG.each_mut(|d| draw(d.owner, &d.draw)),
     }
     let (painted, platform) = drawn?;
-    let (wants_pointer, wants_keyboard) = platform.map_or((false, false), |p| (p.wants_pointer, p.wants_keyboard));
-    Some(overlay::GuestOutput { rect, painted, wants_pointer, wants_keyboard, screen })
+    let (wants_pointer, wants_keyboard) = platform.as_ref().map_or((false, false), |p| (p.wants_pointer, p.wants_keyboard));
+    let cursor = platform.and_then(|p| CURSORS.get(p.cursor as usize).copied()).unwrap_or_default();
+    Some(overlay::GuestOutput { rect, painted, wants_pointer, wants_keyboard, screen, cursor })
 }
 
 pub(super) fn show_tab(owner: &'static str) {
@@ -428,6 +431,14 @@ pub(super) fn apply_capture() {
         settings::set(NAME, CAPTURE, Setting::Text("focus".to_owned()));
     }
     overlay::set_capture(if focus { overlay::Capture::Focus } else { overlay::Capture::All });
+}
+
+fn windows_pointer() -> bool {
+    settings::get(NAME, POINTER).and_then(|s| bool::from_setting(&s)).unwrap_or(true)
+}
+
+pub(super) fn apply_pointer() {
+    overlay::set_windows_pointer(windows_pointer());
 }
 
 pub(super) fn hosted_by() -> &'static str {
@@ -719,6 +730,14 @@ fn settings_tab(ui: &mut egui::Ui) {
     if ui.checkbox(&mut focus, "Keys reach the game while no field in this menu has the focus").changed() {
         settings::set(NAME, CAPTURE, Setting::Text(if focus { "focus" } else { "all" }.to_owned()));
         apply_capture();
+    }
+    let mut pointer = windows_pointer();
+    if ui.checkbox(&mut pointer, "Windows draws this menu's mouse pointer, at the mouse's own speed").changed() {
+        settings::set(NAME, POINTER, Setting::Bool(pointer));
+        apply_pointer();
+    }
+    if let Some(e) = overlay::pointer_failure() {
+        ui.label(warn(ui, format!("This menu draws its own pointer: the game's window could not be hooked: {e}")));
     }
 }
 

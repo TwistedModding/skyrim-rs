@@ -251,6 +251,7 @@ pub fn load(skse: &skse::Interface) -> bool {
     log!("overlay font: {}", overlay::font_source());
     log!("overlay cursor: {}", overlay::cursor_source());
     gui::apply_capture();
+    gui::apply_pointer();
     let (Some(messaging), Some(papyrus)) = (skse.messaging(), skse.papyrus()) else {
         log!("no messaging or Papyrus interface");
         return false;

@@ -23,7 +23,8 @@
 //! own Futura Condensed converted from `Interface\fonts_en.swf` at startup when it can be read and
 //! Segoe UI and Consolas from the Windows font folder otherwise and for monospace (`egui`'s bundled
 //! fonts are not under a license the workspace allows), and the game's own mouse cursor from
-//! `Interface\cursormenu.swf`. The HUD layer set with [`on_hud`] draws every frame, open or not,
+//! `Interface\cursormenu.swf`, shown as the Windows pointer unless [`set_windows_pointer`] turns
+//! that off or Windows shows none, when the overlay draws it. The HUD layer set with [`on_hud`] draws every frame, open or not,
 //! under the windows, with a [`View`] that places shapes in the world through the frame camera.
 //! The HUD layer and the guest set with [`on_guest`] are drawn by other `egui` contexts (a framework
 //! plugin's, in its own DLL) and handed over as [`Painted`] meshes: the guest over the windows, in a
@@ -37,7 +38,7 @@ use std::time::Instant;
 
 pub use egui;
 use egui::epaint::{ClippedShape, textures::TexturesDelta};
-use egui::{ClippedPrimitive, Context, Event, Modifiers, Pos2, RawInput, Rect, TextureId, ViewportId, ViewportInfo};
+use egui::{ClippedPrimitive, Context, CursorIcon, Event, Modifiers, Pos2, RawInput, Rect, TextureId, ViewportId, ViewportInfo};
 use sre::raw::{fns, globals};
 use skyrim::render::PresentFn;
 use windows::core::Interface;
@@ -47,6 +48,7 @@ mod frame;
 mod hud;
 mod input;
 mod paint;
+mod pointer;
 pub mod theme;
 mod vanilla;
 
@@ -54,6 +56,7 @@ pub use adapter::{Adapter, VideoMemory, adapter, video_memory};
 pub use frame::{Frame, read_back, save_next_frame};
 pub use hud::View;
 pub use input::{Capture, DEFAULT_CLOSE, DEFAULT_TOGGLE, GameMouse, GamePad, Hotkey, KeyUse, Scope, capture, capture_next_key, capturing, filter_game_buttons, game_key_held, game_key_released, game_mouse, game_pad, on_key, pressed, set_capture, set_close, set_overlay_keys, set_toggle};
+pub use pointer::{pointer_failure, set_windows_pointer};
 
 /// How far into `RenderFrame` its one call to `PresentFrame` is looked for (it sits at +0x601).
 const RENDER_FRAME_LEN: usize = 0x800;
@@ -218,13 +221,15 @@ pub struct GuestInput {
 
 /// What the guest drew in `rect` (in points; its popups may leave it) and whether it wants the
 /// pointer (over one of its areas, or a drag in progress) and the keyboard (a widget focused).
-/// With `screen` it drew on the whole screen in place of the overlay's windows.
+/// With `screen` it drew on the whole screen in place of the overlay's windows. `cursor` is the
+/// pointer's shape while the guest has the pointer.
 pub struct GuestOutput {
     pub rect: Rect,
     pub painted: Painted,
     pub wants_pointer: bool,
     pub wants_keyboard: bool,
     pub screen: bool,
+    pub cursor: CursorIcon,
 }
 
 /// Draws the guest after the windows, or returns `None` when the windows left no rect for one.
@@ -329,6 +334,9 @@ fn before_present() {
     if let Some(frame) = FRAME.get() {
         frame();
     }
+    if !is_open() {
+        pointer::frame(None, Pos2::ZERO, egui::Vec2::ZERO);
+    }
     if (is_open() || HUD.get().is_some()) && FAILURE.get().is_none()
         && let Some(fallback) = frame::back_buffer_view()
     {
@@ -405,6 +413,11 @@ fn draw(rtv: *mut core::ffi::c_void) {
     state.claim = guest.as_ref().map(|g| input::Claim { rect: g.rect, pointer: g.wants_pointer, keyboard: g.wants_keyboard, screen: g.screen });
     GUEST_SCREEN.store(state.claim.is_some_and(|c| c.screen), Ordering::Relaxed);
     KEYBOARD_FOCUS.store(state.ctx.egui_wants_keyboard_input() || state.claim.is_some_and(|c| c.keyboard), Ordering::Relaxed);
+    let shape = match (state.claim, &guest) {
+        (Some(claim), Some(guest)) if state.router.to_guest(claim, |p| input::window_at(&state.ctx, p)) => guest.cursor,
+        _ => output.platform_output.cursor_icon,
+    };
+    let pointer_shown = pointer::frame(open.then_some(shape), mouse, screen.size());
     let mut textures = core::mem::take(&mut drawn.textures);
     textures.append(output.textures_delta);
     drawn.primitives.extend(state.ctx.tessellate(output.shapes, output.pixels_per_point));
@@ -412,7 +425,7 @@ fn draw(rtv: *mut core::ffi::c_void) {
         drawn.primitives.extend(guest.painted.primitives);
         textures.append(guest.painted.textures);
     }
-    if open {
+    if open && !pointer_shown {
         drawn.primitives.extend(state.ctx.tessellate(vec![ClippedShape::new(screen, input::cursor_shape(mouse, cursor))], output.pixels_per_point));
     }
     for id in core::mem::take(&mut *FREED.lock().unwrap()) {

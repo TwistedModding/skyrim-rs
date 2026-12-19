@@ -389,7 +389,7 @@ pub(crate) fn ensure_sink() {
 }
 
 /// The events since the last frame, the pointer and the modifiers held, with the screen size in
-/// points the next moves are clamped to and its scale.
+/// points the next moves are clamped to and its scale. The pointer is the Windows one while that shows.
 pub(crate) fn take(screen: Vec2, pixels_per_point: f32) -> (Vec<Event>, Pos2, Modifiers) {
     let mut p = PENDING.lock().unwrap();
     p.pixels_per_point = pixels_per_point;
@@ -397,10 +397,14 @@ pub(crate) fn take(screen: Vec2, pixels_per_point: f32) -> (Vec<Event>, Pos2, Mo
         p.screen = screen;
         p.pointer = (screen / 2.0).to_pos2();
     }
+    if let Some(at) = crate::pointer::position(screen).filter(|at| *at != p.pointer) {
+        p.pointer = at;
+        p.events.push(Event::PointerMoved(at));
+    }
     (core::mem::take(&mut p.events), p.pointer, p.modifiers)
 }
 
-/// The game hides the system cursor, so the overlay draws one: the game's (its texture and size in
+/// The pointer the overlay draws while Windows shows none: the game's (its texture and size in
 /// points, its top left corner the point), or an arrow of its own.
 pub(crate) fn cursor_shape(at: Pos2, game: Option<(egui::TextureId, Vec2)>) -> egui::Shape {
     if let Some((texture, size)) = game {
@@ -491,7 +495,8 @@ impl Router {
         routed
     }
 
-    fn to_guest(&self, claim: Claim, host_at: impl Fn(Pos2) -> bool) -> bool {
+    /// Whether the guest has the pointer where it is.
+    pub(crate) fn to_guest(&self, claim: Claim, host_at: impl Fn(Pos2) -> bool) -> bool {
         self.guest_has.unwrap_or_else(|| claim.pointer || claim.rect.contains(self.pointer) || !host_at(self.pointer))
     }
 }
@@ -632,9 +637,11 @@ impl Pending {
     fn translate(&mut self, event: &InputEvent) {
         let modifiers = self.modifiers;
         if let Some(m) = event.as_mouse_move() {
-            let (dx, dy) = (m.dx.cast_signed(), m.dy.cast_signed());
-            let scale = menu_cursor_speed() / self.pixels_per_point;
-            self.pointer = (self.pointer + egui::vec2(dx as f32, dy as f32) * scale).clamp(Pos2::ZERO, self.screen.to_pos2());
+            self.pointer = crate::pointer::position(self.screen).unwrap_or_else(|| {
+                let (dx, dy) = (m.dx.cast_signed(), m.dy.cast_signed());
+                let scale = menu_cursor_speed() / self.pixels_per_point;
+                (self.pointer + egui::vec2(dx as f32, dy as f32) * scale).clamp(Pos2::ZERO, self.screen.to_pos2())
+            });
             self.events.push(Event::PointerMoved(self.pointer));
         } else if let Some(c) = event.as_char() {
             if let Some(c) = char::from_u32(c.charCode).filter(|c| !c.is_control()) {
@@ -663,6 +670,7 @@ impl Pending {
                         }
                         _ => return,
                     };
+                    self.pointer = crate::pointer::position(self.screen).unwrap_or(self.pointer);
                     self.events.push(Event::PointerButton { pos: self.pointer, button, pressed, modifiers });
                 }
                 _ => {}

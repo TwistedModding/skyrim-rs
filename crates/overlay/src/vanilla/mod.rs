@@ -38,6 +38,14 @@ pub(crate) struct Cursor {
     /// The image's size in points.
     pub size: egui::Vec2,
     pub source: String,
+    shape: swf::Shape,
+}
+
+impl Cursor {
+    /// The cursor drawn for a screen of `pixels_per_point`.
+    pub(crate) fn image_at(&self, pixels_per_point: f32) -> egui::ColorImage {
+        rasterize(&self.shape, CURSOR_POINTS_PER_TWIP * pixels_per_point)
+    }
 }
 
 /// An interface file from the game's `Data` folder and where it came from.
@@ -60,10 +68,11 @@ pub(crate) fn load(data: &Path) -> Result<Fonts, String> {
 /// Reads and rasterizes the cursor from the game's `Data` folder.
 pub(crate) fn cursor(data: &Path) -> Result<Cursor, String> {
     let (swf, source) = interface_file(data, "cursormenu.swf")?;
-    let image = rasterize(&swf::first_shape(&swf)?, CURSOR_POINTS_PER_TWIP * CURSOR_DENSITY);
+    let shape = swf::first_shape(&swf)?;
+    let image = rasterize(&shape, CURSOR_POINTS_PER_TWIP * CURSOR_DENSITY);
     #[allow(clippy::cast_precision_loss)]
     let size = egui::vec2(image.size[0] as f32, image.size[1] as f32) / CURSOR_DENSITY;
-    Ok(Cursor { image, size, source })
+    Ok(Cursor { image, size, source, shape })
 }
 
 /// Paints the shape's fills in order, each where an even number of its boundary edges lies to the
