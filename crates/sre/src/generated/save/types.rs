@@ -141,9 +141,11 @@ const _: () = assert!(core::mem::offset_of!(BGSSaveGameBuffer, __size) == 0x14);
 #[repr(C, align(8))]
 pub struct BGSSaveLoadGame {
     /// +0x0 `class:BSTArray`, semantic; TESFile* (null when missing) per saved regular plugin index, filled from the save's plugin list: the load-order remap (high)
-    pub savedFiles: crate::BSTArray,
+    #[doc(hidden)]
+    pub __savedFiles: [u8; 24],
     /// +0x18 `class:BSTArray`, semantic; TESFile* per saved light plugin index (high)
-    pub savedLightFiles: crate::BSTArray,
+    #[doc(hidden)]
+    pub __savedLightFiles: [u8; 24],
     /// +0x30 `undefined1`, semantic; second form-id index map, saved after the main one (u16 indices) (medium)
     #[doc(hidden)]
     pub __worldspaceIdMap: [u8; 104],
@@ -185,8 +187,8 @@ pub struct BGSSaveLoadGame {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<BGSSaveLoadGame>() == 0x348);
-const _: () = assert!(core::mem::offset_of!(BGSSaveLoadGame, savedFiles) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BGSSaveLoadGame, savedLightFiles) == 0x18);
+const _: () = assert!(core::mem::offset_of!(BGSSaveLoadGame, __savedFiles) == 0x0);
+const _: () = assert!(core::mem::offset_of!(BGSSaveLoadGame, __savedLightFiles) == 0x18);
 const _: () = assert!(core::mem::offset_of!(BGSSaveLoadGame, __worldspaceIdMap) == 0x30);
 const _: () = assert!(core::mem::offset_of!(BGSSaveLoadGame, __loadScratchMaps) == 0xC8);
 const _: () = assert!(core::mem::offset_of!(BGSSaveLoadGame, __formsToRefresh) == 0x188);
@@ -392,7 +394,8 @@ pub struct BGSSaveLoadManager__Thread {
     pub threadId: u32,
     unknown_44: [u8; 4],
     /// +0x48 `undefined1`, base BSThread
-    pub field_48: u8,
+    #[doc(hidden)]
+    pub __field_48: [u8; 1],
     unknown_49: [u8; 7],
     /// +0x50 `undefined1`, semantic; loop runs while set (high)
     #[doc(hidden)]
@@ -405,7 +408,8 @@ pub struct BGSSaveLoadManager__Thread {
     #[doc(hidden)]
     pub __paused: [u8; 4],
     /// +0x58 `ptr`, semantic; auto-reset event signalled by Enqueue (high)
-    pub event: [u8; 8],
+    #[doc(hidden)]
+    pub __event: [u8; 8],
     /// +0x60 `undefined1`, semantic; worker request queue (8 slots); Enqueue spins with Sleep while full (high)
     #[doc(hidden)]
     pub __queue: [u8; 96],
@@ -417,11 +421,11 @@ const _: () = assert!(core::mem::offset_of!(BGSSaveLoadManager__Thread, __vftabl
 const _: () = assert!(core::mem::offset_of!(BGSSaveLoadManager__Thread, field_30) == 0x30);
 const _: () = assert!(core::mem::offset_of!(BGSSaveLoadManager__Thread, field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(BGSSaveLoadManager__Thread, threadId) == 0x40);
-const _: () = assert!(core::mem::offset_of!(BGSSaveLoadManager__Thread, field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(BGSSaveLoadManager__Thread, __field_48) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BGSSaveLoadManager__Thread, __running) == 0x50);
 const _: () = assert!(core::mem::offset_of!(BGSSaveLoadManager__Thread, __busy) == 0x51);
 const _: () = assert!(core::mem::offset_of!(BGSSaveLoadManager__Thread, __paused) == 0x54);
-const _: () = assert!(core::mem::offset_of!(BGSSaveLoadManager__Thread, event) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BGSSaveLoadManager__Thread, __event) == 0x58);
 const _: () = assert!(core::mem::offset_of!(BGSSaveLoadManager__Thread, __queue) == 0x60);
 
 /// `BGSSaveLoadManagerEvent`: size 0x2 (exact).

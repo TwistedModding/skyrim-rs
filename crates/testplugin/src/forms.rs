@@ -195,7 +195,7 @@ fn files() -> Result<String, String> {
 
 fn describe_file(index: usize, file: Option<&TESFile>, light: bool) -> String {
     let Some(f) = file else { return format!("{index}:null") };
-    let own = if light { usize::from(f.lightFileIndex) } else { usize::from(f.compileIndex) };
+    let own = if light { usize::from(f.lightFileIndex()) } else { usize::from(f.compileIndex) };
     let (master, active, is_light) = (file_flag(f, sre::TESFile_fileFlags::MASTER), file_flag(f, sre::TESFile_fileFlags::ACTIVE), file_flag(f, sre::TESFile_fileFlags::LIGHT));
     let flags = format!("{}{}{}", if master { "M" } else { "" }, if active { "A" } else { "" }, if is_light { "L" } else { "" });
     let index_ok = own == index && (light == f.is_light()) && is_light == f.is_light() && master == f.is_master() && (!light || f.compileIndex == 0xFE);
@@ -210,8 +210,8 @@ fn creation_files(handler: &'static TESDataHandler) -> Result<String, String> {
     let curios = file(handler, "ccBGSSSE037-Curios.esl")?;
     check(curios.is_light() && curios.compileIndex == 0xFE, &format!("Curios has compile index {:#x}", { curios.compileIndex }))?;
     let curios_id = curios.runtime_form_id(0x800).ok_or("Curios is not loaded")?;
-    let curios_expected = 0xFE00_0800 | u32::from(curios.lightFileIndex) << 12;
-    check(curios_id == curios_expected, &format!("Curios 0x800 resolved to {curios_id:08X}, light index {}", curios.lightFileIndex))?;
+    let curios_expected = 0xFE00_0800 | u32::from(curios.lightFileIndex()) << 12;
+    check(curios_id == curios_expected, &format!("Curios 0x800 resolved to {curios_id:08X}, light index {}", curios.lightFileIndex()))?;
     let fish = file(handler, "ccBGSSSE001-Fish.esm")?;
     let fish_id = fish.runtime_form_id(0x800).ok_or("Fish is not loaded")?;
     let fish_expected = u32::from(fish.compileIndex) << 24 | 0x800;

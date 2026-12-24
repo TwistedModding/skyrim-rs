@@ -158,7 +158,7 @@ static PASS_HOOK: Detour<fns::RenderPassImmediately_fn> = Detour::new();
 
 /// Whether the map belongs to the sun's cascades (its accumulator is a cascade accumulator).
 fn is_sun_map(map: *mut ShadowMapData) -> bool {
-    unsafe { map.as_ref().and_then(|m| m.accumulator()).is_some_and(|a| a.isCascadeAccumulator != 0) }
+    unsafe { map.as_ref().and_then(|m| m.accumulator()).is_some_and(|a| a.isCascadeAccumulator() != 0) }
 }
 
 unsafe extern "C" fn map_cull(this: *mut BSShadowLight, map: *mut ShadowMapData, counter: *mut u32, lists: *mut BSTArray, tag: u32) {
@@ -182,7 +182,7 @@ unsafe extern "C" fn reg_depth(this: *mut BSShaderAccumulator, geometry: *mut BS
         return true;
     }
     let out = unsafe { REG_DEPTH_HOOK.original()(this, geometry, property) };
-    let mode = unsafe { this.as_ref() }.map_or(0, |a| a.renderMode);
+    let mode = unsafe { this.as_ref() }.map_or(0, sre::BSShaderAccumulator::renderMode);
     REGION[if (0xc..=0xf).contains(&mode) { REG_DEPTH + (mode - 0xc) as usize } else { REG_DEPTH_OTHER }].add(start);
     out
 }

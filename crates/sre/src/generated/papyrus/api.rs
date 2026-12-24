@@ -362,7 +362,7 @@ impl crate::BSScript__Internal__VirtualMachine {
     /// # Safety
     /// `self_`, `callback` must point to what the engine expects.
     #[inline]
-    pub unsafe fn dispatch_method_call(&self, self_: *mut c_void, fnName: *const crate::BSFixedString, args: *mut crate::BSScript__IFunctionArguments, callback: *mut c_void) -> bool { unsafe { virtual_function!(self, 39, (*const Self, *mut c_void, *const crate::BSFixedString, *mut crate::BSScript__IFunctionArguments, *mut c_void) -> bool)(core::ptr::from_ref(self), self_, fnName, args, callback) } }
+    pub unsafe fn dispatch_method_call(&self, self_: *mut c_void, fnName: *const crate::BSFixedString, args: *mut crate::BSScript__IFunctionArguments, callback: *mut c_void) -> bool { unsafe { virtual_function!(self, "BSScript::Internal::VirtualMachine", 0x0, 39, (*const Self, *mut c_void, *const crate::BSFixedString, *mut crate::BSScript__IFunctionArguments, *mut c_void) -> bool)(core::ptr::from_ref(self), self_, fnName, args, callback) } }
     /// `BSScript::Internal::VirtualMachine::DispatchMethodCallByHandle`, vtable slot 40: FindBoundObject(handle, className) then DispatchMethodCall
     ///
     /// Semantic, papyrus pass, high; called through the object's vtable.
@@ -372,7 +372,7 @@ impl crate::BSScript__Internal__VirtualMachine {
     /// # Safety
     /// `callback` must point to what the engine expects.
     #[inline]
-    pub unsafe fn dispatch_method_call_by_handle(&self, handle: u64, className: *const crate::BSFixedString, fnName: *const crate::BSFixedString, args: *mut crate::BSScript__IFunctionArguments, callback: *mut c_void) -> bool { unsafe { virtual_function!(self, 40, (*const Self, u64, *const crate::BSFixedString, *const crate::BSFixedString, *mut crate::BSScript__IFunctionArguments, *mut c_void) -> bool)(core::ptr::from_ref(self), handle, className, fnName, args, callback) } }
+    pub unsafe fn dispatch_method_call_by_handle(&self, handle: u64, className: *const crate::BSFixedString, fnName: *const crate::BSFixedString, args: *mut crate::BSScript__IFunctionArguments, callback: *mut c_void) -> bool { unsafe { virtual_function!(self, "BSScript::Internal::VirtualMachine", 0x0, 40, (*const Self, u64, *const crate::BSFixedString, *const crate::BSFixedString, *mut crate::BSScript__IFunctionArguments, *mut c_void) -> bool)(core::ptr::from_ref(self), handle, className, fnName, args, callback) } }
     /// `BSScript::Internal::VirtualMachine::DispatchStaticCall`, vtable slot 38: resolves the type (GetScriptObjectType, which loads the script) and the static function, lets args fill the argument array, creates a stack and queues it; the callback receives the result; false when the type or function is missing or the queue is full
     ///
     /// Semantic, papyrus pass, high; called through the object's vtable.
@@ -382,7 +382,7 @@ impl crate::BSScript__Internal__VirtualMachine {
     /// # Safety
     /// `callback` must point to what the engine expects.
     #[inline]
-    pub unsafe fn dispatch_static_call(&self, className: *const crate::BSFixedString, fnName: *const crate::BSFixedString, args: *mut crate::BSScript__IFunctionArguments, callback: *mut c_void) -> bool { unsafe { virtual_function!(self, 38, (*const Self, *const crate::BSFixedString, *const crate::BSFixedString, *mut crate::BSScript__IFunctionArguments, *mut c_void) -> bool)(core::ptr::from_ref(self), className, fnName, args, callback) } }
+    pub unsafe fn dispatch_static_call(&self, className: *const crate::BSFixedString, fnName: *const crate::BSFixedString, args: *mut crate::BSScript__IFunctionArguments, callback: *mut c_void) -> bool { unsafe { virtual_function!(self, "BSScript::Internal::VirtualMachine", 0x0, 38, (*const Self, *const crate::BSFixedString, *const crate::BSFixedString, *mut crate::BSScript__IFunctionArguments, *mut c_void) -> bool)(core::ptr::from_ref(self), className, fnName, args, callback) } }
     /// `BSScript::Internal::VirtualMachine::FindBoundObject`, vtable slot 28: the script object of that class bound to the handle, if any
     ///
     /// Semantic, papyrus pass, high; called through the object's vtable.
@@ -391,7 +391,7 @@ impl crate::BSScript__Internal__VirtualMachine {
     /// # Safety
     /// `className`, `out` must point to what the engine expects.
     #[inline]
-    pub unsafe fn find_bound_object(&self, handle: u64, className: *const c_char, out: *mut c_void) -> bool { unsafe { virtual_function!(self, 28, (*const Self, u64, *const c_char, *mut c_void) -> bool)(core::ptr::from_ref(self), handle, className, out) } }
+    pub unsafe fn find_bound_object(&self, handle: u64, className: *const c_char, out: *mut c_void) -> bool { unsafe { virtual_function!(self, "BSScript::Internal::VirtualMachine", 0x0, 28, (*const Self, u64, *const c_char, *mut c_void) -> bool)(core::ptr::from_ref(self), handle, className, out) } }
     /// `BSScript::Internal::VirtualMachine::ForEachBoundObject`, vtable slot 27: calls functor slot 1 for every script object bound to the handle
     ///
     /// Semantic, papyrus pass, medium; called through the object's vtable.
@@ -401,37 +401,37 @@ impl crate::BSScript__Internal__VirtualMachine {
     /// # Safety
     /// The pass rates the signature medium.
     #[inline]
-    pub unsafe fn for_each_bound_object(&self, handle: u64, functor: *mut crate::BSScript__IForEachScriptObjectFunctor) { unsafe { virtual_function!(self, 27, (*const Self, u64, *mut crate::BSScript__IForEachScriptObjectFunctor))(core::ptr::from_ref(self), handle, functor) } }
+    pub unsafe fn for_each_bound_object(&self, handle: u64, functor: *mut crate::BSScript__IForEachScriptObjectFunctor) { unsafe { virtual_function!(self, "BSScript::Internal::VirtualMachine", 0x0, 27, (*const Self, u64, *mut crate::BSScript__IForEachScriptObjectFunctor))(core::ptr::from_ref(self), handle, functor) } }
     /// `BSScript::Internal::VirtualMachine::GetErrorLogger`, vtable slot 44: the logger at +0x80
     ///
     /// Semantic, papyrus pass, high; called through the object's vtable.
     /// `BSScript::ErrorLogger* (BSScript::Internal::VirtualMachine* this)`
     #[inline]
-    pub fn get_error_logger(&self) -> Option<&'static crate::BSScript__ErrorLogger> { unsafe { virtual_function!(self, 44, (*const Self) -> Option<&'static crate::BSScript__ErrorLogger>)(core::ptr::from_ref(self)) } }
+    pub fn get_error_logger(&self) -> Option<&'static crate::BSScript__ErrorLogger> { unsafe { virtual_function!(self, "BSScript::Internal::VirtualMachine", 0x0, 44, (*const Self) -> Option<&'static crate::BSScript__ErrorLogger>)(core::ptr::from_ref(self)) } }
     /// `BSScript::Internal::VirtualMachine::GetObjectBindPolicy`, vtable slot 47: the bind policy at +0x98 (SkyrimVM+0x3a8)
     ///
     /// Semantic, papyrus pass, high; called through the object's vtable.
     /// `BSScript::ObjectBindPolicy* (BSScript::Internal::VirtualMachine* this)`
     #[inline]
-    pub fn get_object_bind_policy(&self) -> Option<&'static crate::BSScript__ObjectBindPolicy> { unsafe { virtual_function!(self, 47, (*const Self) -> Option<&'static crate::BSScript__ObjectBindPolicy>)(core::ptr::from_ref(self)) } }
+    pub fn get_object_bind_policy(&self) -> Option<&'static crate::BSScript__ObjectBindPolicy> { unsafe { virtual_function!(self, "BSScript::Internal::VirtualMachine", 0x0, 47, (*const Self) -> Option<&'static crate::BSScript__ObjectBindPolicy>)(core::ptr::from_ref(self)) } }
     /// `BSScript::Internal::VirtualMachine::GetObjectBindPolicyConst`, vtable slot 48: the const overload of GetObjectBindPolicy
     ///
     /// Semantic, papyrus pass, high; called through the object's vtable.
     /// `const BSScript::ObjectBindPolicy* (BSScript::Internal::VirtualMachine* this)`
     #[inline]
-    pub fn get_object_bind_policy_const(&self) -> Option<&'static crate::BSScript__ObjectBindPolicy> { unsafe { virtual_function!(self, 48, (*const Self) -> Option<&'static crate::BSScript__ObjectBindPolicy>)(core::ptr::from_ref(self)) } }
+    pub fn get_object_bind_policy_const(&self) -> Option<&'static crate::BSScript__ObjectBindPolicy> { unsafe { virtual_function!(self, "BSScript::Internal::VirtualMachine", 0x0, 48, (*const Self) -> Option<&'static crate::BSScript__ObjectBindPolicy>)(core::ptr::from_ref(self)) } }
     /// `BSScript::Internal::VirtualMachine::GetObjectHandlePolicy`, vtable slot 45: the handle policy at +0x90 (SkyrimVM+0x338)
     ///
     /// Semantic, papyrus pass, high; called through the object's vtable.
     /// `BSScript::IObjectHandlePolicy* (BSScript::Internal::VirtualMachine* this)`
     #[inline]
-    pub fn get_object_handle_policy(&self) -> Option<&'static crate::BSScript__IObjectHandlePolicy> { unsafe { virtual_function!(self, 45, (*const Self) -> Option<&'static crate::BSScript__IObjectHandlePolicy>)(core::ptr::from_ref(self)) } }
+    pub fn get_object_handle_policy(&self) -> Option<&'static crate::BSScript__IObjectHandlePolicy> { unsafe { virtual_function!(self, "BSScript::Internal::VirtualMachine", 0x0, 45, (*const Self) -> Option<&'static crate::BSScript__IObjectHandlePolicy>)(core::ptr::from_ref(self)) } }
     /// `BSScript::Internal::VirtualMachine::GetObjectHandlePolicyConst`, vtable slot 46: the const overload of GetObjectHandlePolicy
     ///
     /// Semantic, papyrus pass, high; called through the object's vtable.
     /// `const BSScript::IObjectHandlePolicy* (BSScript::Internal::VirtualMachine* this)`
     #[inline]
-    pub fn get_object_handle_policy_const(&self) -> Option<&'static crate::BSScript__IObjectHandlePolicy> { unsafe { virtual_function!(self, 46, (*const Self) -> Option<&'static crate::BSScript__IObjectHandlePolicy>)(core::ptr::from_ref(self)) } }
+    pub fn get_object_handle_policy_const(&self) -> Option<&'static crate::BSScript__IObjectHandlePolicy> { unsafe { virtual_function!(self, "BSScript::Internal::VirtualMachine", 0x0, 46, (*const Self) -> Option<&'static crate::BSScript__IObjectHandlePolicy>)(core::ptr::from_ref(self)) } }
     /// `BSScript::Internal::VirtualMachine::GetScriptObjectType`, vtable slot 9: looks the type up in the name map at +0x160; when it is missing or not linked, asks the linker (+0xc8) to load and link <className>.pex first; false when no script exists; a type already in the map with link state 2 or 3 is returned without relinking, so a type a failed link left in state 2 is handed back by later lookups (worker 0x14bc440, follow-up 5b)
     ///
     /// Semantic, papyrus pass, high; called through the object's vtable.
@@ -497,7 +497,7 @@ impl crate::BSScript__Internal__VirtualMachine {
     /// Semantic, papyrus pass, high; called through the object's vtable.
     /// `bool (BSScript::Internal::VirtualMachine* this, u32 stackId)`
     #[inline]
-    pub fn is_waiting_on_latent(&self, stackId: u32) -> bool { unsafe { virtual_function!(self, 42, (*const Self, u32) -> bool)(core::ptr::from_ref(self), stackId) } }
+    pub fn is_waiting_on_latent(&self, stackId: u32) -> bool { unsafe { virtual_function!(self, "BSScript::Internal::VirtualMachine", 0x0, 42, (*const Self, u32) -> bool)(core::ptr::from_ref(self), stackId) } }
     /// `BSScript::Internal::VirtualMachine::LinkScript`, vtable slot 17: asks the linker to load and link the script, returns whether the type is fully linked afterwards
     ///
     /// Semantic, papyrus pass, medium; called through the object's vtable.
@@ -543,7 +543,7 @@ impl crate::BSScript__Internal__VirtualMachine {
     /// `void (BSScript::Internal::VirtualMachine* this, u32 stackId, const BSScript::Variable* result)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn return_from_latent(&self, stackId: u32, result: &crate::BSScript__Variable) { unsafe { virtual_function!(self, 43, (*const Self, u32, *const crate::BSScript__Variable))(core::ptr::from_ref(self), stackId, core::ptr::from_ref(result)) } }
+    pub fn return_from_latent(&self, stackId: u32, result: &crate::BSScript__Variable) { unsafe { virtual_function!(self, "BSScript::Internal::VirtualMachine", 0x0, 43, (*const Self, u32, *const crate::BSScript__Variable))(core::ptr::from_ref(self), stackId, core::ptr::from_ref(result)) } }
     /// `BSScript::Internal::VirtualMachine::RunQueuedTasklets`, vtable slot 5: copies pendingTasklets (+0x8260) into a scrap array, clears it and runs the interpreter 0x14ce660 on each in the calling thread
     ///
     /// Semantic, papyrus pass, high; called through the object's vtable.
@@ -556,7 +556,7 @@ impl crate::BSScript__Internal__VirtualMachine {
     /// `void (BSScript::Internal::VirtualMachine* this, u64 handle, const BSFixedString* eventName, BSScript::IFunctionArguments* args)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn send_event(&self, handle: u64, eventName: &crate::BSFixedString, args: &crate::BSScript__IFunctionArguments) { unsafe { virtual_function!(self, 36, (*const Self, u64, *const crate::BSFixedString, *const crate::BSScript__IFunctionArguments))(core::ptr::from_ref(self), handle, core::ptr::from_ref(eventName), core::ptr::from_ref(args)) } }
+    pub fn send_event(&self, handle: u64, eventName: &crate::BSFixedString, args: &crate::BSScript__IFunctionArguments) { unsafe { virtual_function!(self, "BSScript::Internal::VirtualMachine", 0x0, 36, (*const Self, u64, *const crate::BSFixedString, *const crate::BSScript__IFunctionArguments))(core::ptr::from_ref(self), handle, core::ptr::from_ref(eventName), core::ptr::from_ref(args)) } }
     /// `BSScript::Internal::VirtualMachine::SendEventAll`, vtable slot 37: SendEvent (slot 36) for every handle in the bound-object table (+0x93d0, 0x20 per entry, count at +0x93b4), forms, aliases and active effects alike, holding the +0x93a0 lock for the whole walk; what a loop of SendEvents cannot do without it is enumerate the bound handles
     ///
     /// Semantic, papyrus pass, medium; called through the object's vtable.
@@ -566,7 +566,7 @@ impl crate::BSScript__Internal__VirtualMachine {
     /// # Safety
     /// The pass rates the signature medium.
     #[inline]
-    pub unsafe fn send_event_all(&self, eventName: *const crate::BSFixedString, args: *mut crate::BSScript__IFunctionArguments) { unsafe { virtual_function!(self, 37, (*const Self, *const crate::BSFixedString, *mut crate::BSScript__IFunctionArguments))(core::ptr::from_ref(self), eventName, args) } }
+    pub unsafe fn send_event_all(&self, eventName: *const crate::BSFixedString, args: *mut crate::BSScript__IFunctionArguments) { unsafe { virtual_function!(self, "BSScript::Internal::VirtualMachine", 0x0, 37, (*const Self, *const crate::BSFixedString, *mut crate::BSScript__IFunctionArguments))(core::ptr::from_ref(self), eventName, args) } }
     /// `BSScript::Internal::VirtualMachine::SetCallableFromTasklets`, vtable slot 26: SetCallableFromTaskletsInState with the empty state; every engine RegisterFuncs calls it right after BindNativeMethod ([vtable+0xd0]) for the natives the tasklet VM may run
     ///
     /// Semantic, papyrus pass, high; called through the object's vtable.

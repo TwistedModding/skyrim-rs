@@ -7,6 +7,734 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `NiCollisionObject::vftable` at 0x1b4af80, id 255341 (rtti, high); 42 slots.
+#[repr(C)]
+pub struct NiCollisionObject_vtable {
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `NiCollisionObject::vfunc_2` at 0x156b020 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiAVObject::CreateClone` at 0xedc740 (semantic, high); signature (untiered): `NiObject * CreateClone(NiAVObject * this)`
+    pub slot_23: *const c_void,
+    /// `NiCollisionObject::vfunc_24` at 0x156ad70 (rtti, high); signature (low): `undefined vfunc_24(NiCollisionObject * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `NiCollisionObject::vfunc_25` at 0x156ada0 (rtti, high); signature (low): `undefined vfunc_25(NiCollisionObject * this, longlong param_1)`
+    pub slot_25: *const c_void,
+    /// `NiCollisionObject::vfunc_26` at 0x156ade0 (rtti, high); signature (low): `undefined1 vfunc_26(NiCollisionObject * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `NiCollisionObject::vfunc_27` at 0x156ae30 (rtti, high); signature (low): `undefined vfunc_27(NiCollisionObject * this, longlong * param_1)`
+    pub slot_27: *const c_void,
+    /// `NiCollisionObject::vfunc_28` at 0x156ae70 (rtti, high); signature (low): `undefined8 vfunc_28(NiCollisionObject * this, longlong * param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `NiCollisionObject::vfunc_37` at 0x156af80 (rtti, high); signature (low): `undefined vfunc_37(NiCollisionObject * this, longlong param_1)`
+    pub slot_37: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    pub slot_38: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    pub slot_39: *const c_void,
+    /// `NiCollisionObject::vfunc_40` at 0x2fa2c0 (rtti, medium); signature (low): `undefined vfunc_40(void)`
+    pub slot_40: *const c_void,
+    /// `NiCollisionObject::vfunc_41` at 0x2f9e90 (rtti, medium); signature (low): `undefined vfunc_41(void)`
+    pub slot_41: *const c_void,
+}
+impl NiCollisionObject_vtable {
+    pub const ID: u64 = 255341;
+}
+
+/// `NiCollisionTraversals::IFindIntersections::vftable` at 0x1a50a70, id 237492 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct NiCollisionTraversals__IFindIntersections_vtable {
+    /// `NiCollisionTraversals::IFindIntersections::vdtor` at 0xf22f30 (layout_inference, medium); signature (low): `IFindIntersections * vdtor(IFindIntersections * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    pub slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    pub slot_2: *const c_void,
+}
+impl NiCollisionTraversals__IFindIntersections_vtable {
+    pub const ID: u64 = 237492;
+}
+
+/// `NiColorData::vftable` at 0x181fb48, id 190023 (rtti, high); 37 slots.
+#[repr(C)]
+pub struct NiColorData_vtable {
+    /// `NiColorData::vdtor` at 0x2a8d70 (slot_propagation, medium); signature (low): `NiColorData * vdtor(NiColorData * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `NiColorData::vfunc_2` at 0x2a8e50 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiAVObject::CreateClone` at 0xedc740 (semantic, high); signature (untiered): `NiObject * CreateClone(NiAVObject * this)`
+    pub slot_23: *const c_void,
+    /// `NiColorData::vfunc_24` at 0xf61c00 (rtti, high); signature (low): `undefined vfunc_24(NiColorData * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `NiColorData::vfunc_25` at 0xf61cc0 (rtti, high); signature (untiered): `undefined vfunc_25(void)`
+    pub slot_25: *const c_void,
+    /// `NiColorData::vfunc_26` at 0xf61cd0 (rtti, high); signature (untiered): `undefined vfunc_26(NiColorData * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `NiColorData::vfunc_27` at 0xf61ce0 (rtti, high); signature (low): `undefined vfunc_27(NiColorData * this, longlong param_1)`
+    pub slot_27: *const c_void,
+    /// `NiColorData::vfunc_28` at 0xf61da0 (rtti, high); signature (low): `undefined8 vfunc_28(NiColorData * this, longlong * param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+}
+impl NiColorData_vtable {
+    pub const ID: u64 = 190023;
+}
+
+/// `NiColorExtraData::vftable` at 0x1a4d288, id 237421 (rtti, high); 39 slots.
+#[repr(C)]
+pub struct NiColorExtraData_vtable {
+    /// `NiColorExtraData::vdtor` at 0xf10d50 (layout_inference, medium); signature (low): `NiColorExtraData * vdtor(NiColorExtraData * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `NiColorExtraData::vfunc_2` at 0xf10d90 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiColorExtraData::vfunc_23` at 0xf108f0 (rtti, high); signature (low): `NiExtraData * vfunc_23(NiColorExtraData * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `NiColorExtraData::vfunc_24` at 0xf10a10 (rtti, high); signature (low): `undefined vfunc_24(NiColorExtraData * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `NiColorExtraData::vfunc_25` at 0xf10a50 (rtti, high); signature (untiered): `undefined vfunc_25(void)`
+    pub slot_25: *const c_void,
+    /// `NiColorExtraData::vfunc_26` at 0xf10a60 (rtti, high); signature (untiered): `undefined8 vfunc_26(NiColorExtraData * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `NiColorExtraData::vfunc_27` at 0xf10a70 (rtti, high); signature (low): `undefined vfunc_27(NiColorExtraData * this, longlong param_1)`
+    pub slot_27: *const c_void,
+    /// `NiColorExtraData::vfunc_28` at 0xf10ab0 (rtti, high); signature (low): `undefined1 vfunc_28(NiColorExtraData * this, longlong param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `NiExtraData::IsStreamable` at 0xef9b60 (semantic, medium); signature (low): `undefined1 IsStreamable(void)`
+    pub slot_37: *const c_void,
+    /// `NiExtraData::Slot38ReturnsTrue` at 0xef9b70 (semantic, low); signature (low): `undefined1 Slot38ReturnsTrue(void)`
+    pub slot_38: *const c_void,
+}
+impl NiColorExtraData_vtable {
+    pub const ID: u64 = 237421;
+}
+
+/// `NiColorExtraDataController::vftable` at 0x1a58d60, id 237733 (rtti, high); 61 slots.
+#[repr(C)]
+pub struct NiColorExtraDataController_vtable {
+    /// `NiColorExtraDataController::vdtor` at 0xf7c480 (slot_propagation, medium); signature (low): `NiColorExtraDataController * vdtor(NiColorExtraDataController * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `NiColorExtraDataController::vfunc_2` at 0xf7c4c0 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiColorExtraDataController::vfunc_23` at 0xf7bf00 (rtti, high); signature (low): `NiExtraDataController * vfunc_23(NiColorExtraDataController * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `NiColorExtraDataController::vfunc_24` at 0xf7bfe0 (rtti, high); signature (untiered): `undefined vfunc_24(NiColorExtraDataController * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `NiColorExtraDataController::vfunc_25` at 0xf7bff0 (rtti, high); signature (untiered): `undefined vfunc_25(NiColorExtraDataController * this, longlong param_1)`
+    pub slot_25: *const c_void,
+    /// `NiColorExtraDataController::vfunc_26` at 0xf7c000 (rtti, high); signature (untiered): `undefined1 vfunc_26(NiColorExtraDataController * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `NiColorExtraDataController::vfunc_27` at 0xf7c010 (rtti, high); signature (untiered): `undefined vfunc_27(NiColorExtraDataController * this, longlong * param_1)`
+    pub slot_27: *const c_void,
+    /// `NiColorExtraDataController::vfunc_28` at 0xf7c020 (rtti, high); signature (untiered): `ulonglong vfunc_28(NiColorExtraDataController * this, longlong * param_1)`
+    pub slot_28: *const c_void,
+    /// `NiExtraDataController::vfunc_29` at 0xf97060 (rtti, medium); signature (low): `undefined vfunc_29(NiExtraDataController * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiExtraDataController::vfunc_30` at 0xf97180 (rtti, medium); signature (high): `undefined vfunc_30(NiExtraDataController * this)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `NiTimeController::vfunc_37` at 0xef8320 (rtti, medium); signature (low): `undefined vfunc_37(NiTimeController * this, undefined4 param_2)`
+    pub slot_37: *const c_void,
+    /// `NiTimeController::vfunc_38` at 0xef8340 (rtti, medium); signature (high): `undefined vfunc_38(NiTimeController * this)`
+    pub slot_38: *const c_void,
+    /// `NiColorExtraDataController::vfunc_39` at 0xf7c110 (rtti, high); signature (low): `undefined vfunc_39(NiColorExtraDataController * this, float * param_1)`
+    pub slot_39: *const c_void,
+    /// `NiExtraDataController::vfunc_40` at 0xf96fc0 (rtti, medium); signature (low): `undefined vfunc_40(NiExtraDataController * this, longlong param_1)`
+    pub slot_40: *const c_void,
+    /// `NiTimeController::vfunc_41` at 0x305d80 (rtti, medium); signature (low): `undefined1 vfunc_41(void)`
+    pub slot_41: *const c_void,
+    /// `NiTimeController::vfunc_42` at 0x305d90 (rtti, medium); signature (low): `undefined1 vfunc_42(void)`
+    pub slot_42: *const c_void,
+    /// `NiTimeController::vfunc_43` at 0xef86d0 (rtti, medium); signature (medium): `float vfunc_43(NiTimeController * this, float param_1)`
+    pub slot_43: *const c_void,
+    /// `NiTimeController::vfunc_44` at 0xef88f0 (rtti, medium); signature (low): `undefined vfunc_44(void)`
+    pub slot_44: *const c_void,
+    /// `NiTimeController::vfunc_45` at 0x305d70 (rtti, medium); signature (low): `undefined1 vfunc_45(void)`
+    pub slot_45: *const c_void,
+    /// `NiSingleInterpController::vfunc_46` at 0xf63140 (rtti, medium); signature (high): `undefined vfunc_46(NiSingleInterpController * this)`
+    pub slot_46: *const c_void,
+    /// `NiSingleInterpController::vfunc_47` at 0xf62fc0 (rtti, medium); signature (low): `undefined8 vfunc_47(void)`
+    pub slot_47: *const c_void,
+    /// `NiSingleInterpController::vfunc_48` at 0xf62fd0 (rtti, medium); signature (low): `undefined8 vfunc_48(void)`
+    pub slot_48: *const c_void,
+    /// `NiSingleInterpController::vfunc_49` at 0xf62fe0 (rtti, medium); signature (low): `undefined8 vfunc_49(void)`
+    pub slot_49: *const c_void,
+    /// `NiSingleInterpController::vfunc_50` at 0xf62ff0 (rtti, medium); signature (low): `undefined2 vfunc_50(NiSingleInterpController * this, longlong * param_1)`
+    pub slot_50: *const c_void,
+    /// `NiSingleInterpController::vfunc_51` at 0xf63010 (rtti, medium); signature (high): `undefined8 vfunc_51(NiSingleInterpController * this)`
+    pub slot_51: *const c_void,
+    /// `NiSingleInterpController::vfunc_52` at 0xf63020 (rtti, medium); signature (low): `undefined vfunc_52(NiSingleInterpController * this, longlong * param_1)`
+    pub slot_52: *const c_void,
+    /// `NiSingleInterpController::vfunc_53` at 0xf63060 (rtti, medium); signature (high): `undefined vfunc_53(NiSingleInterpController * this)`
+    pub slot_53: *const c_void,
+    /// `NiExtraDataController::vfunc_54` at 0xf971f0 (rtti, medium); signature (high): `undefined8 vfunc_54(NiExtraDataController * this)`
+    pub slot_54: *const c_void,
+    /// `NiColorExtraDataController::vfunc_55` at 0xf7c200 (rtti, high); signature (low): `NiColorInterpolator * vfunc_55(NiColorExtraDataController * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_55: *const c_void,
+    /// `NiColorExtraDataController::vfunc_56` at 0xf7c280 (rtti, high); signature (low): `undefined vfunc_56(NiColorExtraDataController * this, longlong * param_1)`
+    pub slot_56: *const c_void,
+    /// `NiColorExtraDataController::vfunc_57` at 0xf7c300 (rtti, high); signature (low): `NiBlendColorInterpolator * vfunc_57(NiColorExtraDataController * this, undefined8 param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, byte param_5)`
+    pub slot_57: *const c_void,
+    /// `NiSingleInterpController::vfunc_58` at 0xf630b0 (rtti, medium); signature (high): `undefined vfunc_58(NiSingleInterpController * this)`
+    pub slot_58: *const c_void,
+    /// `NiColorExtraDataController::vfunc_59` at 0xf7c3b0 (rtti, high); signature (low): `undefined vfunc_59(NiColorExtraDataController * this, longlong * param_1)`
+    pub slot_59: *const c_void,
+    /// `NiExtraDataController::vfunc_60` at 0xf972a0 (rtti, medium); signature (low): `undefined8 vfunc_60(NiExtraDataController * this, longlong * param_1)`
+    pub slot_60: *const c_void,
+}
+impl NiColorExtraDataController_vtable {
+    pub const ID: u64 = 237733;
+}
+
+/// `NiColorInterpolator::vftable` at 0x1a53958, id 237593 (rtti, high); 64 slots.
+#[repr(C)]
+pub struct NiColorInterpolator_vtable {
+    /// `NiColorInterpolator::vdtor` at 0xf62d10 (slot_propagation, medium); signature (low): `NiColorInterpolator * vdtor(NiColorInterpolator * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `NiColorInterpolator::vfunc_2` at 0xf62d80 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiColorInterpolator::vfunc_23` at 0xf622e0 (rtti, high); signature (low): `NiKeyBasedInterpolator * vfunc_23(NiColorInterpolator * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `NiColorInterpolator::vfunc_24` at 0xf62470 (rtti, high); signature (low): `undefined vfunc_24(NiColorInterpolator * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `NiColorInterpolator::vfunc_25` at 0xf624e0 (rtti, high); signature (untiered): `undefined vfunc_25(void)`
+    pub slot_25: *const c_void,
+    /// `NiColorInterpolator::vfunc_26` at 0xf624f0 (rtti, high); signature (low): `undefined1 vfunc_26(NiColorInterpolator * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `NiColorInterpolator::vfunc_27` at 0xf62540 (rtti, high); signature (low): `undefined vfunc_27(NiColorInterpolator * this, longlong * param_1)`
+    pub slot_27: *const c_void,
+    /// `NiColorInterpolator::vfunc_28` at 0xf62580 (rtti, high); signature (low): `undefined8 vfunc_28(NiColorInterpolator * this, longlong * param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `NiColorInterpolator::vfunc_37` at 0xf62db0 (rtti, high); signature (untiered): `undefined1 vfunc_37(void)`
+    pub slot_37: *const c_void,
+    /// `NiColorInterpolator::vfunc_38` at 0xf62790 (rtti, high); signature (low): `undefined8 vfunc_38(NiColorInterpolator * this, float param_1, undefined8 param_2, undefined8 * param_3)`
+    pub slot_38: *const c_void,
+    /// `NiColorInterpolator::vfunc_39` at 0xf62da0 (rtti, high); signature (untiered): `undefined1 vfunc_39(void)`
+    pub slot_39: *const c_void,
+    /// `NiColorInterpolator::vfunc_40` at 0xf62dc0 (rtti, high); signature (untiered): `undefined1 vfunc_40(void)`
+    pub slot_40: *const c_void,
+    /// `NiColorInterpolator::vfunc_41` at 0xf62d90 (rtti, high); signature (untiered): `undefined1 vfunc_41(void)`
+    pub slot_41: *const c_void,
+    /// `NiColorInterpolator::vfunc_42` at 0xf62dd0 (rtti, high); signature (untiered): `undefined1 vfunc_42(void)`
+    pub slot_42: *const c_void,
+    /// `NiInterpolator::vfunc_43` at 0xf6cc80 (rtti, medium); signature (low): `undefined1 vfunc_43(void)`
+    pub slot_43: *const c_void,
+    /// `NiInterpolator::vfunc_44` at 0xf6cc90 (rtti, medium); signature (low): `undefined1 vfunc_44(void)`
+    pub slot_44: *const c_void,
+    /// `NiInterpolator::vfunc_45` at 0xf6cca0 (rtti, medium); signature (low): `undefined1 vfunc_45(void)`
+    pub slot_45: *const c_void,
+    /// `NiInterpolator::vfunc_46` at 0xf6ccb0 (rtti, medium); signature (low): `undefined1 vfunc_46(void)`
+    pub slot_46: *const c_void,
+    /// `NiColorInterpolator::vfunc_47` at 0xf628c0 (rtti, high); signature (low): `undefined1 vfunc_47(void)`
+    pub slot_47: *const c_void,
+    /// `NiInterpolator::vfunc_48` at 0xf6ccd0 (rtti, medium); signature (low): `undefined1 vfunc_48(void)`
+    pub slot_48: *const c_void,
+    /// `NiColorInterpolator::vfunc_49` at 0xf62a10 (rtti, high); signature (high): `undefined vfunc_49(NiColorInterpolator * this)`
+    pub slot_49: *const c_void,
+    /// `NiKeyBasedInterpolator::vfunc_50` at 0xf6e870 (rtti, medium); signature (low): `undefined vfunc_50(NiKeyBasedInterpolator * this, float * param_1, float * param_2)`
+    pub slot_50: *const c_void,
+    /// `NiColorInterpolator::vfunc_51` at 0xf62b50 (rtti, high); signature (low): `undefined vfunc_51(NiColorInterpolator * this, float param_2, undefined4 param_3)`
+    pub slot_51: *const c_void,
+    /// `NiColorInterpolator::vfunc_52` at 0xf62b70 (rtti, high); signature (low): `longlong * vfunc_52(NiColorInterpolator * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_52: *const c_void,
+    /// `NiInterpolator::vfunc_53` at 0xf6cd40 (rtti, medium); signature (low): `undefined1 vfunc_53(void)`
+    pub slot_53: *const c_void,
+    /// `NiInterpolator::vfunc_54` at 0xf6cd50 (rtti, medium); signature (low): `undefined1 vfunc_54(void)`
+    pub slot_54: *const c_void,
+    /// `NiInterpolator::vfunc_55` at 0xf6cd60 (rtti, medium); signature (low): `undefined1 vfunc_55(void)`
+    pub slot_55: *const c_void,
+    /// `NiInterpolator::vfunc_56` at 0xf5d5e0 (rtti, medium); signature (low): `undefined8 vfunc_56(void)`
+    pub slot_56: *const c_void,
+    /// `NiColorInterpolator::vfunc_57` at 0xf62920 (rtti, high); signature (low): `undefined8 vfunc_57(void)`
+    pub slot_57: *const c_void,
+    /// `NiColorInterpolator::vfunc_58` at 0xf62930 (rtti, high); signature (high): `undefined4 vfunc_58(NiColorInterpolator * this)`
+    pub slot_58: *const c_void,
+    /// `NiColorInterpolator::vfunc_59` at 0xf62950 (rtti, high); signature (high): `undefined4 vfunc_59(NiColorInterpolator * this)`
+    pub slot_59: *const c_void,
+    /// `NiColorInterpolator::vfunc_60` at 0xf62970 (rtti, high); signature (low): `undefined8 vfunc_60(void)`
+    pub slot_60: *const c_void,
+    /// `NiColorInterpolator::vfunc_61` at 0xf62980 (rtti, high); signature (high): `undefined8 vfunc_61(NiColorInterpolator * this)`
+    pub slot_61: *const c_void,
+    /// `NiColorInterpolator::vfunc_62` at 0xf629a0 (rtti, high); signature (high): `undefined1 vfunc_62(NiColorInterpolator * this)`
+    pub slot_62: *const c_void,
+    /// `NiColorInterpolator::vfunc_63` at 0xf629c0 (rtti, high); signature (high): `undefined1 vfunc_63(NiColorInterpolator * this)`
+    pub slot_63: *const c_void,
+}
+impl NiColorInterpolator_vtable {
+    pub const ID: u64 = 237593;
+}
+
+/// `NiControllerManager::vftable` at 0x1a51d70, id 237541 (rtti, high); 48 slots.
+#[repr(C)]
+pub struct NiControllerManager_vtable {
+    /// `NiControllerManager::vdtor` at 0xf53380 (slot_propagation, medium); signature (low): `NiControllerManager * vdtor(NiControllerManager * this, ulonglong param_1, longlong param_2, undefined * param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `NiControllerManager::vfunc_2` at 0xf53970 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiControllerManager::vfunc_23` at 0xf4f100 (rtti, high); signature (low): `ulonglong vfunc_23(NiControllerManager * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `NiControllerManager::vfunc_24` at 0xf4f360 (rtti, high); signature (low): `undefined vfunc_24(NiControllerManager * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `NiControllerManager::vfunc_25` at 0xf4f420 (rtti, high); signature (low): `undefined vfunc_25(NiControllerManager * this, longlong param_1)`
+    pub slot_25: *const c_void,
+    /// `NiControllerManager::vfunc_26` at 0xf4f490 (rtti, high); signature (low): `undefined1 vfunc_26(NiControllerManager * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_26: *const c_void,
+    /// `NiControllerManager::vfunc_27` at 0xf4f680 (rtti, high); signature (low): `undefined vfunc_27(NiControllerManager * this, longlong * param_1)`
+    pub slot_27: *const c_void,
+    /// `NiControllerManager::vfunc_28` at 0xf4f760 (rtti, high); signature (low): `ulonglong vfunc_28(NiControllerManager * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_28: *const c_void,
+    /// `NiControllerManager::vfunc_29` at 0xf523e0 (rtti, high); signature (low): `undefined vfunc_29(NiControllerManager * this, longlong param_1, undefined * param_2, undefined * param_3)`
+    pub slot_29: *const c_void,
+    /// `NiControllerManager::vfunc_30` at 0xf527f0 (rtti, high); signature (high): `undefined vfunc_30(NiControllerManager * this)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiControllerManager::vfunc_36` at 0xf53980 (rtti, high); signature (high): `NiControllerManager * vfunc_36(NiControllerManager * this)`
+    pub slot_36: *const c_void,
+    /// `NiControllerManager::vfunc_37` at 0xf53f30 (rtti, high); signature (low): `undefined vfunc_37(void)`
+    pub slot_37: *const c_void,
+    /// `NiControllerManager::vfunc_38` at 0xf53f50 (rtti, high); signature (low): `undefined vfunc_38(void)`
+    pub slot_38: *const c_void,
+    /// `NiControllerManager::vfunc_39` at 0xf4fe10 (rtti, high); signature (low): `undefined vfunc_39(NiControllerManager * this, float * param_1)`
+    pub slot_39: *const c_void,
+    /// `NiControllerManager::vfunc_40` at 0xf53f20 (rtti, high); signature (low): `undefined vfunc_40(void)`
+    pub slot_40: *const c_void,
+    /// `NiTimeController::vfunc_41` at 0x305d80 (rtti, medium); signature (low): `undefined1 vfunc_41(void)`
+    pub slot_41: *const c_void,
+    /// `NiTimeController::vfunc_42` at 0x305d90 (rtti, medium); signature (low): `undefined1 vfunc_42(void)`
+    pub slot_42: *const c_void,
+    /// `NiTimeController::vfunc_43` at 0xef86d0 (rtti, medium); signature (medium): `float vfunc_43(NiTimeController * this, float param_1)`
+    pub slot_43: *const c_void,
+    /// `NiTimeController::vfunc_44` at 0xef88f0 (rtti, medium); signature (low): `undefined vfunc_44(void)`
+    pub slot_44: *const c_void,
+    /// `NiTimeController::vfunc_45` at 0x305d70 (rtti, medium); signature (low): `undefined1 vfunc_45(void)`
+    pub slot_45: *const c_void,
+    /// `NiControllerManager::vfunc_46` at 0xf52b70 (rtti, high); signature (high): `undefined * vfunc_46(NiControllerManager * this)`
+    pub slot_46: *const c_void,
+    /// `NiControllerManager::vfunc_47` at 0xf53f40 (rtti, high); signature (low): `undefined vfunc_47(void)`
+    pub slot_47: *const c_void,
+}
+impl NiControllerManager_vtable {
+    pub const ID: u64 = 237541;
+}
+
+/// `NiControllerSequence::vftable` at 0x1a525c8, id 237554 (rtti, high); 38 slots.
+#[repr(C)]
+pub struct NiControllerSequence_vtable {
+    /// `NiControllerSequence::vdtor` at 0xf5b4e0 (slot_propagation, medium); signature (low): `NiControllerSequence * vdtor(NiControllerSequence * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `NiControllerSequence::vfunc_2` at 0xf5b690 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiControllerSequence::vfunc_23` at 0xf53f60 (rtti, high); signature (low): `NiControllerSequence * vfunc_23(NiControllerSequence * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `NiControllerSequence::vfunc_24` at 0xf544d0 (rtti, medium); signature (low): `undefined vfunc_24(NiControllerSequence * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `NiControllerSequence::vfunc_25` at 0xf549f0 (rtti, medium); signature (low): `undefined vfunc_25(NiControllerSequence * this, longlong param_1)`
+    pub slot_25: *const c_void,
+    /// `NiControllerSequence::vfunc_26` at 0xf54af0 (rtti, medium); signature (low): `undefined1 vfunc_26(NiControllerSequence * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `NiControllerSequence::vfunc_27` at 0xf54c50 (rtti, medium); signature (low): `undefined vfunc_27(NiControllerSequence * this, longlong * param_1)`
+    pub slot_27: *const c_void,
+    /// `NiControllerSequence::vfunc_28` at 0xf54f40 (rtti, medium); signature (low): `ulonglong vfunc_28(NiControllerSequence * this, longlong * param_1)`
+    pub slot_28: *const c_void,
+    /// `NiControllerSequence::vfunc_29` at 0xf58b80 (rtti, medium); signature (low): `undefined vfunc_29(NiControllerSequence * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiControllerSequence::vfunc_30` at 0xf58fb0 (rtti, medium); signature (low): `undefined vfunc_30(NiControllerSequence * this, undefined8 param_1)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `NiControllerSequence::vfunc_37` at 0xf57ed0 (rtti, high); signature (low): `undefined8 vfunc_37(NiControllerSequence * this, float param_1, byte param_2)`
+    pub slot_37: *const c_void,
+}
+impl NiControllerSequence_vtable {
+    pub const ID: u64 = 237554;
+}
+
 /// `NiCullingProcess::vftable` at 0x1a4b160, id 237327 (rtti, high); 25 slots.
 #[repr(C)]
 pub struct NiCullingProcess_vtable {
@@ -237,35 +965,50 @@ pub struct NiDirectionalLight_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiAVObject::Slot39Recursive` at 0xee1300 (semantic, low); signature (low): `undefined Slot39Recursive(void)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiAVObject::SetSelectiveUpdateFlags` at 0xee0a60 (semantic, medium); signature (low): `undefined SetSelectiveUpdateFlags(NiAVObject * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiAVObject::UpdateDownwardPass` at 0xee0b30 (semantic, high); signature (low): `undefined UpdateDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiAVObject::UpdateSelectedDownwardPass` at 0xee0bb0 (semantic, high); signature (low): `undefined UpdateSelectedDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiAVObject::UpdateRigidDownwardPass` at 0xee0c90 (semantic, high); signature (low): `undefined UpdateRigidDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiAVObject::UpdateWorldBound` at 0xee1320 (semantic, high); signature (low): `undefined UpdateWorldBound(void)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiDirectionalLight::UpdateWorldData` at 0xf045c0 (semantic, high); signature (low): `undefined UpdateWorldData(NiDirectionalLight * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiAVObject::vfunc_52` at 0xee0f60 (rtti, medium); signature (low): `undefined vfunc_52(void)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
 }
 impl NiDirectionalLight_vtable {
     pub const ID: u64 = 237324;
@@ -1703,47 +2446,68 @@ pub struct NiGeometry_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiGeometry::vfunc_39` at 0xf0cb90 (rtti, medium); signature (low): `undefined vfunc_39(NiGeometry * this, longlong * param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiGeometry::vfunc_43` at 0xf0ba20 (rtti, medium); signature (low): `undefined vfunc_43(NiGeometry * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiGeometry::vfunc_44` at 0xf0b010 (rtti, medium); signature (low): `undefined vfunc_44(NiGeometry * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiGeometry::vfunc_45` at 0xf0b050 (rtti, medium); signature (low): `undefined vfunc_45(NiGeometry * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiGeometry::vfunc_46` at 0xf0b090 (rtti, medium); signature (low): `undefined vfunc_46(NiGeometry * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiGeometry::vfunc_47` at 0xf0c600 (rtti, medium); signature (high): `undefined vfunc_47(NiGeometry * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiAVObject::vfunc_52` at 0xee0f60 (rtti, medium); signature (low): `undefined vfunc_52(void)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiGeometry::vfunc_53` at 0xf0cbe0 (rtti, medium); signature (low): `undefined8 vfunc_53(void)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiGeometry::vfunc_54` at 0xf0b140 (rtti, high); signature (low): `undefined8 vfunc_54(void)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiGeometry::vfunc_55` at 0xf0b150 (rtti, high); signature (low): `undefined vfunc_55(NiGeometry * this, longlong * param_1)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiGeometry::vfunc_56` at 0xf0b1e0 (rtti, medium); signature (low): `undefined vfunc_56(NiGeometry * this, float * param_1, float * param_2, char param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiGeometry::vfunc_57` at 0xf0b7d0 (rtti, medium); signature (high): `undefined vfunc_57(NiGeometry * this)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiGeometry::vfunc_58` at 0xf0b7f0 (rtti, medium); signature (high): `undefined vfunc_58(NiGeometry * this)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
 }
 impl NiGeometry_vtable {
     pub const ID: u64 = 237394;
@@ -2630,35 +3394,50 @@ pub struct NiLight_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiAVObject::Slot39Recursive` at 0xee1300 (semantic, low); signature (low): `undefined Slot39Recursive(void)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiAVObject::SetSelectiveUpdateFlags` at 0xee0a60 (semantic, medium); signature (low): `undefined SetSelectiveUpdateFlags(NiAVObject * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiAVObject::UpdateDownwardPass` at 0xee0b30 (semantic, high); signature (low): `undefined UpdateDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiAVObject::UpdateSelectedDownwardPass` at 0xee0bb0 (semantic, high); signature (low): `undefined UpdateSelectedDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiAVObject::UpdateRigidDownwardPass` at 0xee0c90 (semantic, high); signature (low): `undefined UpdateRigidDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiAVObject::UpdateWorldBound` at 0xee1320 (semantic, high); signature (low): `undefined UpdateWorldBound(void)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiAVObject::vfunc_52` at 0xee0f60 (rtti, medium); signature (low): `undefined vfunc_52(void)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
 }
 impl NiLight_vtable {
     pub const ID: u64 = 237177;
@@ -3368,45 +4147,65 @@ pub struct NiMeshParticleSystem_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `BSGeometry::vfunc_39` at 0x26d430 (rtti, medium); signature (low): `undefined vfunc_39(BSGeometry * this, longlong * param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiMeshParticleSystem::vfunc_43` at 0xf9e820 (rtti, high); signature (low): `undefined vfunc_43(NiMeshParticleSystem * this, char * param_1, undefined8 param_2, char * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiMeshParticleSystem::vfunc_44` at 0xf9e620 (rtti, high); signature (low): `undefined vfunc_44(NiMeshParticleSystem * this, undefined4 * param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiMeshParticleSystem::vfunc_45` at 0xf9e760 (rtti, high); signature (low): `undefined vfunc_45(NiMeshParticleSystem * this, undefined4 * param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiMeshParticleSystem::vfunc_46` at 0xf9e7b0 (rtti, high); signature (low): `undefined vfunc_46(NiMeshParticleSystem * this, undefined4 * param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiMeshParticleSystem::vfunc_47` at 0xf9e970 (rtti, high); signature (high): `undefined vfunc_47(NiMeshParticleSystem * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiMeshParticleSystem::vfunc_48` at 0xf9e8d0 (rtti, high); signature (low): `undefined vfunc_48(NiMeshParticleSystem * this, undefined8 param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiMeshParticleSystem::vfunc_52` at 0xf9e800 (rtti, high); signature (high): `undefined vfunc_52(NiMeshParticleSystem * this)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `BSGeometry::vfunc_53` at 0x26d4b0 (rtti, medium); signature (low): `undefined8 vfunc_53(void)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `BSGeometry::Slot54ReturnsNull` at 0x26d4c0 (semantic, low); signature (low): `undefined8 Slot54ReturnsNull(void)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `BSGeometry::vfunc_55` at 0x26d480 (rtti, medium); signature (low): `undefined8 vfunc_55(void)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiParticleSystem::vfunc_56` at 0xf99500 (rtti, medium); signature (high): `undefined vfunc_56(NiParticleSystem * this)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiParticleSystem::vfunc_57` at 0xf99510 (rtti, medium); signature (medium): `undefined vfunc_57(NiParticleSystem * this, float param_1)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
 }
 impl NiMeshParticleSystem_vtable {
     pub const ID: u64 = 237906;
@@ -3702,53 +4501,77 @@ pub struct NiNode_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiNode::vfunc_44` at 0xee24d0 (rtti, medium); signature (low): `undefined vfunc_44(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiNode::vfunc_45` at 0xee2680 (rtti, medium); signature (low): `undefined vfunc_45(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiNode::vfunc_46` at 0xee2a40 (rtti, medium); signature (low): `undefined vfunc_46(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiNode::vfunc_47` at 0xee2920 (rtti, medium); signature (high): `undefined vfunc_47(NiNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiNode::OnVisible` at 0xee2cc0 (semantic, high); signature (low): `undefined OnVisible(NiNode * this, longlong * param_1)`; `OnVisible`: visits every child through NiAVObject::Cull, passing the ordered-group index on, when the bound radius is non-zero or flag bit 11 is set (high); semantic signature: `void (NiNode* this, NiCullingProcess* culler, u32 orderedGroup)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`; `AttachChild`: reparents child under this: the old parent's slot 56 detaches it, child->parent = this, child stored at the end (or the first null slot when firstAvailable), child->parentIndex = slot (high); semantic signature: `void (NiNode* this, NiAVObject* child, bool firstAvailable)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`; `InsertChildAt`: inserts child at index, shifting later children up; sets only the inserted child's parentIndex (high); semantic signature: `void (NiNode* this, u32 index, NiAVObject* child)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`; `DetachChild`: detaches child by child->parentIndex through slot 57 when it is not -1, else by a linear search; the detached object is returned in *out (high); semantic signature: `void (NiNode* this, NiAVObject* child, NiPointer<NiAVObject>* out)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`; `DetachChild2`: slot 55 with a temporary out pointer that is released (the child dies here unless someone else holds it) (high); semantic signature: `void (NiNode* this, NiAVObject* child)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`; `DetachChildAt`: removes the child at index: parent = 0, parentIndex = -1, slot nulled (no shift) (high); semantic signature: `void (NiNode* this, u32 index, NiPointer<NiAVObject>* out)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`; `DetachChildAt2`: slot 57 with a temporary out pointer (high); semantic signature: `void (NiNode* this, u32 index)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`; `SetAt`: replaces (or appends at) index, detaching the previous occupant into *outOld (high); semantic signature: `void (NiNode* this, u32 index, NiAVObject* child, NiPointer<NiAVObject>* outOld)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`; `SetAt2`: slot 59 without the out pointer (high); semantic signature: `void (NiNode* this, u32 index, NiAVObject* child)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`; `UpdateUpwardPass`: UpdateWorldBound on this node, then the same on the parent, up to the root (high); semantic signature: `void (NiNode* this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
 }
 impl NiNode_vtable {
     pub const ID: u64 = 237098;
@@ -3758,65 +4581,95 @@ impl NiNode_vtable {
     pub fn AsNode(&self) -> Option<NiNode_vtable_AsNode> {
         unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_AsNode>>(self.slot_3) }
     }
-    pub const SLOT_OnVisible: usize = 52;
+    /// The slot's index on the running game; 52 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_OnVisible() -> usize { slot_at!("NiNode", 0x0, 52) }
     /// Slot 52 as `NiNode_vtable_OnVisible`, `None` when the slot is null.
     #[must_use]
     pub fn OnVisible(&self) -> Option<NiNode_vtable_OnVisible> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_OnVisible>>(self.slot_52) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_OnVisible>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiNode", 0x0, 52))) }
     }
-    pub const SLOT_AttachChild: usize = 53;
+    /// The slot's index on the running game; 53 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_AttachChild() -> usize { slot_at!("NiNode", 0x0, 53) }
     /// Slot 53 as `NiNode_vtable_AttachChild`, `None` when the slot is null.
     #[must_use]
     pub fn AttachChild(&self) -> Option<NiNode_vtable_AttachChild> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_AttachChild>>(self.slot_53) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_AttachChild>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiNode", 0x0, 53))) }
     }
-    pub const SLOT_InsertChildAt: usize = 54;
+    /// The slot's index on the running game; 54 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_InsertChildAt() -> usize { slot_at!("NiNode", 0x0, 54) }
     /// Slot 54 as `NiNode_vtable_InsertChildAt`, `None` when the slot is null.
     #[must_use]
     pub fn InsertChildAt(&self) -> Option<NiNode_vtable_InsertChildAt> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_InsertChildAt>>(self.slot_54) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_InsertChildAt>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiNode", 0x0, 54))) }
     }
-    pub const SLOT_DetachChild: usize = 55;
+    /// The slot's index on the running game; 55 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_DetachChild() -> usize { slot_at!("NiNode", 0x0, 55) }
     /// Slot 55 as `NiNode_vtable_DetachChild`, `None` when the slot is null.
     #[must_use]
     pub fn DetachChild(&self) -> Option<NiNode_vtable_DetachChild> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_DetachChild>>(self.slot_55) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_DetachChild>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiNode", 0x0, 55))) }
     }
-    pub const SLOT_DetachChild2: usize = 56;
+    /// The slot's index on the running game; 56 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_DetachChild2() -> usize { slot_at!("NiNode", 0x0, 56) }
     /// Slot 56 as `NiNode_vtable_DetachChild2`, `None` when the slot is null.
     #[must_use]
     pub fn DetachChild2(&self) -> Option<NiNode_vtable_DetachChild2> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_DetachChild2>>(self.slot_56) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_DetachChild2>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiNode", 0x0, 56))) }
     }
-    pub const SLOT_DetachChildAt: usize = 57;
+    /// The slot's index on the running game; 57 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_DetachChildAt() -> usize { slot_at!("NiNode", 0x0, 57) }
     /// Slot 57 as `NiNode_vtable_DetachChildAt`, `None` when the slot is null.
     #[must_use]
     pub fn DetachChildAt(&self) -> Option<NiNode_vtable_DetachChildAt> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_DetachChildAt>>(self.slot_57) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_DetachChildAt>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiNode", 0x0, 57))) }
     }
-    pub const SLOT_DetachChildAt2: usize = 58;
+    /// The slot's index on the running game; 58 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_DetachChildAt2() -> usize { slot_at!("NiNode", 0x0, 58) }
     /// Slot 58 as `NiNode_vtable_DetachChildAt2`, `None` when the slot is null.
     #[must_use]
     pub fn DetachChildAt2(&self) -> Option<NiNode_vtable_DetachChildAt2> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_DetachChildAt2>>(self.slot_58) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_DetachChildAt2>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiNode", 0x0, 58))) }
     }
-    pub const SLOT_SetAt: usize = 59;
+    /// The slot's index on the running game; 59 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_SetAt() -> usize { slot_at!("NiNode", 0x0, 59) }
     /// Slot 59 as `NiNode_vtable_SetAt`, `None` when the slot is null.
     #[must_use]
     pub fn SetAt(&self) -> Option<NiNode_vtable_SetAt> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_SetAt>>(self.slot_59) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_SetAt>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiNode", 0x0, 59))) }
     }
-    pub const SLOT_SetAt2: usize = 60;
+    /// The slot's index on the running game; 60 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_SetAt2() -> usize { slot_at!("NiNode", 0x0, 60) }
     /// Slot 60 as `NiNode_vtable_SetAt2`, `None` when the slot is null.
     #[must_use]
     pub fn SetAt2(&self) -> Option<NiNode_vtable_SetAt2> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_SetAt2>>(self.slot_60) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_SetAt2>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiNode", 0x0, 60))) }
     }
-    pub const SLOT_UpdateUpwardPass: usize = 61;
+    /// The slot's index on the running game; 61 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateUpwardPass() -> usize { slot_at!("NiNode", 0x0, 61) }
     /// Slot 61 as `NiNode_vtable_UpdateUpwardPass`, `None` when the slot is null.
     #[must_use]
     pub fn UpdateUpwardPass(&self) -> Option<NiNode_vtable_UpdateUpwardPass> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_UpdateUpwardPass>>(self.slot_61) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiNode_vtable_UpdateUpwardPass>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiNode", 0x0, 61))) }
     }
 }
 /// `NiNode::AsNode`, slot 3: this for NiNode and subclasses, null for other NiObjects (NiObject 0x20bec0 returns 0) (high).
@@ -10353,41 +11206,59 @@ pub struct NiParticleMeshes_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `BSGeometry::vfunc_39` at 0x26d430 (rtti, medium); signature (low): `undefined vfunc_39(BSGeometry * this, longlong * param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiParticleMeshes::vfunc_43` at 0xf15e40 (rtti, high); signature (low): `undefined vfunc_43(NiParticleMeshes * this, char * param_1, undefined8 param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiParticleMeshes::vfunc_44` at 0xf15d20 (rtti, high); signature (low): `undefined vfunc_44(NiParticleMeshes * this, undefined4 * param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiParticleMeshes::vfunc_45` at 0xf15d40 (rtti, high); signature (low): `undefined vfunc_45(NiParticleMeshes * this, undefined4 * param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiParticleMeshes::vfunc_46` at 0xf15d60 (rtti, high); signature (low): `undefined vfunc_46(NiParticleMeshes * this, undefined4 * param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `BSGeometry::UpdateWorldBound` at 0xefc810 (semantic, high); signature (high): `undefined UpdateWorldBound(BSGeometry * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiParticleMeshes::vfunc_48` at 0xf15d80 (rtti, high); signature (low): `undefined vfunc_48(NiParticleMeshes * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiParticleMeshes::vfunc_52` at 0xf15e20 (rtti, high); signature (high): `undefined vfunc_52(NiParticleMeshes * this)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `BSGeometry::vfunc_53` at 0x26d4b0 (rtti, medium); signature (low): `undefined8 vfunc_53(void)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `BSGeometry::Slot54ReturnsNull` at 0x26d4c0 (semantic, low); signature (low): `undefined8 Slot54ReturnsNull(void)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `BSGeometry::vfunc_55` at 0x26d480 (rtti, medium); signature (low): `undefined8 vfunc_55(void)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
 }
 impl NiParticleMeshes_vtable {
     pub const ID: u64 = 237442;
@@ -10563,45 +11434,65 @@ pub struct NiParticleSystem_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `BSGeometry::vfunc_39` at 0x26d430 (rtti, medium); signature (low): `undefined vfunc_39(BSGeometry * this, longlong * param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiParticleSystem::vfunc_43` at 0xf99ba0 (rtti, medium); signature (low): `undefined vfunc_43(NiParticleSystem * this, char * param_1, undefined8 param_2, char * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiParticleSystem::vfunc_44` at 0xf99a30 (rtti, medium); signature (low): `undefined vfunc_44(NiParticleSystem * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiParticleSystem::vfunc_45` at 0xf99aa0 (rtti, medium); signature (low): `undefined vfunc_45(NiParticleSystem * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiParticleSystem::vfunc_46` at 0xf99b20 (rtti, medium); signature (low): `undefined vfunc_46(NiParticleSystem * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `BSGeometry::UpdateWorldBound` at 0xefc810 (semantic, high); signature (high): `undefined UpdateWorldBound(BSGeometry * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiParticleSystem::vfunc_48` at 0xf99e20 (rtti, medium); signature (low): `undefined vfunc_48(void)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `BSGeometry::OnVisible` at 0xefc980 (semantic, high); signature (low): `undefined OnVisible(BSGeometry * this, longlong * param_1, undefined8 param_2)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `BSGeometry::vfunc_53` at 0x26d4b0 (rtti, medium); signature (low): `undefined8 vfunc_53(void)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `BSGeometry::Slot54ReturnsNull` at 0x26d4c0 (semantic, low); signature (low): `undefined8 Slot54ReturnsNull(void)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `BSGeometry::vfunc_55` at 0x26d480 (rtti, medium); signature (low): `undefined8 vfunc_55(void)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiParticleSystem::vfunc_56` at 0xf99500 (rtti, medium); signature (high): `undefined vfunc_56(NiParticleSystem * this)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiParticleSystem::vfunc_57` at 0xf99510 (rtti, medium); signature (medium): `undefined vfunc_57(NiParticleSystem * this, float param_1)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
 }
 impl NiParticleSystem_vtable {
     pub const ID: u64 = 237888;
@@ -10687,41 +11578,59 @@ pub struct NiParticles_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `BSGeometry::vfunc_39` at 0x26d430 (rtti, medium); signature (low): `undefined vfunc_39(BSGeometry * this, longlong * param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `BSGeometry::vfunc_43` at 0xefc680 (rtti, medium); signature (low): `undefined vfunc_43(BSGeometry * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `BSGeometry::vfunc_44` at 0xefc6e0 (rtti, medium); signature (low): `undefined vfunc_44(BSGeometry * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `BSGeometry::vfunc_45` at 0xefc720 (rtti, medium); signature (low): `undefined vfunc_45(BSGeometry * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `BSGeometry::vfunc_46` at 0xefc760 (rtti, medium); signature (low): `undefined vfunc_46(BSGeometry * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `BSGeometry::UpdateWorldBound` at 0xefc810 (semantic, high); signature (high): `undefined UpdateWorldBound(BSGeometry * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `BSGeometry::OnVisible` at 0xefc980 (semantic, high); signature (low): `undefined OnVisible(BSGeometry * this, longlong * param_1, undefined8 param_2)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `BSGeometry::vfunc_53` at 0x26d4b0 (rtti, medium); signature (low): `undefined8 vfunc_53(void)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `BSGeometry::Slot54ReturnsNull` at 0x26d4c0 (semantic, low); signature (low): `undefined8 Slot54ReturnsNull(void)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `BSGeometry::vfunc_55` at 0x26d480 (rtti, medium); signature (low): `undefined8 vfunc_55(void)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
 }
 impl NiParticles_vtable {
     pub const ID: u64 = 237331;
@@ -11414,35 +12323,50 @@ pub struct NiPointLight_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiAVObject::Slot39Recursive` at 0xee1300 (semantic, low); signature (low): `undefined Slot39Recursive(void)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiAVObject::SetSelectiveUpdateFlags` at 0xee0a60 (semantic, medium); signature (low): `undefined SetSelectiveUpdateFlags(NiAVObject * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiAVObject::UpdateDownwardPass` at 0xee0b30 (semantic, high); signature (low): `undefined UpdateDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiAVObject::UpdateSelectedDownwardPass` at 0xee0bb0 (semantic, high); signature (low): `undefined UpdateSelectedDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiAVObject::UpdateRigidDownwardPass` at 0xee0c90 (semantic, high); signature (low): `undefined UpdateRigidDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiAVObject::UpdateWorldBound` at 0xee1320 (semantic, high); signature (low): `undefined UpdateWorldBound(void)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiPointLight::vfunc_48` at 0xefe520 (rtti, high); signature (untiered): `undefined vfunc_48(NiPointLight * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiAVObject::vfunc_52` at 0xee0f60 (rtti, medium); signature (low): `undefined vfunc_52(void)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
 }
 impl NiPointLight_vtable {
     pub const ID: u64 = 237259;
@@ -12829,787 +13753,5 @@ pub struct NiSphereTriIntersector_vtable {
 }
 impl NiSphereTriIntersector_vtable {
     pub const ID: u64 = 237533;
-}
-
-/// `NiSpotLight::vftable` at 0x1a4e6d8, id 237444 (rtti, high); 53 slots.
-#[repr(C)]
-pub struct NiSpotLight_vtable {
-    /// `NiSpotLight::vdtor` at 0xf16610 (slot_propagation, medium); signature (low): `NiSpotLight * vdtor(NiSpotLight * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `NiSpotLight::vfunc_2` at 0xf16650 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
-    pub slot_12: *const c_void,
-    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `NiSpotLight::vfunc_23` at 0xf16000 (rtti, high); signature (low): `NiPointLight * vfunc_23(NiSpotLight * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_23: *const c_void,
-    /// `NiSpotLight::vfunc_24` at 0xf161b0 (rtti, high); signature (low): `undefined vfunc_24(NiSpotLight * this, longlong param_1)`
-    pub slot_24: *const c_void,
-    /// `NiSpotLight::vfunc_25` at 0xf16280 (rtti, high); signature (untiered): `undefined vfunc_25(NiSpotLight * this, longlong param_1)`
-    pub slot_25: *const c_void,
-    /// `NiSpotLight::vfunc_26` at 0xf16290 (rtti, high); signature (untiered): `undefined1 vfunc_26(NiSpotLight * this, undefined8 param_1)`
-    pub slot_26: *const c_void,
-    /// `NiSpotLight::vfunc_27` at 0xf162a0 (rtti, high); signature (low): `undefined vfunc_27(NiSpotLight * this, longlong * param_1)`
-    pub slot_27: *const c_void,
-    /// `NiSpotLight::vfunc_28` at 0xf16370 (rtti, high); signature (low): `undefined8 vfunc_28(NiSpotLight * this, longlong param_1)`
-    pub slot_28: *const c_void,
-    /// `NiAVObject::vfunc_29` at 0xee0f70 (rtti, medium); signature (low): `undefined vfunc_29(NiAVObject * this, undefined8 param_1)`
-    pub slot_29: *const c_void,
-    /// `NiObjectNET::PostLinkObject` at 0xeeb800 (semantic, low); signature (high): `undefined PostLinkObject(NiObjectNET * this)`
-    pub slot_30: *const c_void,
-    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
-    pub slot_31: *const c_void,
-    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
-    pub slot_32: *const c_void,
-    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
-    pub slot_33: *const c_void,
-    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
-    pub slot_34: *const c_void,
-    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
-    pub slot_35: *const c_void,
-    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
-    pub slot_36: *const c_void,
-    /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
-    pub slot_37: *const c_void,
-    /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
-    /// `NiAVObject::Slot39Recursive` at 0xee1300 (semantic, low); signature (low): `undefined Slot39Recursive(void)`
-    pub slot_39: *const c_void,
-    /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
-    /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
-    /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
-    /// `NiAVObject::SetSelectiveUpdateFlags` at 0xee0a60 (semantic, medium); signature (low): `undefined SetSelectiveUpdateFlags(NiAVObject * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
-    /// `NiAVObject::UpdateDownwardPass` at 0xee0b30 (semantic, high); signature (low): `undefined UpdateDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_44: *const c_void,
-    /// `NiAVObject::UpdateSelectedDownwardPass` at 0xee0bb0 (semantic, high); signature (low): `undefined UpdateSelectedDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_45: *const c_void,
-    /// `NiAVObject::UpdateRigidDownwardPass` at 0xee0c90 (semantic, high); signature (low): `undefined UpdateRigidDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_46: *const c_void,
-    /// `NiAVObject::UpdateWorldBound` at 0xee1320 (semantic, high); signature (low): `undefined UpdateWorldBound(void)`
-    pub slot_47: *const c_void,
-    /// `NiSpotLight::vfunc_48` at 0xf16500 (rtti, high); signature (low): `undefined vfunc_48(NiSpotLight * this, longlong param_1)`
-    pub slot_48: *const c_void,
-    /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
-    /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
-    /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
-    /// `NiAVObject::vfunc_52` at 0xee0f60 (rtti, medium); signature (low): `undefined vfunc_52(void)`
-    pub slot_52: *const c_void,
-}
-impl NiSpotLight_vtable {
-    pub const ID: u64 = 237444;
-}
-
-/// `NiStandardAllocator::vftable` at 0x1a415c0, id 236882 (rtti, high); 10 slots.
-#[repr(C)]
-pub struct NiStandardAllocator_vtable {
-    /// `NiStandardAllocator::vdtor` at 0xeaea50 (layout_inference, medium); signature (low): `NiStandardAllocator * vdtor(NiStandardAllocator * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiStandardAllocator::vfunc_1` at 0xeaf760 (rtti, high); signature (low): `undefined1 * vfunc_1(NiStandardAllocator * this, ulonglong * param_1, longlong * param_2, int param_3, char param_4)`
-    pub slot_1: *const c_void,
-    /// `NiStandardAllocator::vfunc_2` at 0xeaf820 (rtti, high); signature (low): `undefined vfunc_2(NiStandardAllocator * this, longlong param_1, int param_2, ulonglong param_3)`
-    pub slot_2: *const c_void,
-    /// `NiStandardAllocator::vfunc_3` at 0xeaf890 (rtti, high); signature (low): `undefined1 * vfunc_3(NiStandardAllocator * this, longlong param_1, ulonglong * param_2, longlong * param_3, int param_4, char param_5, ulonglong param_6, undefined8 param_7, undefined4 param_8, undefined8 param_9)`
-    pub slot_3: *const c_void,
-    /// `NiStandardAllocator::vfunc_4` at 0xeafa60 (rtti, high); signature (low): `void * vfunc_4(NiStandardAllocator * this, ulonglong * param_1, byte * param_2, undefined8 param_3)`
-    pub slot_4: *const c_void,
-    /// `NiStandardAllocator::vfunc_5` at 0xeafb10 (rtti, high); signature (low): `undefined vfunc_5(NiStandardAllocator * this, void * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_5: *const c_void,
-    /// `NiStandardAllocator::vfunc_6` at 0xeafb80 (rtti, high); signature (low): `void * vfunc_6(NiStandardAllocator * this, void * param_1, size_t * param_2, byte * param_3, int param_4)`
-    pub slot_6: *const c_void,
-    /// `NiStandardAllocator::vfunc_7` at 0xeafc50 (rtti, high); signature (low): `undefined vfunc_7(NiStandardAllocator * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_7: *const c_void,
-    /// `NiStandardAllocator::vfunc_8` at 0xeafcd0 (rtti, high); signature (low): `undefined vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `NiStandardAllocator::vfunc_9` at 0xeafd30 (rtti, high); signature (low): `undefined1 vfunc_9(void)`
-    pub slot_9: *const c_void,
-}
-impl NiStandardAllocator_vtable {
-    pub const ID: u64 = 236882;
-}
-
-/// `NiStream::vftable` at 0x1a47188, id 237126 (rtti, high); 24 slots.
-#[repr(C)]
-pub struct NiStream_vtable {
-    /// `NiStream::vfunc_0` at 0xee9550 (rtti, high); signature (low): `NiStream * vfunc_0(NiStream * this, ulonglong param_1, longlong param_2, undefined * param_3)`
-    pub slot_0: *const c_void,
-    /// `NiStream::vfunc_1` at 0xee4300 (rtti, medium); signature (low): `ulonglong vfunc_1(NiStream * this, longlong * param_1)`
-    pub slot_1: *const c_void,
-    /// `NiStream::vfunc_2` at 0xee4230 (rtti, medium); signature (low): `undefined1 vfunc_2(NiStream * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_2: *const c_void,
-    /// `NiStream::vfunc_3` at 0xee4030 (rtti, medium); signature (low): `undefined1 vfunc_3(NiStream * this, char * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_3: *const c_void,
-    /// `NiStream::vfunc_4` at 0xee4350 (rtti, medium); signature (low): `undefined vfunc_4(NiStream * this, undefined8 param_1)`
-    pub slot_4: *const c_void,
-    /// `NiStream::vfunc_5` at 0xee4280 (rtti, medium); signature (low): `undefined1 vfunc_5(NiStream * this, undefined8 * param_1, undefined4 * param_2)`
-    pub slot_5: *const c_void,
-    /// `NiStream::vfunc_6` at 0xee4140 (rtti, medium); signature (low): `ulonglong vfunc_6(NiStream * this, char * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_6: *const c_void,
-    /// `NiStream::vfunc_7` at 0xee4710 (rtti, medium); signature (low): `undefined vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `NiStream::vfunc_8` at 0xee4c80 (rtti, medium); signature (low): `undefined8 vfunc_8(NiStream * this, longlong * param_1, ulonglong param_2, ulonglong param_3)`
-    pub slot_8: *const c_void,
-    /// `NiStream::vfunc_9` at 0xee4da0 (rtti, medium); signature (low): `undefined8 vfunc_9(NiStream * this, longlong * param_1, undefined8 param_2, ulonglong param_3)`
-    pub slot_9: *const c_void,
-    /// `NiStream::vfunc_10` at 0xee4f80 (rtti, medium); signature (low): `undefined vfunc_10(NiStream * this, longlong * param_1)`
-    pub slot_10: *const c_void,
-    /// `NiStream::vfunc_11` at 0xee5060 (rtti, medium); signature (low): `undefined4 vfunc_11(NiStream * this, longlong param_1)`
-    pub slot_11: *const c_void,
-    /// `NiStream::vfunc_12` at 0x19e930 (rtti, medium); signature (high): `undefined vfunc_12(NiStream * this)`
-    pub slot_12: *const c_void,
-    /// `NiStream::vfunc_13` at 0xee5ab0 (rtti, medium); signature (high): `undefined8 vfunc_13(NiStream * this)`
-    pub slot_13: *const c_void,
-    /// `NiStream::vfunc_14` at 0xee5ed0 (rtti, medium); signature (high): `undefined vfunc_14(NiStream * this)`
-    pub slot_14: *const c_void,
-    /// `NiStream::vfunc_15` at 0xee6190 (rtti, medium); signature (high): `undefined8 vfunc_15(NiStream * this)`
-    pub slot_15: *const c_void,
-    /// `NiStream::vfunc_16` at 0xee6670 (rtti, medium); signature (high): `undefined8 vfunc_16(NiStream * this)`
-    pub slot_16: *const c_void,
-    /// `NiStream::vfunc_17` at 0xee69c0 (rtti, medium); signature (high): `undefined vfunc_17(NiStream * this)`
-    pub slot_17: *const c_void,
-    /// `NiStream::vfunc_18` at 0xee6a20 (rtti, medium); signature (high): `undefined vfunc_18(NiStream * this)`
-    pub slot_18: *const c_void,
-    /// `NiStream::vfunc_19` at 0xee6bc0 (rtti, medium); signature (high): `undefined vfunc_19(NiStream * this)`
-    pub slot_19: *const c_void,
-    /// `NiStream::vfunc_20` at 0xee6c40 (rtti, medium); signature (high): `undefined8 vfunc_20(NiStream * this)`
-    pub slot_20: *const c_void,
-    /// `NiStream::vfunc_21` at 0xee6e40 (rtti, medium); signature (high): `ulonglong vfunc_21(NiStream * this)`
-    pub slot_21: *const c_void,
-    /// `NiStream::vfunc_22` at 0xee6ec0 (rtti, medium); signature (low): `undefined8 vfunc_22(NiStream * this, int param_1)`
-    pub slot_22: *const c_void,
-    /// `NiStream::vfunc_23` at 0xee6f60 (rtti, medium); signature (high): `undefined8 vfunc_23(NiStream * this)`
-    pub slot_23: *const c_void,
-}
-impl NiStream_vtable {
-    pub const ID: u64 = 237126;
-}
-
-/// `NiStream::BackgroundLoadProcedure::vftable` at 0x1a47090, id 237108 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct NiStream__BackgroundLoadProcedure_vtable {
-    /// `NiStream::BackgroundLoadProcedure::vdtor` at 0xee9510 (slot_propagation, medium); signature (low): `BackgroundLoadProcedure * vdtor(BackgroundLoadProcedure * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiStream::BackgroundLoadProcedure::vfunc_1` at 0xee4720 (rtti, high); signature (high): `undefined8 vfunc_1(BackgroundLoadProcedure * this)`
-    pub slot_1: *const c_void,
-}
-impl NiStream__BackgroundLoadProcedure_vtable {
-    pub const ID: u64 = 237108;
-}
-
-/// `NiStringExtraData::vftable` at 0x1a49908, id 237234 (rtti, high); 39 slots.
-#[repr(C)]
-pub struct NiStringExtraData_vtable {
-    /// `NiStringExtraData::vdtor` at 0xef73d0 (layout_inference, medium); signature (low): `NiStringExtraData * vdtor(NiStringExtraData * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `NiStringExtraData::vfunc_2` at 0xef7420 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
-    pub slot_12: *const c_void,
-    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `NiStringExtraData::vfunc_23` at 0xef6fb0 (rtti, high); signature (low): `NiExtraData * vfunc_23(NiStringExtraData * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_23: *const c_void,
-    /// `NiStringExtraData::vfunc_24` at 0xef70e0 (rtti, high); signature (low): `undefined vfunc_24(NiStringExtraData * this, longlong param_1)`
-    pub slot_24: *const c_void,
-    /// `NiStringExtraData::vfunc_25` at 0xef7120 (rtti, high); signature (untiered): `undefined vfunc_25(void)`
-    pub slot_25: *const c_void,
-    /// `NiStringExtraData::vfunc_26` at 0xef7130 (rtti, high); signature (low): `undefined1 vfunc_26(NiStringExtraData * this, longlong * param_1)`
-    pub slot_26: *const c_void,
-    /// `NiStringExtraData::vfunc_27` at 0xef7180 (rtti, high); signature (low): `undefined vfunc_27(NiStringExtraData * this, longlong param_1)`
-    pub slot_27: *const c_void,
-    /// `NiStringExtraData::vfunc_28` at 0xef71c0 (rtti, high); signature (low): `ulonglong vfunc_28(NiStringExtraData * this, longlong param_1)`
-    pub slot_28: *const c_void,
-    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
-    pub slot_29: *const c_void,
-    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
-    pub slot_30: *const c_void,
-    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
-    pub slot_31: *const c_void,
-    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
-    pub slot_32: *const c_void,
-    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
-    pub slot_33: *const c_void,
-    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
-    pub slot_34: *const c_void,
-    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
-    pub slot_35: *const c_void,
-    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
-    pub slot_36: *const c_void,
-    /// `NiExtraData::IsStreamable` at 0xef9b60 (semantic, medium); signature (low): `undefined1 IsStreamable(void)`
-    pub slot_37: *const c_void,
-    /// `NiExtraData::Slot38ReturnsTrue` at 0xef9b70 (semantic, low); signature (low): `undefined1 Slot38ReturnsTrue(void)`
-    pub slot_38: *const c_void,
-}
-impl NiStringExtraData_vtable {
-    pub const ID: u64 = 237234;
-}
-
-/// `NiStringPalette::vftable` at 0x1a5bac0, id 237790 (rtti, high); 37 slots.
-#[repr(C)]
-pub struct NiStringPalette_vtable {
-    /// `NiStringPalette::vdtor` at 0xf88720 (layout_inference, medium); signature (low): `NiStringPalette * vdtor(NiStringPalette * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `NiStringPalette::vfunc_2` at 0xf88780 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
-    pub slot_12: *const c_void,
-    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `NiAVObject::CreateClone` at 0xedc740 (semantic, high); signature (untiered): `NiObject * CreateClone(NiAVObject * this)`
-    pub slot_23: *const c_void,
-    /// `NiStringPalette::vfunc_24` at 0xf88360 (rtti, high); signature (low): `undefined vfunc_24(NiStringPalette * this, longlong param_1)`
-    pub slot_24: *const c_void,
-    /// `NiStringPalette::vfunc_25` at 0xf88440 (rtti, high); signature (untiered): `undefined vfunc_25(void)`
-    pub slot_25: *const c_void,
-    /// `NiStringPalette::vfunc_26` at 0xf88450 (rtti, high); signature (untiered): `undefined vfunc_26(NiStringPalette * this, longlong * param_1)`
-    pub slot_26: *const c_void,
-    /// `NiStringPalette::vfunc_27` at 0xf88460 (rtti, high); signature (low): `undefined vfunc_27(NiStringPalette * this, longlong param_1)`
-    pub slot_27: *const c_void,
-    /// `NiStringPalette::vfunc_28` at 0xf88530 (rtti, high); signature (low): `ulonglong vfunc_28(NiStringPalette * this, longlong * param_1)`
-    pub slot_28: *const c_void,
-    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
-    pub slot_29: *const c_void,
-    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
-    pub slot_30: *const c_void,
-    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
-    pub slot_31: *const c_void,
-    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
-    pub slot_32: *const c_void,
-    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
-    pub slot_33: *const c_void,
-    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
-    pub slot_34: *const c_void,
-    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
-    pub slot_35: *const c_void,
-    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
-    pub slot_36: *const c_void,
-}
-impl NiStringPalette_vtable {
-    pub const ID: u64 = 237790;
-}
-
-/// `NiStringsExtraData::vftable` at 0x1a483a0, id 237188 (rtti, high); 39 slots.
-#[repr(C)]
-pub struct NiStringsExtraData_vtable {
-    /// `NiStringsExtraData::vdtor` at 0xeeee30 (layout_inference, medium); signature (low): `NiStringsExtraData * vdtor(NiStringsExtraData * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `NiStringsExtraData::vfunc_2` at 0xeeeec0 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
-    pub slot_12: *const c_void,
-    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `NiStringsExtraData::vfunc_23` at 0xeee4f0 (rtti, high); signature (low): `NiExtraData * vfunc_23(NiStringsExtraData * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_23: *const c_void,
-    /// `NiStringsExtraData::vfunc_24` at 0xeee790 (rtti, high); signature (low): `undefined vfunc_24(NiStringsExtraData * this, longlong param_1)`
-    pub slot_24: *const c_void,
-    /// `NiStringsExtraData::vfunc_25` at 0xeee850 (rtti, high); signature (untiered): `undefined vfunc_25(void)`
-    pub slot_25: *const c_void,
-    /// `NiStringsExtraData::vfunc_26` at 0xeee860 (rtti, high); signature (untiered): `undefined8 vfunc_26(NiStringsExtraData * this, longlong * param_1)`
-    pub slot_26: *const c_void,
-    /// `NiStringsExtraData::vfunc_27` at 0xeee870 (rtti, high); signature (low): `undefined vfunc_27(NiStringsExtraData * this, longlong param_1)`
-    pub slot_27: *const c_void,
-    /// `NiStringsExtraData::vfunc_28` at 0xeee910 (rtti, high); signature (low): `undefined8 vfunc_28(NiStringsExtraData * this, longlong param_1)`
-    pub slot_28: *const c_void,
-    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
-    pub slot_29: *const c_void,
-    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
-    pub slot_30: *const c_void,
-    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
-    pub slot_31: *const c_void,
-    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
-    pub slot_32: *const c_void,
-    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
-    pub slot_33: *const c_void,
-    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
-    pub slot_34: *const c_void,
-    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
-    pub slot_35: *const c_void,
-    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
-    pub slot_36: *const c_void,
-    /// `NiExtraData::IsStreamable` at 0xef9b60 (semantic, medium); signature (low): `undefined1 IsStreamable(void)`
-    pub slot_37: *const c_void,
-    /// `NiExtraData::Slot38ReturnsTrue` at 0xef9b70 (semantic, low); signature (low): `undefined1 Slot38ReturnsTrue(void)`
-    pub slot_38: *const c_void,
-}
-impl NiStringsExtraData_vtable {
-    pub const ID: u64 = 237188;
-}
-
-/// `NiSwitchNode::vftable` at 0x1a480c8, id 237185 (rtti, high); 62 slots.
-#[repr(C)]
-pub struct NiSwitchNode_vtable {
-    /// `NiSwitchNode::vdtor` at 0xeee310 (slot_propagation, medium); signature (low): `NiSwitchNode * vdtor(NiSwitchNode * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `NiSwitchNode::vfunc_2` at 0xeee370 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `NiNode::AsNode` at 0x1b4d10 (semantic, high); signature (high): `NiNode * AsNode(NiNode * this)`
-    pub slot_3: *const c_void,
-    /// `NiSwitchNode::vfunc_4` at 0xeee380 (rtti, high); signature (high): `NiSwitchNode * vfunc_4(NiSwitchNode * this)`
-    pub slot_4: *const c_void,
-    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
-    pub slot_12: *const c_void,
-    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `NiSwitchNode::vfunc_23` at 0xeed250 (rtti, high); signature (low): `longlong * vfunc_23(NiSwitchNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_23: *const c_void,
-    /// `NiSwitchNode::vfunc_24` at 0xeed3c0 (rtti, high); signature (low): `undefined vfunc_24(NiSwitchNode * this, longlong param_1)`
-    pub slot_24: *const c_void,
-    /// `NiSwitchNode::vfunc_25` at 0xeed470 (rtti, high); signature (untiered): `undefined vfunc_25(NiSwitchNode * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_25: *const c_void,
-    /// `NiSwitchNode::vfunc_26` at 0xeed480 (rtti, high); signature (untiered): `undefined1 vfunc_26(NiSwitchNode * this, undefined8 param_1)`
-    pub slot_26: *const c_void,
-    /// `NiSwitchNode::vfunc_27` at 0xeed490 (rtti, high); signature (low): `undefined vfunc_27(NiSwitchNode * this, longlong * param_1)`
-    pub slot_27: *const c_void,
-    /// `NiSwitchNode::vfunc_28` at 0xeed530 (rtti, high); signature (low): `ulonglong vfunc_28(NiSwitchNode * this, longlong param_1)`
-    pub slot_28: *const c_void,
-    /// `NiNode::vfunc_29` at 0xee2f60 (rtti, medium); signature (low): `undefined vfunc_29(NiNode * this, longlong param_1)`
-    pub slot_29: *const c_void,
-    /// `NiObjectNET::PostLinkObject` at 0xeeb800 (semantic, low); signature (high): `undefined PostLinkObject(NiObjectNET * this)`
-    pub slot_30: *const c_void,
-    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
-    pub slot_31: *const c_void,
-    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
-    pub slot_32: *const c_void,
-    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
-    pub slot_33: *const c_void,
-    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
-    pub slot_34: *const c_void,
-    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
-    pub slot_35: *const c_void,
-    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
-    pub slot_36: *const c_void,
-    /// `NiSwitchNode::vfunc_37` at 0xeedb90 (rtti, high); signature (low): `undefined vfunc_37(NiSwitchNode * this, longlong param_1)`
-    pub slot_37: *const c_void,
-    /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
-    /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
-    /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
-    /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
-    /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
-    /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
-    /// `NiSwitchNode::vfunc_44` at 0xeedc40 (rtti, high); signature (low): `undefined vfunc_44(NiSwitchNode * this, undefined4 * param_1, uint param_2)`
-    pub slot_44: *const c_void,
-    /// `NiSwitchNode::vfunc_45` at 0xeedda0 (rtti, high); signature (low): `undefined vfunc_45(NiSwitchNode * this, undefined4 * param_1, uint param_2)`
-    pub slot_45: *const c_void,
-    /// `NiSwitchNode::vfunc_46` at 0xeedf20 (rtti, high); signature (low): `undefined vfunc_46(NiSwitchNode * this, undefined4 * param_1, uint param_2)`
-    pub slot_46: *const c_void,
-    /// `NiSwitchNode::vfunc_47` at 0xeee080 (rtti, high); signature (high): `undefined vfunc_47(NiSwitchNode * this)`
-    pub slot_47: *const c_void,
-    /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
-    /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
-    /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
-    /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
-    /// `NiSwitchNode::vfunc_52` at 0xeee100 (rtti, high); signature (low): `undefined vfunc_52(NiSwitchNode * this, longlong * param_1)`
-    pub slot_52: *const c_void,
-    /// `NiSwitchNode::vfunc_53` at 0xeed6e0 (rtti, high); signature (low): `undefined vfunc_53(NiSwitchNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
-    /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
-    /// `NiSwitchNode::vfunc_55` at 0xeed7d0 (rtti, high); signature (low): `undefined vfunc_55(NiSwitchNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
-    /// `NiSwitchNode::vfunc_56` at 0xeed780 (rtti, high); signature (low): `undefined vfunc_56(NiSwitchNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
-    /// `NiSwitchNode::vfunc_57` at 0xeed960 (rtti, high); signature (low): `undefined vfunc_57(NiSwitchNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
-    /// `NiSwitchNode::vfunc_58` at 0xeed910 (rtti, high); signature (low): `undefined vfunc_58(NiSwitchNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
-    /// `NiSwitchNode::vfunc_59` at 0xeedae0 (rtti, high); signature (low): `undefined vfunc_59(NiSwitchNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
-    /// `NiSwitchNode::vfunc_60` at 0xeeda90 (rtti, high); signature (high): `undefined vfunc_60(NiSwitchNode * this)`
-    pub slot_60: *const c_void,
-    /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
-}
-impl NiSwitchNode_vtable {
-    pub const ID: u64 = 237185;
-}
-
-/// `NiSwitchStringExtraData::vftable` at 0x1a4e950, id 237446 (rtti, high); 39 slots.
-#[repr(C)]
-pub struct NiSwitchStringExtraData_vtable {
-    /// `NiSwitchStringExtraData::vdtor` at 0xf16fb0 (layout_inference, medium); signature (low): `NiSwitchStringExtraData * vdtor(NiSwitchStringExtraData * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `NiSwitchStringExtraData::vfunc_2` at 0xf17040 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
-    pub slot_12: *const c_void,
-    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `NiSwitchStringExtraData::vfunc_23` at 0xf16660 (rtti, high); signature (low): `NiExtraData * vfunc_23(NiSwitchStringExtraData * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_23: *const c_void,
-    /// `NiSwitchStringExtraData::vfunc_24` at 0xf16930 (rtti, high); signature (low): `undefined vfunc_24(NiSwitchStringExtraData * this, longlong param_1)`
-    pub slot_24: *const c_void,
-    /// `NiSwitchStringExtraData::vfunc_25` at 0xf16a10 (rtti, high); signature (untiered): `undefined vfunc_25(void)`
-    pub slot_25: *const c_void,
-    /// `NiSwitchStringExtraData::vfunc_26` at 0xf16a20 (rtti, high); signature (untiered): `undefined8 vfunc_26(NiSwitchStringExtraData * this, longlong * param_1)`
-    pub slot_26: *const c_void,
-    /// `NiSwitchStringExtraData::vfunc_27` at 0xf16a30 (rtti, high); signature (low): `undefined vfunc_27(NiSwitchStringExtraData * this, longlong param_1)`
-    pub slot_27: *const c_void,
-    /// `NiSwitchStringExtraData::vfunc_28` at 0xf16b00 (rtti, high); signature (low): `ulonglong vfunc_28(NiSwitchStringExtraData * this, longlong param_1)`
-    pub slot_28: *const c_void,
-    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
-    pub slot_29: *const c_void,
-    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
-    pub slot_30: *const c_void,
-    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
-    pub slot_31: *const c_void,
-    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
-    pub slot_32: *const c_void,
-    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
-    pub slot_33: *const c_void,
-    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
-    pub slot_34: *const c_void,
-    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
-    pub slot_35: *const c_void,
-    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
-    pub slot_36: *const c_void,
-    /// `NiExtraData::IsStreamable` at 0xef9b60 (semantic, medium); signature (low): `undefined1 IsStreamable(void)`
-    pub slot_37: *const c_void,
-    /// `NiExtraData::Slot38ReturnsTrue` at 0xef9b70 (semantic, low); signature (low): `undefined1 Slot38ReturnsTrue(void)`
-    pub slot_38: *const c_void,
-}
-impl NiSwitchStringExtraData_vtable {
-    pub const ID: u64 = 237446;
-}
-
-/// `NiTArray<BGSAddonNode*___ptr64,NiTMallocInterface<BGSAddonNode*___ptr64>_>::vftable` at 0x17f5d88, id 187466 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct NiTArray_BGSAddonNode____ptr64_NiTMallocInterface_BGSAddonNode____ptr64___vtable {
-    /// `NiTArray<BGSAddonNode*___ptr64,NiTMallocInterface<BGSAddonNode*___ptr64>_>::vdtor` at 0x1c6ff0 (layout_inference, medium); signature (low): `NiTArray<BGSAddonNode*___ptr64,NiTMallocInterface<BGSAddonNode*___ptr64>_> * vdtor(NiTArray<BGSAddonNode*___ptr64,NiTMallocInterface<BGSAddonNode*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-}
-impl NiTArray_BGSAddonNode____ptr64_NiTMallocInterface_BGSAddonNode____ptr64___vtable {
-    pub const ID: u64 = 187466;
-}
-
-/// `NiTArray<BGSCameraPath*___ptr64,NiTMallocInterface<BGSCameraPath*___ptr64>_>::vftable` at 0x182cf58, id 190460 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct NiTArray_BGSCameraPath____ptr64_NiTMallocInterface_BGSCameraPath____ptr64___vtable {
-    /// `NiTArray<BGSCameraPath*___ptr64,NiTMallocInterface<BGSCameraPath*___ptr64>_>::vdtor` at 0x3184a0 (layout_inference, medium); signature (low): `NiTArray<BGSCameraPath*___ptr64,NiTMallocInterface<BGSCameraPath*___ptr64>_> * vdtor(NiTArray<BGSCameraPath*___ptr64,NiTMallocInterface<BGSCameraPath*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-}
-impl NiTArray_BGSCameraPath____ptr64_NiTMallocInterface_BGSCameraPath____ptr64___vtable {
-    pub const ID: u64 = 190460;
-}
-
-/// `NiTArray<BSAnimNoteListener::BSAnimReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteListener::BSAnimReceiverType*___ptr64>_>::vftable` at 0x1a55828, id 237675 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct NiTArray_BSAnimNoteListener__BSAnimReceiverType____ptr64_NiTMallocInterface_BSAnimNoteListener___4e46c9b8682f_vtable {
-    /// `NiTArray<BSAnimNoteListener::BSAnimReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteListener::BSAnimReceiverType*___ptr64>_>::vdtor` at 0xf6a6f0 (layout_inference, medium); signature (low): `NiTArray<BSAnimNoteListener::BSAnimReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteListener::BSAnimReceiverType*___ptr64>_> * vdtor(NiTArray<BSAnimNoteListener::BSAnimReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteListener::BSAnimReceiverType*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-}
-impl NiTArray_BSAnimNoteListener__BSAnimReceiverType____ptr64_NiTMallocInterface_BSAnimNoteListener___4e46c9b8682f_vtable {
-    pub const ID: u64 = 237675;
-}
-
-/// `NiTArray<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64>_>::vftable` at 0x1803408, id 188386 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct NiTArray_BSAnimNoteReceiver__BSAnimNoteReceiverType____ptr64_NiTMallocInterface_BSAnimNoteReceiv_05209fee2a29_vtable {
-    /// `NiTArray<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64>_>::vdtor` at 0x221420 (layout_inference, medium); signature (low): `NiTArray<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64>_> * vdtor(NiTArray<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-}
-impl NiTArray_BSAnimNoteReceiver__BSAnimNoteReceiverType____ptr64_NiTMallocInterface_BSAnimNoteReceiv_05209fee2a29_vtable {
-    pub const ID: u64 = 188386;
-}
-
-/// `NiTArray<BSGraphics::TextureFilterMode,NiTMallocInterface<BSGraphics::TextureFilterMode>_>::vftable` at 0x1b40a18, id 254772 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct NiTArray_BSGraphics__TextureFilterMode_NiTMallocInterface_BSGraphics__TextureFilterMode___vtable {
-    /// `NiTArray<BSGraphics::TextureFilterMode,NiTMallocInterface<BSGraphics::TextureFilterMode>_>::vdtor` at 0x152b430 (layout_inference, medium); signature (low): `NiTArray<BSGraphics::TextureFilterMode,NiTMallocInterface<BSGraphics::TextureFilterMode>_> * vdtor(NiTArray<BSGraphics::TextureFilterMode,NiTMallocInterface<BSGraphics::TextureFilterMode>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-}
-impl NiTArray_BSGraphics__TextureFilterMode_NiTMallocInterface_BSGraphics__TextureFilterMode___vtable {
-    pub const ID: u64 = 254772;
-}
-
-/// `NiTArray<CombatGroup*___ptr64,NiTMallocInterface<CombatGroup*___ptr64>_>::vftable` at 0x1953fd0, id 211983 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct NiTArray_CombatGroup____ptr64_NiTMallocInterface_CombatGroup____ptr64___vtable {
-    /// `NiTArray<CombatGroup*___ptr64,NiTMallocInterface<CombatGroup*___ptr64>_>::vdtor` at 0x8549c0 (layout_inference, medium); signature (low): `NiTArray<CombatGroup*___ptr64,NiTMallocInterface<CombatGroup*___ptr64>_> * vdtor(NiTArray<CombatGroup*___ptr64,NiTMallocInterface<CombatGroup*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-}
-impl NiTArray_CombatGroup____ptr64_NiTMallocInterface_CombatGroup____ptr64___vtable {
-    pub const ID: u64 = 211983;
-}
-
-/// `NiTArray<ImageSpaceEffect*___ptr64,NiTMallocInterface<ImageSpaceEffect*___ptr64>_>::vftable` at 0x1b32938, id 253080 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct NiTArray_ImageSpaceEffect____ptr64_NiTMallocInterface_ImageSpaceEffect____ptr64___vtable {
-    /// `NiTArray<ImageSpaceEffect*___ptr64,NiTMallocInterface<ImageSpaceEffect*___ptr64>_>::vdtor` at 0x1507c20 (layout_inference, medium); signature (low): `NiTArray<ImageSpaceEffect*___ptr64,NiTMallocInterface<ImageSpaceEffect*___ptr64>_> * vdtor(NiTArray<ImageSpaceEffect*___ptr64,NiTMallocInterface<ImageSpaceEffect*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-}
-impl NiTArray_ImageSpaceEffect____ptr64_NiTMallocInterface_ImageSpaceEffect____ptr64___vtable {
-    pub const ID: u64 = 253080;
-}
-
-/// `NiTArray<ImageSpaceEffect::EffectInput*___ptr64,NiTMallocInterface<ImageSpaceEffect::EffectInput*___ptr64>_>::vftable` at 0x1b48800, id 255179 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct NiTArray_ImageSpaceEffect__EffectInput____ptr64_NiTMallocInterface_ImageSpaceEffect__EffectInput____ptr64___vtable {
-    /// `NiTArray<ImageSpaceEffect::EffectInput*___ptr64,NiTMallocInterface<ImageSpaceEffect::EffectInput*___ptr64>_>::vdtor` at 0x1554af0 (layout_inference, medium); signature (low): `NiTArray<ImageSpaceEffect::EffectInput*___ptr64,NiTMallocInterface<ImageSpaceEffect::EffectInput*___ptr64>_> * vdtor(NiTArray<ImageSpaceEffect::EffectInput*___ptr64,NiTMallocInterface<ImageSpaceEffect::EffectInput*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-}
-impl NiTArray_ImageSpaceEffect__EffectInput____ptr64_NiTMallocInterface_ImageSpaceEffect__EffectInput____ptr64___vtable {
-    pub const ID: u64 = 255179;
-}
-
-/// `NiTArray<ImageSpaceEffectParam*___ptr64,NiTMallocInterface<ImageSpaceEffectParam*___ptr64>_>::vftable` at 0x1b487c0, id 255171 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct NiTArray_ImageSpaceEffectParam____ptr64_NiTMallocInterface_ImageSpaceEffectParam____ptr64___vtable {
-    /// `NiTArray<ImageSpaceEffectParam*___ptr64,NiTMallocInterface<ImageSpaceEffectParam*___ptr64>_>::vdtor` at 0x1554b40 (layout_inference, medium); signature (low): `NiTArray<ImageSpaceEffectParam*___ptr64,NiTMallocInterface<ImageSpaceEffectParam*___ptr64>_> * vdtor(NiTArray<ImageSpaceEffectParam*___ptr64,NiTMallocInterface<ImageSpaceEffectParam*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-}
-impl NiTArray_ImageSpaceEffectParam____ptr64_NiTMallocInterface_ImageSpaceEffectParam____ptr64___vtable {
-    pub const ID: u64 = 255171;
-}
-
-/// `NiTArray<ImageSpaceTexture*___ptr64,NiTMallocInterface<ImageSpaceTexture*___ptr64>_>::vftable` at 0x1b487e0, id 255175 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct NiTArray_ImageSpaceTexture____ptr64_NiTMallocInterface_ImageSpaceTexture____ptr64___vtable {
-    /// `NiTArray<ImageSpaceTexture*___ptr64,NiTMallocInterface<ImageSpaceTexture*___ptr64>_>::vdtor` at 0x1554b90 (layout_inference, medium); signature (low): `NiTArray<ImageSpaceTexture*___ptr64,NiTMallocInterface<ImageSpaceTexture*___ptr64>_> * vdtor(NiTArray<ImageSpaceTexture*___ptr64,NiTMallocInterface<ImageSpaceTexture*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-}
-impl NiTArray_ImageSpaceTexture____ptr64_NiTMallocInterface_ImageSpaceTexture____ptr64___vtable {
-    pub const ID: u64 = 255175;
 }
 

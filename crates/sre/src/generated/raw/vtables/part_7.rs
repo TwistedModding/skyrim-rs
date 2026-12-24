@@ -7,6 +7,374 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `BSPlatform::BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,int)>_>::vftable` at 0x1ad81b8, id 248190 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct BSPlatform__BSAsyncRequest_std__function_void___cdecl_BSPlatform__BNetResult_unsigned___int64_int___vtable {
+    /// `BSPlatform::BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,int)>_>::vdtor` at 0x12acf80 (slot_propagation, medium); signature (low): `BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,int)>_> * vdtor(BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,int)>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `BSPlatform::BSAsyncRequestBase::vfunc_1` at 0x1284250 (rtti, medium); signature (high): `undefined vfunc_1(BSAsyncRequestBase * this)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `BSPlatform::BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,int)>_>::vfunc_2` at 0x12ae4a0 (rtti, high); signature (low): `undefined vfunc_2(BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,int)>_> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+}
+impl BSPlatform__BSAsyncRequest_std__function_void___cdecl_BSPlatform__BNetResult_unsigned___int64_int___vtable {
+    pub const ID: u64 = 248190;
+}
+
+/// `BSPlatform::BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,std::shared_ptr<void>,unsigned___int64)>_>::vftable` at 0x1ae3f88, id 466159 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct BSPlatform__BSAsyncRequest_std__function_void___cdecl_BSPlatform__BNetResult_unsigned___int64_st_38c16f79a11f_vtable {
+    /// `BSPlatform::BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,std::shared_ptr<void>,unsigned___int64)>_>::vdtor` at 0x12ebd80 (slot_propagation, medium); signature (low): `BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,std::shared_ptr<void>,unsigned___int64)>_> * vdtor(BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,std::shared_ptr<void>,unsigned___int64)>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `BSPlatform::BSAsyncRequestBase::vfunc_1` at 0x1284250 (rtti, medium); signature (high): `undefined vfunc_1(BSAsyncRequestBase * this)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `BSPlatform::BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,std::shared_ptr<void>,unsigned___int64)>_>::vfunc_2` at 0x12ec050 (rtti, high); signature (low): `undefined vfunc_2(BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,std::shared_ptr<void>,unsigned___int64)>_> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+}
+impl BSPlatform__BSAsyncRequest_std__function_void___cdecl_BSPlatform__BNetResult_unsigned___int64_st_38c16f79a11f_vtable {
+    pub const ID: u64 = 466159;
+}
+
+/// `BSPlatform::BSAsyncRequestBase::vftable` at 0x1ad9258, id 246981 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct BSPlatform__BSAsyncRequestBase_vtable {
+    /// `BSPlatform::BSAsyncRequestBase::vdtor` at 0x12b3860 (layout_inference, medium); signature (low): `BSAsyncRequestBase * vdtor(BSAsyncRequestBase * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `BSPlatform::BSAsyncRequestBase::vfunc_1` at 0x1284250 (rtti, medium); signature (high): `undefined vfunc_1(BSAsyncRequestBase * this)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `BSPlatform::BSAsyncRequestBase::vfunc_2` at 0x1283690 (rtti, high); signature (low): `undefined vfunc_2(BSAsyncRequestBase * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+}
+impl BSPlatform__BSAsyncRequestBase_vtable {
+    pub const ID: u64 = 246981;
+}
+
+/// `BSPlatform::BSBNETFile::download::vftable` at 0x1ad3d28, id 466174 (rtti, high); 8 slots.
+#[repr(C)]
+pub struct BSPlatform__BSBNETFile__download_vtable {
+    /// `BSPlatform::BSBNETFile::download::vdtor` at 0x1294530 (layout_inference, medium); signature (low): `download * vdtor(download * this, undefined1 * param_1, undefined1 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `BSPlatform::BSBNETFile::download::vfunc_5` at 0x1292e50 (rtti, high); signature (low): `undefined vfunc_5(download * this, undefined1 * param_1, undefined1 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_7: *const c_void,
+}
+impl BSPlatform__BSBNETFile__download_vtable {
+    pub const ID: u64 = 466174;
+}
+
+/// `BSPlatform::BSBNETFile::marketplaceDownload::vftable` at 0x1ad3dd0, id 466176 (rtti, high); 8 slots.
+#[repr(C)]
+pub struct BSPlatform__BSBNETFile__marketplaceDownload_vtable {
+    /// `BSPlatform::BSBNETFile::marketplaceDownload::vdtor` at 0x12945b0 (slot_propagation, medium); signature (low): `marketplaceDownload * vdtor(marketplaceDownload * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `BSPlatform::BSBNETFile::marketplaceDownload::vfunc_1` at 0x1295360 (rtti, high); signature (low): `longlong vfunc_1(marketplaceDownload * this, undefined8 param_1, longlong * param_2)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `BSPlatform::BSBNETFile::marketplaceDownload::vfunc_2` at 0x1296270 (rtti, high); signature (low): `longlong vfunc_2(marketplaceDownload * this, longlong param_1, longlong param_2, longlong * param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `BSPlatform::BSBNETFile::marketplaceDownload::vfunc_3` at 0x1296550 (rtti, high); signature (low): `undefined vfunc_3(marketplaceDownload * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `BSPlatform::BSBNETFile::marketplaceDownload::vfunc_4` at 0x1295180 (rtti, high); signature (low): `undefined vfunc_4(marketplaceDownload * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `BSPlatform::BSBNETFile::marketplaceDownload::vfunc_5` at 0x12948f0 (rtti, high); signature (low): `undefined vfunc_5(marketplaceDownload * this, undefined8 param_1, undefined1 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+    /// `BSPlatform::BSBNETFile::marketplaceDownload::vfunc_6` at 0x1296500 (rtti, high); signature (low): `undefined vfunc_6(marketplaceDownload * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
+    /// `BSPlatform::BSBNETFile::marketplaceDownload::vfunc_7` at 0x1295f80 (rtti, high); signature (high): `bool vfunc_7(marketplaceDownload * this)`
+    #[doc(hidden)]
+    pub __slot_7: *const c_void,
+}
+impl BSPlatform__BSBNETFile__marketplaceDownload_vtable {
+    pub const ID: u64 = 466176;
+}
+
+/// `BSPlatform::BSBNETFile::marketplaceDownload::marketplaceModDownload::marketplaceDownloadRequest::vftable` at 0x1ad3d70, id 536904 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct BSPlatform__BSBNETFile__marketplaceDownload__marketplaceModDownload__marketplaceDownloadRequest_vtable {
+    /// `BSPlatform::BSBNETFile::marketplaceDownload::marketplaceModDownload::marketplaceDownloadRequest::vdtor` at 0x12945f0 (layout_inference, medium); signature (low): `marketplaceDownloadRequest * vdtor(marketplaceDownloadRequest * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `BSPlatform::BSAsyncRequestBase::vfunc_1` at 0x1284250 (rtti, medium); signature (high): `undefined vfunc_1(BSAsyncRequestBase * this)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `BSPlatform::BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,char_const*___ptr64)>_>::vfunc_2` at 0x1283610 (rtti, medium); signature (low): `undefined vfunc_2(BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,char_const*___ptr64)>_> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+}
+impl BSPlatform__BSBNETFile__marketplaceDownload__marketplaceModDownload__marketplaceDownloadRequest_vtable {
+    pub const ID: u64 = 536904;
+}
+
+/// `BSPlatform::BSBNETFile::marketplaceDownload::marketplaceModStream::marketplaceStreamRequest::vftable` at 0x1ad3db0, id 536908 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct BSPlatform__BSBNETFile__marketplaceDownload__marketplaceModStream__marketplaceStreamRequest_vtable {
+    /// `BSPlatform::BSBNETFile::marketplaceDownload::marketplaceModStream::marketplaceStreamRequest::vdtor` at 0x1294730 (layout_inference, medium); signature (low): `marketplaceStreamRequest * vdtor(marketplaceStreamRequest * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `BSPlatform::BSAsyncRequestBase::vfunc_1` at 0x1284250 (rtti, medium); signature (high): `undefined vfunc_1(BSAsyncRequestBase * this)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `BSPlatform::BSBNETFile::marketplaceDownload::marketplaceModStream::marketplaceStreamRequest::vfunc_2` at 0x1294800 (rtti, high); signature (low): `undefined vfunc_2(marketplaceStreamRequest * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+}
+impl BSPlatform__BSBNETFile__marketplaceDownload__marketplaceModStream__marketplaceStreamRequest_vtable {
+    pub const ID: u64 = 536908;
+}
+
+/// `BSPlatform::BSBNETImage::vftable` at 0x1ae3ee8, id 422303 (rtti, high); 7 slots.
+#[repr(C)]
+pub struct BSPlatform__BSBNETImage_vtable {
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `BSPlatform::BSBNETImage::vdtor` at 0x12ebf10 (layout_inference, medium); signature (low): `BSBNETImage * vdtor(BSBNETImage * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+    /// `BSPlatform::BSBNETImage::vfunc_6` at 0x12ea8a0 (rtti, high); signature (high): `undefined vfunc_6(BSBNETImage * this)`
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
+}
+impl BSPlatform__BSBNETImage_vtable {
+    pub const ID: u64 = 422303;
+}
+
+/// `BSPlatform::BSBethesdaPlatform::vftable` at 0x1acd4c0, id 246930 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct BSPlatform__BSBethesdaPlatform_vtable {
+    /// `BSPlatform::BSBethesdaPlatform::vfunc_0` at 0x1259b90 (rtti, high); signature (low): `BSBethesdaPlatform * vfunc_0(BSBethesdaPlatform * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+}
+impl BSPlatform__BSBethesdaPlatform_vtable {
+    pub const ID: u64 = 246930;
+}
+
+/// `BSPlatform::BSDownloadRequest::vftable` at 0x1ad9298, id 248340 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct BSPlatform__BSDownloadRequest_vtable {
+    /// `BSPlatform::BSDownloadRequest::vdtor` at 0x12b38c0 (slot_propagation, medium); signature (low): `BSDownloadRequest * vdtor(BSDownloadRequest * this, void * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `BSPlatform::BSAsyncRequestBase::vfunc_1` at 0x1284250 (rtti, medium); signature (high): `undefined vfunc_1(BSAsyncRequestBase * this)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `BSPlatform::BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,char_const*___ptr64)>_>::vfunc_2` at 0x1283610 (rtti, medium); signature (low): `undefined vfunc_2(BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64,char_const*___ptr64)>_> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+}
+impl BSPlatform__BSDownloadRequest_vtable {
+    pub const ID: u64 = 248340;
+}
+
+/// `BSPlatform::BSMarketplaceImage::vftable` at 0x1ae3f28, id 422307 (rtti, high); 7 slots.
+#[repr(C)]
+pub struct BSPlatform__BSMarketplaceImage_vtable {
+    /// `BSPlatform::BSMarketplaceImage::vfunc_0` at 0x12ec2d0 (rtti, high); signature (high): `ulonglong vfunc_0(BSMarketplaceImage * this)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `BSPlatform::BSMarketplaceImage::vfunc_1` at 0x12eacb0 (rtti, high); signature (low): `longlong vfunc_1(BSMarketplaceImage * this, int param_1, uint param_2, longlong * param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `BSPlatform::BSMarketplaceImage::vfunc_2` at 0x12eac20 (rtti, high); signature (low): `undefined8 vfunc_2(BSMarketplaceImage * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `BSPlatform::BSMarketplaceImage::vfunc_3` at 0x12ea910 (rtti, high); signature (low): `longlong vfunc_3(BSMarketplaceImage * this, BSAsyncRequestBase_vtbl * param_1, longlong param_2, longlong * param_3)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `BSPlatform::BSMarketplaceImage::vfunc_4` at 0x12ebc50 (rtti, high); signature (low): `ulonglong vfunc_4(BSMarketplaceImage * this, undefined8 param_1)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `BSPlatform::BSMarketplaceImage::vdtor` at 0x12ebfa0 (layout_inference, medium); signature (low): `BSMarketplaceImage * vdtor(BSMarketplaceImage * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+    /// `BSPlatform::BSMarketplaceImage::vfunc_6` at 0x12ec090 (rtti, high); signature (low): `undefined vfunc_6(BSMarketplaceImage * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
+}
+impl BSPlatform__BSMarketplaceImage_vtable {
+    pub const ID: u64 = 422307;
+}
+
+/// `BSPlatform::BSMarketplaceUploader::vftable` at 0x1ae1708, id 467101 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct BSPlatform__BSMarketplaceUploader_vtable {
+    /// `BSPlatform::BSMarketplaceUploader::vdtor` at 0x12d22b0 (layout_inference, medium); signature (low): `BSMarketplaceUploader * vdtor(BSMarketplaceUploader * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+}
+impl BSPlatform__BSMarketplaceUploader_vtable {
+    pub const ID: u64 = 467101;
+}
+
+/// `BSPlatform::BSUploadRequest::vftable` at 0x1ad9278, id 248338 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct BSPlatform__BSUploadRequest_vtable {
+    /// `BSPlatform::BSUploadRequest::vdtor` at 0x12b39b0 (slot_propagation, medium); signature (low): `BSUploadRequest * vdtor(BSUploadRequest * this, void * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `BSPlatform::BSAsyncRequestBase::vfunc_1` at 0x1284250 (rtti, medium); signature (high): `undefined vfunc_1(BSAsyncRequestBase * this)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `BSPlatform::BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64)>_>::vfunc_2` at 0x129a820 (rtti, medium); signature (low): `undefined vfunc_2(BSAsyncRequest<std::function<void___cdecl(BSPlatform::BNetResult,unsigned___int64)>_> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+}
+impl BSPlatform__BSUploadRequest_vtable {
+    pub const ID: u64 = 248338;
+}
+
+/// `BSPlatform::BSUploadWithProgressRequest::vftable` at 0x1ad92b8, id 466719 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct BSPlatform__BSUploadWithProgressRequest_vtable {
+    /// `BSPlatform::BSUploadWithProgressRequest::vdtor` at 0x12b3a80 (layout_inference, medium); signature (low): `BSUploadWithProgressRequest * vdtor(BSUploadWithProgressRequest * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `BSPlatform::BSUploadWithProgressRequest::vfunc_1` at 0x12b3ae0 (rtti, high); signature (high): `float vfunc_1(BSUploadWithProgressRequest * this)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `BSPlatform::BSUploadWithProgressRequest::vfunc_2` at 0x12b3ac0 (rtti, high); signature (low): `undefined vfunc_2(BSUploadWithProgressRequest * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+}
+impl BSPlatform__BSUploadWithProgressRequest_vtable {
+    pub const ID: u64 = 466719;
+}
+
+/// `BSPlatform::BSUserContent::vftable` at 0x18f0928, id 422142 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct BSPlatform__BSUserContent_vtable {
+    /// `BSPlatform::BSUserContent::vfunc_0` at 0x585a10 (rtti, high); signature (low): `BSUserContent * vfunc_0(BSUserContent * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `BSPlatform::BSUserContent::vfunc_1` at 0x125e550 (rtti, high); signature (low): `undefined vfunc_1(BSUserContent * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl BSPlatform__BSUserContent_vtable {
+    pub const ID: u64 = 422142;
+}
+
+/// `BSPlatform::BSUserContentCollection::vftable` at 0x18f3728, id 465027 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct BSPlatform__BSUserContentCollection_vtable {
+    /// `BSPlatform::BSUserContentCollection::vfunc_0` at 0x5ad950 (rtti, high); signature (low): `BSUserContentCollection * vfunc_0(BSUserContentCollection * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+}
+impl BSPlatform__BSUserContentCollection_vtable {
+    pub const ID: u64 = 465027;
+}
+
+/// `BSPlatform::BSUserContentOperations::vftable` at 0x1adfc20, id 466851 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct BSPlatform__BSUserContentOperations_vtable {
+    /// `BSPlatform::BSUserContentOperations::vdtor` at 0x12c9930 (layout_inference, medium); signature (low): `BSUserContentOperations * vdtor(BSUserContentOperations * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+}
+impl BSPlatform__BSUserContentOperations_vtable {
+    pub const ID: u64 = 466851;
+}
+
+/// `BSPlatform::BSUserContentSearcherAgent::vftable` at 0x1aef540, id 467953 (rtti, high); 16 slots.
+#[repr(C)]
+pub struct BSPlatform__BSUserContentSearcherAgent_vtable {
+    /// `BSPlatform::BSUserContentSearcherAgent::vdtor` at 0x1338c70 (layout_inference, medium); signature (low): `BSUserContentSearcherAgent * vdtor(BSUserContentSearcherAgent * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_1` at 0x132b310 (rtti, high); signature (low): `longlong vfunc_1(BSUserContentSearcherAgent * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_2` at 0x132b5d0 (rtti, high); signature (low): `longlong vfunc_2(BSUserContentSearcherAgent * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_3` at 0x132b910 (rtti, high); signature (low): `longlong vfunc_3(BSUserContentSearcherAgent * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_4` at 0x132bcb0 (rtti, high); signature (low): `undefined8 vfunc_4(BSUserContentSearcherAgent * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_5` at 0x132be60 (rtti, high); signature (low): `longlong vfunc_5(BSUserContentSearcherAgent * this, longlong * param_1, longlong * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_6` at 0x132c360 (rtti, high); signature (low): `longlong vfunc_6(BSUserContentSearcherAgent * this, undefined8 * param_1, longlong * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_7` at 0x132c840 (rtti, high); signature (low): `longlong vfunc_7(BSUserContentSearcherAgent * this, char * param_1, char * param_2, longlong * param_3)`
+    #[doc(hidden)]
+    pub __slot_7: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_8` at 0x132d250 (rtti, high); signature (low): `longlong vfunc_8(BSUserContentSearcherAgent * this, undefined8 param_1, Callback<bnet::UniquePtr<bnet::Mods::ListContentResponse>,bnet::HttpResponseInfo>_vtbl * param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_9` at 0x132d640 (rtti, high); signature (low): `longlong vfunc_9(BSUserContentSearcherAgent * this, char * param_1, undefined1 * * param_2, Callback<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>_vtbl * * param_3)`
+    #[doc(hidden)]
+    pub __slot_9: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_10` at 0x132d840 (rtti, high); signature (low): `longlong vfunc_10(BSUserContentSearcherAgent * this, char * param_1, undefined1 * * param_2, Callback<bnet::UniquePtr<bnet::Mods::Bundle>,bnet::HttpResponseInfo>_vtbl * * param_3)`
+    #[doc(hidden)]
+    pub __slot_10: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_11` at 0x132da40 (rtti, high); signature (low): `undefined8 vfunc_11(BSUserContentSearcherAgent * this, undefined8 param_1, longlong * param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_11: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_12` at 0x132dae0 (rtti, high); signature (low): `longlong vfunc_12(BSUserContentSearcherAgent * this, longlong * param_1, longlong * param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_12: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_13` at 0x132e070 (rtti, high); signature (low): `longlong vfunc_13(BSUserContentSearcherAgent * this, longlong * param_1)`
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_14` at 0x132e340 (rtti, high); signature (low): `longlong vfunc_14(BSUserContentSearcherAgent * this, char * param_1, undefined1 * * param_2, Callback<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>_vtbl * * param_3)`
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
+    /// `BSPlatform::BSUserContentSearcherAgent::vfunc_15` at 0x132e580 (rtti, high); signature (low): `longlong vfunc_15(BSUserContentSearcherAgent * this, longlong * param_1, BSAsyncRequestBase * * param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_15: *const c_void,
+}
+impl BSPlatform__BSUserContentSearcherAgent_vtable {
+    pub const ID: u64 = 467953;
+}
+
 /// `BSPlayerDistanceCheckController::vftable` at 0x1922cb8, id 207880 (rtti, high); 47 slots.
 #[repr(C)]
 pub struct BSPlayerDistanceCheckController_vtable {
@@ -327,53 +695,77 @@ pub struct BSPortalSharedNode_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiNode::vfunc_44` at 0xee24d0 (rtti, medium); signature (low): `undefined vfunc_44(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiNode::vfunc_45` at 0xee2680 (rtti, medium); signature (low): `undefined vfunc_45(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiNode::vfunc_46` at 0xee2a40 (rtti, medium); signature (low): `undefined vfunc_46(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiNode::vfunc_47` at 0xee2920 (rtti, medium); signature (high): `undefined vfunc_47(NiNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `BSPortalSharedNode::vfunc_52` at 0xfe9e20 (rtti, high); signature (low): `undefined vfunc_52(BSPortalSharedNode * this, BSPortalSharedNode * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
 }
 impl BSPortalSharedNode_vtable {
     pub const ID: u64 = 238387;
@@ -1189,55 +1581,80 @@ pub struct BSRangeNode_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiNode::vfunc_44` at 0xee24d0 (rtti, medium); signature (low): `undefined vfunc_44(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiNode::vfunc_45` at 0xee2680 (rtti, medium); signature (low): `undefined vfunc_45(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiNode::vfunc_46` at 0xee2a40 (rtti, medium); signature (low): `undefined vfunc_46(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiNode::vfunc_47` at 0xee2920 (rtti, medium); signature (high): `undefined vfunc_47(NiNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiNode::OnVisible` at 0xee2cc0 (semantic, high); signature (low): `undefined OnVisible(NiNode * this, longlong * param_1)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
     /// `BSRangeNode::vfunc_62` at 0xfdd8c0 (rtti, medium); signature (high): `undefined vfunc_62(BSRangeNode * this)`
-    pub slot_62: *const c_void,
+    #[doc(hidden)]
+    pub __slot_62: *const c_void,
 }
 impl BSRangeNode_vtable {
     pub const ID: u64 = 238278;
@@ -2668,7 +3085,8 @@ impl BSSaveDataSystemUtility_vtable {
 #[repr(C)]
 pub struct BSSaveDataSystemUtility__Entry_vtable {
     /// `BSSaveDataSystemUtility::Entry::vfunc_0` at 0x159bbc0 (rtti, high); signature (low): `undefined vfunc_0(Entry * this, undefined1 * param_1)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
 }
 impl BSSaveDataSystemUtility__Entry_vtable {
     pub const ID: u64 = 255923;
@@ -2879,59 +3297,86 @@ pub struct BSSceneGraph_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiNode::vfunc_44` at 0xee24d0 (rtti, medium); signature (low): `undefined vfunc_44(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiNode::vfunc_45` at 0xee2680 (rtti, medium); signature (low): `undefined vfunc_45(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiNode::vfunc_46` at 0xee2a40 (rtti, medium); signature (low): `undefined vfunc_46(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiNode::vfunc_47` at 0xee2920 (rtti, medium); signature (high): `undefined vfunc_47(NiNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiNode::OnVisible` at 0xee2cc0 (semantic, high); signature (low): `undefined OnVisible(NiNode * this, longlong * param_1)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
     /// `BSSceneGraph::GetFarDistance` at 0xff4b70 (semantic, high); signature (high): `float GetFarDistance(BSSceneGraph * this)`
-    pub slot_62: *const c_void,
+    #[doc(hidden)]
+    pub __slot_62: *const c_void,
     /// `BSSceneGraph::GetNearDistance` at 0xff4bb0 (semantic, high); signature (untiered): `float GetNearDistance(BSSceneGraph * this)`
-    pub slot_63: *const c_void,
+    #[doc(hidden)]
+    pub __slot_63: *const c_void,
     /// `BSSceneGraph::vfunc_64` at 0xff4bc0 (rtti, medium); signature (medium): `undefined vfunc_64(BSSceneGraph * this, float param_1)`
-    pub slot_64: *const c_void,
+    #[doc(hidden)]
+    pub __slot_64: *const c_void,
 }
 impl BSSceneGraph_vtable {
     pub const ID: u64 = 238492;
@@ -3763,111 +4208,164 @@ pub struct BSScript__IVirtualMachine_vtable {
     /// `BSScript::IVirtualMachine::vdtor` at 0x1497090 (layout_inference, medium); signature (low): `IVirtualMachine * vdtor(IVirtualMachine * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
     pub slot_0: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_2: *const c_void,
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_3: *const c_void,
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_4: *const c_void,
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_5: *const c_void,
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_6: *const c_void,
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_7: *const c_void,
+    #[doc(hidden)]
+    pub __slot_7: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_9: *const c_void,
+    #[doc(hidden)]
+    pub __slot_9: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_10: *const c_void,
+    #[doc(hidden)]
+    pub __slot_10: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_11: *const c_void,
+    #[doc(hidden)]
+    pub __slot_11: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_12: *const c_void,
+    #[doc(hidden)]
+    pub __slot_12: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_15: *const c_void,
+    #[doc(hidden)]
+    pub __slot_15: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_16: *const c_void,
+    #[doc(hidden)]
+    pub __slot_16: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_17: *const c_void,
+    #[doc(hidden)]
+    pub __slot_17: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_18: *const c_void,
+    #[doc(hidden)]
+    pub __slot_18: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_19: *const c_void,
+    #[doc(hidden)]
+    pub __slot_19: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_20: *const c_void,
+    #[doc(hidden)]
+    pub __slot_20: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_21: *const c_void,
+    #[doc(hidden)]
+    pub __slot_21: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_22: *const c_void,
+    #[doc(hidden)]
+    pub __slot_22: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_23: *const c_void,
+    #[doc(hidden)]
+    pub __slot_23: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_24: *const c_void,
+    #[doc(hidden)]
+    pub __slot_24: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_25: *const c_void,
+    #[doc(hidden)]
+    pub __slot_25: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_26: *const c_void,
+    #[doc(hidden)]
+    pub __slot_26: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_27: *const c_void,
+    #[doc(hidden)]
+    pub __slot_27: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_28: *const c_void,
+    #[doc(hidden)]
+    pub __slot_28: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_29: *const c_void,
+    #[doc(hidden)]
+    pub __slot_29: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_30: *const c_void,
+    #[doc(hidden)]
+    pub __slot_30: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_31: *const c_void,
+    #[doc(hidden)]
+    pub __slot_31: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_32: *const c_void,
+    #[doc(hidden)]
+    pub __slot_32: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_33: *const c_void,
+    #[doc(hidden)]
+    pub __slot_33: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_34: *const c_void,
+    #[doc(hidden)]
+    pub __slot_34: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_35: *const c_void,
+    #[doc(hidden)]
+    pub __slot_35: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_36: *const c_void,
+    #[doc(hidden)]
+    pub __slot_36: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_37: *const c_void,
+    #[doc(hidden)]
+    pub __slot_37: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
 }
 impl BSScript__IVirtualMachine_vtable {
     pub const ID: u64 = 252239;
@@ -4439,59 +4937,86 @@ pub struct BSScript__Internal__VirtualMachine_vtable {
     /// `BSScript::Internal::VirtualMachine::SetCallableFromTasklets` at 0x14b2260 (runtime, high); signature (low): `undefined SetCallableFromTasklets(VirtualMachine * this, undefined8 param_1, undefined8 param_2, undefined1 param_3)`; `SetCallableFromTasklets`: SetCallableFromTaskletsInState with the empty state; every engine RegisterFuncs calls it right after BindNativeMethod ([vtable+0xd0]) for the natives the tasklet VM may run (high); semantic signature: `void (BSScript::Internal::VirtualMachine* this, const char* className, const char* fnName, bool callable)`
     pub slot_26: *const c_void,
     /// `BSScript::Internal::VirtualMachine::ForEachBoundObject` at 0x14b2600 (semantic, medium); signature (low): `ulonglong ForEachBoundObject(VirtualMachine * this, undefined8 param_1, longlong * param_2, undefined8 param_3)`; `ForEachBoundObject`: calls functor slot 1 for every script object bound to the handle (medium); semantic signature: `void (BSScript::Internal::VirtualMachine* this, u64 handle, BSScript::IForEachScriptObjectFunctor* functor)`
-    pub slot_27: *const c_void,
+    #[doc(hidden)]
+    pub __slot_27: *const c_void,
     /// `BSScript::Internal::VirtualMachine::FindBoundObject` at 0x14b2710 (runtime, high); signature (low): `undefined1 FindBoundObject(VirtualMachine * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`; `FindBoundObject`: the script object of that class bound to the handle, if any (high); semantic signature: `bool (BSScript::Internal::VirtualMachine* this, u64 handle, const char* className, BSTSmartPointer<BSScript::Object>* out)`
-    pub slot_28: *const c_void,
+    #[doc(hidden)]
+    pub __slot_28: *const c_void,
     /// `BSScript::Internal::VirtualMachine::vfunc_29` at 0x14b27c0 (rtti, high); signature (low): `undefined vfunc_29(VirtualMachine * this, uint * * * * param_1, uint * * * * param_2, ulonglong * param_3)`
-    pub slot_29: *const c_void,
+    #[doc(hidden)]
+    pub __slot_29: *const c_void,
     /// `BSScript::Internal::VirtualMachine::vfunc_30` at 0x14b2a80 (rtti, high); signature (low): `ulonglong vfunc_30(VirtualMachine * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_30: *const c_void,
+    #[doc(hidden)]
+    pub __slot_30: *const c_void,
     /// `BSScript::Internal::VirtualMachine::vfunc_31` at 0x14b2c00 (rtti, high); signature (low): `bool vfunc_31(VirtualMachine * this, uint * param_1, uint * param_2, uint * param_3)`
-    pub slot_31: *const c_void,
+    #[doc(hidden)]
+    pub __slot_31: *const c_void,
     /// `BSScript::Internal::VirtualMachine::vfunc_32` at 0x14b2de0 (rtti, high); signature (low): `undefined1 vfunc_32(VirtualMachine * this, ulonglong * param_1, longlong * * param_2, ulonglong * param_3)`
-    pub slot_32: *const c_void,
+    #[doc(hidden)]
+    pub __slot_32: *const c_void,
     /// `BSScript::Internal::VirtualMachine::vfunc_33` at 0x14b3300 (rtti, high); signature (low): `undefined1 vfunc_33(VirtualMachine * this, longlong * param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_33: *const c_void,
+    #[doc(hidden)]
+    pub __slot_33: *const c_void,
     /// `BSScript::Internal::VirtualMachine::vfunc_34` at 0x14b3730 (rtti, high); signature (low): `undefined8 vfunc_34(VirtualMachine * this, longlong * param_1, ulonglong param_2, ulonglong * param_3)`
-    pub slot_34: *const c_void,
+    #[doc(hidden)]
+    pub __slot_34: *const c_void,
     /// `BSScript::Internal::VirtualMachine::vfunc_35` at 0x14b3630 (rtti, high); signature (low): `undefined1 vfunc_35(VirtualMachine * this, uint * * param_1, ulonglong * param_2, ulonglong param_3, uint * * param_4)`
-    pub slot_35: *const c_void,
+    #[doc(hidden)]
+    pub __slot_35: *const c_void,
     /// `BSScript::Internal::VirtualMachine::SendEvent` at 0x14b3800 (runtime, high); signature (low): `undefined SendEvent(VirtualMachine * this, ulonglong * * * param_1, ulonglong * * * * param_2, undefined8 param_3)`; `SendEvent`: copies the script objects bound to exactly this handle (the +0x93a8 map under the +0x93a0 lock, each with a reference) and calls DispatchMethodCall (slot 39) for each with eventName, args and an empty callback, outside the lock; an object whose script has no such function is skipped silently, a handle with no bound object does nothing; args is called during each dispatch that finds the function (once per such object, never kept), so it may live on the caller's stack; aliases and active effects have their own handles and are reached only through RelayEventToRefAndEffects 0x9e3580, which the engine's handlers call after it (high); semantic signature: `void (BSScript::Internal::VirtualMachine* this, u64 handle, const BSFixedString* eventName, BSScript::IFunctionArguments* args)`
-    pub slot_36: *const c_void,
+    #[doc(hidden)]
+    pub __slot_36: *const c_void,
     /// `BSScript::Internal::VirtualMachine::SendEventAll` at 0x14b3b50 (semantic, medium); signature (low): `undefined8 * SendEventAll(VirtualMachine * this, undefined8 param_1, undefined8 param_2)`; `SendEventAll`: SendEvent (slot 36) for every handle in the bound-object table (+0x93d0, 0x20 per entry, count at +0x93b4), forms, aliases and active effects alike, holding the +0x93a0 lock for the whole walk; what a loop of SendEvents cannot do without it is enumerate the bound handles (medium); semantic signature: `void (BSScript::Internal::VirtualMachine* this, const BSFixedString* eventName, BSScript::IFunctionArguments* args)`
-    pub slot_37: *const c_void,
+    #[doc(hidden)]
+    pub __slot_37: *const c_void,
     /// `BSScript::Internal::VirtualMachine::DispatchStaticCall` at 0x14b3ca0 (runtime, high); signature (low): `undefined8 DispatchStaticCall(VirtualMachine * this, ulonglong * param_1, ulonglong * param_2, RawFuncCallQuery_vtbl * param_3, longlong * param_4)`; `DispatchStaticCall`: resolves the type (GetScriptObjectType, which loads the script) and the static function, lets args fill the argument array, creates a stack and queues it; the callback receives the result; false when the type or function is missing or the queue is full (high); semantic signature: `bool (BSScript::Internal::VirtualMachine* this, const BSFixedString* className, const BSFixedString* fnName, BSScript::IFunctionArguments* args, BSTSmartPointer<BSScript::IStackCallbackFunctor>* callback)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `BSScript::Internal::VirtualMachine::DispatchMethodCall` at 0x14b40e0 (runtime, high); signature (low): `undefined8 DispatchMethodCall(VirtualMachine * this, ulonglong * param_1, RawFuncCallQuery * * param_2, longlong * param_3, longlong * param_4)`; `DispatchMethodCall`: queues a method call on a script object (the function is looked up on the object's type; a native that is callable from tasklets runs synchronously when the VM is not frozen) (high); semantic signature: `bool (BSScript::Internal::VirtualMachine* this, BSTSmartPointer<BSScript::Object>* self, const BSFixedString* fnName, BSScript::IFunctionArguments* args, BSTSmartPointer<BSScript::IStackCallbackFunctor>* callback)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `BSScript::Internal::VirtualMachine::DispatchMethodCallByHandle` at 0x14b3ff0 (runtime, high); signature (low): `undefined1 DispatchMethodCallByHandle(VirtualMachine * this, uint * * param_1, undefined8 * param_2, undefined8 param_3, uint * * param_4)`; `DispatchMethodCallByHandle`: FindBoundObject(handle, className) then DispatchMethodCall (high); semantic signature: `bool (BSScript::Internal::VirtualMachine* this, u64 handle, const BSFixedString* className, const BSFixedString* fnName, BSScript::IFunctionArguments* args, BSTSmartPointer<BSScript::IStackCallbackFunctor>* callback)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `BSScript::Internal::VirtualMachine::vfunc_41` at 0x14b4460 (rtti, high); signature (low): `ulonglong vfunc_41(VirtualMachine * this, VirtualMachine_vtbl_10 * param_1, uint * * param_2, uint * * param_3, undefined8 param_4, undefined8 * param_5)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `BSScript::Internal::VirtualMachine::IsWaitingOnLatent` at 0x14b4770 (semantic, high); signature (low): `undefined1 IsWaitingOnLatent(VirtualMachine * this, uint param_1, undefined8 param_2, undefined8 param_3)`; `IsWaitingOnLatent`: whether the stack is in the latent-wait map at +0x9350 (high); semantic signature: `bool (BSScript::Internal::VirtualMachine* this, u32 stackId)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `BSScript::Internal::VirtualMachine::ReturnFromLatent` at 0x14b4840 (runtime, high); signature (low): `int * ReturnFromLatent(VirtualMachine * this, uint param_1, ulonglong * param_2, ulonglong param_3)`; `ReturnFromLatent`: under the stacks lock (+0x9318): a stack not running or not in the latent-wait map (+0x9350) is logged and ignored; otherwise it leaves the map, state +0x68 goes to 0, result is copied into the return Variable (+0x70, Variable::assign: the caller keeps its value) and CompleteStack runs on the calling thread; no check against the native's returnType (+0x28); a one-frame stack (a direct dispatch) completes there and its callback runs on this thread, a deeper stack is queued and resumes in a later VM update on a worker thread; the engine calls it from inside the native's own binding (Debug.GetConfigName, and Call itself on a failed start) and from SkyrimVM::Update's timer (Utility.Wait) (high); semantic signature: `void (BSScript::Internal::VirtualMachine* this, u32 stackId, const BSScript::Variable* result)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `BSScript::Internal::VirtualMachine::GetErrorLogger` at 0x14b4bd0 (semantic, high); signature (high): `undefined8 GetErrorLogger(VirtualMachine * this)`; `GetErrorLogger`: the logger at +0x80 (high); semantic signature: `BSScript::ErrorLogger* (BSScript::Internal::VirtualMachine* this)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `BSScript::Internal::VirtualMachine::GetObjectHandlePolicy` at 0x14b4bf0 (runtime, high); signature (high): `undefined8 GetObjectHandlePolicy(VirtualMachine * this)`; `GetObjectHandlePolicy`: the handle policy at +0x90 (SkyrimVM+0x338) (high); semantic signature: `BSScript::IObjectHandlePolicy* (BSScript::Internal::VirtualMachine* this)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `BSScript::Internal::VirtualMachine::GetObjectHandlePolicyConst` at 0x14b4be0 (semantic, high); signature (high): `undefined8 GetObjectHandlePolicyConst(VirtualMachine * this)`; `GetObjectHandlePolicyConst`: the const overload of GetObjectHandlePolicy (high); semantic signature: `const BSScript::IObjectHandlePolicy* (BSScript::Internal::VirtualMachine* this)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `BSScript::Internal::VirtualMachine::GetObjectBindPolicy` at 0x14b4c10 (runtime, high); signature (high): `undefined8 GetObjectBindPolicy(VirtualMachine * this)`; `GetObjectBindPolicy`: the bind policy at +0x98 (SkyrimVM+0x3a8) (high); semantic signature: `BSScript::ObjectBindPolicy* (BSScript::Internal::VirtualMachine* this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `BSScript::Internal::VirtualMachine::GetObjectBindPolicyConst` at 0x14b4c00 (semantic, high); signature (high): `undefined8 GetObjectBindPolicyConst(VirtualMachine * this)`; `GetObjectBindPolicyConst`: the const overload of GetObjectBindPolicy (high); semantic signature: `const BSScript::ObjectBindPolicy* (BSScript::Internal::VirtualMachine* this)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `BSScript::Internal::VirtualMachine::vfunc_49` at 0x14b4c20 (rtti, high); signature (high): `undefined8 vfunc_49(VirtualMachine * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `BSScript::Internal::VirtualMachine::vfunc_50` at 0x14b4c30 (rtti, high); signature (high): `undefined vfunc_50(VirtualMachine * this)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `BSScript::Internal::VirtualMachine::vfunc_51` at 0x14b4ca0 (rtti, high); signature (high): `undefined vfunc_51(VirtualMachine * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `BSScript::Internal::VirtualMachine::vfunc_52` at 0x14b4d10 (rtti, high); signature (high): `undefined vfunc_52(VirtualMachine * this)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `BSScript::Internal::VirtualMachine::vfunc_53` at 0x14b4d70 (rtti, high); signature (high): `undefined vfunc_53(VirtualMachine * this)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
 }
 impl BSScript__Internal__VirtualMachine_vtable {
     pub const ID: u64 = 252631;
@@ -4564,79 +5089,121 @@ impl BSScript__Internal__VirtualMachine_vtable {
     pub fn SetCallableFromTasklets(&self) -> Option<BSScript__Internal__VirtualMachine_vtable_SetCallableFromTasklets> {
         unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_SetCallableFromTasklets>>(self.slot_26) }
     }
-    pub const SLOT_ForEachBoundObject: usize = 27;
-    pub const SLOT_FindBoundObject: usize = 28;
+    /// The slot's index on the running game; 27 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_ForEachBoundObject() -> usize { slot_at!("BSScript::Internal::VirtualMachine", 0x0, 27) }
+    /// The slot's index on the running game; 28 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_FindBoundObject() -> usize { slot_at!("BSScript::Internal::VirtualMachine", 0x0, 28) }
     /// Slot 28 as `BSScript__Internal__VirtualMachine_vtable_FindBoundObject`, `None` when the slot is null.
     #[must_use]
     pub fn FindBoundObject(&self) -> Option<BSScript__Internal__VirtualMachine_vtable_FindBoundObject> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_FindBoundObject>>(self.slot_28) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_FindBoundObject>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSScript::Internal::VirtualMachine", 0x0, 28))) }
     }
-    pub const SLOT_SendEvent: usize = 36;
+    /// The slot's index on the running game; 36 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_SendEvent() -> usize { slot_at!("BSScript::Internal::VirtualMachine", 0x0, 36) }
     /// Slot 36 as `BSScript__Internal__VirtualMachine_vtable_SendEvent`, `None` when the slot is null.
     #[must_use]
     pub fn SendEvent(&self) -> Option<BSScript__Internal__VirtualMachine_vtable_SendEvent> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_SendEvent>>(self.slot_36) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_SendEvent>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSScript::Internal::VirtualMachine", 0x0, 36))) }
     }
-    pub const SLOT_SendEventAll: usize = 37;
-    pub const SLOT_DispatchStaticCall: usize = 38;
+    /// The slot's index on the running game; 37 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_SendEventAll() -> usize { slot_at!("BSScript::Internal::VirtualMachine", 0x0, 37) }
+    /// The slot's index on the running game; 38 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_DispatchStaticCall() -> usize { slot_at!("BSScript::Internal::VirtualMachine", 0x0, 38) }
     /// Slot 38 as `BSScript__Internal__VirtualMachine_vtable_DispatchStaticCall`, `None` when the slot is null.
     #[must_use]
     pub fn DispatchStaticCall(&self) -> Option<BSScript__Internal__VirtualMachine_vtable_DispatchStaticCall> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_DispatchStaticCall>>(self.slot_38) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_DispatchStaticCall>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSScript::Internal::VirtualMachine", 0x0, 38))) }
     }
-    pub const SLOT_DispatchMethodCall: usize = 39;
+    /// The slot's index on the running game; 39 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_DispatchMethodCall() -> usize { slot_at!("BSScript::Internal::VirtualMachine", 0x0, 39) }
     /// Slot 39 as `BSScript__Internal__VirtualMachine_vtable_DispatchMethodCall`, `None` when the slot is null.
     #[must_use]
     pub fn DispatchMethodCall(&self) -> Option<BSScript__Internal__VirtualMachine_vtable_DispatchMethodCall> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_DispatchMethodCall>>(self.slot_39) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_DispatchMethodCall>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSScript::Internal::VirtualMachine", 0x0, 39))) }
     }
-    pub const SLOT_DispatchMethodCallByHandle: usize = 40;
+    /// The slot's index on the running game; 40 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_DispatchMethodCallByHandle() -> usize { slot_at!("BSScript::Internal::VirtualMachine", 0x0, 40) }
     /// Slot 40 as `BSScript__Internal__VirtualMachine_vtable_DispatchMethodCallByHandle`, `None` when the slot is null.
     #[must_use]
     pub fn DispatchMethodCallByHandle(&self) -> Option<BSScript__Internal__VirtualMachine_vtable_DispatchMethodCallByHandle> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_DispatchMethodCallByHandle>>(self.slot_40) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_DispatchMethodCallByHandle>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSScript::Internal::VirtualMachine", 0x0, 40))) }
     }
-    pub const SLOT_IsWaitingOnLatent: usize = 42;
+    /// The slot's index on the running game; 42 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_IsWaitingOnLatent() -> usize { slot_at!("BSScript::Internal::VirtualMachine", 0x0, 42) }
     /// Slot 42 as `BSScript__Internal__VirtualMachine_vtable_IsWaitingOnLatent`, `None` when the slot is null.
     #[must_use]
     pub fn IsWaitingOnLatent(&self) -> Option<BSScript__Internal__VirtualMachine_vtable_IsWaitingOnLatent> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_IsWaitingOnLatent>>(self.slot_42) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_IsWaitingOnLatent>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSScript::Internal::VirtualMachine", 0x0, 42))) }
     }
-    pub const SLOT_ReturnFromLatent: usize = 43;
+    /// The slot's index on the running game; 43 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_ReturnFromLatent() -> usize { slot_at!("BSScript::Internal::VirtualMachine", 0x0, 43) }
     /// Slot 43 as `BSScript__Internal__VirtualMachine_vtable_ReturnFromLatent`, `None` when the slot is null.
     #[must_use]
     pub fn ReturnFromLatent(&self) -> Option<BSScript__Internal__VirtualMachine_vtable_ReturnFromLatent> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_ReturnFromLatent>>(self.slot_43) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_ReturnFromLatent>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSScript::Internal::VirtualMachine", 0x0, 43))) }
     }
-    pub const SLOT_GetErrorLogger: usize = 44;
+    /// The slot's index on the running game; 44 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetErrorLogger() -> usize { slot_at!("BSScript::Internal::VirtualMachine", 0x0, 44) }
     /// Slot 44 as `BSScript__Internal__VirtualMachine_vtable_GetErrorLogger`, `None` when the slot is null.
     #[must_use]
     pub fn GetErrorLogger(&self) -> Option<BSScript__Internal__VirtualMachine_vtable_GetErrorLogger> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_GetErrorLogger>>(self.slot_44) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_GetErrorLogger>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSScript::Internal::VirtualMachine", 0x0, 44))) }
     }
-    pub const SLOT_GetObjectHandlePolicy: usize = 45;
+    /// The slot's index on the running game; 45 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetObjectHandlePolicy() -> usize { slot_at!("BSScript::Internal::VirtualMachine", 0x0, 45) }
     /// Slot 45 as `BSScript__Internal__VirtualMachine_vtable_GetObjectHandlePolicy`, `None` when the slot is null.
     #[must_use]
     pub fn GetObjectHandlePolicy(&self) -> Option<BSScript__Internal__VirtualMachine_vtable_GetObjectHandlePolicy> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_GetObjectHandlePolicy>>(self.slot_45) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_GetObjectHandlePolicy>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSScript::Internal::VirtualMachine", 0x0, 45))) }
     }
-    pub const SLOT_GetObjectHandlePolicyConst: usize = 46;
+    /// The slot's index on the running game; 46 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetObjectHandlePolicyConst() -> usize { slot_at!("BSScript::Internal::VirtualMachine", 0x0, 46) }
     /// Slot 46 as `BSScript__Internal__VirtualMachine_vtable_GetObjectHandlePolicyConst`, `None` when the slot is null.
     #[must_use]
     pub fn GetObjectHandlePolicyConst(&self) -> Option<BSScript__Internal__VirtualMachine_vtable_GetObjectHandlePolicyConst> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_GetObjectHandlePolicyConst>>(self.slot_46) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_GetObjectHandlePolicyConst>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSScript::Internal::VirtualMachine", 0x0, 46))) }
     }
-    pub const SLOT_GetObjectBindPolicy: usize = 47;
+    /// The slot's index on the running game; 47 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetObjectBindPolicy() -> usize { slot_at!("BSScript::Internal::VirtualMachine", 0x0, 47) }
     /// Slot 47 as `BSScript__Internal__VirtualMachine_vtable_GetObjectBindPolicy`, `None` when the slot is null.
     #[must_use]
     pub fn GetObjectBindPolicy(&self) -> Option<BSScript__Internal__VirtualMachine_vtable_GetObjectBindPolicy> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_GetObjectBindPolicy>>(self.slot_47) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_GetObjectBindPolicy>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSScript::Internal::VirtualMachine", 0x0, 47))) }
     }
-    pub const SLOT_GetObjectBindPolicyConst: usize = 48;
+    /// The slot's index on the running game; 48 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetObjectBindPolicyConst() -> usize { slot_at!("BSScript::Internal::VirtualMachine", 0x0, 48) }
     /// Slot 48 as `BSScript__Internal__VirtualMachine_vtable_GetObjectBindPolicyConst`, `None` when the slot is null.
     #[must_use]
     pub fn GetObjectBindPolicyConst(&self) -> Option<BSScript__Internal__VirtualMachine_vtable_GetObjectBindPolicyConst> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_GetObjectBindPolicyConst>>(self.slot_48) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSScript__Internal__VirtualMachine_vtable_GetObjectBindPolicyConst>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSScript::Internal::VirtualMachine", 0x0, 48))) }
     }
 }
 /// `BSScript::Internal::VirtualMachine::Update`, slot 4: runs the queued and suspended stacks for this frame (budget scaled by 0.05) under the +0x9384 lock and prunes the tracked arrays (0x14bbf00); a non-latent dispatch completes inside the next call; called once per frame by SkyrimVM::Update on whichever worker thread runs it that frame, so not tied to the main thread (high).
@@ -8374,51 +8941,74 @@ impl BSScript__NativeFunction0_TESNPC_int_vtable {
 #[repr(C)]
 pub struct BSScript__NativeFunction0_TESObjectARMO_float_vtable {
     /// `BSScript::NativeFunction0<TESObjectARMO,float>::vdtor` at 0xa3eb50 (slot_propagation, medium); signature (low): `NativeFunction0<TESObjectARMO,float> * vdtor(NativeFunction0<TESObjectARMO,float> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetFunctionName` at 0x14a99b0 (semantic, high); signature (high): `undefined1 * GetFunctionName(NativeFunctionBase * this)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetObjectTypeName` at 0x14a99c0 (semantic, high); signature (high): `undefined1 * GetObjectTypeName(NativeFunctionBase * this)`
-    pub slot_2: *const c_void,
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetStateName` at 0x14a99d0 (semantic, high); signature (high): `undefined1 * GetStateName(NativeFunctionBase * this)`
-    pub slot_3: *const c_void,
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::CopyReturnType` at 0x14a99e0 (semantic, high); signature (low): `undefined8 * CopyReturnType(NativeFunctionBase * this, undefined8 * param_1)`
-    pub slot_4: *const c_void,
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetParamCount` at 0x14a9a00 (semantic, high); signature (high): `undefined2 GetParamCount(NativeFunctionBase * this)`
-    pub slot_5: *const c_void,
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetParamNameAndType` at 0x14a9a10 (semantic, high); signature (low): `undefined GetParamNameAndType(NativeFunctionBase * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_6: *const c_void,
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetStackFrameSize` at 0x14a9a70 (semantic, high); signature (high): `undefined2 GetStackFrameSize(NativeFunctionBase * this)`
-    pub slot_7: *const c_void,
+    #[doc(hidden)]
+    pub __slot_7: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetIsNative` at 0x14a9a80 (semantic, high); signature (low): `undefined1 GetIsNative(void)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetIsStatic` at 0x14a9a90 (semantic, high); signature (high): `undefined1 GetIsStatic(NativeFunctionBase * this)`
-    pub slot_9: *const c_void,
+    #[doc(hidden)]
+    pub __slot_9: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetIsEmpty` at 0x14a9aa0 (semantic, medium); signature (low): `undefined1 GetIsEmpty(void)`
-    pub slot_10: *const c_void,
+    #[doc(hidden)]
+    pub __slot_10: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetFunctionType` at 0x14a9ab0 (semantic, medium); signature (low): `undefined8 GetFunctionType(void)`
-    pub slot_11: *const c_void,
+    #[doc(hidden)]
+    pub __slot_11: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetUserFlags` at 0x14a9ac0 (semantic, high); signature (high): `undefined4 GetUserFlags(NativeFunctionBase * this)`
-    pub slot_12: *const c_void,
+    #[doc(hidden)]
+    pub __slot_12: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetDocString` at 0x14a9ad0 (semantic, high); signature (high): `undefined1 * GetDocString(NativeFunctionBase * this)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::InsertLocals` at 0x14a9ae0 (semantic, medium); signature (low): `undefined InsertLocals(void)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::Call` at 0x14a9c10 (runtime, high); signature (low): `undefined8 Call(NativeFunctionBase * this, longlong * param_1, longlong * param_2, longlong * param_3)`
-    pub slot_15: *const c_void,
+    #[doc(hidden)]
+    pub __slot_15: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetSourceFilename` at 0x14a9af0 (semantic, medium); signature (low): `undefined * GetSourceFilename(void)`
-    pub slot_16: *const c_void,
+    #[doc(hidden)]
+    pub __slot_16: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetLineForIP` at 0x14a9b00 (runtime, high); signature (low): `undefined1 GetLineForIP(NativeFunctionBase * this, undefined8 param_1, undefined4 * param_2)`
-    pub slot_17: *const c_void,
+    #[doc(hidden)]
+    pub __slot_17: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::TryGetParamName` at 0x14a9b10 (semantic, high); signature (low): `bool TryGetParamName(NativeFunctionBase * this, ulonglong param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_18: *const c_void,
+    #[doc(hidden)]
+    pub __slot_18: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetIsCallableFromTasklet` at 0x14a9bf0 (semantic, high); signature (high): `undefined1 GetIsCallableFromTasklet(NativeFunctionBase * this)`
-    pub slot_19: *const c_void,
+    #[doc(hidden)]
+    pub __slot_19: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::SetIsCallableFromTasklet` at 0x14a9c00 (semantic, high); signature (low): `undefined SetIsCallableFromTasklet(NativeFunctionBase * this, undefined1 param_1)`
-    pub slot_20: *const c_void,
+    #[doc(hidden)]
+    pub __slot_20: *const c_void,
     /// `BSScript::NativeFunction0<TESObjectARMO,float>::vfunc_21` at 0xa3eb90 (rtti, high); signature (high): `bool vfunc_21(NativeFunction0<TESObjectARMO,float> * this)`
-    pub slot_21: *const c_void,
+    #[doc(hidden)]
+    pub __slot_21: *const c_void,
     /// `BSScript::NativeFunction0<TESObjectARMO,float>::vfunc_22` at 0xa3eba0 (rtti, high); signature (low): `undefined8 vfunc_22(NativeFunction0<TESObjectARMO,float> * this, uint * param_1, undefined8 param_2, undefined4 param_3, ulonglong * param_4, uint * param_5)`
-    pub slot_22: *const c_void,
+    #[doc(hidden)]
+    pub __slot_22: *const c_void,
 }
 impl BSScript__NativeFunction0_TESObjectARMO_float_vtable {
     pub const ID: u64 = 218269;
@@ -8644,51 +9234,74 @@ impl BSScript__NativeFunction0_TESObjectCELL_void_vtable {
 #[repr(C)]
 pub struct BSScript__NativeFunction0_TESObjectLIGH_float_vtable {
     /// `BSScript::NativeFunction0<TESObjectLIGH,float>::vdtor` at 0xa413e0 (slot_propagation, medium); signature (low): `NativeFunction0<TESObjectLIGH,float> * vdtor(NativeFunction0<TESObjectLIGH,float> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetFunctionName` at 0x14a99b0 (semantic, high); signature (high): `undefined1 * GetFunctionName(NativeFunctionBase * this)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetObjectTypeName` at 0x14a99c0 (semantic, high); signature (high): `undefined1 * GetObjectTypeName(NativeFunctionBase * this)`
-    pub slot_2: *const c_void,
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetStateName` at 0x14a99d0 (semantic, high); signature (high): `undefined1 * GetStateName(NativeFunctionBase * this)`
-    pub slot_3: *const c_void,
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::CopyReturnType` at 0x14a99e0 (semantic, high); signature (low): `undefined8 * CopyReturnType(NativeFunctionBase * this, undefined8 * param_1)`
-    pub slot_4: *const c_void,
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetParamCount` at 0x14a9a00 (semantic, high); signature (high): `undefined2 GetParamCount(NativeFunctionBase * this)`
-    pub slot_5: *const c_void,
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetParamNameAndType` at 0x14a9a10 (semantic, high); signature (low): `undefined GetParamNameAndType(NativeFunctionBase * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_6: *const c_void,
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetStackFrameSize` at 0x14a9a70 (semantic, high); signature (high): `undefined2 GetStackFrameSize(NativeFunctionBase * this)`
-    pub slot_7: *const c_void,
+    #[doc(hidden)]
+    pub __slot_7: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetIsNative` at 0x14a9a80 (semantic, high); signature (low): `undefined1 GetIsNative(void)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetIsStatic` at 0x14a9a90 (semantic, high); signature (high): `undefined1 GetIsStatic(NativeFunctionBase * this)`
-    pub slot_9: *const c_void,
+    #[doc(hidden)]
+    pub __slot_9: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetIsEmpty` at 0x14a9aa0 (semantic, medium); signature (low): `undefined1 GetIsEmpty(void)`
-    pub slot_10: *const c_void,
+    #[doc(hidden)]
+    pub __slot_10: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetFunctionType` at 0x14a9ab0 (semantic, medium); signature (low): `undefined8 GetFunctionType(void)`
-    pub slot_11: *const c_void,
+    #[doc(hidden)]
+    pub __slot_11: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetUserFlags` at 0x14a9ac0 (semantic, high); signature (high): `undefined4 GetUserFlags(NativeFunctionBase * this)`
-    pub slot_12: *const c_void,
+    #[doc(hidden)]
+    pub __slot_12: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetDocString` at 0x14a9ad0 (semantic, high); signature (high): `undefined1 * GetDocString(NativeFunctionBase * this)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::InsertLocals` at 0x14a9ae0 (semantic, medium); signature (low): `undefined InsertLocals(void)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::Call` at 0x14a9c10 (runtime, high); signature (low): `undefined8 Call(NativeFunctionBase * this, longlong * param_1, longlong * param_2, longlong * param_3)`
-    pub slot_15: *const c_void,
+    #[doc(hidden)]
+    pub __slot_15: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetSourceFilename` at 0x14a9af0 (semantic, medium); signature (low): `undefined * GetSourceFilename(void)`
-    pub slot_16: *const c_void,
+    #[doc(hidden)]
+    pub __slot_16: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetLineForIP` at 0x14a9b00 (runtime, high); signature (low): `undefined1 GetLineForIP(NativeFunctionBase * this, undefined8 param_1, undefined4 * param_2)`
-    pub slot_17: *const c_void,
+    #[doc(hidden)]
+    pub __slot_17: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::TryGetParamName` at 0x14a9b10 (semantic, high); signature (low): `bool TryGetParamName(NativeFunctionBase * this, ulonglong param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_18: *const c_void,
+    #[doc(hidden)]
+    pub __slot_18: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetIsCallableFromTasklet` at 0x14a9bf0 (semantic, high); signature (high): `undefined1 GetIsCallableFromTasklet(NativeFunctionBase * this)`
-    pub slot_19: *const c_void,
+    #[doc(hidden)]
+    pub __slot_19: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::SetIsCallableFromTasklet` at 0x14a9c00 (semantic, high); signature (low): `undefined SetIsCallableFromTasklet(NativeFunctionBase * this, undefined1 param_1)`
-    pub slot_20: *const c_void,
+    #[doc(hidden)]
+    pub __slot_20: *const c_void,
     /// `BSScript::NativeFunction0<TESObjectLIGH,float>::vfunc_21` at 0xa41420 (rtti, high); signature (high): `bool vfunc_21(NativeFunction0<TESObjectLIGH,float> * this)`
-    pub slot_21: *const c_void,
+    #[doc(hidden)]
+    pub __slot_21: *const c_void,
     /// `BSScript::NativeFunction0<TESObjectLIGH,float>::vfunc_22` at 0xa41430 (rtti, high); signature (low): `undefined8 vfunc_22(NativeFunction0<TESObjectLIGH,float> * this, uint * param_1, undefined8 param_2, undefined4 param_3, ulonglong * param_4, uint * param_5)`
-    pub slot_22: *const c_void,
+    #[doc(hidden)]
+    pub __slot_22: *const c_void,
 }
 impl BSScript__NativeFunction0_TESObjectLIGH_float_vtable {
     pub const ID: u64 = 218302;
@@ -10156,51 +10769,74 @@ impl BSScript__NativeFunction1_Actor_SpellItem____ptr64_unsigned_int_vtable {
 #[repr(C)]
 pub struct BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int_vtable {
     /// `BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>::vdtor` at 0xa0c870 (slot_propagation, medium); signature (low): `NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int> * vdtor(NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetFunctionName` at 0x14a99b0 (semantic, high); signature (high): `undefined1 * GetFunctionName(NativeFunctionBase * this)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetObjectTypeName` at 0x14a99c0 (semantic, high); signature (high): `undefined1 * GetObjectTypeName(NativeFunctionBase * this)`
-    pub slot_2: *const c_void,
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetStateName` at 0x14a99d0 (semantic, high); signature (high): `undefined1 * GetStateName(NativeFunctionBase * this)`
-    pub slot_3: *const c_void,
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::CopyReturnType` at 0x14a99e0 (semantic, high); signature (low): `undefined8 * CopyReturnType(NativeFunctionBase * this, undefined8 * param_1)`
-    pub slot_4: *const c_void,
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetParamCount` at 0x14a9a00 (semantic, high); signature (high): `undefined2 GetParamCount(NativeFunctionBase * this)`
-    pub slot_5: *const c_void,
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetParamNameAndType` at 0x14a9a10 (semantic, high); signature (low): `undefined GetParamNameAndType(NativeFunctionBase * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_6: *const c_void,
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetStackFrameSize` at 0x14a9a70 (semantic, high); signature (high): `undefined2 GetStackFrameSize(NativeFunctionBase * this)`
-    pub slot_7: *const c_void,
+    #[doc(hidden)]
+    pub __slot_7: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetIsNative` at 0x14a9a80 (semantic, high); signature (low): `undefined1 GetIsNative(void)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetIsStatic` at 0x14a9a90 (semantic, high); signature (high): `undefined1 GetIsStatic(NativeFunctionBase * this)`
-    pub slot_9: *const c_void,
+    #[doc(hidden)]
+    pub __slot_9: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetIsEmpty` at 0x14a9aa0 (semantic, medium); signature (low): `undefined1 GetIsEmpty(void)`
-    pub slot_10: *const c_void,
+    #[doc(hidden)]
+    pub __slot_10: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetFunctionType` at 0x14a9ab0 (semantic, medium); signature (low): `undefined8 GetFunctionType(void)`
-    pub slot_11: *const c_void,
+    #[doc(hidden)]
+    pub __slot_11: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetUserFlags` at 0x14a9ac0 (semantic, high); signature (high): `undefined4 GetUserFlags(NativeFunctionBase * this)`
-    pub slot_12: *const c_void,
+    #[doc(hidden)]
+    pub __slot_12: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetDocString` at 0x14a9ad0 (semantic, high); signature (high): `undefined1 * GetDocString(NativeFunctionBase * this)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::InsertLocals` at 0x14a9ae0 (semantic, medium); signature (low): `undefined InsertLocals(void)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::Call` at 0x14a9c10 (runtime, high); signature (low): `undefined8 Call(NativeFunctionBase * this, longlong * param_1, longlong * param_2, longlong * param_3)`
-    pub slot_15: *const c_void,
+    #[doc(hidden)]
+    pub __slot_15: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetSourceFilename` at 0x14a9af0 (semantic, medium); signature (low): `undefined * GetSourceFilename(void)`
-    pub slot_16: *const c_void,
+    #[doc(hidden)]
+    pub __slot_16: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetLineForIP` at 0x14a9b00 (runtime, high); signature (low): `undefined1 GetLineForIP(NativeFunctionBase * this, undefined8 param_1, undefined4 * param_2)`
-    pub slot_17: *const c_void,
+    #[doc(hidden)]
+    pub __slot_17: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::TryGetParamName` at 0x14a9b10 (semantic, high); signature (low): `bool TryGetParamName(NativeFunctionBase * this, ulonglong param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_18: *const c_void,
+    #[doc(hidden)]
+    pub __slot_18: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::GetIsCallableFromTasklet` at 0x14a9bf0 (semantic, high); signature (high): `undefined1 GetIsCallableFromTasklet(NativeFunctionBase * this)`
-    pub slot_19: *const c_void,
+    #[doc(hidden)]
+    pub __slot_19: *const c_void,
     /// `BSScript::NF_util::NativeFunctionBase::SetIsCallableFromTasklet` at 0x14a9c00 (semantic, high); signature (low): `undefined SetIsCallableFromTasklet(NativeFunctionBase * this, undefined1 param_1)`
-    pub slot_20: *const c_void,
+    #[doc(hidden)]
+    pub __slot_20: *const c_void,
     /// `BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>::vfunc_21` at 0xa0e300 (rtti, high); signature (high): `bool vfunc_21(NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int> * this)`
-    pub slot_21: *const c_void,
+    #[doc(hidden)]
+    pub __slot_21: *const c_void,
     /// `BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>::vfunc_22` at 0xa0f570 (rtti, high); signature (low): `bool vfunc_22(NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int> * this, uint * param_1, longlong * param_2, undefined4 param_3, ulonglong * param_4, uint * param_5)`
-    pub slot_22: *const c_void,
+    #[doc(hidden)]
+    pub __slot_22: *const c_void,
 }
 impl BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int_vtable {
     pub const ID: u64 = 217485;
@@ -10636,329 +11272,5 @@ pub struct BSScript__NativeFunction1_Actor_bool_TESForm____ptr64_vtable {
 }
 impl BSScript__NativeFunction1_Actor_bool_TESForm____ptr64_vtable {
     pub const ID: u64 = 217525;
-}
-
-/// `BSScript::NativeFunction1<Actor,bool,TESIdleForm*___ptr64>::vftable` at 0x1998228, id 217541 (rtti, high); 23 slots.
-#[repr(C)]
-pub struct BSScript__NativeFunction1_Actor_bool_TESIdleForm____ptr64_vtable {
-    /// `BSScript::NativeFunction1<Actor,bool,TESIdleForm*___ptr64>::vdtor` at 0xa0cdb0 (slot_propagation, medium); signature (low): `NativeFunction1<Actor,bool,TESIdleForm*___ptr64> * vdtor(NativeFunction1<Actor,bool,TESIdleForm*___ptr64> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetFunctionName` at 0x14a99b0 (semantic, high); signature (high): `undefined1 * GetFunctionName(NativeFunctionBase * this)`
-    pub slot_1: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetObjectTypeName` at 0x14a99c0 (semantic, high); signature (high): `undefined1 * GetObjectTypeName(NativeFunctionBase * this)`
-    pub slot_2: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetStateName` at 0x14a99d0 (semantic, high); signature (high): `undefined1 * GetStateName(NativeFunctionBase * this)`
-    pub slot_3: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::CopyReturnType` at 0x14a99e0 (semantic, high); signature (low): `undefined8 * CopyReturnType(NativeFunctionBase * this, undefined8 * param_1)`
-    pub slot_4: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetParamCount` at 0x14a9a00 (semantic, high); signature (high): `undefined2 GetParamCount(NativeFunctionBase * this)`
-    pub slot_5: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetParamNameAndType` at 0x14a9a10 (semantic, high); signature (low): `undefined GetParamNameAndType(NativeFunctionBase * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_6: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetStackFrameSize` at 0x14a9a70 (semantic, high); signature (high): `undefined2 GetStackFrameSize(NativeFunctionBase * this)`
-    pub slot_7: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsNative` at 0x14a9a80 (semantic, high); signature (low): `undefined1 GetIsNative(void)`
-    pub slot_8: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsStatic` at 0x14a9a90 (semantic, high); signature (high): `undefined1 GetIsStatic(NativeFunctionBase * this)`
-    pub slot_9: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsEmpty` at 0x14a9aa0 (semantic, medium); signature (low): `undefined1 GetIsEmpty(void)`
-    pub slot_10: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetFunctionType` at 0x14a9ab0 (semantic, medium); signature (low): `undefined8 GetFunctionType(void)`
-    pub slot_11: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetUserFlags` at 0x14a9ac0 (semantic, high); signature (high): `undefined4 GetUserFlags(NativeFunctionBase * this)`
-    pub slot_12: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetDocString` at 0x14a9ad0 (semantic, high); signature (high): `undefined1 * GetDocString(NativeFunctionBase * this)`
-    pub slot_13: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::InsertLocals` at 0x14a9ae0 (semantic, medium); signature (low): `undefined InsertLocals(void)`
-    pub slot_14: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::Call` at 0x14a9c10 (runtime, high); signature (low): `undefined8 Call(NativeFunctionBase * this, longlong * param_1, longlong * param_2, longlong * param_3)`
-    pub slot_15: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetSourceFilename` at 0x14a9af0 (semantic, medium); signature (low): `undefined * GetSourceFilename(void)`
-    pub slot_16: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetLineForIP` at 0x14a9b00 (runtime, high); signature (low): `undefined1 GetLineForIP(NativeFunctionBase * this, undefined8 param_1, undefined4 * param_2)`
-    pub slot_17: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::TryGetParamName` at 0x14a9b10 (semantic, high); signature (low): `bool TryGetParamName(NativeFunctionBase * this, ulonglong param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_18: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsCallableFromTasklet` at 0x14a9bf0 (semantic, high); signature (high): `undefined1 GetIsCallableFromTasklet(NativeFunctionBase * this)`
-    pub slot_19: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::SetIsCallableFromTasklet` at 0x14a9c00 (semantic, high); signature (low): `undefined SetIsCallableFromTasklet(NativeFunctionBase * this, undefined1 param_1)`
-    pub slot_20: *const c_void,
-    /// `BSScript::NativeFunction1<Actor,bool,TESIdleForm*___ptr64>::vfunc_21` at 0xa0e450 (rtti, high); signature (high): `bool vfunc_21(NativeFunction1<Actor,bool,TESIdleForm*___ptr64> * this)`
-    pub slot_21: *const c_void,
-    /// `BSScript::NativeFunction1<Actor,bool,TESIdleForm*___ptr64>::vfunc_22` at 0xa10c70 (rtti, high); signature (low): `bool vfunc_22(NativeFunction1<Actor,bool,TESIdleForm*___ptr64> * this, uint * param_1, undefined8 param_2, undefined8 param_3, ulonglong * param_4, uint * param_5)`
-    pub slot_22: *const c_void,
-}
-impl BSScript__NativeFunction1_Actor_bool_TESIdleForm____ptr64_vtable {
-    pub const ID: u64 = 217541;
-}
-
-/// `BSScript::NativeFunction1<Actor,bool,TESObjectREFR*___ptr64>::vftable` at 0x1997928, id 217517 (rtti, high); 23 slots.
-#[repr(C)]
-pub struct BSScript__NativeFunction1_Actor_bool_TESObjectREFR____ptr64_vtable {
-    /// `BSScript::NativeFunction1<Actor,bool,TESObjectREFR*___ptr64>::vdtor` at 0xa0cdf0 (slot_propagation, medium); signature (low): `NativeFunction1<Actor,bool,TESObjectREFR*___ptr64> * vdtor(NativeFunction1<Actor,bool,TESObjectREFR*___ptr64> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetFunctionName` at 0x14a99b0 (semantic, high); signature (high): `undefined1 * GetFunctionName(NativeFunctionBase * this)`
-    pub slot_1: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetObjectTypeName` at 0x14a99c0 (semantic, high); signature (high): `undefined1 * GetObjectTypeName(NativeFunctionBase * this)`
-    pub slot_2: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetStateName` at 0x14a99d0 (semantic, high); signature (high): `undefined1 * GetStateName(NativeFunctionBase * this)`
-    pub slot_3: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::CopyReturnType` at 0x14a99e0 (semantic, high); signature (low): `undefined8 * CopyReturnType(NativeFunctionBase * this, undefined8 * param_1)`
-    pub slot_4: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetParamCount` at 0x14a9a00 (semantic, high); signature (high): `undefined2 GetParamCount(NativeFunctionBase * this)`
-    pub slot_5: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetParamNameAndType` at 0x14a9a10 (semantic, high); signature (low): `undefined GetParamNameAndType(NativeFunctionBase * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_6: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetStackFrameSize` at 0x14a9a70 (semantic, high); signature (high): `undefined2 GetStackFrameSize(NativeFunctionBase * this)`
-    pub slot_7: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsNative` at 0x14a9a80 (semantic, high); signature (low): `undefined1 GetIsNative(void)`
-    pub slot_8: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsStatic` at 0x14a9a90 (semantic, high); signature (high): `undefined1 GetIsStatic(NativeFunctionBase * this)`
-    pub slot_9: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsEmpty` at 0x14a9aa0 (semantic, medium); signature (low): `undefined1 GetIsEmpty(void)`
-    pub slot_10: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetFunctionType` at 0x14a9ab0 (semantic, medium); signature (low): `undefined8 GetFunctionType(void)`
-    pub slot_11: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetUserFlags` at 0x14a9ac0 (semantic, high); signature (high): `undefined4 GetUserFlags(NativeFunctionBase * this)`
-    pub slot_12: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetDocString` at 0x14a9ad0 (semantic, high); signature (high): `undefined1 * GetDocString(NativeFunctionBase * this)`
-    pub slot_13: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::InsertLocals` at 0x14a9ae0 (semantic, medium); signature (low): `undefined InsertLocals(void)`
-    pub slot_14: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::Call` at 0x14a9c10 (runtime, high); signature (low): `undefined8 Call(NativeFunctionBase * this, longlong * param_1, longlong * param_2, longlong * param_3)`
-    pub slot_15: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetSourceFilename` at 0x14a9af0 (semantic, medium); signature (low): `undefined * GetSourceFilename(void)`
-    pub slot_16: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetLineForIP` at 0x14a9b00 (runtime, high); signature (low): `undefined1 GetLineForIP(NativeFunctionBase * this, undefined8 param_1, undefined4 * param_2)`
-    pub slot_17: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::TryGetParamName` at 0x14a9b10 (semantic, high); signature (low): `bool TryGetParamName(NativeFunctionBase * this, ulonglong param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_18: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsCallableFromTasklet` at 0x14a9bf0 (semantic, high); signature (high): `undefined1 GetIsCallableFromTasklet(NativeFunctionBase * this)`
-    pub slot_19: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::SetIsCallableFromTasklet` at 0x14a9c00 (semantic, high); signature (low): `undefined SetIsCallableFromTasklet(NativeFunctionBase * this, undefined1 param_1)`
-    pub slot_20: *const c_void,
-    /// `BSScript::NativeFunction1<Actor,bool,TESObjectREFR*___ptr64>::vfunc_21` at 0xa0e460 (rtti, high); signature (high): `bool vfunc_21(NativeFunction1<Actor,bool,TESObjectREFR*___ptr64> * this)`
-    pub slot_21: *const c_void,
-    /// `BSScript::NativeFunction1<Actor,bool,TESObjectREFR*___ptr64>::vfunc_22` at 0xa10d40 (rtti, high); signature (low): `bool vfunc_22(NativeFunction1<Actor,bool,TESObjectREFR*___ptr64> * this, uint * param_1, undefined8 param_2, undefined8 param_3, ulonglong * param_4, uint * param_5)`
-    pub slot_22: *const c_void,
-}
-impl BSScript__NativeFunction1_Actor_bool_TESObjectREFR____ptr64_vtable {
-    pub const ID: u64 = 217517;
-}
-
-/// `BSScript::NativeFunction1<Actor,bool,TESShout*___ptr64>::vftable` at 0x1996068, id 217451 (rtti, high); 23 slots.
-#[repr(C)]
-pub struct BSScript__NativeFunction1_Actor_bool_TESShout____ptr64_vtable {
-    /// `BSScript::NativeFunction1<Actor,bool,TESShout*___ptr64>::vdtor` at 0xa0ce30 (slot_propagation, medium); signature (low): `NativeFunction1<Actor,bool,TESShout*___ptr64> * vdtor(NativeFunction1<Actor,bool,TESShout*___ptr64> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetFunctionName` at 0x14a99b0 (semantic, high); signature (high): `undefined1 * GetFunctionName(NativeFunctionBase * this)`
-    pub slot_1: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetObjectTypeName` at 0x14a99c0 (semantic, high); signature (high): `undefined1 * GetObjectTypeName(NativeFunctionBase * this)`
-    pub slot_2: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetStateName` at 0x14a99d0 (semantic, high); signature (high): `undefined1 * GetStateName(NativeFunctionBase * this)`
-    pub slot_3: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::CopyReturnType` at 0x14a99e0 (semantic, high); signature (low): `undefined8 * CopyReturnType(NativeFunctionBase * this, undefined8 * param_1)`
-    pub slot_4: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetParamCount` at 0x14a9a00 (semantic, high); signature (high): `undefined2 GetParamCount(NativeFunctionBase * this)`
-    pub slot_5: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetParamNameAndType` at 0x14a9a10 (semantic, high); signature (low): `undefined GetParamNameAndType(NativeFunctionBase * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_6: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetStackFrameSize` at 0x14a9a70 (semantic, high); signature (high): `undefined2 GetStackFrameSize(NativeFunctionBase * this)`
-    pub slot_7: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsNative` at 0x14a9a80 (semantic, high); signature (low): `undefined1 GetIsNative(void)`
-    pub slot_8: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsStatic` at 0x14a9a90 (semantic, high); signature (high): `undefined1 GetIsStatic(NativeFunctionBase * this)`
-    pub slot_9: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsEmpty` at 0x14a9aa0 (semantic, medium); signature (low): `undefined1 GetIsEmpty(void)`
-    pub slot_10: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetFunctionType` at 0x14a9ab0 (semantic, medium); signature (low): `undefined8 GetFunctionType(void)`
-    pub slot_11: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetUserFlags` at 0x14a9ac0 (semantic, high); signature (high): `undefined4 GetUserFlags(NativeFunctionBase * this)`
-    pub slot_12: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetDocString` at 0x14a9ad0 (semantic, high); signature (high): `undefined1 * GetDocString(NativeFunctionBase * this)`
-    pub slot_13: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::InsertLocals` at 0x14a9ae0 (semantic, medium); signature (low): `undefined InsertLocals(void)`
-    pub slot_14: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::Call` at 0x14a9c10 (runtime, high); signature (low): `undefined8 Call(NativeFunctionBase * this, longlong * param_1, longlong * param_2, longlong * param_3)`
-    pub slot_15: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetSourceFilename` at 0x14a9af0 (semantic, medium); signature (low): `undefined * GetSourceFilename(void)`
-    pub slot_16: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetLineForIP` at 0x14a9b00 (runtime, high); signature (low): `undefined1 GetLineForIP(NativeFunctionBase * this, undefined8 param_1, undefined4 * param_2)`
-    pub slot_17: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::TryGetParamName` at 0x14a9b10 (semantic, high); signature (low): `bool TryGetParamName(NativeFunctionBase * this, ulonglong param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_18: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsCallableFromTasklet` at 0x14a9bf0 (semantic, high); signature (high): `undefined1 GetIsCallableFromTasklet(NativeFunctionBase * this)`
-    pub slot_19: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::SetIsCallableFromTasklet` at 0x14a9c00 (semantic, high); signature (low): `undefined SetIsCallableFromTasklet(NativeFunctionBase * this, undefined1 param_1)`
-    pub slot_20: *const c_void,
-    /// `BSScript::NativeFunction1<Actor,bool,TESShout*___ptr64>::vfunc_21` at 0xa0e470 (rtti, high); signature (high): `bool vfunc_21(NativeFunction1<Actor,bool,TESShout*___ptr64> * this)`
-    pub slot_21: *const c_void,
-    /// `BSScript::NativeFunction1<Actor,bool,TESShout*___ptr64>::vfunc_22` at 0xa10e10 (rtti, high); signature (low): `bool vfunc_22(NativeFunction1<Actor,bool,TESShout*___ptr64> * this, uint * param_1, undefined8 param_2, undefined8 param_3, ulonglong * param_4, uint * param_5)`
-    pub slot_22: *const c_void,
-}
-impl BSScript__NativeFunction1_Actor_bool_TESShout____ptr64_vtable {
-    pub const ID: u64 = 217451;
-}
-
-/// `BSScript::NativeFunction1<Actor,float,BSFixedString_const&___ptr64>::vftable` at 0x1996968, id 217475 (rtti, high); 23 slots.
-#[repr(C)]
-pub struct BSScript__NativeFunction1_Actor_float_BSFixedString_const____ptr64_vtable {
-    /// `BSScript::NativeFunction1<Actor,float,BSFixedString_const&___ptr64>::vdtor` at 0xa0c7f0 (slot_propagation, medium); signature (low): `NativeFunction1<Actor,float,BSFixedString_const&___ptr64> * vdtor(NativeFunction1<Actor,float,BSFixedString_const&___ptr64> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetFunctionName` at 0x14a99b0 (semantic, high); signature (high): `undefined1 * GetFunctionName(NativeFunctionBase * this)`
-    pub slot_1: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetObjectTypeName` at 0x14a99c0 (semantic, high); signature (high): `undefined1 * GetObjectTypeName(NativeFunctionBase * this)`
-    pub slot_2: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetStateName` at 0x14a99d0 (semantic, high); signature (high): `undefined1 * GetStateName(NativeFunctionBase * this)`
-    pub slot_3: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::CopyReturnType` at 0x14a99e0 (semantic, high); signature (low): `undefined8 * CopyReturnType(NativeFunctionBase * this, undefined8 * param_1)`
-    pub slot_4: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetParamCount` at 0x14a9a00 (semantic, high); signature (high): `undefined2 GetParamCount(NativeFunctionBase * this)`
-    pub slot_5: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetParamNameAndType` at 0x14a9a10 (semantic, high); signature (low): `undefined GetParamNameAndType(NativeFunctionBase * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_6: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetStackFrameSize` at 0x14a9a70 (semantic, high); signature (high): `undefined2 GetStackFrameSize(NativeFunctionBase * this)`
-    pub slot_7: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsNative` at 0x14a9a80 (semantic, high); signature (low): `undefined1 GetIsNative(void)`
-    pub slot_8: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsStatic` at 0x14a9a90 (semantic, high); signature (high): `undefined1 GetIsStatic(NativeFunctionBase * this)`
-    pub slot_9: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsEmpty` at 0x14a9aa0 (semantic, medium); signature (low): `undefined1 GetIsEmpty(void)`
-    pub slot_10: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetFunctionType` at 0x14a9ab0 (semantic, medium); signature (low): `undefined8 GetFunctionType(void)`
-    pub slot_11: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetUserFlags` at 0x14a9ac0 (semantic, high); signature (high): `undefined4 GetUserFlags(NativeFunctionBase * this)`
-    pub slot_12: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetDocString` at 0x14a9ad0 (semantic, high); signature (high): `undefined1 * GetDocString(NativeFunctionBase * this)`
-    pub slot_13: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::InsertLocals` at 0x14a9ae0 (semantic, medium); signature (low): `undefined InsertLocals(void)`
-    pub slot_14: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::Call` at 0x14a9c10 (runtime, high); signature (low): `undefined8 Call(NativeFunctionBase * this, longlong * param_1, longlong * param_2, longlong * param_3)`
-    pub slot_15: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetSourceFilename` at 0x14a9af0 (semantic, medium); signature (low): `undefined * GetSourceFilename(void)`
-    pub slot_16: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetLineForIP` at 0x14a9b00 (runtime, high); signature (low): `undefined1 GetLineForIP(NativeFunctionBase * this, undefined8 param_1, undefined4 * param_2)`
-    pub slot_17: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::TryGetParamName` at 0x14a9b10 (semantic, high); signature (low): `bool TryGetParamName(NativeFunctionBase * this, ulonglong param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_18: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsCallableFromTasklet` at 0x14a9bf0 (semantic, high); signature (high): `undefined1 GetIsCallableFromTasklet(NativeFunctionBase * this)`
-    pub slot_19: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::SetIsCallableFromTasklet` at 0x14a9c00 (semantic, high); signature (low): `undefined SetIsCallableFromTasklet(NativeFunctionBase * this, undefined1 param_1)`
-    pub slot_20: *const c_void,
-    /// `BSScript::NativeFunction1<Actor,float,BSFixedString_const&___ptr64>::vfunc_21` at 0xa0e2e0 (rtti, high); signature (high): `bool vfunc_21(NativeFunction1<Actor,float,BSFixedString_const&___ptr64> * this)`
-    pub slot_21: *const c_void,
-    /// `BSScript::NativeFunction1<Actor,float,BSFixedString_const&___ptr64>::vfunc_22` at 0xa0f370 (rtti, high); signature (low): `bool vfunc_22(NativeFunction1<Actor,float,BSFixedString_const&___ptr64> * this, uint * param_1, undefined8 param_2, ulonglong param_3, ulonglong * param_4, uint * param_5)`
-    pub slot_22: *const c_void,
-}
-impl BSScript__NativeFunction1_Actor_float_BSFixedString_const____ptr64_vtable {
-    pub const ID: u64 = 217475;
-}
-
-/// `BSScript::NativeFunction1<Actor,int,Actor*___ptr64>::vftable` at 0x19976e8, id 217511 (rtti, high); 23 slots.
-#[repr(C)]
-pub struct BSScript__NativeFunction1_Actor_int_Actor____ptr64_vtable {
-    /// `BSScript::NativeFunction1<Actor,int,Actor*___ptr64>::vdtor` at 0xa0c730 (slot_propagation, medium); signature (low): `NativeFunction1<Actor,int,Actor*___ptr64> * vdtor(NativeFunction1<Actor,int,Actor*___ptr64> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetFunctionName` at 0x14a99b0 (semantic, high); signature (high): `undefined1 * GetFunctionName(NativeFunctionBase * this)`
-    pub slot_1: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetObjectTypeName` at 0x14a99c0 (semantic, high); signature (high): `undefined1 * GetObjectTypeName(NativeFunctionBase * this)`
-    pub slot_2: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetStateName` at 0x14a99d0 (semantic, high); signature (high): `undefined1 * GetStateName(NativeFunctionBase * this)`
-    pub slot_3: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::CopyReturnType` at 0x14a99e0 (semantic, high); signature (low): `undefined8 * CopyReturnType(NativeFunctionBase * this, undefined8 * param_1)`
-    pub slot_4: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetParamCount` at 0x14a9a00 (semantic, high); signature (high): `undefined2 GetParamCount(NativeFunctionBase * this)`
-    pub slot_5: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetParamNameAndType` at 0x14a9a10 (semantic, high); signature (low): `undefined GetParamNameAndType(NativeFunctionBase * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_6: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetStackFrameSize` at 0x14a9a70 (semantic, high); signature (high): `undefined2 GetStackFrameSize(NativeFunctionBase * this)`
-    pub slot_7: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsNative` at 0x14a9a80 (semantic, high); signature (low): `undefined1 GetIsNative(void)`
-    pub slot_8: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsStatic` at 0x14a9a90 (semantic, high); signature (high): `undefined1 GetIsStatic(NativeFunctionBase * this)`
-    pub slot_9: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsEmpty` at 0x14a9aa0 (semantic, medium); signature (low): `undefined1 GetIsEmpty(void)`
-    pub slot_10: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetFunctionType` at 0x14a9ab0 (semantic, medium); signature (low): `undefined8 GetFunctionType(void)`
-    pub slot_11: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetUserFlags` at 0x14a9ac0 (semantic, high); signature (high): `undefined4 GetUserFlags(NativeFunctionBase * this)`
-    pub slot_12: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetDocString` at 0x14a9ad0 (semantic, high); signature (high): `undefined1 * GetDocString(NativeFunctionBase * this)`
-    pub slot_13: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::InsertLocals` at 0x14a9ae0 (semantic, medium); signature (low): `undefined InsertLocals(void)`
-    pub slot_14: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::Call` at 0x14a9c10 (runtime, high); signature (low): `undefined8 Call(NativeFunctionBase * this, longlong * param_1, longlong * param_2, longlong * param_3)`
-    pub slot_15: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetSourceFilename` at 0x14a9af0 (semantic, medium); signature (low): `undefined * GetSourceFilename(void)`
-    pub slot_16: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetLineForIP` at 0x14a9b00 (runtime, high); signature (low): `undefined1 GetLineForIP(NativeFunctionBase * this, undefined8 param_1, undefined4 * param_2)`
-    pub slot_17: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::TryGetParamName` at 0x14a9b10 (semantic, high); signature (low): `bool TryGetParamName(NativeFunctionBase * this, ulonglong param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_18: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsCallableFromTasklet` at 0x14a9bf0 (semantic, high); signature (high): `undefined1 GetIsCallableFromTasklet(NativeFunctionBase * this)`
-    pub slot_19: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::SetIsCallableFromTasklet` at 0x14a9c00 (semantic, high); signature (low): `undefined SetIsCallableFromTasklet(NativeFunctionBase * this, undefined1 param_1)`
-    pub slot_20: *const c_void,
-    /// `BSScript::NativeFunction1<Actor,int,Actor*___ptr64>::vfunc_21` at 0xa0e2b0 (rtti, high); signature (high): `bool vfunc_21(NativeFunction1<Actor,int,Actor*___ptr64> * this)`
-    pub slot_21: *const c_void,
-    /// `BSScript::NativeFunction1<Actor,int,Actor*___ptr64>::vfunc_22` at 0xa0f0c0 (rtti, high); signature (low): `bool vfunc_22(NativeFunction1<Actor,int,Actor*___ptr64> * this, uint * param_1, undefined8 param_2, undefined4 param_3, ulonglong * param_4, uint * param_5)`
-    pub slot_22: *const c_void,
-}
-impl BSScript__NativeFunction1_Actor_int_Actor____ptr64_vtable {
-    pub const ID: u64 = 217511;
-}
-
-/// `BSScript::NativeFunction1<Actor,int,TESFaction*___ptr64>::vftable` at 0x19971a8, id 217497 (rtti, high); 23 slots.
-#[repr(C)]
-pub struct BSScript__NativeFunction1_Actor_int_TESFaction____ptr64_vtable {
-    /// `BSScript::NativeFunction1<Actor,int,TESFaction*___ptr64>::vdtor` at 0xa0c770 (slot_propagation, medium); signature (low): `NativeFunction1<Actor,int,TESFaction*___ptr64> * vdtor(NativeFunction1<Actor,int,TESFaction*___ptr64> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetFunctionName` at 0x14a99b0 (semantic, high); signature (high): `undefined1 * GetFunctionName(NativeFunctionBase * this)`
-    pub slot_1: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetObjectTypeName` at 0x14a99c0 (semantic, high); signature (high): `undefined1 * GetObjectTypeName(NativeFunctionBase * this)`
-    pub slot_2: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetStateName` at 0x14a99d0 (semantic, high); signature (high): `undefined1 * GetStateName(NativeFunctionBase * this)`
-    pub slot_3: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::CopyReturnType` at 0x14a99e0 (semantic, high); signature (low): `undefined8 * CopyReturnType(NativeFunctionBase * this, undefined8 * param_1)`
-    pub slot_4: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetParamCount` at 0x14a9a00 (semantic, high); signature (high): `undefined2 GetParamCount(NativeFunctionBase * this)`
-    pub slot_5: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetParamNameAndType` at 0x14a9a10 (semantic, high); signature (low): `undefined GetParamNameAndType(NativeFunctionBase * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_6: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetStackFrameSize` at 0x14a9a70 (semantic, high); signature (high): `undefined2 GetStackFrameSize(NativeFunctionBase * this)`
-    pub slot_7: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsNative` at 0x14a9a80 (semantic, high); signature (low): `undefined1 GetIsNative(void)`
-    pub slot_8: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsStatic` at 0x14a9a90 (semantic, high); signature (high): `undefined1 GetIsStatic(NativeFunctionBase * this)`
-    pub slot_9: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsEmpty` at 0x14a9aa0 (semantic, medium); signature (low): `undefined1 GetIsEmpty(void)`
-    pub slot_10: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetFunctionType` at 0x14a9ab0 (semantic, medium); signature (low): `undefined8 GetFunctionType(void)`
-    pub slot_11: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetUserFlags` at 0x14a9ac0 (semantic, high); signature (high): `undefined4 GetUserFlags(NativeFunctionBase * this)`
-    pub slot_12: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetDocString` at 0x14a9ad0 (semantic, high); signature (high): `undefined1 * GetDocString(NativeFunctionBase * this)`
-    pub slot_13: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::InsertLocals` at 0x14a9ae0 (semantic, medium); signature (low): `undefined InsertLocals(void)`
-    pub slot_14: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::Call` at 0x14a9c10 (runtime, high); signature (low): `undefined8 Call(NativeFunctionBase * this, longlong * param_1, longlong * param_2, longlong * param_3)`
-    pub slot_15: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetSourceFilename` at 0x14a9af0 (semantic, medium); signature (low): `undefined * GetSourceFilename(void)`
-    pub slot_16: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetLineForIP` at 0x14a9b00 (runtime, high); signature (low): `undefined1 GetLineForIP(NativeFunctionBase * this, undefined8 param_1, undefined4 * param_2)`
-    pub slot_17: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::TryGetParamName` at 0x14a9b10 (semantic, high); signature (low): `bool TryGetParamName(NativeFunctionBase * this, ulonglong param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_18: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::GetIsCallableFromTasklet` at 0x14a9bf0 (semantic, high); signature (high): `undefined1 GetIsCallableFromTasklet(NativeFunctionBase * this)`
-    pub slot_19: *const c_void,
-    /// `BSScript::NF_util::NativeFunctionBase::SetIsCallableFromTasklet` at 0x14a9c00 (semantic, high); signature (low): `undefined SetIsCallableFromTasklet(NativeFunctionBase * this, undefined1 param_1)`
-    pub slot_20: *const c_void,
-    /// `BSScript::NativeFunction1<Actor,int,TESFaction*___ptr64>::vfunc_21` at 0xa0e2c0 (rtti, high); signature (high): `bool vfunc_21(NativeFunction1<Actor,int,TESFaction*___ptr64> * this)`
-    pub slot_21: *const c_void,
-    /// `BSScript::NativeFunction1<Actor,int,TESFaction*___ptr64>::vfunc_22` at 0xa0f1b0 (rtti, high); signature (low): `bool vfunc_22(NativeFunction1<Actor,int,TESFaction*___ptr64> * this, uint * param_1, undefined8 param_2, undefined4 param_3, ulonglong * param_4, uint * param_5)`
-    pub slot_22: *const c_void,
-}
-impl BSScript__NativeFunction1_Actor_int_TESFaction____ptr64_vtable {
-    pub const ID: u64 = 217497;
 }
 

@@ -127,70 +127,70 @@ impl crate::TESAmmo {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bgs_destructible_object_form_vdtor(&self) -> u64 { unsafe { function!(17248, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0xC0)) } }
+    pub unsafe fn bgs_destructible_object_form_vdtor(&self) -> u64 { unsafe { function!(17248, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BGSDestructibleObjectForm", 0xC0))) } }
     /// `TESAmmo::BGSKeywordForm_vdtor` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 17251, rva 0x269460).
     /// `undefined BGSKeywordForm_vdtor(TESAmmo * this)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bgs_keyword_form_vdtor(&self) -> u64 { unsafe { function!(17251, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0xF8)) } }
+    pub unsafe fn bgs_keyword_form_vdtor(&self) -> u64 { unsafe { function!(17251, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BGSKeywordForm", 0xF8))) } }
     /// `TESAmmo::BGSMessageIcon_vdtor` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 17245, rva 0x269418).
     /// `undefined BGSMessageIcon_vdtor(TESAmmo * this)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bgs_message_icon_vdtor(&self) -> u64 { unsafe { function!(17245, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x88)) } }
+    pub unsafe fn bgs_message_icon_vdtor(&self) -> u64 { unsafe { function!(17245, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0x88))) } }
     /// `TESAmmo::BGSPickupPutdownSounds_vdtor` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 17249, rva 0x269448).
     /// `undefined BGSPickupPutdownSounds_vdtor(TESAmmo * this)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bgs_pickup_putdown_sounds_vdtor(&self) -> u64 { unsafe { function!(17249, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0xD0)) } }
+    pub unsafe fn bgs_pickup_putdown_sounds_vdtor(&self) -> u64 { unsafe { function!(17249, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BGSPickupPutdownSounds", 0xD0))) } }
     /// `TESAmmo::TESDescription_vdtor` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 17250, rva 0x269454).
     /// `undefined TESDescription_vdtor(TESAmmo * this)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn tes_description_vdtor(&self) -> u64 { unsafe { function!(17250, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0xE8)) } }
+    pub unsafe fn tes_description_vdtor(&self) -> u64 { unsafe { function!(17250, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:TESDescription", 0xE8))) } }
     /// `TESAmmo::TESFullName_vdtor` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 17242, rva 0x2693f4).
     /// `undefined TESFullName_vdtor(TESAmmo * this)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn tes_full_name_vdtor(&self) -> u64 { unsafe { function!(17242, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x30)) } }
+    pub unsafe fn tes_full_name_vdtor(&self) -> u64 { unsafe { function!(17242, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0x30))) } }
     /// `TESAmmo::TESIcon_vdtor` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 17244, rva 0x26940c).
     /// `undefined TESIcon_vdtor(TESAmmo * this)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn tes_icon_vdtor(&self) -> u64 { unsafe { function!(17244, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x78)) } }
+    pub unsafe fn tes_icon_vdtor(&self) -> u64 { unsafe { function!(17244, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0x78))) } }
     /// `TESAmmo::TESModelTextureSwap_vdtor` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 17243, rva 0x269400).
     /// `undefined TESModelTextureSwap_vdtor(TESAmmo * this)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn tes_model_texture_swap_vdtor(&self) -> u64 { unsafe { function!(17243, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x40)) } }
+    pub unsafe fn tes_model_texture_swap_vdtor(&self) -> u64 { unsafe { function!(17243, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0x40))) } }
     /// `TESAmmo::TESValueForm_vdtor` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 17246, rva 0x269424).
     /// `undefined TESValueForm_vdtor(TESAmmo * this)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn tes_value_form_vdtor(&self) -> u64 { unsafe { function!(17246, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0xA0)) } }
+    pub unsafe fn tes_value_form_vdtor(&self) -> u64 { unsafe { function!(17246, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0xA0))) } }
     /// `TESAmmo::TESWeightForm_vdtor` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 17247, rva 0x269430).
     /// `undefined TESWeightForm_vdtor(TESAmmo * this)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn tes_weight_form_vdtor(&self) -> u64 { unsafe { function!(17247, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0xB0)) } }
+    pub unsafe fn tes_weight_form_vdtor(&self) -> u64 { unsafe { function!(17247, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:TESWeightForm", 0xB0))) } }
     /// `TESAmmo::ctor` (decompiler signature, tier high; ledger decompiler evidence, name high; id 17231, rva 0x268780).
     /// `TESBoundObject * ctor(TESBoundObject * param_1, undefined8 param_2, undefined8 param_3, char * param_4)`
     ///
@@ -656,7 +656,7 @@ impl crate::TESModelDB__TESQueuedHandles {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(11372, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x38)) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(11372, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("TESModelDB::TESQueuedHandles:BSResource::IEntryDB::PostFlushNotify", 0x38))) } }
     /// `TESModelDB::TESQueuedHandles::dtor` (decompiler signature, tier high; ledger layout_inference evidence, name high; id 11359, rva 0x152110).
     /// `undefined dtor(TESQueuedHandles * this)`
     ///

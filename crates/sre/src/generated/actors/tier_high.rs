@@ -31,7 +31,7 @@ impl crate::Actor {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn refresh_npc_keyword_flag(&self) -> u64 { unsafe { virtual_function!(self, 278, (*const Self) -> u64)(core::ptr::from_ref(self)) } }
+    pub unsafe fn refresh_npc_keyword_flag(&self) -> u64 { unsafe { virtual_function!(self, "Actor", 0x0, 278, (*const Self) -> u64)(core::ptr::from_ref(self)) } }
     /// `Actor::ActorState_vdtor` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 38194, rva 0x6bbd20).
     /// `undefined ActorState_vdtor(Actor * this)`
     ///
@@ -587,7 +587,7 @@ impl crate::TESObjectREFR {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn is_dead(&self) -> u32 { unsafe { virtual_function!(self, 153, (*const Self) -> u32)(core::ptr::from_ref(self)) } }
+    pub unsafe fn is_dead(&self) -> u32 { unsafe { virtual_function!(self, "TESObjectREFR", 0x0, 153, (*const Self) -> u32)(core::ptr::from_ref(self)) } }
     /// `TESObjectREFR::AsReference` (decompiler signature, tier high; ledger slot_propagation evidence, name medium; id 20030, rva 0x2fa350).
     /// `TESObjectREFR * AsReference(TESObjectREFR * this)`
     ///

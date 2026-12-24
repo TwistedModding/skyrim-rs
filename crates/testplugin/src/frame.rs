@@ -23,11 +23,11 @@ use sre::{AccumulatorRenderMode, BSGeometry, BSShaderProperty_flags as ShaderFla
 use crate::{Test, check, third_person_root};
 
 fn frustum(camera: &NiCamera) -> [f32; 6] {
-    [camera.frustumLeft, camera.frustumRight, camera.frustumTop, camera.frustumBottom, camera.frustumNear, camera.frustumFar]
+    [camera.frustumLeft(), camera.frustumRight(), camera.frustumTop(), camera.frustumBottom(), camera.frustumNear(), camera.frustumFar()]
 }
 
 fn viewport(camera: &NiCamera) -> [f32; 4] {
-    [camera.portLeft, camera.portRight, camera.portTop, camera.portBottom]
+    [camera.portLeft(), camera.portRight(), camera.portTop(), camera.portBottom()]
 }
 
 fn name(object: &NiAVObject) -> &BSFixedString {
@@ -70,7 +70,7 @@ static SAMPLES: Mutex<BTreeMap<&'static str, Sample>> = Mutex::new(BTreeMap::new
 
 fn sample(camera: &PlayerCamera) -> Option<(&'static str, Sample)> {
     let state = camera.current_state()?;
-    let id = CameraState::from_u32(state.id)?;
+    let id = CameraState::from_engine(state.id)?;
     let root = camera.camera_root()?;
     let frame_camera = sre::get_main_camera()?;
     let third = state.as_third_person().map(|t| (floats(&t.targetOffset), floats(&t.currentOffset), t.currentYaw, t.currentZoom, floats(&t.freeRotation), t.freeRotationEnabled != 0));
@@ -86,16 +86,16 @@ fn sample(camera: &PlayerCamera) -> Option<(&'static str, Sample)> {
         key,
         Sample {
             state: id,
-            stack_count: camera.stateStackCount,
-            cached_position: floats(&camera.cachedPosition),
+            stack_count: camera.stateStackCount(),
+            cached_position: floats(&camera.cachedPosition()),
             root_world: root.world_transform().translation,
             root_local: root.local_transform().translation,
             frame_camera_world: frame_camera.world_transform().translation,
             frame_camera_under_root: frame_camera.parent().is_some_and(|p| core::ptr::eq(p, root)),
-            world_fov: camera.worldFOV,
+            world_fov: camera.worldFOV(),
             frustum: frustum(frame_camera),
             viewport: viewport(frame_camera),
-            yaw: camera.yaw,
+            yaw: camera.yaw(),
             third,
             free,
             delta: frame_delta(),
@@ -115,8 +115,8 @@ unsafe extern "C" fn update_detour(camera: *mut sre::TESCamera) {
     }
 }
 
-unsafe extern "C" fn present_detour() {
-    unsafe { PRESENT.get().expect("stored before enabling").original()() }
+unsafe extern "C" fn present_detour(renderer: usize, skip: usize) {
+    unsafe { PRESENT.get().expect("stored before enabling").original()(renderer, skip) }
     PRESENTS.fetch_add(1, Ordering::Relaxed);
 }
 
@@ -147,7 +147,7 @@ fn names() -> Result<String, String> {
     let third = third_person_root(p).ok_or("loadedData->node3D is null")?;
     let root_name = name(third).to_str().unwrap_or("?").to_owned();
     check(root_name == "Skeleton.nif", &format!("the third-person root is named {root_name:?}"))?;
-    let counts: [u16; 4] = core::array::from_fn(|i| u16::from_le_bytes([third.children[16 + 2 * i], third.children[17 + 2 * i]]));
+    let counts: [u16; 4] = core::array::from_fn(|i| u16::from_le_bytes([third.children_raw()[16 + 2 * i], third.children_raw()[17 + 2 * i]]));
     check(counts[0] == 8 && counts[1] == 8 && counts[2] == 8 && counts[3] == 1, &format!("children counts {counts:?}"))?;
     let mut kids = Vec::new();
     for (i, child) in third.children().iter().enumerate() {
@@ -169,7 +169,7 @@ fn shaders() -> Result<String, String> {
     let mut seen = Vec::new();
     for child in third.children().iter().flatten() {
         let Some(geometry) = child.cast::<BSGeometry>() else { continue };
-        let property = unsafe { geometry.shaderProperty.as_ref() }.ok_or("a skin without a shader property")?;
+        let property = unsafe { geometry.shaderProperty().as_ref() }.ok_or("a skin without a shader property")?;
         let class = skyrim::class_of(property).ok_or("the property's vtable is not in the ledger")?;
         check(class.id == sre::id!(vtables::BSLightingShaderProperty_vtable::ID), &format!("a skin's property is a {}", class.class))?;
         let flags = ShaderFlags(property.flags);
@@ -194,7 +194,7 @@ fn accumulators() -> Result<String, String> {
     let depth = sre::g_world_depth_accumulator().ok_or("g_WorldDepthAccumulator is null")?;
     let world = sre::g_world_accumulator().ok_or("g_WorldAccumulator is null")?;
     let first = sre::g_first_person_accumulator().ok_or("g_FirstPersonAccumulator is null")?;
-    let (depth_mode, world_mode, first_mode) = (depth.renderMode, world.renderMode, first.renderMode);
+    let (depth_mode, world_mode, first_mode) = (depth.renderMode(), world.renderMode(), first.renderMode());
     check(AccumulatorRenderMode::from_u32(depth_mode) == Some(AccumulatorRenderMode::DepthPrepass), &format!("depth accumulator mode {depth_mode:#x}"))?;
     check(AccumulatorRenderMode::from_u32(world_mode) == Some(AccumulatorRenderMode::Standard), &format!("world accumulator mode {world_mode:#x}"))?;
     check(AccumulatorRenderMode::from_u32(first_mode) == Some(AccumulatorRenderMode::FirstPerson), &format!("first-person accumulator mode {first_mode:#x}"))?;
@@ -226,7 +226,7 @@ fn frame_camera() -> Result<String, String> {
     let root = PlayerCamera::singleton().and_then(|c| c.camera_root()).ok_or("the player camera has no root")?;
     check(camera.parent().is_some_and(|p| core::ptr::eq(p, root)), "the frame camera is not a child of the camera root")?;
     let f = frustum(camera);
-    let fov = PlayerCamera::singleton().map_or(0.0, |c| c.worldFOV);
+    let fov = PlayerCamera::singleton().map_or(0.0, PlayerCamera::worldFOV);
     let expected_right = (fov.to_radians() / 2.0).tan();
     check((f[1] - expected_right).abs() < 0.01 && (f[0] + expected_right).abs() < 0.01, &format!("frustum {f:?} against fov {fov}"))?;
     check((f[4] - 15.0).abs() < 0.01, &format!("near {}", f[4]))?;

@@ -12,7 +12,7 @@ use std::sync::OnceLock;
 
 use skse::runtime;
 
-const READER_VERSION: u32 = 1;
+const READER_VERSION: u32 = 2;
 
 /// What a profile says about one item.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -429,8 +429,8 @@ mod tests {
 
     #[test]
     fn a_newer_header_is_refused_whatever_follows() {
-        let error = parse("skyrim-rs-profile 2\nnew things\n").unwrap_err();
-        assert!(error.contains("version 2") && error.contains("newer"), "{error}");
+        let error = parse("skyrim-rs-profile 3\nnew things\n").unwrap_err();
+        assert!(error.contains("version 3") && error.contains("newer"), "{error}");
     }
 
     #[test]

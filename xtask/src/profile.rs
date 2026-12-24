@@ -7,7 +7,11 @@
 
 use std::fmt::{self, Write};
 
-const FORMAT_VERSION: u32 = 1;
+/// The version a runtime's file carries. A DLL built before Skyrim VR was compared has offsets VR moved compiled in
+/// as plain fields, which its manifest does not show; it reads version 1 only, so it refuses VR's.
+const fn format_version(runtime: [u32; 3]) -> u32 {
+    if matches!(runtime, [1, 4, _]) { 2 } else { 1 }
+}
 
 pub struct Profile {
     pub runtime: [u32; 3],
@@ -111,7 +115,7 @@ impl Profile {
     pub fn text(&self) -> String {
         let [major, minor, build] = self.runtime;
         let database = if self.se_database { "se" } else { "ae" };
-        let mut out = format!("skyrim-rs-profile {FORMAT_VERSION}\nruntime {major}.{minor}.{build}\naddress-library {}\ndatabase {database}\n", self.address_library);
+        let mut out = format!("skyrim-rs-profile {}\nruntime {major}.{minor}.{build}\naddress-library {}\ndatabase {database}\n", format_version(self.runtime), self.address_library);
         for row in &self.rows {
             writeln!(out, "{row}").unwrap();
         }
@@ -133,6 +137,14 @@ mod tests {
         let profile = Profile::canonical();
         assert_eq!(profile.file_name(), "1-7-104.profile");
         assert_eq!(profile.text(), "skyrim-rs-profile 1\nruntime 1.7.104\naddress-library versionlib-1-7-104-0.bin\ndatabase ae\n");
+    }
+
+    #[test]
+    fn only_skyrim_vr_needs_the_newer_reader() {
+        let file = |runtime| Profile { runtime, address_library: "a.bin".to_owned(), se_database: true, rows: Vec::new() }.text();
+        assert!(file([1, 4, 15]).starts_with("skyrim-rs-profile 2\nruntime 1.4.15\n"));
+        assert!(file([1, 5, 97]).starts_with("skyrim-rs-profile 1\nruntime 1.5.97\n"));
+        assert!(parse(&file([1, 4, 15])).is_ok());
     }
 
     #[test]

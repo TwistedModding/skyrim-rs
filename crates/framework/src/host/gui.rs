@@ -669,7 +669,7 @@ fn plugins_tab(ui: &mut egui::Ui) {
 }
 
 fn legacy_tab(ui: &mut egui::Ui) {
-    let log = if hosted_by() == "the script extender" { "skse64.log" } else { "skyrim-runtime-extender-standalone.log" };
+    let log = if hosted_by() == "the script extender" { format!("{}.log", skse::runtime::script_extender(skse::runtime::running().unwrap_or(0))) } else { "skyrim-runtime-extender-standalone.log".to_owned() };
     ui.label(dim(format!("SKSE plugins in Data\\SKSE\\Plugins, loaded by {}. The reason a plugin was not loaded is in {log}.", hosted_by())));
     ui.add_space(RULE_SPACE);
     let rows: Vec<_> = skse_plugins()

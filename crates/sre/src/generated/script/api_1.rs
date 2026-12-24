@@ -413,7 +413,7 @@ impl core::ops::Deref for crate::BSScript__NativeFunction0_TESNPC_int {
 impl core::ops::Deref for crate::BSScript__NativeFunction0_TESObjectARMO_float {
     type Target = crate::BSScript__NF_util__NativeFunctionBase;
     #[inline]
-    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
+    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("BSScript::NativeFunction0<TESObjectARMO,float>:BSScript::NF_util::NativeFunctionBase", 0x0)).cast() } }
 }
 /// `BSScript::NativeFunction0<TESObjectCELL,TESFaction*___ptr64>` is laid out from its primary base `BSScript::NF_util::NativeFunctionBase`, so its methods and fields are reachable through it.
 impl core::ops::Deref for crate::BSScript__NativeFunction0_TESObjectCELL_TESFaction____ptr64 {
@@ -443,7 +443,7 @@ impl core::ops::Deref for crate::BSScript__NativeFunction0_TESObjectCELL_void {
 impl core::ops::Deref for crate::BSScript__NativeFunction0_TESObjectLIGH_float {
     type Target = crate::BSScript__NF_util__NativeFunctionBase;
     #[inline]
-    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
+    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("BSScript::NativeFunction0<TESObjectLIGH,float>:BSScript::NF_util::NativeFunctionBase", 0x0)).cast() } }
 }
 /// `BSScript::NativeFunction0<TESObjectREFR,BGSLocation*___ptr64>` is laid out from its primary base `BSScript::NF_util::NativeFunctionBase`, so its methods and fields are reachable through it.
 impl core::ops::Deref for crate::BSScript__NativeFunction0_TESObjectREFR_BGSLocation____ptr64 {
@@ -611,7 +611,7 @@ impl core::ops::Deref for crate::BSScript__NativeFunction1_Actor_SpellItem____pt
 impl core::ops::Deref for crate::BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int {
     type Target = crate::BSScript__NF_util__NativeFunctionBase;
     #[inline]
-    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
+    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>:BSScript::NF_util::NativeFunctionBase", 0x0)).cast() } }
 }
 /// `BSScript::NativeFunction1<Actor,TESObjectWEAP*___ptr64,bool>` is laid out from its primary base `BSScript::NF_util::NativeFunctionBase`, so its methods and fields are reachable through it.
 impl core::ops::Deref for crate::BSScript__NativeFunction1_Actor_TESObjectWEAP____ptr64_bool {
@@ -6908,6 +6908,16 @@ impl crate::BSScript__NativeFunction0_TESNPC_int {
 impl crate::BSScript__NativeFunction0_TESObjectARMO_float {
     #[doc(hidden)]
     #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::BSScript__NativeFunction0_TESObjectARMO_float_vtable { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectARMO,float>.__vftable", 0x0, *const crate::raw::vtables::BSScript__NativeFunction0_TESObjectARMO_float_vtable) } }
+    /// `BSScript::NativeFunction0<TESObjectARMO,float>::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::BSScript__NativeFunction0_TESObjectARMO_float_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::BSScript__NativeFunction0_TESObjectARMO_float_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::BSScript__NativeFunction0_TESObjectARMO_float_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_binding(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectARMO,float>.binding", 0x50, *mut c_void) } }
     /// `BSScript::NativeFunction0<TESObjectARMO,float>::binding`, at +0x50 on 1.7.104.
     #[inline]
@@ -6926,6 +6936,16 @@ impl crate::BSScript__NativeFunction0_TESObjectARMO_float {
     pub fn docString_ptr(&self) -> *mut crate::BSFixedString { Self::__member_docString(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_isCallableFromTasklet(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectARMO,float>.isCallableFromTasklet", 0x41, u8) } }
+    /// `BSScript::NativeFunction0<TESObjectARMO,float>::isCallableFromTasklet`, at +0x41 on 1.7.104.
+    #[inline]
+    pub fn isCallableFromTasklet(&self) -> u8 { unsafe { Self::__member_isCallableFromTasklet(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_isCallableFromTasklet(&mut self, value: u8) { unsafe { Self::__member_isCallableFromTasklet(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn isCallableFromTasklet_ptr(&self) -> *mut u8 { Self::__member_isCallableFromTasklet(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_isLatent(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectARMO,float>.isLatent", 0x42, u8) } }
     /// `BSScript::NativeFunction0<TESObjectARMO,float>::isLatent`, at +0x42 on 1.7.104.
     #[inline]
@@ -6934,6 +6954,16 @@ impl crate::BSScript__NativeFunction0_TESObjectARMO_float {
     pub fn set_isLatent(&mut self, value: u8) { unsafe { Self::__member_isLatent(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn isLatent_ptr(&self) -> *mut u8 { Self::__member_isLatent(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_isStatic(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectARMO,float>.isStatic", 0x40, u8) } }
+    /// `BSScript::NativeFunction0<TESObjectARMO,float>::isStatic`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn isStatic(&self) -> u8 { unsafe { Self::__member_isStatic(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_isStatic(&mut self, value: u8) { unsafe { Self::__member_isStatic(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn isStatic_ptr(&self) -> *mut u8 { Self::__member_isStatic(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_name(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectARMO,float>.name", 0x10, crate::BSFixedString) } }
@@ -6962,12 +6992,60 @@ impl crate::BSScript__NativeFunction0_TESObjectARMO_float {
     pub fn paramCount_ptr(&self) -> *mut u16 { Self::__member_paramCount(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_params(this: *const Self) -> *mut *mut crate::BSScript__NF_util__ParamInfo { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectARMO,float>.params", 0x30, *mut crate::BSScript__NF_util__ParamInfo) } }
+    /// `BSScript::NativeFunction0<TESObjectARMO,float>::params`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn params_field(&self) -> *mut crate::BSScript__NF_util__ParamInfo { unsafe { Self::__member_params(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_params(&mut self, value: *mut crate::BSScript__NF_util__ParamInfo) { unsafe { Self::__member_params(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn params_ptr(&self) -> *mut *mut crate::BSScript__NF_util__ParamInfo { Self::__member_params(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_refCount(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectARMO,float>.refCount", 0x8, u32) } }
+    /// `BSScript::NativeFunction0<TESObjectARMO,float>::refCount`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn refCount(&self) -> u32 { unsafe { Self::__member_refCount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_refCount(&mut self, value: u32) { unsafe { Self::__member_refCount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn refCount_ptr(&self) -> *mut u32 { Self::__member_refCount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_returnType(this: *const Self) -> *mut crate::BSScript__TypeInfo { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectARMO,float>.returnType", 0x28, crate::BSScript__TypeInfo) } }
+    /// `BSScript::NativeFunction0<TESObjectARMO,float>::returnType`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn returnType(&self) -> &crate::BSScript__TypeInfo { unsafe { &*Self::__member_returnType(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn returnType_ptr(&self) -> *mut crate::BSScript__TypeInfo { Self::__member_returnType(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_stateName(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectARMO,float>.stateName", 0x20, crate::BSFixedString) } }
     /// `BSScript::NativeFunction0<TESObjectARMO,float>::stateName`, at +0x20 on 1.7.104.
     #[inline]
     pub fn stateName(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_stateName(core::ptr::from_ref(self)) } }
     #[inline]
     pub fn stateName_ptr(&self) -> *mut crate::BSFixedString { Self::__member_stateName(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_userFlags(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectARMO,float>.userFlags", 0x44, u32) } }
+    /// `BSScript::NativeFunction0<TESObjectARMO,float>::userFlags`, at +0x44 on 1.7.104.
+    #[inline]
+    pub fn userFlags(&self) -> u32 { unsafe { Self::__member_userFlags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_userFlags(&mut self, value: u32) { unsafe { Self::__member_userFlags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn userFlags_ptr(&self) -> *mut u32 { Self::__member_userFlags(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_variableCount(this: *const Self) -> *mut u16 { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectARMO,float>.variableCount", 0x3A, u16) } }
+    /// `BSScript::NativeFunction0<TESObjectARMO,float>::variableCount`, at +0x3A on 1.7.104.
+    #[inline]
+    pub fn variableCount(&self) -> u16 { unsafe { Self::__member_variableCount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_variableCount(&mut self, value: u16) { unsafe { Self::__member_variableCount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn variableCount_ptr(&self) -> *mut u16 { Self::__member_variableCount(core::ptr::from_ref(self)) }
 }
 
 impl crate::BSScript__NativeFunction0_TESObjectCELL_TESFaction____ptr64 {
@@ -7233,6 +7311,16 @@ impl crate::BSScript__NativeFunction0_TESObjectCELL_void {
 impl crate::BSScript__NativeFunction0_TESObjectLIGH_float {
     #[doc(hidden)]
     #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::BSScript__NativeFunction0_TESObjectLIGH_float_vtable { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectLIGH,float>.__vftable", 0x0, *const crate::raw::vtables::BSScript__NativeFunction0_TESObjectLIGH_float_vtable) } }
+    /// `BSScript::NativeFunction0<TESObjectLIGH,float>::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::BSScript__NativeFunction0_TESObjectLIGH_float_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::BSScript__NativeFunction0_TESObjectLIGH_float_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::BSScript__NativeFunction0_TESObjectLIGH_float_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_binding(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectLIGH,float>.binding", 0x50, *mut c_void) } }
     /// `BSScript::NativeFunction0<TESObjectLIGH,float>::binding`, at +0x50 on 1.7.104.
     #[inline]
@@ -7251,6 +7339,16 @@ impl crate::BSScript__NativeFunction0_TESObjectLIGH_float {
     pub fn docString_ptr(&self) -> *mut crate::BSFixedString { Self::__member_docString(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_isCallableFromTasklet(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectLIGH,float>.isCallableFromTasklet", 0x41, u8) } }
+    /// `BSScript::NativeFunction0<TESObjectLIGH,float>::isCallableFromTasklet`, at +0x41 on 1.7.104.
+    #[inline]
+    pub fn isCallableFromTasklet(&self) -> u8 { unsafe { Self::__member_isCallableFromTasklet(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_isCallableFromTasklet(&mut self, value: u8) { unsafe { Self::__member_isCallableFromTasklet(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn isCallableFromTasklet_ptr(&self) -> *mut u8 { Self::__member_isCallableFromTasklet(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_isLatent(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectLIGH,float>.isLatent", 0x42, u8) } }
     /// `BSScript::NativeFunction0<TESObjectLIGH,float>::isLatent`, at +0x42 on 1.7.104.
     #[inline]
@@ -7259,6 +7357,16 @@ impl crate::BSScript__NativeFunction0_TESObjectLIGH_float {
     pub fn set_isLatent(&mut self, value: u8) { unsafe { Self::__member_isLatent(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn isLatent_ptr(&self) -> *mut u8 { Self::__member_isLatent(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_isStatic(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectLIGH,float>.isStatic", 0x40, u8) } }
+    /// `BSScript::NativeFunction0<TESObjectLIGH,float>::isStatic`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn isStatic(&self) -> u8 { unsafe { Self::__member_isStatic(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_isStatic(&mut self, value: u8) { unsafe { Self::__member_isStatic(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn isStatic_ptr(&self) -> *mut u8 { Self::__member_isStatic(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_name(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectLIGH,float>.name", 0x10, crate::BSFixedString) } }
@@ -7287,12 +7395,60 @@ impl crate::BSScript__NativeFunction0_TESObjectLIGH_float {
     pub fn paramCount_ptr(&self) -> *mut u16 { Self::__member_paramCount(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_params(this: *const Self) -> *mut *mut crate::BSScript__NF_util__ParamInfo { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectLIGH,float>.params", 0x30, *mut crate::BSScript__NF_util__ParamInfo) } }
+    /// `BSScript::NativeFunction0<TESObjectLIGH,float>::params`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn params_field(&self) -> *mut crate::BSScript__NF_util__ParamInfo { unsafe { Self::__member_params(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_params(&mut self, value: *mut crate::BSScript__NF_util__ParamInfo) { unsafe { Self::__member_params(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn params_ptr(&self) -> *mut *mut crate::BSScript__NF_util__ParamInfo { Self::__member_params(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_refCount(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectLIGH,float>.refCount", 0x8, u32) } }
+    /// `BSScript::NativeFunction0<TESObjectLIGH,float>::refCount`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn refCount(&self) -> u32 { unsafe { Self::__member_refCount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_refCount(&mut self, value: u32) { unsafe { Self::__member_refCount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn refCount_ptr(&self) -> *mut u32 { Self::__member_refCount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_returnType(this: *const Self) -> *mut crate::BSScript__TypeInfo { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectLIGH,float>.returnType", 0x28, crate::BSScript__TypeInfo) } }
+    /// `BSScript::NativeFunction0<TESObjectLIGH,float>::returnType`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn returnType(&self) -> &crate::BSScript__TypeInfo { unsafe { &*Self::__member_returnType(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn returnType_ptr(&self) -> *mut crate::BSScript__TypeInfo { Self::__member_returnType(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_stateName(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectLIGH,float>.stateName", 0x20, crate::BSFixedString) } }
     /// `BSScript::NativeFunction0<TESObjectLIGH,float>::stateName`, at +0x20 on 1.7.104.
     #[inline]
     pub fn stateName(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_stateName(core::ptr::from_ref(self)) } }
     #[inline]
     pub fn stateName_ptr(&self) -> *mut crate::BSFixedString { Self::__member_stateName(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_userFlags(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectLIGH,float>.userFlags", 0x44, u32) } }
+    /// `BSScript::NativeFunction0<TESObjectLIGH,float>::userFlags`, at +0x44 on 1.7.104.
+    #[inline]
+    pub fn userFlags(&self) -> u32 { unsafe { Self::__member_userFlags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_userFlags(&mut self, value: u32) { unsafe { Self::__member_userFlags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn userFlags_ptr(&self) -> *mut u32 { Self::__member_userFlags(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_variableCount(this: *const Self) -> *mut u16 { unsafe { member!(this, "BSScript::NativeFunction0<TESObjectLIGH,float>.variableCount", 0x3A, u16) } }
+    /// `BSScript::NativeFunction0<TESObjectLIGH,float>::variableCount`, at +0x3A on 1.7.104.
+    #[inline]
+    pub fn variableCount(&self) -> u16 { unsafe { Self::__member_variableCount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_variableCount(&mut self, value: u16) { unsafe { Self::__member_variableCount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn variableCount_ptr(&self) -> *mut u16 { Self::__member_variableCount(core::ptr::from_ref(self)) }
 }
 
 impl crate::BSScript__NativeFunction0_TESObjectREFR_BGSLocation____ptr64 {
@@ -9053,6 +9209,16 @@ impl crate::BSScript__NativeFunction1_Actor_SpellItem____ptr64_unsigned_int {
 impl crate::BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int {
     #[doc(hidden)]
     #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int_vtable { unsafe { member!(this, "BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>.__vftable", 0x0, *const crate::raw::vtables::BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int_vtable) } }
+    /// `BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_binding(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>.binding", 0x50, *mut c_void) } }
     /// `BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>::binding`, at +0x50 on 1.7.104.
     #[inline]
@@ -9071,6 +9237,16 @@ impl crate::BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int 
     pub fn docString_ptr(&self) -> *mut crate::BSFixedString { Self::__member_docString(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_isCallableFromTasklet(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>.isCallableFromTasklet", 0x41, u8) } }
+    /// `BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>::isCallableFromTasklet`, at +0x41 on 1.7.104.
+    #[inline]
+    pub fn isCallableFromTasklet(&self) -> u8 { unsafe { Self::__member_isCallableFromTasklet(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_isCallableFromTasklet(&mut self, value: u8) { unsafe { Self::__member_isCallableFromTasklet(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn isCallableFromTasklet_ptr(&self) -> *mut u8 { Self::__member_isCallableFromTasklet(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_isLatent(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>.isLatent", 0x42, u8) } }
     /// `BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>::isLatent`, at +0x42 on 1.7.104.
     #[inline]
@@ -9079,6 +9255,16 @@ impl crate::BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int 
     pub fn set_isLatent(&mut self, value: u8) { unsafe { Self::__member_isLatent(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn isLatent_ptr(&self) -> *mut u8 { Self::__member_isLatent(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_isStatic(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>.isStatic", 0x40, u8) } }
+    /// `BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>::isStatic`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn isStatic(&self) -> u8 { unsafe { Self::__member_isStatic(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_isStatic(&mut self, value: u8) { unsafe { Self::__member_isStatic(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn isStatic_ptr(&self) -> *mut u8 { Self::__member_isStatic(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_name(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>.name", 0x10, crate::BSFixedString) } }
@@ -9107,12 +9293,60 @@ impl crate::BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int 
     pub fn paramCount_ptr(&self) -> *mut u16 { Self::__member_paramCount(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_params(this: *const Self) -> *mut *mut crate::BSScript__NF_util__ParamInfo { unsafe { member!(this, "BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>.params", 0x30, *mut crate::BSScript__NF_util__ParamInfo) } }
+    /// `BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>::params`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn params_field(&self) -> *mut crate::BSScript__NF_util__ParamInfo { unsafe { Self::__member_params(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_params(&mut self, value: *mut crate::BSScript__NF_util__ParamInfo) { unsafe { Self::__member_params(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn params_ptr(&self) -> *mut *mut crate::BSScript__NF_util__ParamInfo { Self::__member_params(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_refCount(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>.refCount", 0x8, u32) } }
+    /// `BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>::refCount`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn refCount(&self) -> u32 { unsafe { Self::__member_refCount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_refCount(&mut self, value: u32) { unsafe { Self::__member_refCount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn refCount_ptr(&self) -> *mut u32 { Self::__member_refCount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_returnType(this: *const Self) -> *mut crate::BSScript__TypeInfo { unsafe { member!(this, "BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>.returnType", 0x28, crate::BSScript__TypeInfo) } }
+    /// `BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>::returnType`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn returnType(&self) -> &crate::BSScript__TypeInfo { unsafe { &*Self::__member_returnType(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn returnType_ptr(&self) -> *mut crate::BSScript__TypeInfo { Self::__member_returnType(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_stateName(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>.stateName", 0x20, crate::BSFixedString) } }
     /// `BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>::stateName`, at +0x20 on 1.7.104.
     #[inline]
     pub fn stateName(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_stateName(core::ptr::from_ref(self)) } }
     #[inline]
     pub fn stateName_ptr(&self) -> *mut crate::BSFixedString { Self::__member_stateName(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_userFlags(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>.userFlags", 0x44, u32) } }
+    /// `BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>::userFlags`, at +0x44 on 1.7.104.
+    #[inline]
+    pub fn userFlags(&self) -> u32 { unsafe { Self::__member_userFlags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_userFlags(&mut self, value: u32) { unsafe { Self::__member_userFlags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn userFlags_ptr(&self) -> *mut u32 { Self::__member_userFlags(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_variableCount(this: *const Self) -> *mut u16 { unsafe { member!(this, "BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>.variableCount", 0x3A, u16) } }
+    /// `BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>::variableCount`, at +0x3A on 1.7.104.
+    #[inline]
+    pub fn variableCount(&self) -> u16 { unsafe { Self::__member_variableCount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_variableCount(&mut self, value: u16) { unsafe { Self::__member_variableCount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn variableCount_ptr(&self) -> *mut u16 { Self::__member_variableCount(core::ptr::from_ref(self)) }
 }
 
 impl crate::BSScript__NativeFunction1_Actor_TESObjectWEAP____ptr64_bool {
@@ -13178,266 +13412,6 @@ impl crate::BSScript__NativeFunction1_BSScript__StaticFunctionTag_void_Actor____
     #[inline]
     pub fn __member_stateName(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,Actor*___ptr64>.stateName", 0x20, crate::BSFixedString) } }
     /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,Actor*___ptr64>::stateName`, at +0x20 on 1.7.104.
-    #[inline]
-    pub fn stateName(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_stateName(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn stateName_ptr(&self) -> *mut crate::BSFixedString { Self::__member_stateName(core::ptr::from_ref(self)) }
-}
-
-impl crate::BSScript__NativeFunction1_BSScript__StaticFunctionTag_void_BSFixedString_const____ptr64 {
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_binding(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,BSFixedString_const&___ptr64>.binding", 0x50, *mut c_void) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,BSFixedString_const&___ptr64>::binding`, at +0x50 on 1.7.104.
-    #[inline]
-    pub fn binding(&self) -> *mut c_void { unsafe { Self::__member_binding(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_binding(&mut self, value: *mut c_void) { unsafe { Self::__member_binding(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn binding_ptr(&self) -> *mut *mut c_void { Self::__member_binding(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_docString(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,BSFixedString_const&___ptr64>.docString", 0x48, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,BSFixedString_const&___ptr64>::docString`, at +0x48 on 1.7.104.
-    #[inline]
-    pub fn docString(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_docString(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn docString_ptr(&self) -> *mut crate::BSFixedString { Self::__member_docString(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_isLatent(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,BSFixedString_const&___ptr64>.isLatent", 0x42, u8) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,BSFixedString_const&___ptr64>::isLatent`, at +0x42 on 1.7.104.
-    #[inline]
-    pub fn isLatent(&self) -> u8 { unsafe { Self::__member_isLatent(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_isLatent(&mut self, value: u8) { unsafe { Self::__member_isLatent(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn isLatent_ptr(&self) -> *mut u8 { Self::__member_isLatent(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_name(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,BSFixedString_const&___ptr64>.name", 0x10, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,BSFixedString_const&___ptr64>::name`, at +0x10 on 1.7.104.
-    #[inline]
-    pub fn name(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_name(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn name_ptr(&self) -> *mut crate::BSFixedString { Self::__member_name(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_objectTypeName(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,BSFixedString_const&___ptr64>.objectTypeName", 0x18, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,BSFixedString_const&___ptr64>::objectTypeName`, at +0x18 on 1.7.104.
-    #[inline]
-    pub fn objectTypeName(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_objectTypeName(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn objectTypeName_ptr(&self) -> *mut crate::BSFixedString { Self::__member_objectTypeName(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_paramCount(this: *const Self) -> *mut u16 { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,BSFixedString_const&___ptr64>.paramCount", 0x38, u16) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,BSFixedString_const&___ptr64>::paramCount`, at +0x38 on 1.7.104.
-    #[inline]
-    pub fn paramCount(&self) -> u16 { unsafe { Self::__member_paramCount(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_paramCount(&mut self, value: u16) { unsafe { Self::__member_paramCount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn paramCount_ptr(&self) -> *mut u16 { Self::__member_paramCount(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_stateName(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,BSFixedString_const&___ptr64>.stateName", 0x20, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,BSFixedString_const&___ptr64>::stateName`, at +0x20 on 1.7.104.
-    #[inline]
-    pub fn stateName(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_stateName(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn stateName_ptr(&self) -> *mut crate::BSFixedString { Self::__member_stateName(core::ptr::from_ref(self)) }
-}
-
-impl crate::BSScript__NativeFunction1_BSScript__StaticFunctionTag_void_TESImageSpaceModifier____ptr64 {
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_binding(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESImageSpaceModifier*___ptr64>.binding", 0x50, *mut c_void) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESImageSpaceModifier*___ptr64>::binding`, at +0x50 on 1.7.104.
-    #[inline]
-    pub fn binding(&self) -> *mut c_void { unsafe { Self::__member_binding(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_binding(&mut self, value: *mut c_void) { unsafe { Self::__member_binding(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn binding_ptr(&self) -> *mut *mut c_void { Self::__member_binding(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_docString(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESImageSpaceModifier*___ptr64>.docString", 0x48, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESImageSpaceModifier*___ptr64>::docString`, at +0x48 on 1.7.104.
-    #[inline]
-    pub fn docString(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_docString(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn docString_ptr(&self) -> *mut crate::BSFixedString { Self::__member_docString(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_isLatent(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESImageSpaceModifier*___ptr64>.isLatent", 0x42, u8) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESImageSpaceModifier*___ptr64>::isLatent`, at +0x42 on 1.7.104.
-    #[inline]
-    pub fn isLatent(&self) -> u8 { unsafe { Self::__member_isLatent(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_isLatent(&mut self, value: u8) { unsafe { Self::__member_isLatent(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn isLatent_ptr(&self) -> *mut u8 { Self::__member_isLatent(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_name(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESImageSpaceModifier*___ptr64>.name", 0x10, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESImageSpaceModifier*___ptr64>::name`, at +0x10 on 1.7.104.
-    #[inline]
-    pub fn name(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_name(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn name_ptr(&self) -> *mut crate::BSFixedString { Self::__member_name(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_objectTypeName(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESImageSpaceModifier*___ptr64>.objectTypeName", 0x18, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESImageSpaceModifier*___ptr64>::objectTypeName`, at +0x18 on 1.7.104.
-    #[inline]
-    pub fn objectTypeName(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_objectTypeName(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn objectTypeName_ptr(&self) -> *mut crate::BSFixedString { Self::__member_objectTypeName(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_paramCount(this: *const Self) -> *mut u16 { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESImageSpaceModifier*___ptr64>.paramCount", 0x38, u16) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESImageSpaceModifier*___ptr64>::paramCount`, at +0x38 on 1.7.104.
-    #[inline]
-    pub fn paramCount(&self) -> u16 { unsafe { Self::__member_paramCount(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_paramCount(&mut self, value: u16) { unsafe { Self::__member_paramCount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn paramCount_ptr(&self) -> *mut u16 { Self::__member_paramCount(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_stateName(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESImageSpaceModifier*___ptr64>.stateName", 0x20, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESImageSpaceModifier*___ptr64>::stateName`, at +0x20 on 1.7.104.
-    #[inline]
-    pub fn stateName(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_stateName(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn stateName_ptr(&self) -> *mut crate::BSFixedString { Self::__member_stateName(core::ptr::from_ref(self)) }
-}
-
-impl crate::BSScript__NativeFunction1_BSScript__StaticFunctionTag_void_TESObjectREFR____ptr64 {
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_binding(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESObjectREFR*___ptr64>.binding", 0x50, *mut c_void) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESObjectREFR*___ptr64>::binding`, at +0x50 on 1.7.104.
-    #[inline]
-    pub fn binding(&self) -> *mut c_void { unsafe { Self::__member_binding(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_binding(&mut self, value: *mut c_void) { unsafe { Self::__member_binding(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn binding_ptr(&self) -> *mut *mut c_void { Self::__member_binding(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_docString(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESObjectREFR*___ptr64>.docString", 0x48, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESObjectREFR*___ptr64>::docString`, at +0x48 on 1.7.104.
-    #[inline]
-    pub fn docString(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_docString(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn docString_ptr(&self) -> *mut crate::BSFixedString { Self::__member_docString(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_isLatent(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESObjectREFR*___ptr64>.isLatent", 0x42, u8) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESObjectREFR*___ptr64>::isLatent`, at +0x42 on 1.7.104.
-    #[inline]
-    pub fn isLatent(&self) -> u8 { unsafe { Self::__member_isLatent(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_isLatent(&mut self, value: u8) { unsafe { Self::__member_isLatent(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn isLatent_ptr(&self) -> *mut u8 { Self::__member_isLatent(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_name(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESObjectREFR*___ptr64>.name", 0x10, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESObjectREFR*___ptr64>::name`, at +0x10 on 1.7.104.
-    #[inline]
-    pub fn name(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_name(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn name_ptr(&self) -> *mut crate::BSFixedString { Self::__member_name(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_objectTypeName(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESObjectREFR*___ptr64>.objectTypeName", 0x18, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESObjectREFR*___ptr64>::objectTypeName`, at +0x18 on 1.7.104.
-    #[inline]
-    pub fn objectTypeName(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_objectTypeName(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn objectTypeName_ptr(&self) -> *mut crate::BSFixedString { Self::__member_objectTypeName(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_paramCount(this: *const Self) -> *mut u16 { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESObjectREFR*___ptr64>.paramCount", 0x38, u16) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESObjectREFR*___ptr64>::paramCount`, at +0x38 on 1.7.104.
-    #[inline]
-    pub fn paramCount(&self) -> u16 { unsafe { Self::__member_paramCount(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_paramCount(&mut self, value: u16) { unsafe { Self::__member_paramCount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn paramCount_ptr(&self) -> *mut u16 { Self::__member_paramCount(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_stateName(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESObjectREFR*___ptr64>.stateName", 0x20, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESObjectREFR*___ptr64>::stateName`, at +0x20 on 1.7.104.
-    #[inline]
-    pub fn stateName(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_stateName(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn stateName_ptr(&self) -> *mut crate::BSFixedString { Self::__member_stateName(core::ptr::from_ref(self)) }
-}
-
-impl crate::BSScript__NativeFunction1_BSScript__StaticFunctionTag_void_TESQuest____ptr64 {
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_binding(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESQuest*___ptr64>.binding", 0x50, *mut c_void) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESQuest*___ptr64>::binding`, at +0x50 on 1.7.104.
-    #[inline]
-    pub fn binding(&self) -> *mut c_void { unsafe { Self::__member_binding(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_binding(&mut self, value: *mut c_void) { unsafe { Self::__member_binding(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn binding_ptr(&self) -> *mut *mut c_void { Self::__member_binding(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_docString(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESQuest*___ptr64>.docString", 0x48, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESQuest*___ptr64>::docString`, at +0x48 on 1.7.104.
-    #[inline]
-    pub fn docString(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_docString(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn docString_ptr(&self) -> *mut crate::BSFixedString { Self::__member_docString(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_isLatent(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESQuest*___ptr64>.isLatent", 0x42, u8) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESQuest*___ptr64>::isLatent`, at +0x42 on 1.7.104.
-    #[inline]
-    pub fn isLatent(&self) -> u8 { unsafe { Self::__member_isLatent(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_isLatent(&mut self, value: u8) { unsafe { Self::__member_isLatent(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn isLatent_ptr(&self) -> *mut u8 { Self::__member_isLatent(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_name(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESQuest*___ptr64>.name", 0x10, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESQuest*___ptr64>::name`, at +0x10 on 1.7.104.
-    #[inline]
-    pub fn name(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_name(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn name_ptr(&self) -> *mut crate::BSFixedString { Self::__member_name(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_objectTypeName(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESQuest*___ptr64>.objectTypeName", 0x18, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESQuest*___ptr64>::objectTypeName`, at +0x18 on 1.7.104.
-    #[inline]
-    pub fn objectTypeName(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_objectTypeName(core::ptr::from_ref(self)) } }
-    #[inline]
-    pub fn objectTypeName_ptr(&self) -> *mut crate::BSFixedString { Self::__member_objectTypeName(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_paramCount(this: *const Self) -> *mut u16 { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESQuest*___ptr64>.paramCount", 0x38, u16) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESQuest*___ptr64>::paramCount`, at +0x38 on 1.7.104.
-    #[inline]
-    pub fn paramCount(&self) -> u16 { unsafe { Self::__member_paramCount(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_paramCount(&mut self, value: u16) { unsafe { Self::__member_paramCount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn paramCount_ptr(&self) -> *mut u16 { Self::__member_paramCount(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_stateName(this: *const Self) -> *mut crate::BSFixedString { unsafe { member!(this, "BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESQuest*___ptr64>.stateName", 0x20, crate::BSFixedString) } }
-    /// `BSScript::NativeFunction1<BSScript::StaticFunctionTag,void,TESQuest*___ptr64>::stateName`, at +0x20 on 1.7.104.
     #[inline]
     pub fn stateName(&self) -> &crate::BSFixedString { unsafe { &*Self::__member_stateName(core::ptr::from_ref(self)) } }
     #[inline]

@@ -59,7 +59,7 @@ fn apply(first_person: bool) {
     THIRD_ROOT.store(root.map_or(core::ptr::null_mut(), |r| core::ptr::from_ref(r).cast_mut()), Ordering::Release);
     if first_person && let Some(root) = root {
         root.set_hidden(false);
-        log!("first person: third-person root {root:p} shown (flags {:#x})", root.flags);
+        log!("first person: third-person root {root:p} shown (flags {:#x})", root.flags());
     }
 }
 
@@ -119,7 +119,7 @@ unsafe extern "C" fn on_message(msg: *mut skse::Message) {
         }
         skse::MessagingInterface::SAVE_GAME => {
             let first_person = FIRST_PERSON.load(Ordering::Relaxed);
-            let roots = sre::PlayerCharacter::singleton().map(|p| (p.third_person_root().map(|r| r.flags), p.first_person_root().map(|r| r.flags)));
+            let roots = sre::PlayerCharacter::singleton().map(|p| (p.third_person_root().map(sre::NiAVObject::flags), p.first_person_root().map(sre::BSFadeNode::flags)));
             log!(
                 "save: first_person={first_person} root flags {roots:?}; in first person the body root was visited {} times by shadow cameras and {} by other cameras, the face skipped {} times for other cameras and passed {} times to shadow cameras",
                 BODY_SHADOW.load(Ordering::Relaxed),

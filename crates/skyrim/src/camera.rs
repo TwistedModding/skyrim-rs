@@ -167,12 +167,12 @@ pub unsafe fn hook_hands_projection(detour: SetPerspectiveFromFovFn) -> Result<H
 pub trait PlayerCameraExt {
     /// The current state object, `None` before the camera has one.
     fn current_state(&self) -> Option<&TESCameraState>;
-    /// The state object for `state`, one of the 13 at +0xb8 in `CameraState` order.
+    /// The state object for `state`, `None` for one the runtime lacks.
     fn state_object(&self, state: CameraState) -> Option<&TESCameraState>;
-    /// Which of the 13 states is current, `None` when the pointer matches none; the engine's own
-    /// first-person test is this being `FirstPerson`.
+    /// Which state is current, `None` when the pointer matches none or it is Skyrim VR's own (id 9
+    /// there); the engine's own first-person test is this being `FirstPerson`.
     fn state(&self) -> Option<CameraState>;
-    /// The third-person state object (id 9), current or not.
+    /// The third-person state object, current or not.
     fn third_person(&self) -> Option<&ThirdPersonState>;
     /// The first-person state object (id 0), current or not.
     fn first_person(&self) -> Option<&FirstPersonState>;
@@ -184,14 +184,13 @@ impl PlayerCameraExt for PlayerCamera {
     }
 
     fn state_object(&self, state: CameraState) -> Option<&TESCameraState> {
-        let i = state as usize * 8;
-        let p = usize::from_le_bytes(self.cameraStates[i..i + 8].try_into().unwrap()) as *const TESCameraState;
-        unsafe { p.as_ref() }
+        let states = core::ptr::from_ref(self).wrapping_byte_add(sre::member_offset!("PlayerCamera.cameraStates")).cast::<*const TESCameraState>();
+        unsafe { states.add(state.to_engine()? as usize).read().as_ref() }
     }
 
     fn state(&self) -> Option<CameraState> {
         let current = self.currentState.cast_const();
-        (0..13u32).filter_map(CameraState::from_u32).find(|&s| self.state_object(s).is_some_and(|o| core::ptr::eq(core::ptr::from_ref(o).cast::<c_void>(), current)))
+        (0..=CameraState::Dragon.to_engine()?).filter_map(CameraState::from_engine).find(|&s| self.state_object(s).is_some_and(|o| core::ptr::eq(core::ptr::from_ref(o).cast::<c_void>(), current)))
     }
 
     fn third_person(&self) -> Option<&ThirdPersonState> {
@@ -208,7 +207,7 @@ pub trait TESCameraStateExt {
     fn rotation(&self) -> NiQuaternion;
     /// Slot 5 `GetTranslation`: the position the state computed (the root's world translation for the player states).
     fn translation(&self) -> NiPoint3;
-    /// The state as a third-person state when its id is 8 or 9.
+    /// The state as a third-person state when it is one of the two.
     fn as_third_person(&self) -> Option<&ThirdPersonState>;
     /// The state as the first-person state when its id is 0.
     fn as_first_person(&self) -> Option<&FirstPersonState>;
@@ -232,18 +231,18 @@ impl TESCameraStateExt for TESCameraState {
     }
 
     fn as_third_person(&self) -> Option<&ThirdPersonState> {
-        matches!(CameraState::from_u32(self.id), Some(CameraState::ThirdPerson | CameraState::ThirdPersonAlt)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<ThirdPersonState>() })
+        matches!(CameraState::from_engine(self.id), Some(CameraState::ThirdPerson | CameraState::ThirdPersonAlt)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<ThirdPersonState>() })
     }
 
     fn as_first_person(&self) -> Option<&FirstPersonState> {
-        (CameraState::from_u32(self.id) == Some(CameraState::FirstPerson)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<FirstPersonState>() })
+        (CameraState::from_engine(self.id) == Some(CameraState::FirstPerson)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<FirstPersonState>() })
     }
 
     fn as_free(&self) -> Option<&FreeCameraState> {
-        (CameraState::from_u32(self.id) == Some(CameraState::Free)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<FreeCameraState>() })
+        (CameraState::from_engine(self.id) == Some(CameraState::Free)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<FreeCameraState>() })
     }
 
     fn as_furniture(&self) -> Option<&FurnitureCameraState> {
-        (CameraState::from_u32(self.id) == Some(CameraState::Furniture)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<FurnitureCameraState>() })
+        (CameraState::from_engine(self.id) == Some(CameraState::Furniture)).then(|| unsafe { &*core::ptr::from_ref(self).cast::<FurnitureCameraState>() })
     }
 }

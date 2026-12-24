@@ -7,6 +7,132 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `BGSVoiceType::vftable` at 0x1859f88, id 195406 (rtti, high); 59 slots.
+#[repr(C)]
+pub struct BGSVoiceType_vtable {
+    /// `BGSVoiceType::vdtor` at 0x3aedb0 (layout_inference, medium); signature (low): `BGSVoiceType * vdtor(BGSVoiceType * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `TESForm::vfunc_1` at 0x1e35c0 (rtti, medium); signature (low): `undefined vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `TESForm::vfunc_2` at 0x1e36c0 (rtti, medium); signature (high): `undefined vfunc_2(TESForm * this)`
+    pub slot_2: *const c_void,
+    /// `TESForm::vfunc_3` at 0x1e6930 (rtti, medium); signature (low): `undefined vfunc_3(TESForm * this, undefined8 param_1)`
+    pub slot_3: *const c_void,
+    /// `TESForm::vfunc_4` at 0x1e35b0 (rtti, medium); signature (low): `undefined vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `TESForm::vfunc_5` at 0x1e36b0 (rtti, medium); signature (low): `undefined vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `BGSVoiceType::vfunc_6` at 0x3aebd0 (rtti, high); signature (low): `undefined8 vfunc_6(BGSVoiceType * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_6: *const c_void,
+    /// `TESForm::vfunc_7` at 0x1469b0 (rtti, medium); signature (low): `undefined1 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `TESForm::vfunc_8` at 0x1469a0 (rtti, medium); signature (high): `undefined vfunc_8(TESForm * this)`
+    pub slot_8: *const c_void,
+    /// `TESForm::vfunc_9` at 0x1e51a0 (rtti, medium); signature (low): `longlong * vfunc_9(TESForm * this, undefined8 param_1, longlong * param_2, undefined8 param_3)`
+    pub slot_9: *const c_void,
+    /// `TESForm::vfunc_10` at 0x1e5650 (rtti, medium); signature (low): `ulonglong vfunc_10(TESForm * this, undefined4 param_1)`
+    pub slot_10: *const c_void,
+    /// `TESForm::vfunc_11` at 0x1e56b0 (rtti, medium); signature (low): `undefined vfunc_11(TESForm * this, undefined4 param_1)`
+    pub slot_11: *const c_void,
+    /// `TESForm::vfunc_12` at 0x1e56e0 (rtti, medium); signature (low): `undefined1 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `TESForm::vfunc_13` at 0x1e56f0 (rtti, medium); signature (low): `undefined1 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `TESForm::SaveGame` at 0x1e5700 (semantic, medium); signature (low): `undefined SaveGame(TESForm * this, longlong param_1)`
+    pub slot_14: *const c_void,
+    /// `TESForm::LoadGame` at 0x1e5770 (semantic, medium); signature (low): `undefined LoadGame(TESForm * this, longlong param_1)`
+    pub slot_15: *const c_void,
+    /// `TESForm::vfunc_16` at 0x1e5830 (rtti, medium); signature (low): `undefined vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `TESForm::vfunc_17` at 0x1e5840 (rtti, medium); signature (low): `undefined vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `TESForm::vfunc_18` at 0x1e5850 (rtti, medium); signature (low): `undefined vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `TESForm::vfunc_19` at 0x1c7db0 (rtti, medium); signature (low): `undefined vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `TESForm::GetLastFile` at 0x1466f0 (semantic, medium); signature (high): `undefined GetLastFile(TESForm * this)`
+    pub slot_20: *const c_void,
+    /// `TESForm::GetFormType` at 0x146820 (runtime, high); signature (high): `undefined1 GetFormType(TESForm * this)`
+    pub slot_21: *const c_void,
+    /// `TESForm::GetFormDetailedString` at 0x1e5d10 (semantic, high); signature (low): `undefined GetFormDetailedString(TESForm * this, undefined8 param_1, ulonglong param_2)`
+    pub slot_22: *const c_void,
+    /// `TESForm::PlayerKnows` at 0x146750 (semantic, medium); signature (high): `uint PlayerKnows(TESForm * this)`
+    pub slot_23: *const c_void,
+    /// `TESForm::vfunc_24` at 0x146800 (rtti, medium); signature (high): `byte vfunc_24(TESForm * this)`
+    pub slot_24: *const c_void,
+    /// `TESForm::vfunc_25` at 0x1467f0 (rtti, medium); signature (high): `uint vfunc_25(TESForm * this)`
+    pub slot_25: *const c_void,
+    /// `TESForm::vfunc_26` at 0x1467a0 (rtti, medium); signature (low): `undefined1 vfunc_26(void)`
+    pub slot_26: *const c_void,
+    /// `TESForm::vfunc_27` at 0x1466a0 (rtti, medium); signature (high): `uint vfunc_27(TESForm * this)`
+    pub slot_27: *const c_void,
+    /// `TESForm::vfunc_28` at 0x146a10 (rtti, medium); signature (high): `uint vfunc_28(TESForm * this)`
+    pub slot_28: *const c_void,
+    /// `TESForm::vfunc_29` at 0x1467d0 (rtti, medium); signature (high): `uint vfunc_29(TESForm * this)`
+    pub slot_29: *const c_void,
+    /// `TESForm::vfunc_30` at 0x146a20 (rtti, medium); signature (low): `undefined1 vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `TESForm::vfunc_31` at 0x1467e0 (rtti, medium); signature (high): `uint vfunc_31(TESForm * this)`
+    pub slot_31: *const c_void,
+    /// `TESForm::vfunc_32` at 0x146790 (rtti, medium); signature (high): `uint vfunc_32(TESForm * this)`
+    pub slot_32: *const c_void,
+    /// `TESForm::vfunc_33` at 0x1e5fd0 (rtti, medium); signature (low): `undefined vfunc_33(TESForm * this, char param_1)`
+    pub slot_33: *const c_void,
+    /// `TESForm::vfunc_34` at 0x146740 (rtti, medium); signature (low): `undefined1 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `TESForm::SetDelete` at 0x1e6070 (semantic, high); signature (low): `undefined SetDelete(TESForm * this, byte param_1)`
+    pub slot_35: *const c_void,
+    /// `TESForm::vfunc_36` at 0x1e60d0 (rtti, medium); signature (low): `undefined vfunc_36(TESForm * this, char param_1)`
+    pub slot_36: *const c_void,
+    /// `TESForm::vfunc_37` at 0x146a30 (rtti, medium); signature (low): `undefined vfunc_37(void)`
+    pub slot_37: *const c_void,
+    /// `TESForm::vfunc_38` at 0x14c900 (rtti, medium); signature (low): `undefined vfunc_38(void)`
+    pub slot_38: *const c_void,
+    /// `TESForm::vfunc_39` at 0x14c8e0 (rtti, medium); signature (low): `undefined1 vfunc_39(void)`
+    pub slot_39: *const c_void,
+    /// `TESForm::vfunc_40` at 0x14c8f0 (rtti, medium); signature (low): `undefined1 vfunc_40(void)`
+    pub slot_40: *const c_void,
+    /// `TESForm::vfunc_41` at 0x147560 (rtti, medium); signature (low): `undefined1 vfunc_41(void)`
+    pub slot_41: *const c_void,
+    /// `TESForm::vfunc_42` at 0x146980 (rtti, medium); signature (low): `undefined1 vfunc_42(void)`
+    pub slot_42: *const c_void,
+    /// `TESForm::vfunc_43` at 0x146970 (rtti, medium); signature (low): `undefined8 vfunc_43(void)`
+    pub slot_43: *const c_void,
+    /// `TESForm::AsReference` at 0x146960 (semantic, medium); signature (low): `undefined8 AsReference(void)`
+    pub slot_44: *const c_void,
+    /// `TESForm::vfunc_45` at 0x14c8d0 (rtti, medium); signature (low): `undefined8 vfunc_45(void)`
+    pub slot_45: *const c_void,
+    /// `TESForm::vfunc_46` at 0x1e68f0 (rtti, medium); signature (untiered): `undefined1 * vfunc_46(undefined8 param_1)`
+    pub slot_46: *const c_void,
+    /// `TESForm::vfunc_47` at 0x1e6920 (rtti, medium); signature (low): `undefined vfunc_47(void)`
+    pub slot_47: *const c_void,
+    /// `TESForm::vfunc_48` at 0x1e6ab0 (rtti, medium); signature (low): `undefined1 vfunc_48(TESForm * this, int * param_1)`
+    pub slot_48: *const c_void,
+    /// `TESForm::vfunc_49` at 0x1e6b00 (rtti, medium); signature (low): `undefined vfunc_49(TESForm * this, undefined4 * param_1, longlong param_2)`
+    pub slot_49: *const c_void,
+    /// `BGSVoiceType::GetFormEditorID` at 0x3aee10 (slot_propagation, high); signature (high): `undefined1 * GetFormEditorID(BGSVoiceType * this)`
+    pub slot_50: *const c_void,
+    /// `BGSVoiceType::SetFormEditorID` at 0x3aee30 (slot_propagation, high); signature (low): `undefined1 SetFormEditorID(BGSVoiceType * this, undefined1 * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_51: *const c_void,
+    /// `TESForm::vfunc_52` at 0x1e6b40 (rtti, medium); signature (low): `undefined1 vfunc_52(void)`
+    pub slot_52: *const c_void,
+    /// `TESForm::vfunc_53` at 0x1e6b50 (rtti, medium); signature (low): `undefined1 vfunc_53(void)`
+    pub slot_53: *const c_void,
+    /// `TESForm::vfunc_54` at 0x1468f0 (rtti, medium); signature (low): `undefined1 vfunc_54(void)`
+    pub slot_54: *const c_void,
+    /// `TESForm::vfunc_55` at 0x14c860 (rtti, medium); signature (low): `undefined1 vfunc_55(void)`
+    pub slot_55: *const c_void,
+    /// `TESForm::SetFormID` at 0x1e6bd0 (semantic, high); signature (low): `undefined SetFormID(TESForm * this, int param_1, char param_2)`
+    pub slot_56: *const c_void,
+    /// `TESForm::vfunc_57` at 0x1467b0 (rtti, medium); signature (low): `undefined1 * vfunc_57(void)`
+    pub slot_57: *const c_void,
+    /// `TESForm::vfunc_58` at 0x146a00 (rtti, medium); signature (low): `undefined1 vfunc_58(void)`
+    pub slot_58: *const c_void,
+}
+impl BGSVoiceType_vtable {
+    pub const ID: u64 = 195406;
+}
+
 /// `BGSVolumetricLighting::vftable` at 0x180d9b8, id 189109 (rtti, high); 59 slots.
 #[repr(C)]
 pub struct BGSVolumetricLighting_vtable {
@@ -1365,55 +1491,80 @@ pub struct BSBlastNode_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiNode::vfunc_44` at 0xee24d0 (rtti, medium); signature (low): `undefined vfunc_44(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiNode::vfunc_45` at 0xee2680 (rtti, medium); signature (low): `undefined vfunc_45(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiNode::vfunc_46` at 0xee2a40 (rtti, medium); signature (low): `undefined vfunc_46(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiNode::vfunc_47` at 0xee2920 (rtti, medium); signature (high): `undefined vfunc_47(NiNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiNode::OnVisible` at 0xee2cc0 (semantic, high); signature (low): `undefined OnVisible(NiNode * this, longlong * param_1)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
     /// `BSRangeNode::vfunc_62` at 0xfdd8c0 (rtti, medium); signature (high): `undefined vfunc_62(BSRangeNode * this)`
-    pub slot_62: *const c_void,
+    #[doc(hidden)]
+    pub __slot_62: *const c_void,
 }
 impl BSBlastNode_vtable {
     pub const ID: u64 = 238281;
@@ -2295,53 +2446,77 @@ pub struct BSClearZNode_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiNode::vfunc_44` at 0xee24d0 (rtti, medium); signature (low): `undefined vfunc_44(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiNode::vfunc_45` at 0xee2680 (rtti, medium); signature (low): `undefined vfunc_45(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiNode::vfunc_46` at 0xee2a40 (rtti, medium); signature (low): `undefined vfunc_46(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiNode::vfunc_47` at 0xee2920 (rtti, medium); signature (high): `undefined vfunc_47(NiNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `BSClearZNode::vfunc_52` at 0x1563c20 (rtti, high); signature (untiered): `undefined vfunc_52(BSClearZNode * this, longlong * param_1)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
 }
 impl BSClearZNode_vtable {
     pub const ID: u64 = 255277;
@@ -2547,37 +2722,53 @@ pub struct BSCubeMapCamera_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiAVObject::Slot39Recursive` at 0xee1300 (semantic, low); signature (low): `undefined Slot39Recursive(void)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiAVObject::SetSelectiveUpdateFlags` at 0xee0a60 (semantic, medium); signature (low): `undefined SetSelectiveUpdateFlags(NiAVObject * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiAVObject::UpdateDownwardPass` at 0xee0b30 (semantic, high); signature (low): `undefined UpdateDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiAVObject::UpdateSelectedDownwardPass` at 0xee0bb0 (semantic, high); signature (low): `undefined UpdateSelectedDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiAVObject::UpdateRigidDownwardPass` at 0xee0c90 (semantic, high); signature (low): `undefined UpdateRigidDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiCamera::UpdateWorldBound` at 0xef1950 (semantic, high); signature (high): `undefined UpdateWorldBound(NiCamera * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiCamera::UpdateWorldData` at 0xef1770 (semantic, high); signature (low): `undefined UpdateWorldData(NiCamera * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiAVObject::vfunc_52` at 0xee0f60 (rtti, medium); signature (low): `undefined vfunc_52(void)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `BSCubeMapCamera::RenderFaces` at 0x1559a60 (semantic, high); signature (low): `undefined RenderFaces(void)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
 }
 impl BSCubeMapCamera_vtable {
     pub const ID: u64 = 255233;
@@ -2639,11 +2830,14 @@ pub struct BSCullingProcess_vtable {
     /// `BSCullingProcess::AppendGeometry` at 0xfedf50 (semantic, high); signature (low): `undefined AppendGeometry(BSCullingProcess * this, longlong param_1)`; `AppendGeometry`: adds an accepted geometry to visibleGeometry (high); semantic signature: `void (BSCullingProcess* this, BSGeometry* geometry)`
     pub slot_25: *const c_void,
     /// `BSCullingProcess::vfunc_26` at 0xfeea30 (rtti, medium); signature (low): `undefined vfunc_26(BSCullingProcess * this, longlong param_1)`
-    pub slot_26: *const c_void,
+    #[doc(hidden)]
+    pub __slot_26: *const c_void,
     /// `BSCullingProcess::vfunc_27` at 0xfeea10 (rtti, medium); signature (low): `undefined vfunc_27(BSCullingProcess * this, longlong * param_1)`
-    pub slot_27: *const c_void,
+    #[doc(hidden)]
+    pub __slot_27: *const c_void,
     /// `BSCullingProcess::TestBoundAgainstPlanes` at 0xfee940 (semantic, high); signature (low): `bool TestBoundAgainstPlanes(BSCullingProcess * this, float * param_1)`; `TestBoundAgainstPlanes`: false when the sphere is outside an active plane; clears the bits of planes it is fully inside when +0x120 (high); semantic signature: `bool (BSCullingProcess* this, const NiBound* bound)`
-    pub slot_28: *const c_void,
+    #[doc(hidden)]
+    pub __slot_28: *const c_void,
 }
 impl BSCullingProcess_vtable {
     pub const ID: u64 = 238422;
@@ -2671,11 +2865,14 @@ impl BSCullingProcess_vtable {
     pub fn AppendGeometry(&self) -> Option<BSCullingProcess_vtable_AppendGeometry> {
         unsafe { core::mem::transmute::<*const c_void, Option<BSCullingProcess_vtable_AppendGeometry>>(self.slot_25) }
     }
-    pub const SLOT_TestBoundAgainstPlanes: usize = 28;
+    /// The slot's index on the running game; 28 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_TestBoundAgainstPlanes() -> usize { slot_at!("BSCullingProcess", 0x0, 28) }
     /// Slot 28 as `BSCullingProcess_vtable_TestBoundAgainstPlanes`, `None` when the slot is null.
     #[must_use]
     pub fn TestBoundAgainstPlanes(&self) -> Option<BSCullingProcess_vtable_TestBoundAgainstPlanes> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSCullingProcess_vtable_TestBoundAgainstPlanes>>(self.slot_28) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSCullingProcess_vtable_TestBoundAgainstPlanes>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSCullingProcess", 0x0, 28))) }
     }
 }
 /// `BSCullingProcess::CullNode`, slot 22: tests the node against the frustum and portals by cullMode (narrowing the frustum mask at +0x9c) and calls the node's slot 52 (OnVisible) when it passes, handing the ordered-group index on (high).
@@ -2847,55 +3044,80 @@ pub struct BSDamageStage_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `BSDamageStage::vfunc_44` at 0xfe0040 (rtti, high); signature (low): `undefined vfunc_44(BSDamageStage * this, longlong param_1, uint param_2)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `BSDamageStage::vfunc_45` at 0xfe0060 (rtti, high); signature (low): `undefined vfunc_45(BSDamageStage * this, longlong param_1, uint param_2)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `BSDamageStage::vfunc_46` at 0xfe0080 (rtti, high); signature (low): `undefined vfunc_46(BSDamageStage * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiNode::vfunc_47` at 0xee2920 (rtti, medium); signature (high): `undefined vfunc_47(NiNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiNode::OnVisible` at 0xee2cc0 (semantic, high); signature (low): `undefined OnVisible(NiNode * this, longlong * param_1)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
     /// `BSRangeNode::vfunc_62` at 0xfdd8c0 (rtti, medium); signature (high): `undefined vfunc_62(BSRangeNode * this)`
-    pub slot_62: *const c_void,
+    #[doc(hidden)]
+    pub __slot_62: *const c_void,
 }
 impl BSDamageStage_vtable {
     pub const ID: u64 = 238285;
@@ -2981,55 +3203,80 @@ pub struct BSDebrisNode_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiNode::vfunc_44` at 0xee24d0 (rtti, medium); signature (low): `undefined vfunc_44(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiNode::vfunc_45` at 0xee2680 (rtti, medium); signature (low): `undefined vfunc_45(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiNode::vfunc_46` at 0xee2a40 (rtti, medium); signature (low): `undefined vfunc_46(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiNode::vfunc_47` at 0xee2920 (rtti, medium); signature (high): `undefined vfunc_47(NiNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiNode::OnVisible` at 0xee2cc0 (semantic, high); signature (low): `undefined OnVisible(NiNode * this, longlong * param_1)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
     /// `BSRangeNode::vfunc_62` at 0xfdd8c0 (rtti, medium); signature (high): `undefined vfunc_62(BSRangeNode * this)`
-    pub slot_62: *const c_void,
+    #[doc(hidden)]
+    pub __slot_62: *const c_void,
 }
 impl BSDebrisNode_vtable {
     pub const ID: u64 = 238283;
@@ -3905,41 +4152,59 @@ pub struct BSDynamicLines_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `BSGeometry::vfunc_39` at 0x26d430 (rtti, medium); signature (low): `undefined vfunc_39(BSGeometry * this, longlong * param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `BSGeometry::vfunc_43` at 0xefc680 (rtti, medium); signature (low): `undefined vfunc_43(BSGeometry * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `BSGeometry::vfunc_44` at 0xefc6e0 (rtti, medium); signature (low): `undefined vfunc_44(BSGeometry * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `BSGeometry::vfunc_45` at 0xefc720 (rtti, medium); signature (low): `undefined vfunc_45(BSGeometry * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `BSGeometry::vfunc_46` at 0xefc760 (rtti, medium); signature (low): `undefined vfunc_46(BSGeometry * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `BSGeometry::UpdateWorldBound` at 0xefc810 (semantic, high); signature (high): `undefined UpdateWorldBound(BSGeometry * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `BSGeometry::OnVisible` at 0xefc980 (semantic, high); signature (low): `undefined OnVisible(BSGeometry * this, longlong * param_1, undefined8 param_2)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `BSGeometry::vfunc_53` at 0x26d4b0 (rtti, medium); signature (low): `undefined8 vfunc_53(void)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `BSGeometry::Slot54ReturnsNull` at 0x26d4c0 (semantic, low); signature (low): `undefined8 Slot54ReturnsNull(void)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `BSGeometry::vfunc_55` at 0x26d480 (rtti, medium); signature (low): `undefined8 vfunc_55(void)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
 }
 impl BSDynamicLines_vtable {
     pub const ID: u64 = 255365;
@@ -4025,41 +4290,59 @@ pub struct BSDynamicTriShape_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `BSGeometry::vfunc_39` at 0x26d430 (rtti, medium); signature (low): `undefined vfunc_39(BSGeometry * this, longlong * param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `BSGeometry::vfunc_43` at 0xefc680 (rtti, medium); signature (low): `undefined vfunc_43(BSGeometry * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `BSGeometry::vfunc_44` at 0xefc6e0 (rtti, medium); signature (low): `undefined vfunc_44(BSGeometry * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `BSGeometry::vfunc_45` at 0xefc720 (rtti, medium); signature (low): `undefined vfunc_45(BSGeometry * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `BSGeometry::vfunc_46` at 0xefc760 (rtti, medium); signature (low): `undefined vfunc_46(BSGeometry * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `BSGeometry::UpdateWorldBound` at 0xefc810 (semantic, high); signature (high): `undefined UpdateWorldBound(BSGeometry * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `BSGeometry::OnVisible` at 0xefc980 (semantic, high); signature (low): `undefined OnVisible(BSGeometry * this, longlong * param_1, undefined8 param_2)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `BSGeometry::vfunc_53` at 0x26d4b0 (rtti, medium); signature (low): `undefined8 vfunc_53(void)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `BSGeometry::Slot54ReturnsNull` at 0x26d4c0 (semantic, low); signature (low): `undefined8 Slot54ReturnsNull(void)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `BSGeometry::vfunc_55` at 0x26d480 (rtti, medium); signature (low): `undefined8 vfunc_55(void)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
 }
 impl BSDynamicTriShape_vtable {
     pub const ID: u64 = 237256;
@@ -5498,55 +5781,80 @@ pub struct BSFaceGenNiNode_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `BSFaceGenNiNode::UpdateDownwardPass` at 0x439650 (semantic, high); signature (low): `undefined UpdateDownwardPass(BSFaceGenNiNode * this, undefined8 param_1, undefined4 param_2)`; `UpdateDownwardPass`: when not hidden (+0xf4 bit 0 clear): advance the face animation and queue the node for morphing (0x43a4e0); then NiNode's downward pass (high); semantic signature: `void (BSFaceGenNiNode* this, NiUpdateData* data, u32 flags)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiNode::vfunc_45` at 0xee2680 (rtti, medium); signature (low): `undefined vfunc_45(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiNode::vfunc_46` at 0xee2a40 (rtti, medium); signature (low): `undefined vfunc_46(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiNode::vfunc_47` at 0xee2920 (rtti, medium); signature (high): `undefined vfunc_47(NiNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiNode::OnVisible` at 0xee2cc0 (semantic, high); signature (low): `undefined OnVisible(NiNode * this, longlong * param_1)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
     /// `BSFaceGenNiNode::BindSkinsToSkeleton` at 0x4396a0 (semantic, high); signature (low): `undefined BindSkinsToSkeleton(BSFaceGenNiNode * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`; `BindSkinsToSkeleton`: for each child geometry with a skin: finds each bone by name under skeleton (its slot 42 GetObjectByName) and rewrites skin->boneNodes[i] and skin->boneWorldTransforms[i] (node + 0x7c); sets skin->rootParent = this (high); semantic signature: `void (BSFaceGenNiNode* this, NiNode* skeleton, bool)`
-    pub slot_62: *const c_void,
+    #[doc(hidden)]
+    pub __slot_62: *const c_void,
 }
 impl BSFaceGenNiNode_vtable {
     pub const ID: u64 = 200333;
@@ -5556,17 +5864,23 @@ impl BSFaceGenNiNode_vtable {
     pub fn CreateClone(&self) -> Option<BSFaceGenNiNode_vtable_CreateClone> {
         unsafe { core::mem::transmute::<*const c_void, Option<BSFaceGenNiNode_vtable_CreateClone>>(self.slot_23) }
     }
-    pub const SLOT_UpdateDownwardPass: usize = 44;
+    /// The slot's index on the running game; 44 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateDownwardPass() -> usize { slot_at!("BSFaceGenNiNode", 0x0, 44) }
     /// Slot 44 as `BSFaceGenNiNode_vtable_UpdateDownwardPass`, `None` when the slot is null.
     #[must_use]
     pub fn UpdateDownwardPass(&self) -> Option<BSFaceGenNiNode_vtable_UpdateDownwardPass> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSFaceGenNiNode_vtable_UpdateDownwardPass>>(self.slot_44) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSFaceGenNiNode_vtable_UpdateDownwardPass>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSFaceGenNiNode", 0x0, 44))) }
     }
-    pub const SLOT_BindSkinsToSkeleton: usize = 62;
+    /// The slot's index on the running game; 62 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_BindSkinsToSkeleton() -> usize { slot_at!("BSFaceGenNiNode", 0x0, 62) }
     /// Slot 62 as `BSFaceGenNiNode_vtable_BindSkinsToSkeleton`, `None` when the slot is null.
     #[must_use]
     pub fn BindSkinsToSkeleton(&self) -> Option<BSFaceGenNiNode_vtable_BindSkinsToSkeleton> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSFaceGenNiNode_vtable_BindSkinsToSkeleton>>(self.slot_62) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSFaceGenNiNode_vtable_BindSkinsToSkeleton>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSFaceGenNiNode", 0x0, 62))) }
     }
 }
 /// `BSFaceGenNiNode::CreateClone`, slot 23: clones the node and shares animationData (high).
@@ -5656,57 +5970,83 @@ pub struct BSFadeNode_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiNode::vfunc_44` at 0xee24d0 (rtti, medium); signature (low): `undefined vfunc_44(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `BSFadeNode::UpdateSelectedDownwardPass` at 0x14e6850 (semantic, medium); signature (low): `undefined UpdateSelectedDownwardPass(BSFadeNode * this, float * param_1, uint param_2)`; `UpdateSelectedDownwardPass`: stores data->time at +0x138, then NiNode's selective update (medium); semantic signature: `void (BSFadeNode* this, NiUpdateData* data, u32 parentFlags)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiNode::vfunc_46` at 0xee2a40 (rtti, medium); signature (low): `undefined vfunc_46(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiNode::vfunc_47` at 0xee2920 (rtti, medium); signature (high): `undefined vfunc_47(NiNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `BSFadeNode::OnVisible` at 0x14e5f60 (semantic, high); signature (low): `undefined OnVisible(BSFadeNode * this, longlong * param_1)`; `OnVisible`: distance fade against culler->camera (+0x18): its world translation (+0xa0) and lodAdjust (+0x184); visits the children through NiNode::OnVisible unless the fade is 0 (high); semantic signature: `void (BSFadeNode* this, NiCullingProcess* culler, u32 planeMask)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
     /// `BSFadeNode::Slot62ReturnsZero` at 0x14e72b0 (semantic, low); signature (low): `undefined8 Slot62ReturnsZero(void)`; `Slot62ReturnsZero`: returns 0 (low); semantic signature: `u32 (BSFadeNode* this)`
-    pub slot_62: *const c_void,
+    #[doc(hidden)]
+    pub __slot_62: *const c_void,
     /// `BSFadeNode::Slot63ReturnsZero` at 0x14e72a0 (semantic, low); signature (low): `undefined8 Slot63ReturnsZero(void)`; `Slot63ReturnsZero`: returns 0 (low); semantic signature: `u32 (BSFadeNode* this)`
-    pub slot_63: *const c_void,
+    #[doc(hidden)]
+    pub __slot_63: *const c_void,
 }
 impl BSFadeNode_vtable {
     pub const ID: u64 = 252901;
@@ -5716,15 +6056,27 @@ impl BSFadeNode_vtable {
     pub fn AsFadeNode(&self) -> Option<BSFadeNode_vtable_AsFadeNode> {
         unsafe { core::mem::transmute::<*const c_void, Option<BSFadeNode_vtable_AsFadeNode>>(self.slot_5) }
     }
-    pub const SLOT_UpdateSelectedDownwardPass: usize = 45;
-    pub const SLOT_OnVisible: usize = 52;
+    /// The slot's index on the running game; 45 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateSelectedDownwardPass() -> usize { slot_at!("BSFadeNode", 0x0, 45) }
+    /// The slot's index on the running game; 52 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_OnVisible() -> usize { slot_at!("BSFadeNode", 0x0, 52) }
     /// Slot 52 as `BSFadeNode_vtable_OnVisible`, `None` when the slot is null.
     #[must_use]
     pub fn OnVisible(&self) -> Option<BSFadeNode_vtable_OnVisible> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSFadeNode_vtable_OnVisible>>(self.slot_52) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSFadeNode_vtable_OnVisible>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSFadeNode", 0x0, 52))) }
     }
-    pub const SLOT_Slot62ReturnsZero: usize = 62;
-    pub const SLOT_Slot63ReturnsZero: usize = 63;
+    /// The slot's index on the running game; 62 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Slot62ReturnsZero() -> usize { slot_at!("BSFadeNode", 0x0, 62) }
+    /// The slot's index on the running game; 63 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Slot63ReturnsZero() -> usize { slot_at!("BSFadeNode", 0x0, 63) }
 }
 /// `BSFadeNode::AsFadeNode`, slot 5: this for BSFadeNode, null for other classes (high).
 pub type BSFadeNode_vtable_AsFadeNode = unsafe extern "C" fn(this: *mut crate::NiObject) -> *mut crate::BSFadeNode;
@@ -5929,67 +6281,97 @@ pub struct BSFlattenedBoneTree_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `BSFlattenedBoneTree::GetObjectByName` at 0xef4da0 (semantic, high); signature (low): `NiNode * GetObjectByName(BSFlattenedBoneTree * this, ulonglong * param_1, undefined8 param_2, undefined8 param_3)`; `GetObjectByName`: looks the name up in nameMap and materialises a NiNode for that entry (GetOrCreateNodeForIndex 0xef4af0), else NiNode's search (high); semantic signature: `NiAVObject* (BSFlattenedBoneTree* this, const BSFixedString& name)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `BSFlattenedBoneTree::UpdateDownwardPass` at 0xef4d10 (semantic, high); signature (low): `undefined UpdateDownwardPass(BSFlattenedBoneTree * this, longlong param_1, uint param_2)`; `UpdateDownwardPass`: NiNode slot 44, then UpdateBoneWorldTransforms (high); semantic signature: `void (BSFlattenedBoneTree* this, NiUpdateData* data, u32 parentHidden)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `BSFlattenedBoneTree::vfunc_45` at 0xef4d40 (rtti, high); signature (low): `undefined vfunc_45(BSFlattenedBoneTree * this, longlong param_1, uint param_2)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `BSFlattenedBoneTree::vfunc_46` at 0xef4d70 (rtti, high); signature (low): `undefined vfunc_46(BSFlattenedBoneTree * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiNode::vfunc_47` at 0xee2920 (rtti, medium); signature (high): `undefined vfunc_47(NiNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiNode::OnVisible` at 0xee2cc0 (semantic, high); signature (low): `undefined OnVisible(NiNode * this, longlong * param_1)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
 }
 impl BSFlattenedBoneTree_vtable {
     pub const ID: u64 = 237226;
-    pub const SLOT_GetObjectByName: usize = 42;
+    /// The slot's index on the running game; 42 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetObjectByName() -> usize { slot_at!("BSFlattenedBoneTree", 0x0, 42) }
     /// Slot 42 as `BSFlattenedBoneTree_vtable_GetObjectByName`, `None` when the slot is null.
     #[must_use]
     pub fn GetObjectByName(&self) -> Option<BSFlattenedBoneTree_vtable_GetObjectByName> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSFlattenedBoneTree_vtable_GetObjectByName>>(self.slot_42) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSFlattenedBoneTree_vtable_GetObjectByName>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSFlattenedBoneTree", 0x0, 42))) }
     }
-    pub const SLOT_UpdateDownwardPass: usize = 44;
+    /// The slot's index on the running game; 44 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateDownwardPass() -> usize { slot_at!("BSFlattenedBoneTree", 0x0, 44) }
     /// Slot 44 as `BSFlattenedBoneTree_vtable_UpdateDownwardPass`, `None` when the slot is null.
     #[must_use]
     pub fn UpdateDownwardPass(&self) -> Option<BSFlattenedBoneTree_vtable_UpdateDownwardPass> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSFlattenedBoneTree_vtable_UpdateDownwardPass>>(self.slot_44) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSFlattenedBoneTree_vtable_UpdateDownwardPass>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSFlattenedBoneTree", 0x0, 44))) }
     }
 }
 /// `BSFlattenedBoneTree::GetObjectByName`, slot 42: looks the name up in nameMap and materialises a NiNode for that entry (GetOrCreateNodeForIndex 0xef4af0), else NiNode's search (high).
@@ -6627,51 +7009,75 @@ pub struct BSGeometry_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `BSGeometry::vfunc_39` at 0x26d430 (rtti, medium); signature (low): `undefined vfunc_39(BSGeometry * this, longlong * param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `BSGeometry::vfunc_43` at 0xefc680 (rtti, medium); signature (low): `undefined vfunc_43(BSGeometry * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `BSGeometry::vfunc_44` at 0xefc6e0 (rtti, medium); signature (low): `undefined vfunc_44(BSGeometry * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `BSGeometry::vfunc_45` at 0xefc720 (rtti, medium); signature (low): `undefined vfunc_45(BSGeometry * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `BSGeometry::vfunc_46` at 0xefc760 (rtti, medium); signature (low): `undefined vfunc_46(BSGeometry * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `BSGeometry::UpdateWorldBound` at 0xefc810 (semantic, high); signature (high): `undefined UpdateWorldBound(BSGeometry * this)`; `UpdateWorldBound`: skinned: bound = merge of the bones' bound spheres moved by their world transforms (0xf09cb0), then moved by world; otherwise the model bound moved by world (high); semantic signature: `void (BSGeometry* this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `BSGeometry::OnVisible` at 0xefc980 (semantic, high); signature (low): `undefined OnVisible(BSGeometry * this, longlong * param_1, undefined8 param_2)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `BSGeometry::vfunc_53` at 0x26d4b0 (rtti, medium); signature (low): `undefined8 vfunc_53(void)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `BSGeometry::Slot54ReturnsNull` at 0x26d4c0 (semantic, low); signature (low): `undefined8 Slot54ReturnsNull(void)`; `Slot54ReturnsNull`: null on BSGeometry/BSTriShape; when non-null RenderPassImmediately draws with a one-bone fake partition instead of the skin's partitions and UpdateWorldBound copies a bound from it (low); semantic signature: `void* (BSGeometry* this)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `BSGeometry::vfunc_55` at 0x26d480 (rtti, medium); signature (low): `undefined8 vfunc_55(void)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
 }
 impl BSGeometry_vtable {
     pub const ID: u64 = 237252;
-    pub const SLOT_UpdateWorldBound: usize = 47;
+    /// The slot's index on the running game; 47 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateWorldBound() -> usize { slot_at!("BSGeometry", 0x0, 47) }
     /// Slot 47 as `BSGeometry_vtable_UpdateWorldBound`, `None` when the slot is null.
     #[must_use]
     pub fn UpdateWorldBound(&self) -> Option<BSGeometry_vtable_UpdateWorldBound> {
-        unsafe { core::mem::transmute::<*const c_void, Option<BSGeometry_vtable_UpdateWorldBound>>(self.slot_47) }
+        unsafe { core::mem::transmute::<*const c_void, Option<BSGeometry_vtable_UpdateWorldBound>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("BSGeometry", 0x0, 47))) }
     }
-    pub const SLOT_Slot54ReturnsNull: usize = 54;
+    /// The slot's index on the running game; 54 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Slot54ReturnsNull() -> usize { slot_at!("BSGeometry", 0x0, 54) }
 }
 /// `BSGeometry::UpdateWorldBound`, slot 47: skinned: bound = merge of the bones' bound spheres moved by their world transforms (0xf09cb0), then moved by world; otherwise the model bound moved by world (high).
 pub type BSGeometry_vtable_UpdateWorldBound = unsafe extern "C" fn(this: *mut crate::BSGeometry);
@@ -6730,13 +7136,17 @@ pub struct BSGeometryListCullingProcess_vtable {
     /// `BSCullingProcess::AppendVisible` at 0xfedfc0 (runtime, high); signature (low): `undefined AppendVisible(BSCullingProcess * this, undefined8 param_1, int param_2)`
     pub slot_24: *const c_void,
     /// `BSGeometryListCullingProcess::AppendGeometry` at 0xff5bf0 (semantic, high); signature (low): `undefined AppendGeometry(BSGeometryListCullingProcess * this, longlong param_1)`
-    pub slot_25: *const c_void,
+    #[doc(hidden)]
+    pub __slot_25: *const c_void,
     /// `BSCullingProcess::vfunc_26` at 0xfeea30 (rtti, medium); signature (low): `undefined vfunc_26(BSCullingProcess * this, longlong param_1)`
-    pub slot_26: *const c_void,
+    #[doc(hidden)]
+    pub __slot_26: *const c_void,
     /// `BSCullingProcess::vfunc_27` at 0xfeea10 (rtti, medium); signature (low): `undefined vfunc_27(BSCullingProcess * this, longlong * param_1)`
-    pub slot_27: *const c_void,
+    #[doc(hidden)]
+    pub __slot_27: *const c_void,
     /// `BSCullingProcess::TestBoundAgainstPlanes` at 0xfee940 (semantic, high); signature (low): `bool TestBoundAgainstPlanes(BSCullingProcess * this, float * param_1)`
-    pub slot_28: *const c_void,
+    #[doc(hidden)]
+    pub __slot_28: *const c_void,
 }
 impl BSGeometryListCullingProcess_vtable {
     pub const ID: u64 = 196460;
@@ -7771,9 +8181,11 @@ pub struct BSImagespaceShader_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShader::vfunc_13` at 0x15651e0 (rtti, medium); signature (low): `undefined8 * vfunc_13(BSImagespaceShader * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShader_vtable {
     pub const ID: u64 = 255281;
@@ -7859,9 +8271,11 @@ pub struct BSImagespaceShaderAlphaBlend_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderAlphaBlend::vfunc_13` at 0x1509bd0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderAlphaBlend * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderAlphaBlend_vtable {
     pub const ID: u64 = 253084;
@@ -7947,9 +8361,11 @@ pub struct BSImagespaceShaderApplyReflections_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderApplyReflections::vfunc_13` at 0x1509be0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderApplyReflections * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderApplyReflections_vtable {
     pub const ID: u64 = 253923;
@@ -8035,9 +8451,11 @@ pub struct BSImagespaceShaderBlur11_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderBlur11::vfunc_13` at 0x1509bf0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderBlur11 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderBlur11_vtable {
     pub const ID: u64 = 253179;
@@ -8123,9 +8541,11 @@ pub struct BSImagespaceShaderBlur13_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderBlur13::vfunc_13` at 0x1509c30 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderBlur13 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderBlur13_vtable {
     pub const ID: u64 = 253192;
@@ -8211,9 +8631,11 @@ pub struct BSImagespaceShaderBlur15_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderBlur15::vfunc_13` at 0x1509c70 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderBlur15 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderBlur15_vtable {
     pub const ID: u64 = 253204;
@@ -8299,9 +8721,11 @@ pub struct BSImagespaceShaderBlur3_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderBlur3::vfunc_13` at 0x1509cb0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderBlur3 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderBlur3_vtable {
     pub const ID: u64 = 253125;
@@ -8387,9 +8811,11 @@ pub struct BSImagespaceShaderBlur5_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderBlur5::vfunc_13` at 0x1509cf0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderBlur5 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderBlur5_vtable {
     pub const ID: u64 = 253142;
@@ -8475,9 +8901,11 @@ pub struct BSImagespaceShaderBlur7_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderBlur7::vfunc_13` at 0x1509d30 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderBlur7 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderBlur7_vtable {
     pub const ID: u64 = 253154;
@@ -8563,9 +8991,11 @@ pub struct BSImagespaceShaderBlur9_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderBlur9::vfunc_13` at 0x1509d70 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderBlur9 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderBlur9_vtable {
     pub const ID: u64 = 253166;
@@ -8651,9 +9081,11 @@ pub struct BSImagespaceShaderBrightPassBlur11_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderBrightPassBlur11::vfunc_13` at 0x1509db0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderBrightPassBlur11 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderBrightPassBlur11_vtable {
     pub const ID: u64 = 253330;
@@ -8739,9 +9171,11 @@ pub struct BSImagespaceShaderBrightPassBlur13_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderBrightPassBlur13::vfunc_13` at 0x1509e00 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderBrightPassBlur13 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderBrightPassBlur13_vtable {
     pub const ID: u64 = 253340;
@@ -8827,9 +9261,11 @@ pub struct BSImagespaceShaderBrightPassBlur15_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderBrightPassBlur15::vfunc_13` at 0x1509e50 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderBrightPassBlur15 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderBrightPassBlur15_vtable {
     pub const ID: u64 = 253350;
@@ -8915,9 +9351,11 @@ pub struct BSImagespaceShaderBrightPassBlur3_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderBrightPassBlur3::vfunc_13` at 0x1509ea0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderBrightPassBlur3 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderBrightPassBlur3_vtable {
     pub const ID: u64 = 253287;
@@ -9003,9 +9441,11 @@ pub struct BSImagespaceShaderBrightPassBlur5_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderBrightPassBlur5::vfunc_13` at 0x1509ef0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderBrightPassBlur5 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderBrightPassBlur5_vtable {
     pub const ID: u64 = 253300;
@@ -9091,9 +9531,11 @@ pub struct BSImagespaceShaderBrightPassBlur7_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderBrightPassBlur7::vfunc_13` at 0x1509f40 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderBrightPassBlur7 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderBrightPassBlur7_vtable {
     pub const ID: u64 = 253310;
@@ -9179,9 +9621,11 @@ pub struct BSImagespaceShaderBrightPassBlur9_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderBrightPassBlur9::vfunc_13` at 0x1509f90 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderBrightPassBlur9 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderBrightPassBlur9_vtable {
     pub const ID: u64 = 253320;
@@ -9267,9 +9711,11 @@ pub struct BSImagespaceShaderCopy_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderCopy::vfunc_13` at 0x1509fe0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderCopy * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderCopy_vtable {
     pub const ID: u64 = 253360;
@@ -9355,9 +9801,11 @@ pub struct BSImagespaceShaderCopyCustomViewport_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderCopyCustomViewport::vfunc_13` at 0x1509ff0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderCopyCustomViewport * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderCopyCustomViewport_vtable {
     pub const ID: u64 = 253417;
@@ -9443,9 +9891,11 @@ pub struct BSImagespaceShaderCopyDynamicFetchDisabled_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderCopyDynamicFetchDisabled::vfunc_13` at 0x150a000 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderCopyDynamicFetchDisabled * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderCopyDynamicFetchDisabled_vtable {
     pub const ID: u64 = 253370;
@@ -9531,9 +9981,11 @@ pub struct BSImagespaceShaderCopyScaleBias_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderCopyScaleBias::vfunc_13` at 0x150a030 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderCopyScaleBias * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderCopyScaleBias_vtable {
     pub const ID: u64 = 253381;
@@ -9619,9 +10071,11 @@ pub struct BSImagespaceShaderDepthOfField_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderDepthOfField::vfunc_13` at 0x150a060 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderDepthOfField * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderDepthOfField_vtable {
     pub const ID: u64 = 253427;
@@ -9707,9 +10161,11 @@ pub struct BSImagespaceShaderDepthOfFieldFogged_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderDepthOfFieldFogged::vfunc_13` at 0x150a070 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderDepthOfFieldFogged * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderDepthOfFieldFogged_vtable {
     pub const ID: u64 = 253443;
@@ -9795,9 +10251,11 @@ pub struct BSImagespaceShaderDepthOfFieldMaskedFogged_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderDepthOfFieldMaskedFogged::vfunc_13` at 0x150a0a0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderDepthOfFieldMaskedFogged * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderDepthOfFieldMaskedFogged_vtable {
     pub const ID: u64 = 253456;
@@ -9883,9 +10341,11 @@ pub struct BSImagespaceShaderDistantBlur_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderDistantBlur::vfunc_13` at 0x150a0e0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderDistantBlur * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderDistantBlur_vtable {
     pub const ID: u64 = 253469;
@@ -9971,9 +10431,11 @@ pub struct BSImagespaceShaderDistantBlurFogged_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderDistantBlurFogged::vfunc_13` at 0x150a110 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderDistantBlurFogged * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderDistantBlurFogged_vtable {
     pub const ID: u64 = 253480;
@@ -10059,9 +10521,11 @@ pub struct BSImagespaceShaderDistantBlurMaskedFogged_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderDistantBlurMaskedFogged::vfunc_13` at 0x150a150 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderDistantBlurMaskedFogged * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderDistantBlurMaskedFogged_vtable {
     pub const ID: u64 = 253490;
@@ -10147,9 +10611,11 @@ pub struct BSImagespaceShaderDoubleVision_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderDoubleVision::vfunc_13` at 0x150a1a0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderDoubleVision * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderDoubleVision_vtable {
     pub const ID: u64 = 253500;
@@ -10235,9 +10701,11 @@ pub struct BSImagespaceShaderFXAA_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderFXAA::vfunc_13` at 0x150a1b0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderFXAA * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderFXAA_vtable {
     pub const ID: u64 = 253514;
@@ -10323,9 +10791,11 @@ pub struct BSImagespaceShaderGreyScale_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderGreyScale::vfunc_13` at 0x150a1c0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderGreyScale * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderGreyScale_vtable {
     pub const ID: u64 = 253405;
@@ -10411,9 +10881,11 @@ pub struct BSImagespaceShaderHDRDownSample16_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderHDRDownSample16::vfunc_13` at 0x150a1f0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderHDRDownSample16 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderHDRDownSample16_vtable {
     pub const ID: u64 = 253564;
@@ -10499,9 +10971,11 @@ pub struct BSImagespaceShaderHDRDownSample16LightAdapt_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderHDRDownSample16LightAdapt::vfunc_13` at 0x150a220 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderHDRDownSample16LightAdapt * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderHDRDownSample16LightAdapt_vtable {
     pub const ID: u64 = 253609;
@@ -10587,9 +11061,11 @@ pub struct BSImagespaceShaderHDRDownSample16Lum_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderHDRDownSample16Lum::vfunc_13` at 0x150a270 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderHDRDownSample16Lum * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderHDRDownSample16Lum_vtable {
     pub const ID: u64 = 253541;
@@ -10675,9 +11151,11 @@ pub struct BSImagespaceShaderHDRDownSample16LumClamp_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderHDRDownSample16LumClamp::vfunc_13` at 0x150a2b0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderHDRDownSample16LumClamp * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderHDRDownSample16LumClamp_vtable {
     pub const ID: u64 = 253586;
@@ -10763,9 +11241,11 @@ pub struct BSImagespaceShaderHDRDownSample4_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderHDRDownSample4::vfunc_13` at 0x150a300 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderHDRDownSample4 * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderHDRDownSample4_vtable {
     pub const ID: u64 = 253529;
@@ -10851,9 +11331,11 @@ pub struct BSImagespaceShaderHDRDownSample4LightAdapt_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderHDRDownSample4LightAdapt::vfunc_13` at 0x150a330 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderHDRDownSample4LightAdapt * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderHDRDownSample4LightAdapt_vtable {
     pub const ID: u64 = 253596;
@@ -10939,9 +11421,11 @@ pub struct BSImagespaceShaderHDRDownSample4LumClamp_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderHDRDownSample4LumClamp::vfunc_13` at 0x150a370 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderHDRDownSample4LumClamp * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderHDRDownSample4LumClamp_vtable {
     pub const ID: u64 = 253574;
@@ -11027,9 +11511,11 @@ pub struct BSImagespaceShaderHDRDownSample4RGB2Lum_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderHDRDownSample4RGB2Lum::vfunc_13` at 0x150a3b0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderHDRDownSample4RGB2Lum * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderHDRDownSample4RGB2Lum_vtable {
     pub const ID: u64 = 253553;
@@ -11115,9 +11601,11 @@ pub struct BSImagespaceShaderHDRTonemapBlendCinematic_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderHDRTonemapBlendCinematic::vfunc_13` at 0x150a400 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderHDRTonemapBlendCinematic * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderHDRTonemapBlendCinematic_vtable {
     pub const ID: u64 = 253619;
@@ -11203,9 +11691,11 @@ pub struct BSImagespaceShaderHDRTonemapBlendCinematicFade_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderHDRTonemapBlendCinematicFade::vfunc_13` at 0x150a430 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderHDRTonemapBlendCinematicFade * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderHDRTonemapBlendCinematicFade_vtable {
     pub const ID: u64 = 253634;
@@ -11291,9 +11781,11 @@ pub struct BSImagespaceShaderISApplyVolumetricLighting_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISApplyVolumetricLighting::vfunc_13` at 0x150a470 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISApplyVolumetricLighting * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISApplyVolumetricLighting_vtable {
     pub const ID: u64 = 253938;
@@ -11379,9 +11871,11 @@ pub struct BSImagespaceShaderISBasicCopy_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISBasicCopy::vfunc_13` at 0x150a480 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISBasicCopy * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISBasicCopy_vtable {
     pub const ID: u64 = 253953;
@@ -11467,9 +11961,11 @@ pub struct BSImagespaceShaderISBlur_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISBlur::vfunc_13` at 0x150a490 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISBlur * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISBlur_vtable {
     pub const ID: u64 = 253964;
@@ -11555,9 +12051,11 @@ pub struct BSImagespaceShaderISCompositeLensFlare_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISCompositeLensFlare::vfunc_13` at 0x150a4a0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISCompositeLensFlare * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISCompositeLensFlare_vtable {
     pub const ID: u64 = 254093;
@@ -11643,9 +12141,11 @@ pub struct BSImagespaceShaderISCompositeLensFlareVolumetricLighting_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISCompositeLensFlareVolumetricLighting::vfunc_13` at 0x150a4d0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISCompositeLensFlareVolumetricLighting * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISCompositeLensFlareVolumetricLighting_vtable {
     pub const ID: u64 = 254104;
@@ -11731,9 +12231,11 @@ pub struct BSImagespaceShaderISCompositeVolumetricLighting_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISCompositeVolumetricLighting::vfunc_13` at 0x150a510 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISCompositeVolumetricLighting * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISCompositeVolumetricLighting_vtable {
     pub const ID: u64 = 254078;
@@ -11819,9 +12321,11 @@ pub struct BSImagespaceShaderISCopySubRegionCS_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISCopySubRegionCS::vfunc_13` at 0x150a540 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISCopySubRegionCS * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISCopySubRegionCS_vtable {
     pub const ID: u64 = 254113;
@@ -11907,9 +12411,11 @@ pub struct BSImagespaceShaderISDebugSnow_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISDebugSnow::vfunc_13` at 0x150a550 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISDebugSnow * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISDebugSnow_vtable {
     pub const ID: u64 = 254128;
@@ -11995,9 +12501,11 @@ pub struct BSImagespaceShaderISDepthOfFieldBlurHCS_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISDepthOfFieldBlurHCS::vfunc_13` at 0x150a560 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISDepthOfFieldBlurHCS * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISDepthOfFieldBlurHCS_vtable {
     pub const ID: u64 = 254055;
@@ -12083,9 +12591,11 @@ pub struct BSImagespaceShaderISDepthOfFieldBlurVCS_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISDepthOfFieldBlurVCS::vfunc_13` at 0x150a5f0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISDepthOfFieldBlurVCS * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISDepthOfFieldBlurVCS_vtable {
     pub const ID: u64 = 254067;
@@ -12171,9 +12681,11 @@ pub struct BSImagespaceShaderISDisplayDepth_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISDisplayDepth::vfunc_13` at 0x150a680 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISDisplayDepth * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISDisplayDepth_vtable {
     pub const ID: u64 = 254536;
@@ -12259,9 +12771,11 @@ pub struct BSImagespaceShaderISDownsample_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISDownsample::vfunc_13` at 0x150a6b0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISDownsample * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISDownsample_vtable {
     pub const ID: u64 = 254140;
@@ -12347,9 +12861,11 @@ pub struct BSImagespaceShaderISDownsampleCS_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISDownsampleCS::vfunc_13` at 0x150a6f0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISDownsampleCS * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISDownsampleCS_vtable {
     pub const ID: u64 = 254168;
@@ -12435,9 +12951,11 @@ pub struct BSImagespaceShaderISDownsampleIgnoreBrightest_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISDownsampleIgnoreBrightest::vfunc_13` at 0x150a730 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISDownsampleIgnoreBrightest * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISDownsampleIgnoreBrightest_vtable {
     pub const ID: u64 = 254157;
@@ -12523,9 +13041,11 @@ pub struct BSImagespaceShaderISDownsampleIgnoreBrightestCS_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISDownsampleIgnoreBrightestCS::vfunc_13` at 0x150a760 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISDownsampleIgnoreBrightestCS * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISDownsampleIgnoreBrightestCS_vtable {
     pub const ID: u64 = 254181;
@@ -12611,9 +13131,11 @@ pub struct BSImagespaceShaderISExp_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISExp::vfunc_13` at 0x150a790 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISExp * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISExp_vtable {
     pub const ID: u64 = 254191;
@@ -12699,9 +13221,11 @@ pub struct BSImagespaceShaderISIBLensFlares_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISIBLensFlares::vfunc_13` at 0x150a7a0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISIBLensFlares * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISIBLensFlares_vtable {
     pub const ID: u64 = 254202;
@@ -12787,9 +13311,11 @@ pub struct BSImagespaceShaderISLightingComposite_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISLightingComposite::vfunc_13` at 0x150a7b0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISLightingComposite * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISLightingComposite_vtable {
     pub const ID: u64 = 254230;
@@ -12875,9 +13401,11 @@ pub struct BSImagespaceShaderISLightingCompositeMenu_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISLightingCompositeMenu::vfunc_13` at 0x150a7e0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISLightingCompositeMenu * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISLightingCompositeMenu_vtable {
     pub const ID: u64 = 254259;
@@ -12963,9 +13491,11 @@ pub struct BSImagespaceShaderISLightingCompositeNoDirectionalLight_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISLightingCompositeNoDirectionalLight::vfunc_13` at 0x150a820 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISLightingCompositeNoDirectionalLight * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISLightingCompositeNoDirectionalLight_vtable {
     pub const ID: u64 = 254249;
@@ -13051,9 +13581,11 @@ pub struct BSImagespaceShaderISMinify_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISMinify::vfunc_13` at 0x150a830 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISMinify * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISMinify_vtable {
     pub const ID: u64 = 254436;
@@ -13139,9 +13671,11 @@ pub struct BSImagespaceShaderISMinifyContrast_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISMinifyContrast::vfunc_13` at 0x150a840 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISMinifyContrast * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISMinifyContrast_vtable {
     pub const ID: u64 = 254450;
@@ -13227,9 +13761,11 @@ pub struct BSImagespaceShaderISParallaxMaskBlurHCS_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISParallaxMaskBlurHCS::vfunc_13` at 0x150a870 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISParallaxMaskBlurHCS * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISParallaxMaskBlurHCS_vtable {
     pub const ID: u64 = 254032;
@@ -13315,9 +13851,11 @@ pub struct BSImagespaceShaderISParallaxMaskBlurVCS_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISParallaxMaskBlurVCS::vfunc_13` at 0x150a910 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISParallaxMaskBlurVCS * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISParallaxMaskBlurVCS_vtable {
     pub const ID: u64 = 254045;
@@ -13403,9 +13941,11 @@ pub struct BSImagespaceShaderISPerlinNoise2DCS_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISPerlinNoise2DCS::vfunc_13` at 0x150a990 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISPerlinNoise2DCS * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISPerlinNoise2DCS_vtable {
     pub const ID: u64 = 254282;
@@ -13491,9 +14031,11 @@ pub struct BSImagespaceShaderISPerlinNoiseCS_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISPerlinNoiseCS::vfunc_13` at 0x150a9c0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISPerlinNoiseCS * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISPerlinNoiseCS_vtable {
     pub const ID: u64 = 254270;
@@ -13579,9 +14121,11 @@ pub struct BSImagespaceShaderISSAOBlurH_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISSAOBlurH::vfunc_13` at 0x150a9d0 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISSAOBlurH * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISSAOBlurH_vtable {
     pub const ID: u64 = 254320;
@@ -13667,9 +14211,11 @@ pub struct BSImagespaceShaderISSAOBlurHCS_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISSAOBlurHCS::vfunc_13` at 0x150aa00 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISSAOBlurHCS * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISSAOBlurHCS_vtable {
     pub const ID: u64 = 254344;
@@ -13755,9 +14301,11 @@ pub struct BSImagespaceShaderISSAOBlurV_vtable {
     /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
     pub slot_12: *const c_void,
     /// `BSImagespaceShaderISSAOBlurV::vfunc_13` at 0x150aa30 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISSAOBlurV * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
 }
 impl BSImagespaceShaderISSAOBlurV_vtable {
     pub const ID: u64 = 254333;
@@ -13811,269 +14359,5 @@ pub struct BSImagespaceShaderISSAOBlurV_vtable_90 {
 }
 impl BSImagespaceShaderISSAOBlurV_vtable_90 {
     pub const ID: u64 = 254339;
-}
-
-/// `BSImagespaceShaderISSAOBlurVCS::vftable` at 0x1b3b530, id 254357 (rtti, high); 15 slots.
-#[repr(C)]
-pub struct BSImagespaceShaderISSAOBlurVCS_vtable {
-    /// `BSImagespaceShaderISSAOBlurVCS::vdtor` at 0x1508dd0 (slot_propagation, medium); signature (low): `BSImagespaceShaderISSAOBlurVCS * vdtor(BSImagespaceShaderISSAOBlurVCS * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `BSImagespaceShader::vfunc_2` at 0x1564960 (rtti, medium); signature (high): `undefined vfunc_2(BSImagespaceShader * this)`
-    pub slot_2: *const c_void,
-    /// `BSImagespaceShader::vfunc_3` at 0x1564a00 (rtti, medium); signature (low): `undefined vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `BSShader::SetupMaterial` at 0x1578910 (semantic, high); signature (low): `undefined SetupMaterial(void)`
-    pub slot_4: *const c_void,
-    /// `BSShader::RestoreMaterial` at 0x1578920 (semantic, low); signature (low): `undefined RestoreMaterial(void)`
-    pub slot_5: *const c_void,
-    /// `BSImagespaceShader::vfunc_6` at 0x1564a80 (rtti, medium); signature (high): `undefined vfunc_6(BSImagespaceShader * this)`
-    pub slot_6: *const c_void,
-    /// `BSImagespaceShader::vfunc_7` at 0x1564d90 (rtti, medium); signature (high): `undefined vfunc_7(BSImagespaceShader * this)`
-    pub slot_7: *const c_void,
-    /// `BSShader::vfunc_8` at 0x1578ac0 (semantic, high); signature (low): `undefined vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `BSImagespaceShader::vfunc_9` at 0x1564df0 (rtti, medium); signature (low): `undefined vfunc_9(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_9: *const c_void,
-    /// `BSImagespaceShader::vfunc_10` at 0x150b510 (rtti, medium); signature (low): `undefined vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `BSImagespaceShader::vfunc_11` at 0x150b490 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
-    pub slot_12: *const c_void,
-    /// `BSImagespaceShaderISSAOBlurVCS::vfunc_13` at 0x150aa60 (rtti, high); signature (low): `undefined8 * vfunc_13(BSImagespaceShaderISSAOBlurVCS * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
-    /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
-}
-impl BSImagespaceShaderISSAOBlurVCS_vtable {
-    pub const ID: u64 = 254357;
-}
-
-/// `BSImagespaceShaderISSAOBlurVCS::vftable_10` at 0x1b3b5b0, id 254359 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct BSImagespaceShaderISSAOBlurVCS_vtable_10 {
-    /// `BSImagespaceShaderISSAOBlurVCS::NiBoneMatrixSetterI_vdtor` at 0x1507708 (slot_propagation, medium); signature (high): `undefined NiBoneMatrixSetterI_vdtor(BSImagespaceShaderISSAOBlurVCS * this)`
-    pub slot_0: *const c_void,
-    /// `BSShader::NiBoneMatrixSetterI::SetBoneMatrices` at 0x1578c80 (semantic, high); signature (untiered): `undefined SetBoneMatrices(void * this, longlong param_1, longlong param_2, float * param_3)`
-    pub slot_1: *const c_void,
-}
-impl BSImagespaceShaderISSAOBlurVCS_vtable_10 {
-    pub const ID: u64 = 254359;
-}
-
-/// `BSImagespaceShaderISSAOBlurVCS::vftable_18` at 0x1b3b5c8, id 254361 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct BSImagespaceShaderISSAOBlurVCS_vtable_18 {
-    /// `BSShader::BSReloadShaderI_vfunc_0` at 0x1578e50 (rtti, medium); signature (low): `undefined BSReloadShaderI_vfunc_0(BSShader * this, longlong param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_0: *const c_void,
-}
-impl BSImagespaceShaderISSAOBlurVCS_vtable_18 {
-    pub const ID: u64 = 254361;
-}
-
-/// `BSImagespaceShaderISSAOBlurVCS::vftable_90` at 0x1b3b5d8, id 254363 (rtti, high); 10 slots.
-#[repr(C)]
-pub struct BSImagespaceShaderISSAOBlurVCS_vtable_90 {
-    /// `BSImagespaceShaderISSAOBlurVCS::ImageSpaceEffect_vdtor` at 0x1507714 (slot_propagation, medium); signature (high): `undefined ImageSpaceEffect_vdtor(BSImagespaceShaderISSAOBlurVCS * this)`
-    pub slot_0: *const c_void,
-    /// `BSImagespaceShader::ImageSpaceEffect_vfunc_1` at 0x1564e30 (rtti, medium); signature (low): `undefined ImageSpaceEffect_vfunc_1(BSImagespaceShader * this, undefined8 param_1, undefined * param_2)`
-    pub slot_1: *const c_void,
-    /// `ImageSpaceEffect::vfunc_2` at 0x150b9f0 (rtti, medium); signature (low): `undefined vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `BSImagespaceShader::ImageSpaceEffect_vfunc_3` at 0x15652a0 (rtti, medium); signature (low): `undefined ImageSpaceEffect_vfunc_3(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_3: *const c_void,
-    /// `ImageSpaceEffect::vfunc_4` at 0x1509bc0 (rtti, medium); signature (low): `undefined vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `ImageSpaceEffect::vfunc_5` at 0x150b820 (rtti, medium); signature (low): `undefined vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `ImageSpaceEffect::vfunc_6` at 0x150b480 (rtti, medium); signature (high): `undefined1 vfunc_6(ImageSpaceEffect * this)`
-    pub slot_6: *const c_void,
-    /// `ImageSpaceEffect::vfunc_7` at 0x150ba40 (rtti, medium); signature (low): `undefined1 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `ImageSpaceEffect::vfunc_8` at 0x150b8e0 (rtti, medium); signature (low): `undefined1 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `ImageSpaceEffect::vfunc_9` at 0x150b810 (rtti, medium); signature (low): `undefined1 vfunc_9(void)`
-    pub slot_9: *const c_void,
-}
-impl BSImagespaceShaderISSAOBlurVCS_vtable_90 {
-    pub const ID: u64 = 254363;
-}
-
-/// `BSImagespaceShaderISSAOCameraZ::vftable` at 0x1b3b668, id 254368 (rtti, high); 15 slots.
-#[repr(C)]
-pub struct BSImagespaceShaderISSAOCameraZ_vtable {
-    /// `BSImagespaceShaderISSAOCameraZ::vdtor` at 0x1508e10 (semantic, high); signature (low): `BSImagespaceShaderISSAOCameraZ * vdtor(BSImagespaceShaderISSAOCameraZ * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `BSImagespaceShader::vfunc_2` at 0x1564960 (rtti, medium); signature (high): `undefined vfunc_2(BSImagespaceShader * this)`
-    pub slot_2: *const c_void,
-    /// `BSImagespaceShader::vfunc_3` at 0x1564a00 (rtti, medium); signature (low): `undefined vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `BSShader::SetupMaterial` at 0x1578910 (semantic, high); signature (low): `undefined SetupMaterial(void)`
-    pub slot_4: *const c_void,
-    /// `BSShader::RestoreMaterial` at 0x1578920 (semantic, low); signature (low): `undefined RestoreMaterial(void)`
-    pub slot_5: *const c_void,
-    /// `BSImagespaceShader::vfunc_6` at 0x1564a80 (rtti, medium); signature (high): `undefined vfunc_6(BSImagespaceShader * this)`
-    pub slot_6: *const c_void,
-    /// `BSImagespaceShader::vfunc_7` at 0x1564d90 (rtti, medium); signature (high): `undefined vfunc_7(BSImagespaceShader * this)`
-    pub slot_7: *const c_void,
-    /// `BSShader::vfunc_8` at 0x1578ac0 (semantic, high); signature (low): `undefined vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `BSImagespaceShader::vfunc_9` at 0x1564df0 (rtti, medium); signature (low): `undefined vfunc_9(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_9: *const c_void,
-    /// `BSImagespaceShader::vfunc_10` at 0x150b510 (rtti, medium); signature (low): `undefined vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `BSImagespaceShader::vfunc_11` at 0x150b490 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
-    pub slot_12: *const c_void,
-    /// `BSImagespaceShaderISSAOCameraZ::GetShaderMacros` at 0x150aaa0 (semantic, high); signature (low): `undefined8 * GetShaderMacros(BSImagespaceShaderISSAOCameraZ * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
-    /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
-}
-impl BSImagespaceShaderISSAOCameraZ_vtable {
-    pub const ID: u64 = 254368;
-}
-
-/// `BSImagespaceShaderISSAOCameraZ::vftable_10` at 0x1b3b6e8, id 254370 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct BSImagespaceShaderISSAOCameraZ_vtable_10 {
-    /// `BSImagespaceShaderISSAOCameraZ::NiBoneMatrixSetterI_vdtor` at 0x1507720 (semantic, high); signature (high): `undefined NiBoneMatrixSetterI_vdtor(BSImagespaceShaderISSAOCameraZ * this)`
-    pub slot_0: *const c_void,
-    /// `BSShader::NiBoneMatrixSetterI::SetBoneMatrices` at 0x1578c80 (semantic, high); signature (untiered): `undefined SetBoneMatrices(void * this, longlong param_1, longlong param_2, float * param_3)`
-    pub slot_1: *const c_void,
-}
-impl BSImagespaceShaderISSAOCameraZ_vtable_10 {
-    pub const ID: u64 = 254370;
-}
-
-/// `BSImagespaceShaderISSAOCameraZ::vftable_18` at 0x1b3b700, id 254372 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct BSImagespaceShaderISSAOCameraZ_vtable_18 {
-    /// `BSShader::BSReloadShaderI_vfunc_0` at 0x1578e50 (rtti, medium); signature (low): `undefined BSReloadShaderI_vfunc_0(BSShader * this, longlong param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_0: *const c_void,
-}
-impl BSImagespaceShaderISSAOCameraZ_vtable_18 {
-    pub const ID: u64 = 254372;
-}
-
-/// `BSImagespaceShaderISSAOCameraZ::vftable_90` at 0x1b3b710, id 254374 (rtti, high); 10 slots.
-#[repr(C)]
-pub struct BSImagespaceShaderISSAOCameraZ_vtable_90 {
-    /// `BSImagespaceShaderISSAOCameraZ::ImageSpaceEffect_vdtor` at 0x150772c (semantic, high); signature (high): `undefined ImageSpaceEffect_vdtor(BSImagespaceShaderISSAOCameraZ * this)`
-    pub slot_0: *const c_void,
-    /// `BSImagespaceShader::ImageSpaceEffect_vfunc_1` at 0x1564e30 (rtti, medium); signature (low): `undefined ImageSpaceEffect_vfunc_1(BSImagespaceShader * this, undefined8 param_1, undefined * param_2)`
-    pub slot_1: *const c_void,
-    /// `ImageSpaceEffect::vfunc_2` at 0x150b9f0 (rtti, medium); signature (low): `undefined vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `BSImagespaceShader::ImageSpaceEffect_vfunc_3` at 0x15652a0 (rtti, medium); signature (low): `undefined ImageSpaceEffect_vfunc_3(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_3: *const c_void,
-    /// `ImageSpaceEffect::vfunc_4` at 0x1509bc0 (rtti, medium); signature (low): `undefined vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `ImageSpaceEffect::vfunc_5` at 0x150b820 (rtti, medium); signature (low): `undefined vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `ImageSpaceEffect::vfunc_6` at 0x150b480 (rtti, medium); signature (high): `undefined1 vfunc_6(ImageSpaceEffect * this)`
-    pub slot_6: *const c_void,
-    /// `ImageSpaceEffect::vfunc_7` at 0x150ba40 (rtti, medium); signature (low): `undefined1 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `ImageSpaceEffect::vfunc_8` at 0x150b8e0 (rtti, medium); signature (low): `undefined1 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `ImageSpaceEffect::vfunc_9` at 0x150b810 (rtti, medium); signature (low): `undefined1 vfunc_9(void)`
-    pub slot_9: *const c_void,
-}
-impl BSImagespaceShaderISSAOCameraZ_vtable_90 {
-    pub const ID: u64 = 254374;
-}
-
-/// `BSImagespaceShaderISSAOCameraZAndMipsCS::vftable` at 0x1b3b7a8, id 254379 (rtti, high); 15 slots.
-#[repr(C)]
-pub struct BSImagespaceShaderISSAOCameraZAndMipsCS_vtable {
-    /// `BSImagespaceShaderISSAOCameraZAndMipsCS::vdtor` at 0x1508e50 (semantic, high); signature (low): `BSImagespaceShaderISSAOCameraZAndMipsCS * vdtor(BSImagespaceShaderISSAOCameraZAndMipsCS * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `BSImagespaceShader::vfunc_2` at 0x1564960 (rtti, medium); signature (high): `undefined vfunc_2(BSImagespaceShader * this)`
-    pub slot_2: *const c_void,
-    /// `BSImagespaceShader::vfunc_3` at 0x1564a00 (rtti, medium); signature (low): `undefined vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `BSShader::SetupMaterial` at 0x1578910 (semantic, high); signature (low): `undefined SetupMaterial(void)`
-    pub slot_4: *const c_void,
-    /// `BSShader::RestoreMaterial` at 0x1578920 (semantic, low); signature (low): `undefined RestoreMaterial(void)`
-    pub slot_5: *const c_void,
-    /// `BSImagespaceShader::vfunc_6` at 0x1564a80 (rtti, medium); signature (high): `undefined vfunc_6(BSImagespaceShader * this)`
-    pub slot_6: *const c_void,
-    /// `BSImagespaceShader::vfunc_7` at 0x1564d90 (rtti, medium); signature (high): `undefined vfunc_7(BSImagespaceShader * this)`
-    pub slot_7: *const c_void,
-    /// `BSShader::vfunc_8` at 0x1578ac0 (semantic, high); signature (low): `undefined vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `BSImagespaceShader::vfunc_9` at 0x1564df0 (rtti, medium); signature (low): `undefined vfunc_9(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_9: *const c_void,
-    /// `BSImagespaceShader::vfunc_10` at 0x150b510 (rtti, medium); signature (low): `undefined vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `BSImagespaceShader::vfunc_11` at 0x150b490 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `BSImagespaceShader::vfunc_12` at 0x1565170 (rtti, medium); signature (low): `undefined vfunc_12(BSImagespaceShader * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)`
-    pub slot_12: *const c_void,
-    /// `BSImagespaceShaderISSAOCameraZAndMipsCS::GetShaderMacros` at 0x150aab0 (semantic, high); signature (low): `undefined8 * GetShaderMacros(BSImagespaceShaderISSAOCameraZAndMipsCS * this, undefined8 * param_1)`
-    pub slot_13: *const c_void,
-    /// `BSImagespaceShader::vfunc_14` at 0x1565200 (rtti, medium); signature (low): `undefined vfunc_14(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_14: *const c_void,
-}
-impl BSImagespaceShaderISSAOCameraZAndMipsCS_vtable {
-    pub const ID: u64 = 254379;
-}
-
-/// `BSImagespaceShaderISSAOCameraZAndMipsCS::vftable_10` at 0x1b3b828, id 254381 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct BSImagespaceShaderISSAOCameraZAndMipsCS_vtable_10 {
-    /// `BSImagespaceShaderISSAOCameraZAndMipsCS::NiBoneMatrixSetterI_vdtor` at 0x1507738 (semantic, high); signature (high): `undefined NiBoneMatrixSetterI_vdtor(BSImagespaceShaderISSAOCameraZAndMipsCS * this)`
-    pub slot_0: *const c_void,
-    /// `BSShader::NiBoneMatrixSetterI::SetBoneMatrices` at 0x1578c80 (semantic, high); signature (untiered): `undefined SetBoneMatrices(void * this, longlong param_1, longlong param_2, float * param_3)`
-    pub slot_1: *const c_void,
-}
-impl BSImagespaceShaderISSAOCameraZAndMipsCS_vtable_10 {
-    pub const ID: u64 = 254381;
-}
-
-/// `BSImagespaceShaderISSAOCameraZAndMipsCS::vftable_18` at 0x1b3b840, id 254383 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct BSImagespaceShaderISSAOCameraZAndMipsCS_vtable_18 {
-    /// `BSShader::BSReloadShaderI_vfunc_0` at 0x1578e50 (rtti, medium); signature (low): `undefined BSReloadShaderI_vfunc_0(BSShader * this, longlong param_1, undefined8 param_2, undefined1 * param_3)`
-    pub slot_0: *const c_void,
-}
-impl BSImagespaceShaderISSAOCameraZAndMipsCS_vtable_18 {
-    pub const ID: u64 = 254383;
-}
-
-/// `BSImagespaceShaderISSAOCameraZAndMipsCS::vftable_90` at 0x1b3b850, id 254385 (rtti, high); 10 slots.
-#[repr(C)]
-pub struct BSImagespaceShaderISSAOCameraZAndMipsCS_vtable_90 {
-    /// `BSImagespaceShaderISSAOCameraZAndMipsCS::ImageSpaceEffect_vdtor` at 0x1507744 (semantic, high); signature (high): `undefined ImageSpaceEffect_vdtor(BSImagespaceShaderISSAOCameraZAndMipsCS * this)`
-    pub slot_0: *const c_void,
-    /// `BSImagespaceShader::ImageSpaceEffect_vfunc_1` at 0x1564e30 (rtti, medium); signature (low): `undefined ImageSpaceEffect_vfunc_1(BSImagespaceShader * this, undefined8 param_1, undefined * param_2)`
-    pub slot_1: *const c_void,
-    /// `ImageSpaceEffect::vfunc_2` at 0x150b9f0 (rtti, medium); signature (low): `undefined vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `BSImagespaceShader::ImageSpaceEffect_vfunc_3` at 0x15652a0 (rtti, medium); signature (low): `undefined ImageSpaceEffect_vfunc_3(BSImagespaceShader * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_3: *const c_void,
-    /// `ImageSpaceEffect::vfunc_4` at 0x1509bc0 (rtti, medium); signature (low): `undefined vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `ImageSpaceEffect::vfunc_5` at 0x150b820 (rtti, medium); signature (low): `undefined vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `ImageSpaceEffect::vfunc_6` at 0x150b480 (rtti, medium); signature (high): `undefined1 vfunc_6(ImageSpaceEffect * this)`
-    pub slot_6: *const c_void,
-    /// `ImageSpaceEffect::vfunc_7` at 0x150ba40 (rtti, medium); signature (low): `undefined1 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `ImageSpaceEffect::vfunc_8` at 0x150b8e0 (rtti, medium); signature (low): `undefined1 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `ImageSpaceEffect::vfunc_9` at 0x150b810 (rtti, medium); signature (low): `undefined1 vfunc_9(void)`
-    pub slot_9: *const c_void,
-}
-impl BSImagespaceShaderISSAOCameraZAndMipsCS_vtable_90 {
-    pub const ID: u64 = 254385;
 }
 

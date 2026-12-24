@@ -7,6 +7,1066 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `allCreationsDownloadedCallback::vftable` at 0x19050b0, id 465270 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct allCreationsDownloadedCallback_vtable {
+    /// `allCreationsDownloadedCallback::vdtor` at 0x607230 (layout_inference, medium); signature (low): `allCreationsDownloadedCallback * vdtor(allCreationsDownloadedCallback * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `allCreationsDownloadedCallback::vfunc_1` at 0x606ea0 (rtti, high); signature (low): `undefined vfunc_1(void)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl allCreationsDownloadedCallback_vtable {
+    pub const ID: u64 = 465270;
+}
+
+/// `bgs::saveload::BuildSaveListRequest::vftable` at 0x1985150, id 216371 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct bgs__saveload__BuildSaveListRequest_vtable {
+    /// `bgs::saveload::BuildSaveListRequest::vdtor` at 0x991560 (slot_propagation, medium); signature (low): `BuildSaveListRequest * vdtor(BuildSaveListRequest * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+}
+impl bgs__saveload__BuildSaveListRequest_vtable {
+    pub const ID: u64 = 216371;
+}
+
+/// `bgs::saveload::LoadEntryRequest::vftable` at 0x190ac18, id 206602 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct bgs__saveload__LoadEntryRequest_vtable {
+    /// `bgs::saveload::LoadEntryRequest::vdtor` at 0x62df80 (semantic, high); signature (low): `LoadEntryRequest * vdtor(LoadEntryRequest * this, uint param_1, undefined8 param_2, undefined8 param_3)`; `vdtor` (high); semantic signature: ``
+    pub slot_0: *const c_void,
+}
+impl bgs__saveload__LoadEntryRequest_vtable {
+    pub const ID: u64 = 206602;
+    pub const SLOT_vdtor: usize = 0;
+}
+
+/// `bgs::saveload::LoadRequest::vftable` at 0x190ac08, id 206600 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct bgs__saveload__LoadRequest_vtable {
+    /// `bgs::saveload::LoadRequest::vdtor` at 0x62e200 (semantic, high); signature (low): `LoadRequest * vdtor(LoadRequest * this, uint param_1, undefined8 param_2, undefined8 param_3)`; `vdtor` (high); semantic signature: ``
+    pub slot_0: *const c_void,
+}
+impl bgs__saveload__LoadRequest_vtable {
+    pub const ID: u64 = 206600;
+    pub const SLOT_vdtor: usize = 0;
+}
+
+/// `bgs::saveload::Request::vftable` at 0x190b620, id 206668 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct bgs__saveload__Request_vtable {
+    /// `bgs::saveload::Request::vdtor` at 0x632bc0 (semantic, high); signature (low): `Request * vdtor(Request * this, uint param_1, undefined8 param_2, undefined8 param_3)`; `vdtor`: destructor (high); semantic signature: ``
+    pub slot_0: *const c_void,
+}
+impl bgs__saveload__Request_vtable {
+    pub const ID: u64 = 206668;
+    pub const SLOT_vdtor: usize = 0;
+}
+
+/// `bgs::saveload::SaveOperationRequest::vftable` at 0x190abf8, id 206598 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct bgs__saveload__SaveOperationRequest_vtable {
+    /// `bgs::saveload::SaveOperationRequest::vdtor` at 0x62e240 (semantic, high); signature (low): `SaveOperationRequest * vdtor(SaveOperationRequest * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`; `vdtor` (high); semantic signature: ``
+    pub slot_0: *const c_void,
+}
+impl bgs__saveload__SaveOperationRequest_vtable {
+    pub const ID: u64 = 206598;
+    pub const SLOT_vdtor: usize = 0;
+}
+
+/// `bhkAabbPhantom::vftable` at 0x1827460, id 190245 (rtti, high); 51 slots.
+#[repr(C)]
+pub struct bhkAabbPhantom_vtable {
+    /// `bhkAabbPhantom::vdtor` at 0x2f91f0 (slot_propagation, medium); signature (low): `bhkAabbPhantom * vdtor(bhkAabbPhantom * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `bhkAabbPhantom::vfunc_2` at 0x2fa0b0 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `bhkAabbPhantom::vfunc_23` at 0x10833b0 (rtti, medium); signature (low): `bhkWorldObject * vfunc_23(bhkAabbPhantom * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `bhkAabbPhantom::vfunc_24` at 0x10834a0 (rtti, medium); signature (low): `undefined vfunc_24(bhkAabbPhantom * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `bhkWorldObject::vfunc_25` at 0x1047890 (rtti, medium); signature (low): `undefined vfunc_25(bhkWorldObject * this, longlong param_1)`
+    pub slot_25: *const c_void,
+    /// `bhkWorldObject::vfunc_26` at 0x1047920 (rtti, medium); signature (low): `undefined vfunc_26(bhkWorldObject * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `bhkAabbPhantom::vfunc_27` at 0x1083530 (rtti, medium); signature (low): `undefined vfunc_27(bhkAabbPhantom * this, longlong * param_1, ulonglong param_2, undefined8 param_3)`
+    pub slot_27: *const c_void,
+    /// `NiObject::vfunc_28` at 0xedc7e0 (rtti, medium); signature (low): `ulonglong vfunc_28(NiObject * this, longlong * param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `bhkShape::SetReferencedObject` at 0x10829c0 (semantic, high); signature (untiered): `undefined SetReferencedObject(bhkShape * this, longlong param_1)`
+    pub slot_37: *const c_void,
+    /// `bhkWorldObject::LinkHavokObject` at 0x10483b0 (semantic, high); signature (low): `undefined LinkHavokObject(bhkWorldObject * this, char param_1)`
+    pub slot_38: *const c_void,
+    /// `bhkWorldObject::vfunc_39` at 0x1047cc0 (rtti, medium); signature (high): `undefined8 vfunc_39(bhkWorldObject * this)`
+    pub slot_39: *const c_void,
+    /// `bhkWorldObject::vfunc_40` at 0x1047ce0 (rtti, medium); signature (high): `undefined8 vfunc_40(bhkWorldObject * this)`
+    pub slot_40: *const c_void,
+    /// `bhkWorldObject::vfunc_41` at 0x1047d00 (rtti, medium); signature (low): `undefined8 vfunc_41(bhkWorldObject * this, longlong param_1)`
+    pub slot_41: *const c_void,
+    /// `bhkPhantom::vfunc_42` at 0x1083260 (rtti, medium); signature (high): `ulonglong vfunc_42(bhkPhantom * this)`
+    pub slot_42: *const c_void,
+    /// `bhkAabbPhantom::vfunc_43` at 0x10837a0 (rtti, medium); signature (low): `undefined vfunc_43(bhkAabbPhantom * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_43: *const c_void,
+    /// `bhkAabbPhantom::vfunc_44` at 0x2fb810 (rtti, medium); signature (low): `undefined8 vfunc_44(void)`
+    pub slot_44: *const c_void,
+    /// `bhkSerializable::vfunc_45` at 0x1082b10 (rtti, medium); signature (low): `undefined4 vfunc_45(bhkSerializable * this, longlong param_1)`
+    pub slot_45: *const c_void,
+    /// `bhkAabbPhantom::vfunc_46` at 0x10838a0 (rtti, high); signature (low): `undefined vfunc_46(bhkAabbPhantom * this, undefined4 * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_46: *const c_void,
+    /// `bhkAabbPhantom::vfunc_47` at 0x1083610 (rtti, medium); signature (low): `undefined8 vfunc_47(bhkAabbPhantom * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_47: *const c_void,
+    /// `bhkSerializable::vfunc_48` at 0x1082b90 (rtti, medium); signature (high): `undefined vfunc_48(bhkSerializable * this)`
+    pub slot_48: *const c_void,
+    /// `bhkSerializable::vfunc_49` at 0x1082bd0 (rtti, medium); signature (high): `undefined vfunc_49(bhkSerializable * this)`
+    pub slot_49: *const c_void,
+    /// `bhkWorldObject::vfunc_50` at 0x2f9f30 (rtti, medium); signature (high): `undefined vfunc_50(bhkWorldObject * this)`
+    pub slot_50: *const c_void,
+}
+impl bhkAabbPhantom_vtable {
+    pub const ID: u64 = 190245;
+}
+
+/// `bhkAcousticSpacePhantomCallbackShape::vftable` at 0x1827db8, id 190269 (rtti, high); 13 slots.
+#[repr(C)]
+pub struct bhkAcousticSpacePhantomCallbackShape_vtable {
+    /// `bhkAcousticSpacePhantomCallbackShape::vdtor` at 0x2f9230 (layout_inference, medium); signature (low): `bhkAcousticSpacePhantomCallbackShape * vdtor(bhkAcousticSpacePhantomCallbackShape * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkpPhantomCallbackShape::vfunc_2` at 0xb36b10 (rtti, medium); signature (low): `undefined vfunc_2(hkpPhantomCallbackShape * this, undefined8 param_1)`
+    pub slot_2: *const c_void,
+    /// `hkpShape::vfunc_3` at 0xb36870 (rtti, medium); signature (low): `float vfunc_3(hkpShape * this, float * param_1)`
+    pub slot_3: *const c_void,
+    /// `hkpShape::vfunc_4` at 0x2fc3c0 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `hkpShape::vfunc_5` at 0x2fc3d0 (rtti, medium); signature (low): `undefined1 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `hkpShape::vfunc_6` at 0xb36920 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `hkpPhantomCallbackShape::vfunc_7` at 0xb36ad0 (rtti, medium); signature (low): `undefined vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `hkpPhantomCallbackShape::vfunc_8` at 0xb36af0 (rtti, medium); signature (low): `undefined1 * vfunc_8(hkpPhantomCallbackShape * this, undefined1 * param_1)`
+    pub slot_8: *const c_void,
+    /// `hkpPhantomCallbackShape::vfunc_9` at 0xb36b00 (rtti, medium); signature (low): `undefined vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `hkpShape::vfunc_10` at 0xb36930 (rtti, medium); signature (low): `undefined8 * vfunc_10(hkpShape * this, undefined8 * param_1, undefined4 * param_2, longlong param_3, undefined1[16] * param_4)`
+    pub slot_10: *const c_void,
+    /// `bhkAcousticSpacePhantomCallbackShape::vfunc_11` at 0x1083b00 (rtti, high); signature (low): `undefined vfunc_11(bhkAcousticSpacePhantomCallbackShape * this, undefined8 param_1, longlong param_2)`
+    pub slot_11: *const c_void,
+    /// `bhkAcousticSpacePhantomCallbackShape::vfunc_12` at 0x1083b50 (rtti, high); signature (low): `undefined vfunc_12(bhkAcousticSpacePhantomCallbackShape * this, undefined8 param_1, longlong param_2)`
+    pub slot_12: *const c_void,
+}
+impl bhkAcousticSpacePhantomCallbackShape_vtable {
+    pub const ID: u64 = 190269;
+}
+
+/// `bhkAction::vftable` at 0x1865328, id 196188 (rtti, high); 51 slots.
+#[repr(C)]
+pub struct bhkAction_vtable {
+    /// `bhkAction::vdtor` at 0x3f9250 (slot_propagation, medium); signature (low): `bhkAction * vdtor(bhkAction * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `bhkAction::vfunc_2` at 0x3f9be0 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiAVObject::CreateClone` at 0xedc740 (semantic, high); signature (untiered): `NiObject * CreateClone(NiAVObject * this)`
+    pub slot_23: *const c_void,
+    /// `bhkSerializable::vfunc_24` at 0x1082740 (rtti, medium); signature (low): `undefined vfunc_24(bhkSerializable * this, undefined8 param_1)`
+    pub slot_24: *const c_void,
+    /// `bhkSerializable::vfunc_25` at 0x1082780 (rtti, medium); signature (high): `undefined vfunc_25(bhkSerializable * this)`
+    pub slot_25: *const c_void,
+    /// `bhkSerializable::vfunc_26` at 0x10827c0 (rtti, medium); signature (untiered): `undefined vfunc_26(bhkSerializable * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `bhkSerializable::vfunc_27` at 0x10827d0 (rtti, medium); signature (low): `undefined vfunc_27(bhkSerializable * this, longlong param_1)`
+    pub slot_27: *const c_void,
+    /// `NiObject::vfunc_28` at 0xedc7e0 (rtti, medium); signature (low): `ulonglong vfunc_28(NiObject * this, longlong * param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `bhkShape::SetReferencedObject` at 0x10829c0 (semantic, high); signature (untiered): `undefined SetReferencedObject(bhkShape * this, longlong param_1)`
+    pub slot_37: *const c_void,
+    /// `bhkAction::vfunc_38` at 0x1093350 (rtti, medium); signature (low): `undefined vfunc_38(bhkAction * this, char param_1)`
+    pub slot_38: *const c_void,
+    /// `bhkAction::vfunc_39` at 0x10931a0 (rtti, medium); signature (high): `undefined8 vfunc_39(bhkAction * this)`
+    pub slot_39: *const c_void,
+    /// `bhkAction::vfunc_40` at 0x10931c0 (rtti, medium); signature (high): `undefined8 vfunc_40(bhkAction * this)`
+    pub slot_40: *const c_void,
+    /// `bhkAction::vfunc_41` at 0x10931e0 (rtti, high); signature (low): `undefined8 vfunc_41(bhkAction * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_41: *const c_void,
+    /// `bhkAction::vfunc_42` at 0x10932b0 (rtti, medium); signature (high): `undefined1 vfunc_42(bhkAction * this)`
+    pub slot_42: *const c_void,
+    /// `bhkSerializable::vfunc_43` at 0x1082a20 (rtti, medium); signature (low): `undefined vfunc_43(bhkSerializable * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_43: *const c_void,
+    /// `bhkSerializable::vfunc_44` at 0x2fb840 (rtti, medium); signature (low): `undefined8 vfunc_44(void)`
+    pub slot_44: *const c_void,
+    /// `bhkSerializable::vfunc_45` at 0x1082b10 (rtti, medium); signature (low): `undefined4 vfunc_45(bhkSerializable * this, longlong param_1)`
+    pub slot_45: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    pub slot_46: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    pub slot_47: *const c_void,
+    /// `bhkSerializable::vfunc_48` at 0x1082b90 (rtti, medium); signature (high): `undefined vfunc_48(bhkSerializable * this)`
+    pub slot_48: *const c_void,
+    /// `bhkSerializable::vfunc_49` at 0x1082bd0 (rtti, medium); signature (high): `undefined vfunc_49(bhkSerializable * this)`
+    pub slot_49: *const c_void,
+    /// `bhkAction::vfunc_50` at 0x3fa000 (rtti, medium); signature (low): `undefined vfunc_50(void)`
+    pub slot_50: *const c_void,
+}
+impl bhkAction_vtable {
+    pub const ID: u64 = 196188;
+}
+
+/// `bhkAngularDashpotAction::vftable` at 0x1a90608, id 240770 (rtti, high); 54 slots.
+#[repr(C)]
+pub struct bhkAngularDashpotAction_vtable {
+    /// `bhkAngularDashpotAction::vdtor` at 0x10bd0c0 (layout_inference, medium); signature (low): `bhkAngularDashpotAction * vdtor(bhkAngularDashpotAction * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `bhkAngularDashpotAction::vfunc_2` at 0x10bd160 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `bhkAngularDashpotAction::vfunc_23` at 0x10bc980 (rtti, high); signature (low): `bhkRefObject * vfunc_23(bhkAngularDashpotAction * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `bhkAngularDashpotAction::vfunc_24` at 0x10bcda0 (rtti, high); signature (low): `undefined vfunc_24(bhkAngularDashpotAction * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `bhkBinaryAction::vfunc_25` at 0x10ed890 (rtti, medium); signature (low): `undefined vfunc_25(bhkBinaryAction * this, longlong param_1)`
+    pub slot_25: *const c_void,
+    /// `bhkBinaryAction::vfunc_26` at 0x10ed920 (rtti, medium); signature (low): `undefined vfunc_26(bhkBinaryAction * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `bhkAngularDashpotAction::vfunc_27` at 0x10bce20 (rtti, high); signature (low): `undefined vfunc_27(bhkAngularDashpotAction * this, longlong param_1)`
+    pub slot_27: *const c_void,
+    /// `bhkBinaryAction::vfunc_28` at 0x10eda00 (rtti, medium); signature (low): `ulonglong vfunc_28(bhkBinaryAction * this, longlong * param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `bhkShape::SetReferencedObject` at 0x10829c0 (semantic, high); signature (untiered): `undefined SetReferencedObject(bhkShape * this, longlong param_1)`
+    pub slot_37: *const c_void,
+    /// `bhkAction::vfunc_38` at 0x1093350 (rtti, medium); signature (low): `undefined vfunc_38(bhkAction * this, char param_1)`
+    pub slot_38: *const c_void,
+    /// `bhkAction::vfunc_39` at 0x10931a0 (rtti, medium); signature (high): `undefined8 vfunc_39(bhkAction * this)`
+    pub slot_39: *const c_void,
+    /// `bhkAction::vfunc_40` at 0x10931c0 (rtti, medium); signature (high): `undefined8 vfunc_40(bhkAction * this)`
+    pub slot_40: *const c_void,
+    /// `bhkBinaryAction::vfunc_41` at 0x10edc80 (rtti, medium); signature (low): `undefined1 vfunc_41(bhkBinaryAction * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_41: *const c_void,
+    /// `bhkBinaryAction::vfunc_42` at 0x10edd40 (rtti, medium); signature (high): `undefined1 vfunc_42(bhkBinaryAction * this)`
+    pub slot_42: *const c_void,
+    /// `bhkAngularDashpotAction::vfunc_43` at 0x10bcbf0 (rtti, high); signature (low): `undefined vfunc_43(bhkAngularDashpotAction * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_43: *const c_void,
+    /// `bhkAngularDashpotAction::vfunc_44` at 0x10bd180 (rtti, high); signature (low): `undefined8 vfunc_44(void)`
+    pub slot_44: *const c_void,
+    /// `bhkSerializable::vfunc_45` at 0x1082b10 (rtti, medium); signature (low): `undefined4 vfunc_45(bhkSerializable * this, longlong param_1)`
+    pub slot_45: *const c_void,
+    /// `bhkAngularDashpotAction::vfunc_46` at 0x10bcca0 (rtti, high); signature (low): `undefined vfunc_46(bhkAngularDashpotAction * this, longlong param_1)`
+    pub slot_46: *const c_void,
+    /// `bhkAngularDashpotAction::vfunc_47` at 0x10bca60 (rtti, high); signature (low): `bhkAngularDashpotAction_vtbl * vfunc_47(bhkAngularDashpotAction * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_47: *const c_void,
+    /// `bhkSerializable::vfunc_48` at 0x1082b90 (rtti, medium); signature (high): `undefined vfunc_48(bhkSerializable * this)`
+    pub slot_48: *const c_void,
+    /// `bhkSerializable::vfunc_49` at 0x1082bd0 (rtti, medium); signature (high): `undefined vfunc_49(bhkSerializable * this)`
+    pub slot_49: *const c_void,
+    /// `bhkAction::vfunc_50` at 0x3fa000 (rtti, medium); signature (low): `undefined vfunc_50(void)`
+    pub slot_50: *const c_void,
+    /// `bhkBinaryAction::vfunc_51` at 0x10edac0 (rtti, medium); signature (low): `undefined vfunc_51(bhkBinaryAction * this, longlong param_1)`
+    pub slot_51: *const c_void,
+    /// `bhkBinaryAction::vfunc_52` at 0x10edae0 (rtti, medium); signature (low): `undefined vfunc_52(bhkBinaryAction * this, longlong param_1)`
+    pub slot_52: *const c_void,
+    /// `bhkBinaryAction::vfunc_53` at 0x10edb40 (rtti, medium); signature (low): `undefined vfunc_53(bhkBinaryAction * this, longlong * param_1, longlong param_2)`
+    pub slot_53: *const c_void,
+}
+impl bhkAngularDashpotAction_vtable {
+    pub const ID: u64 = 240770;
+}
+
+/// `bhkAttachmentCollisionObject::vftable` at 0x1a826d0, id 239263 (rtti, high); 49 slots.
+#[repr(C)]
+pub struct bhkAttachmentCollisionObject_vtable {
+    /// `bhkAttachmentCollisionObject::vdtor` at 0x107f980 (layout_inference, medium); signature (low): `bhkAttachmentCollisionObject * vdtor(bhkAttachmentCollisionObject * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `bhkAttachmentCollisionObject::vfunc_2` at 0x107f9d0 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `bhkNiCollisionObject::vfunc_18` at 0x2fa2e0 (rtti, medium); signature (high): `bhkNiCollisionObject * vfunc_18(bhkNiCollisionObject * this)`
+    pub slot_18: *const c_void,
+    /// `bhkBlendCollisionObject::vfunc_19` at 0x107f9f0 (rtti, medium); signature (high): `bhkBlendCollisionObject * vfunc_19(bhkBlendCollisionObject * this)`
+    pub slot_19: *const c_void,
+    /// `bhkAttachmentCollisionObject::vfunc_20` at 0x107f9e0 (rtti, high); signature (high): `bhkAttachmentCollisionObject * vfunc_20(bhkAttachmentCollisionObject * this)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `bhkAttachmentCollisionObject::vfunc_23` at 0x107f810 (rtti, high); signature (low): `bhkBlendCollisionObject * vfunc_23(bhkAttachmentCollisionObject * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `bhkBlendCollisionObject::vfunc_24` at 0x108ca40 (rtti, medium); signature (low): `undefined vfunc_24(bhkBlendCollisionObject * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `bhkBlendCollisionObject::vfunc_25` at 0x108cad0 (rtti, medium); signature (low): `undefined vfunc_25(bhkBlendCollisionObject * this, longlong param_1)`
+    pub slot_25: *const c_void,
+    /// `bhkBlendCollisionObject::vfunc_26` at 0x108cb30 (rtti, medium); signature (untiered): `undefined vfunc_26(bhkBlendCollisionObject * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `bhkBlendCollisionObject::vfunc_27` at 0x108cb40 (rtti, medium); signature (low): `undefined vfunc_27(bhkBlendCollisionObject * this, longlong * param_1)`
+    pub slot_27: *const c_void,
+    /// `bhkBlendCollisionObject::vfunc_28` at 0x108cbd0 (rtti, medium); signature (low): `ulonglong vfunc_28(bhkBlendCollisionObject * this, longlong * param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `bhkNiCollisionObject::vfunc_37` at 0x106b100 (rtti, medium); signature (untiered): `undefined vfunc_37(bhkNiCollisionObject * this, longlong param_1)`
+    pub slot_37: *const c_void,
+    /// `bhkBlendCollisionObject::vfunc_38` at 0x108d310 (rtti, medium); signature (low): `undefined vfunc_38(bhkBlendCollisionObject * this, longlong param_1)`
+    pub slot_38: *const c_void,
+    /// `bhkNiCollisionObject::vfunc_39` at 0x106b0f0 (rtti, medium); signature (low): `undefined vfunc_39(void)`
+    pub slot_39: *const c_void,
+    /// `NiCollisionObject::vfunc_40` at 0x2fa2c0 (rtti, medium); signature (low): `undefined vfunc_40(void)`
+    pub slot_40: *const c_void,
+    /// `NiCollisionObject::vfunc_41` at 0x2f9e90 (rtti, medium); signature (low): `undefined vfunc_41(void)`
+    pub slot_41: *const c_void,
+    /// `bhkCollisionObject::vfunc_42` at 0x105d680 (rtti, medium); signature (low): `float * vfunc_42(bhkCollisionObject * this, float * param_1)`
+    pub slot_42: *const c_void,
+    /// `bhkBlendCollisionObject::vfunc_43` at 0x108cdd0 (rtti, medium); signature (high): `undefined vfunc_43(bhkBlendCollisionObject * this)`
+    pub slot_43: *const c_void,
+    /// `bhkCollisionObject::vfunc_44` at 0x105d0e0 (rtti, medium); signature (high): `undefined vfunc_44(bhkCollisionObject * this)`
+    pub slot_44: *const c_void,
+    /// `bhkCollisionObject::vfunc_45` at 0x105d420 (rtti, medium); signature (high): `undefined vfunc_45(bhkCollisionObject * this)`
+    pub slot_45: *const c_void,
+    /// `bhkBlendCollisionObject::vfunc_46` at 0x108d430 (rtti, medium); signature (low): `undefined vfunc_46(bhkBlendCollisionObject * this, uint param_1, longlong * param_2, char param_3)`
+    pub slot_46: *const c_void,
+    /// `bhkCollisionObject::vfunc_47` at 0x105d3a0 (rtti, medium); signature (high): `ulonglong vfunc_47(bhkCollisionObject * this)`
+    pub slot_47: *const c_void,
+    /// `bhkAttachmentCollisionObject::vfunc_48` at 0x107fa00 (rtti, high); signature (low): `undefined1 vfunc_48(void)`
+    pub slot_48: *const c_void,
+}
+impl bhkAttachmentCollisionObject_vtable {
+    pub const ID: u64 = 239263;
+}
+
+/// `bhkAvoidBox::vftable` at 0x1a85518, id 239344 (rtti, high); 51 slots.
+#[repr(C)]
+pub struct bhkAvoidBox_vtable {
+    /// `bhkAvoidBox::vdtor` at 0x108f080 (layout_inference, medium); signature (low): `bhkAvoidBox * vdtor(bhkAvoidBox * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `bhkAvoidBox::vfunc_2` at 0x108f220 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `bhkAabbPhantom::vfunc_23` at 0x10833b0 (rtti, medium); signature (low): `bhkWorldObject * vfunc_23(bhkAabbPhantom * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `bhkAabbPhantom::vfunc_24` at 0x10834a0 (rtti, medium); signature (low): `undefined vfunc_24(bhkAabbPhantom * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `bhkWorldObject::vfunc_25` at 0x1047890 (rtti, medium); signature (low): `undefined vfunc_25(bhkWorldObject * this, longlong param_1)`
+    pub slot_25: *const c_void,
+    /// `bhkWorldObject::vfunc_26` at 0x1047920 (rtti, medium); signature (low): `undefined vfunc_26(bhkWorldObject * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `bhkAabbPhantom::vfunc_27` at 0x1083530 (rtti, medium); signature (low): `undefined vfunc_27(bhkAabbPhantom * this, longlong * param_1, ulonglong param_2, undefined8 param_3)`
+    pub slot_27: *const c_void,
+    /// `NiObject::vfunc_28` at 0xedc7e0 (rtti, medium); signature (low): `ulonglong vfunc_28(NiObject * this, longlong * param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `bhkShape::SetReferencedObject` at 0x10829c0 (semantic, high); signature (untiered): `undefined SetReferencedObject(bhkShape * this, longlong param_1)`
+    pub slot_37: *const c_void,
+    /// `bhkWorldObject::LinkHavokObject` at 0x10483b0 (semantic, high); signature (low): `undefined LinkHavokObject(bhkWorldObject * this, char param_1)`
+    pub slot_38: *const c_void,
+    /// `bhkWorldObject::vfunc_39` at 0x1047cc0 (rtti, medium); signature (high): `undefined8 vfunc_39(bhkWorldObject * this)`
+    pub slot_39: *const c_void,
+    /// `bhkWorldObject::vfunc_40` at 0x1047ce0 (rtti, medium); signature (high): `undefined8 vfunc_40(bhkWorldObject * this)`
+    pub slot_40: *const c_void,
+    /// `bhkAvoidBox::vfunc_41` at 0x108efa0 (rtti, high); signature (low): `ulonglong vfunc_41(bhkAvoidBox * this, longlong param_1)`
+    pub slot_41: *const c_void,
+    /// `bhkPhantom::vfunc_42` at 0x1083260 (rtti, medium); signature (high): `ulonglong vfunc_42(bhkPhantom * this)`
+    pub slot_42: *const c_void,
+    /// `bhkAabbPhantom::vfunc_43` at 0x10837a0 (rtti, medium); signature (low): `undefined vfunc_43(bhkAabbPhantom * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_43: *const c_void,
+    /// `bhkAabbPhantom::vfunc_44` at 0x2fb810 (rtti, medium); signature (low): `undefined8 vfunc_44(void)`
+    pub slot_44: *const c_void,
+    /// `bhkSerializable::vfunc_45` at 0x1082b10 (rtti, medium); signature (low): `undefined4 vfunc_45(bhkSerializable * this, longlong param_1)`
+    pub slot_45: *const c_void,
+    /// `bhkAvoidBox::vfunc_46` at 0x108eaa0 (rtti, high); signature (low): `undefined vfunc_46(bhkAvoidBox * this, undefined4 * param_1)`
+    pub slot_46: *const c_void,
+    /// `bhkAabbPhantom::vfunc_47` at 0x1083610 (rtti, medium); signature (low): `undefined8 vfunc_47(bhkAabbPhantom * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_47: *const c_void,
+    /// `bhkSerializable::vfunc_48` at 0x1082b90 (rtti, medium); signature (high): `undefined vfunc_48(bhkSerializable * this)`
+    pub slot_48: *const c_void,
+    /// `bhkSerializable::vfunc_49` at 0x1082bd0 (rtti, medium); signature (high): `undefined vfunc_49(bhkSerializable * this)`
+    pub slot_49: *const c_void,
+    /// `bhkWorldObject::vfunc_50` at 0x2f9f30 (rtti, medium); signature (high): `undefined vfunc_50(bhkWorldObject * this)`
+    pub slot_50: *const c_void,
+}
+impl bhkAvoidBox_vtable {
+    pub const ID: u64 = 239344;
+}
+
+/// `bhkBackfaceContactListener::vftable` at 0x1866530, id 196246 (rtti, high); 7 slots.
+#[repr(C)]
+pub struct bhkBackfaceContactListener_vtable {
+    /// `bhkBackfaceContactListener::vfunc_0` at 0x10942c0 (rtti, high); signature (low): `undefined vfunc_0(bhkBackfaceContactListener * this, longlong param_1)`
+    pub slot_0: *const c_void,
+    /// `hkpContactListener::vfunc_1` at 0x3fcb20 (rtti, medium); signature (low): `undefined vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkpContactListener::vfunc_2` at 0x3fcb30 (rtti, medium); signature (low): `undefined vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `bhkBackfaceContactListener::vdtor` at 0x3fc870 (layout_inference, medium); signature (low): `bhkBackfaceContactListener * vdtor(bhkBackfaceContactListener * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_3: *const c_void,
+    /// `hkpContactListener::vfunc_4` at 0x3fcb40 (rtti, medium); signature (low): `undefined vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `hkpContactListener::vfunc_5` at 0x3fcb60 (rtti, medium); signature (low): `undefined vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `hkpContactListener::vfunc_6` at 0x3fcb70 (rtti, medium); signature (low): `undefined vfunc_6(void)`
+    pub slot_6: *const c_void,
+}
+impl bhkBackfaceContactListener_vtable {
+    pub const ID: u64 = 196246;
+}
+
+/// `bhkBallAndSocketConstraint::vftable` at 0x1a8a0c0, id 240590 (rtti, high); 55 slots.
+#[repr(C)]
+pub struct bhkBallAndSocketConstraint_vtable {
+    /// `bhkBallAndSocketConstraint::vdtor` at 0x109e5e0 (slot_propagation, medium); signature (low): `bhkBallAndSocketConstraint * vdtor(bhkBallAndSocketConstraint * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `bhkBallAndSocketConstraint::vfunc_2` at 0x109e9e0 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `bhkBallAndSocketConstraint::vfunc_23` at 0x10b5ee0 (rtti, high); signature (low): `bhkRefObject * vfunc_23(bhkBallAndSocketConstraint * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `bhkBallAndSocketConstraint::vfunc_24` at 0x10b6190 (rtti, high); signature (untiered): `undefined vfunc_24(bhkBallAndSocketConstraint * this, undefined8 param_1)`
+    pub slot_24: *const c_void,
+    /// `bhkConstraint::vfunc_25` at 0x1091650 (rtti, medium); signature (low): `undefined vfunc_25(bhkConstraint * this, longlong param_1)`
+    pub slot_25: *const c_void,
+    /// `bhkConstraint::vfunc_26` at 0x1091700 (rtti, medium); signature (low): `undefined vfunc_26(bhkConstraint * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `bhkConstraint::vfunc_27` at 0x1091750 (rtti, medium); signature (low): `undefined vfunc_27(bhkConstraint * this, undefined8 param_1)`
+    pub slot_27: *const c_void,
+    /// `bhkConstraint::vfunc_28` at 0x10917a0 (rtti, medium); signature (low): `ulonglong vfunc_28(bhkConstraint * this, longlong * param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `bhkConstraint::vfunc_37` at 0x10918c0 (rtti, medium); signature (low): `undefined vfunc_37(bhkConstraint * this, longlong param_1)`
+    pub slot_37: *const c_void,
+    /// `bhkConstraint::vfunc_38` at 0x10923e0 (rtti, medium); signature (low): `undefined vfunc_38(bhkConstraint * this, char param_1)`
+    pub slot_38: *const c_void,
+    /// `bhkConstraint::vfunc_39` at 0x1091870 (rtti, medium); signature (high): `undefined8 vfunc_39(bhkConstraint * this)`
+    pub slot_39: *const c_void,
+    /// `bhkConstraint::vfunc_40` at 0x10918b0 (rtti, medium); signature (high): `undefined vfunc_40(bhkConstraint * this)`
+    pub slot_40: *const c_void,
+    /// `bhkConstraint::vfunc_41` at 0x1091e20 (rtti, medium); signature (low): `undefined8 vfunc_41(bhkConstraint * this, longlong * param_1)`
+    pub slot_41: *const c_void,
+    /// `bhkConstraint::vfunc_42` at 0x1091ed0 (rtti, medium); signature (high): `undefined1 vfunc_42(bhkConstraint * this)`
+    pub slot_42: *const c_void,
+    /// `bhkBallAndSocketConstraint::vfunc_43` at 0x10b60d0 (rtti, high); signature (low): `undefined vfunc_43(bhkBallAndSocketConstraint * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_43: *const c_void,
+    /// `bhkBallAndSocketConstraint::vfunc_44` at 0x109ea20 (rtti, high); signature (low): `undefined8 vfunc_44(void)`
+    pub slot_44: *const c_void,
+    /// `bhkConstraint::vfunc_45` at 0x1092190 (rtti, medium); signature (low): `undefined vfunc_45(bhkConstraint * this, undefined8 param_1)`
+    pub slot_45: *const c_void,
+    /// `bhkConstraint::vfunc_46` at 0x1092200 (rtti, medium); signature (low): `undefined vfunc_46(bhkConstraint * this, undefined8 * param_1)`
+    pub slot_46: *const c_void,
+    /// `bhkBallAndSocketConstraint::vfunc_47` at 0x10b5fe0 (rtti, high); signature (low): `bhkBallAndSocketConstraint_vtbl * vfunc_47(bhkBallAndSocketConstraint * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_47: *const c_void,
+    /// `bhkSerializable::vfunc_48` at 0x1082b90 (rtti, medium); signature (high): `undefined vfunc_48(bhkSerializable * this)`
+    pub slot_48: *const c_void,
+    /// `bhkSerializable::vfunc_49` at 0x1082bd0 (rtti, medium); signature (high): `undefined vfunc_49(bhkSerializable * this)`
+    pub slot_49: *const c_void,
+    /// `bhkConstraint::vfunc_50` at 0x1091970 (rtti, medium); signature (low): `undefined vfunc_50(bhkConstraint * this, longlong param_1)`
+    pub slot_50: *const c_void,
+    /// `bhkConstraint::vfunc_51` at 0x1091a10 (rtti, medium); signature (low): `undefined vfunc_51(bhkConstraint * this, longlong param_1)`
+    pub slot_51: *const c_void,
+    /// `bhkConstraint::vfunc_52` at 0x1091ab0 (rtti, medium); signature (high): `undefined8 vfunc_52(bhkConstraint * this)`
+    pub slot_52: *const c_void,
+    /// `bhkConstraint::vfunc_53` at 0x1091ad0 (rtti, medium); signature (high): `undefined8 vfunc_53(bhkConstraint * this)`
+    pub slot_53: *const c_void,
+    /// `bhkConstraint::vfunc_54` at 0x1091f80 (rtti, medium); signature (low): `undefined8 vfunc_54(bhkConstraint * this, longlong * param_1, char param_2)`
+    pub slot_54: *const c_void,
+}
+impl bhkBallAndSocketConstraint_vtable {
+    pub const ID: u64 = 240590;
+}
+
+/// `bhkBallSocketConstraintChain::vftable` at 0x1a8e688, id 240726 (rtti, high); 56 slots.
+#[repr(C)]
+pub struct bhkBallSocketConstraintChain_vtable {
+    /// `bhkBallSocketConstraintChain::vdtor` at 0x10b6ed0 (layout_inference, medium); signature (low): `bhkBallSocketConstraintChain * vdtor(bhkBallSocketConstraintChain * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `bhkBallSocketConstraintChain::vfunc_2` at 0x10b7050 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `bhkBallSocketConstraintChain::vfunc_23` at 0x10b6880 (rtti, high); signature (low): `bhkRefObject * vfunc_23(bhkBallSocketConstraintChain * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `bhkConstraintChain::vfunc_24` at 0x10ecc40 (rtti, medium); signature (untiered): `undefined vfunc_24(bhkConstraintChain * this, undefined8 param_1)`
+    pub slot_24: *const c_void,
+    /// `bhkConstraintChain::vfunc_25` at 0x10ecc50 (rtti, medium); signature (low): `undefined vfunc_25(bhkConstraintChain * this, longlong param_1)`
+    pub slot_25: *const c_void,
+    /// `bhkConstraintChain::vfunc_26` at 0x10ecd50 (rtti, medium); signature (low): `undefined vfunc_26(bhkConstraintChain * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `bhkConstraintChain::vfunc_27` at 0x10ecde0 (rtti, medium); signature (untiered): `undefined vfunc_27(bhkConstraintChain * this, undefined8 param_1)`
+    pub slot_27: *const c_void,
+    /// `bhkConstraintChain::vfunc_28` at 0x10ecdf0 (rtti, medium); signature (low): `undefined vfunc_28(bhkConstraintChain * this, longlong * param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `bhkConstraint::vfunc_37` at 0x10918c0 (rtti, medium); signature (low): `undefined vfunc_37(bhkConstraint * this, longlong param_1)`
+    pub slot_37: *const c_void,
+    /// `bhkConstraint::vfunc_38` at 0x10923e0 (rtti, medium); signature (low): `undefined vfunc_38(bhkConstraint * this, char param_1)`
+    pub slot_38: *const c_void,
+    /// `bhkConstraint::vfunc_39` at 0x1091870 (rtti, medium); signature (high): `undefined8 vfunc_39(bhkConstraint * this)`
+    pub slot_39: *const c_void,
+    /// `bhkConstraint::vfunc_40` at 0x10918b0 (rtti, medium); signature (high): `undefined vfunc_40(bhkConstraint * this)`
+    pub slot_40: *const c_void,
+    /// `bhkConstraintChain::vfunc_41` at 0x10ed2c0 (rtti, medium); signature (low): `undefined8 vfunc_41(bhkConstraintChain * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_41: *const c_void,
+    /// `bhkConstraintChain::vfunc_42` at 0x10ed3a0 (rtti, medium); signature (high): `undefined1 vfunc_42(bhkConstraintChain * this)`
+    pub slot_42: *const c_void,
+    /// `bhkBallSocketConstraintChain::vfunc_43` at 0x10b6b70 (rtti, high); signature (low): `undefined vfunc_43(bhkBallSocketConstraintChain * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_43: *const c_void,
+    /// `bhkBallSocketConstraintChain::vfunc_44` at 0x10b7070 (rtti, high); signature (low): `undefined8 vfunc_44(void)`
+    pub slot_44: *const c_void,
+    /// `bhkConstraint::vfunc_45` at 0x1092190 (rtti, medium); signature (low): `undefined vfunc_45(bhkConstraint * this, undefined8 param_1)`
+    pub slot_45: *const c_void,
+    /// `bhkConstraintChain::vfunc_46` at 0x10ecf30 (rtti, medium); signature (low): `undefined vfunc_46(bhkConstraintChain * this, longlong * param_1)`
+    pub slot_46: *const c_void,
+    /// `bhkBallSocketConstraintChain::vfunc_47` at 0x10b6990 (rtti, high); signature (low): `bhkBallSocketConstraintChain_vtbl * vfunc_47(bhkBallSocketConstraintChain * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_47: *const c_void,
+    /// `bhkSerializable::vfunc_48` at 0x1082b90 (rtti, medium); signature (high): `undefined vfunc_48(bhkSerializable * this)`
+    pub slot_48: *const c_void,
+    /// `bhkSerializable::vfunc_49` at 0x1082bd0 (rtti, medium); signature (high): `undefined vfunc_49(bhkSerializable * this)`
+    pub slot_49: *const c_void,
+    /// `bhkConstraint::vfunc_50` at 0x1091970 (rtti, medium); signature (low): `undefined vfunc_50(bhkConstraint * this, longlong param_1)`
+    pub slot_50: *const c_void,
+    /// `bhkConstraint::vfunc_51` at 0x1091a10 (rtti, medium); signature (low): `undefined vfunc_51(bhkConstraint * this, longlong param_1)`
+    pub slot_51: *const c_void,
+    /// `bhkConstraint::vfunc_52` at 0x1091ab0 (rtti, medium); signature (high): `undefined8 vfunc_52(bhkConstraint * this)`
+    pub slot_52: *const c_void,
+    /// `bhkConstraint::vfunc_53` at 0x1091ad0 (rtti, medium); signature (high): `undefined8 vfunc_53(bhkConstraint * this)`
+    pub slot_53: *const c_void,
+    /// `bhkConstraint::vfunc_54` at 0x1091f80 (rtti, medium); signature (low): `undefined8 vfunc_54(bhkConstraint * this, longlong * param_1, char param_2)`
+    pub slot_54: *const c_void,
+    /// `bhkConstraintChain::vfunc_55` at 0x10ed450 (rtti, medium); signature (low): `undefined1 vfunc_55(bhkConstraintChain * this, longlong * param_1, char param_2)`
+    pub slot_55: *const c_void,
+}
+impl bhkBallSocketConstraintChain_vtable {
+    pub const ID: u64 = 240726;
+}
+
+/// `bhkBinaryAction::vftable` at 0x1a90450, id 240768 (rtti, high); 54 slots.
+#[repr(C)]
+pub struct bhkBinaryAction_vtable {
+    /// `bhkBinaryAction::vdtor` at 0x10bd120 (slot_propagation, medium); signature (low): `bhkBinaryAction * vdtor(bhkBinaryAction * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `bhkBinaryAction::vfunc_2` at 0x10bd170 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiAVObject::CreateClone` at 0xedc740 (semantic, high); signature (untiered): `NiObject * CreateClone(NiAVObject * this)`
+    pub slot_23: *const c_void,
+    /// `bhkBinaryAction::vfunc_24` at 0x10ed830 (rtti, high); signature (low): `undefined vfunc_24(bhkBinaryAction * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `bhkBinaryAction::vfunc_25` at 0x10ed890 (rtti, medium); signature (low): `undefined vfunc_25(bhkBinaryAction * this, longlong param_1)`
+    pub slot_25: *const c_void,
+    /// `bhkBinaryAction::vfunc_26` at 0x10ed920 (rtti, medium); signature (low): `undefined vfunc_26(bhkBinaryAction * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `bhkBinaryAction::vfunc_27` at 0x10ed970 (rtti, high); signature (low): `undefined vfunc_27(bhkBinaryAction * this, longlong * param_1)`
+    pub slot_27: *const c_void,
+    /// `bhkBinaryAction::vfunc_28` at 0x10eda00 (rtti, medium); signature (low): `ulonglong vfunc_28(bhkBinaryAction * this, longlong * param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `bhkShape::SetReferencedObject` at 0x10829c0 (semantic, high); signature (untiered): `undefined SetReferencedObject(bhkShape * this, longlong param_1)`
+    pub slot_37: *const c_void,
+    /// `bhkAction::vfunc_38` at 0x1093350 (rtti, medium); signature (low): `undefined vfunc_38(bhkAction * this, char param_1)`
+    pub slot_38: *const c_void,
+    /// `bhkAction::vfunc_39` at 0x10931a0 (rtti, medium); signature (high): `undefined8 vfunc_39(bhkAction * this)`
+    pub slot_39: *const c_void,
+    /// `bhkAction::vfunc_40` at 0x10931c0 (rtti, medium); signature (high): `undefined8 vfunc_40(bhkAction * this)`
+    pub slot_40: *const c_void,
+    /// `bhkBinaryAction::vfunc_41` at 0x10edc80 (rtti, medium); signature (low): `undefined1 vfunc_41(bhkBinaryAction * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_41: *const c_void,
+    /// `bhkBinaryAction::vfunc_42` at 0x10edd40 (rtti, medium); signature (high): `undefined1 vfunc_42(bhkBinaryAction * this)`
+    pub slot_42: *const c_void,
+    /// `bhkSerializable::vfunc_43` at 0x1082a20 (rtti, medium); signature (low): `undefined vfunc_43(bhkSerializable * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_43: *const c_void,
+    /// `bhkSerializable::vfunc_44` at 0x2fb840 (rtti, medium); signature (low): `undefined8 vfunc_44(void)`
+    pub slot_44: *const c_void,
+    /// `bhkSerializable::vfunc_45` at 0x1082b10 (rtti, medium); signature (low): `undefined4 vfunc_45(bhkSerializable * this, longlong param_1)`
+    pub slot_45: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    pub slot_46: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    pub slot_47: *const c_void,
+    /// `bhkSerializable::vfunc_48` at 0x1082b90 (rtti, medium); signature (high): `undefined vfunc_48(bhkSerializable * this)`
+    pub slot_48: *const c_void,
+    /// `bhkSerializable::vfunc_49` at 0x1082bd0 (rtti, medium); signature (high): `undefined vfunc_49(bhkSerializable * this)`
+    pub slot_49: *const c_void,
+    /// `bhkAction::vfunc_50` at 0x3fa000 (rtti, medium); signature (low): `undefined vfunc_50(void)`
+    pub slot_50: *const c_void,
+    /// `bhkBinaryAction::vfunc_51` at 0x10edac0 (rtti, medium); signature (low): `undefined vfunc_51(bhkBinaryAction * this, longlong param_1)`
+    pub slot_51: *const c_void,
+    /// `bhkBinaryAction::vfunc_52` at 0x10edae0 (rtti, medium); signature (low): `undefined vfunc_52(bhkBinaryAction * this, longlong param_1)`
+    pub slot_52: *const c_void,
+    /// `bhkBinaryAction::vfunc_53` at 0x10edb40 (rtti, medium); signature (low): `undefined vfunc_53(bhkBinaryAction * this, longlong * param_1, longlong param_2)`
+    pub slot_53: *const c_void,
+}
+impl bhkBinaryAction_vtable {
+    pub const ID: u64 = 240768;
+}
+
+/// `bhkBipedOrientationController::vftable` at 0x1a8ab30, id 240610 (rtti, high); 11 slots.
+#[repr(C)]
+pub struct bhkBipedOrientationController_vtable {
+    /// `bhkBipedOrientationController::vdtor` at 0x10a0b70 (layout_inference, medium); signature (low): `bhkBipedOrientationController * vdtor(bhkBipedOrientationController * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `bhkBipedOrientationController::vfunc_1` at 0x10a07f0 (rtti, high); signature (low): `undefined vfunc_1(bhkBipedOrientationController * this, longlong * param_1, float param_2)`
+    pub slot_1: *const c_void,
+    /// `bhkBipedOrientationController::vfunc_2` at 0x10a0880 (rtti, high); signature (low): `undefined vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `bhkBipedOrientationController::vfunc_3` at 0x10a0890 (rtti, high); signature (low): `undefined vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `bhkBipedOrientationController::vfunc_4` at 0x10a08a0 (rtti, high); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `bhkBipedOrientationController::vfunc_5` at 0x10a08b0 (rtti, high); signature (low): `undefined vfunc_5(bhkBipedOrientationController * this, longlong * param_1, longlong param_2, undefined8 param_3, float * param_4)`
+    pub slot_5: *const c_void,
+    /// `bhkBipedOrientationController::vfunc_6` at 0x10a09a0 (rtti, high); signature (low): `undefined vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `bhkBipedOrientationController::vfunc_7` at 0x10a09b0 (rtti, high); signature (low): `undefined1 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `bhkBipedOrientationController::Update` at 0x10a09c0 (semantic, high); signature (low): `undefined Update(bhkBipedOrientationController * this, longlong * param_1)`
+    pub slot_8: *const c_void,
+    /// `bhkBipedOrientationController::vfunc_9` at 0x10a0b50 (rtti, high); signature (low): `undefined vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `bhkBipedOrientationController::vfunc_10` at 0x10a0b60 (rtti, high); signature (low): `undefined1 vfunc_10(void)`
+    pub slot_10: *const c_void,
+}
+impl bhkBipedOrientationController_vtable {
+    pub const ID: u64 = 240610;
+}
+
 /// `bhkBlendCollisionObject::vftable` at 0x1a85198, id 239339 (rtti, high); 49 slots.
 #[repr(C)]
 pub struct bhkBlendCollisionObject_vtable {
@@ -9826,7 +10886,8 @@ pub struct bnet__BaseCallback_vtable {
     /// `bnet::BaseCallback::vfunc_0` at 0x1283220 (rtti, high); signature (low): `BaseCallback * vfunc_0(BaseCallback * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
     pub slot_0: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `bnet::BaseCallback::vfunc_2` at 0x1284150 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
     #[doc(hidden)]
     pub __slot_2: *const c_void,
@@ -10465,9 +11526,11 @@ pub struct bnet__Callback_bnet_std__void_t_bnet__HttpResponseInfo_vtable {
     #[doc(hidden)]
     pub __slot_1: *const c_void,
     /// `bnet::detail::CallbackImpl<1,bnet_std::void_t,bnet::HttpResponseInfo>::vfunc_2` at 0x129ac50 (rtti, medium); signature (high): `undefined8 vfunc_2(CallbackImpl<1,bnet_std::void_t,bnet::HttpResponseInfo> * this)`
-    pub slot_2: *const c_void,
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
     /// `bnet::Callback<bnet_std::void_t,bnet::HttpResponseInfo>::vfunc_3` at 0x129a860 (rtti, high); signature (low): `undefined8 * vfunc_3(Callback<bnet_std::void_t,bnet::HttpResponseInfo> * this, undefined8 * param_1)`
-    pub slot_3: *const c_void,
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
     /// `bnet::Callback<bnet_std::void_t,bnet::HttpResponseInfo>::vfunc_4` at 0x129af40 (rtti, high); signature (low): `undefined8 * vfunc_4(Callback<bnet_std::void_t,bnet::HttpResponseInfo> * this, undefined8 * param_1, undefined8 * param_2, undefined8 param_3)`
     #[doc(hidden)]
     pub __slot_4: *const c_void,
@@ -10485,9 +11548,11 @@ pub struct bnet__Callback_bool_bnet__HttpResponseInfo_vtable {
     #[doc(hidden)]
     pub __slot_1: *const c_void,
     /// `bnet::detail::CallbackImpl<1,bool,bnet::HttpResponseInfo>::vfunc_2` at 0x12af680 (rtti, medium); signature (high): `undefined8 vfunc_2(CallbackImpl<1,bool,bnet::HttpResponseInfo> * this)`
-    pub slot_2: *const c_void,
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
     /// `bnet::Callback<bool,bnet::HttpResponseInfo>::vfunc_3` at 0x12aeee0 (rtti, high); signature (low): `undefined8 * vfunc_3(Callback<bool,bnet::HttpResponseInfo> * this, undefined8 * param_1)`
-    pub slot_3: *const c_void,
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
     /// `bnet::Callback<bool,bnet::HttpResponseInfo>::vfunc_4` at 0x12b0ab0 (rtti, high); signature (low): `undefined8 * vfunc_4(Callback<bool,bnet::HttpResponseInfo> * this, undefined8 * param_1, undefined8 * param_2, undefined8 param_3)`
     #[doc(hidden)]
     pub __slot_4: *const c_void,
@@ -11861,581 +12926,5 @@ pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_voi
 }
 impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_dc2104a418dd_vtable {
     pub const ID: u64 = 466975;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vftable` at 0x1af0208, id 468077 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_dfdf237e9238_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vfunc_0` at 0x1337d80 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vfunc_1` at 0x133a270 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_dfdf237e9238_vtable {
-    pub const ID: u64 = 468077;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_>::vftable` at 0x1ae03e0, id 466994 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_e3273b6e2824_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_>::vfunc_0` at 0x12c97b0 (rtti, high); signature (low): `CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_> * vfunc_0(CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_49fbb219d9af7b4f36dd014c32901436>_>::vfunc_1` at 0x12cadf0 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_49fbb219d9af7b4f36dd014c32901436>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_>::vfunc_2` at 0x12ca0e0 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_>::vfunc_3` at 0x12cb7e0 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_e3273b6e2824_vtable {
-    pub const ID: u64 = 466994;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_>::vftable` at 0x1ae0340, id 466980 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_dc813e3f4055_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_>::vfunc_0` at 0x12c97e0 (rtti, high); signature (low): `CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_> * vfunc_0(CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_5e73326145ba244a2320511712107396>_>::vfunc_1` at 0x12caf20 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_5e73326145ba244a2320511712107396>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_>::vfunc_2` at 0x12ca140 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_>::vfunc_3` at 0x12cb840 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_dc813e3f4055_vtable {
-    pub const ID: u64 = 466980;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vftable` at 0x1af0230, id 468082 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_e86d7d6680da_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vfunc_0` at 0x1338910 (rtti, high); signature (low): `CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * vfunc_0(CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vfunc_1` at 0x133a270 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vfunc_2` at 0x1339a50 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vfunc_3` at 0x133b2c0 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_e86d7d6680da_vtable {
-    pub const ID: u64 = 468082;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vftable` at 0x1adfd48, id 466872 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_942d5e3ca1c2_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vfunc_0` at 0x12c9990 (rtti, high); signature (low): `ICallableBase * vfunc_0(ICallableBase * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_942d5e3ca1c2_vtable {
-    pub const ID: u64 = 466872;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vftable` at 0x1adfd60, id 537011 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_48509bf8b2fe_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vfunc_0` at 0x12c99f0 (rtti, high); signature (low): `ICopyableCallable * vfunc_0(ICopyableCallable * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_48509bf8b2fe_vtable {
-    pub const ID: u64 = 537011;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vftable` at 0x1ae02c8, id 466968 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_bb2f0e3efa95_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vfunc_0` at 0x12c93a0 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vfunc_1` at 0x12cb050 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_bb2f0e3efa95_vtable {
-    pub const ID: u64 = 466968;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vftable` at 0x1ae0368, id 466982 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_fe5f094cf305_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vfunc_0` at 0x12c93d0 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vfunc_1` at 0x12cb1a0 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_fe5f094cf305_vtable {
-    pub const ID: u64 = 466982;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vftable` at 0x1af0028, id 468058 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_abe103ec2179_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vfunc_0` at 0x1337db0 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vfunc_1` at 0x133a390 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_abe103ec2179_vtable {
-    pub const ID: u64 = 468058;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vftable` at 0x1ae02f0, id 466973 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_f1e8dffda57b_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vfunc_0` at 0x12c96f0 (rtti, high); signature (low): `CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * vfunc_0(CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vfunc_1` at 0x12cb050 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vfunc_2` at 0x12c9f60 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vfunc_3` at 0x12cb660 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_f1e8dffda57b_vtable {
-    pub const ID: u64 = 466973;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vftable` at 0x1ae0390, id 466987 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_69ffae7780b6_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vfunc_0` at 0x12c9750 (rtti, high); signature (low): `CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * vfunc_0(CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vfunc_1` at 0x12cb1a0 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vfunc_2` at 0x12ca020 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vfunc_3` at 0x12cb720 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_69ffae7780b6_vtable {
-    pub const ID: u64 = 466987;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vftable` at 0x1af0050, id 468063 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_17e0cd64dcb5_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vfunc_0` at 0x13389e0 (rtti, high); signature (low): `CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * vfunc_0(CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vfunc_1` at 0x133a390 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vfunc_2` at 0x1339c30 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vfunc_3` at 0x133b440 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_17e0cd64dcb5_vtable {
-    pub const ID: u64 = 468063;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vftable` at 0x1adfc78, id 466857 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_139c8240148b_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vfunc_0` at 0x12c99c0 (rtti, high); signature (low): `ICallableBase * vfunc_0(ICallableBase * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_139c8240148b_vtable {
-    pub const ID: u64 = 466857;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vftable` at 0x1adfc90, id 466860 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_00e76eb446aa_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vfunc_0` at 0x12c9a20 (rtti, high); signature (low): `ICopyableCallable * vfunc_0(ICopyableCallable * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_00e76eb446aa_vtable {
-    pub const ID: u64 = 466860;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vftable` at 0x1ad1cb0, id 507107 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_89b64a249bf4_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vfunc_0` at 0x1282a60 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vfunc_1` at 0x1284290 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_89b64a249bf4_vtable {
-    pub const ID: u64 = 507107;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vftable` at 0x1ad1cd8, id 536863 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_2ebb09fce599_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vfunc_0` at 0x1283160 (rtti, high); signature (low): `CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * vfunc_0(CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vfunc_1` at 0x1284290 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vfunc_2` at 0x1284040 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vfunc_3` at 0x1284cb0 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_2ebb09fce599_vtable {
-    pub const ID: u64 = 536863;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vftable` at 0x1ad1960, id 536846 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_8e4b2c5c105b_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vfunc_0` at 0x1283280 (rtti, high); signature (low): `ICallableBase * vfunc_0(ICallableBase * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_8e4b2c5c105b_vtable {
-    pub const ID: u64 = 536846;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vftable` at 0x1ad1978, id 536849 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_9859d23f29a1_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vfunc_0` at 0x1283370 (rtti, high); signature (low): `ICopyableCallable * vfunc_0(ICopyableCallable * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_9859d23f29a1_vtable {
-    pub const ID: u64 = 536849;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vftable` at 0x1ad5860, id 466487 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_c2e4323105ab_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vfunc_0` at 0x129e420 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vfunc_1` at 0x129ed60 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_c2e4323105ab_vtable {
-    pub const ID: u64 = 466487;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vftable` at 0x1ad5810, id 466483 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_7f512006e124_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vfunc_0` at 0x129e450 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vfunc_1` at 0x129ee90 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_7f512006e124_vtable {
-    pub const ID: u64 = 466483;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vftable` at 0x1ad5888, id 466492 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_53a9513412a1_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vfunc_0` at 0x129e6e0 (rtti, high); signature (low): `CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * vfunc_0(CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vfunc_1` at 0x129ed60 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vfunc_2` at 0x129ec80 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vfunc_3` at 0x129f190 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_53a9513412a1_vtable {
-    pub const ID: u64 = 466492;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vftable` at 0x1ad5838, id 466485 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_30e622abe0b9_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vfunc_0` at 0x129e710 (rtti, high); signature (low): `CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_> * vfunc_0(CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vfunc_1` at 0x129ee90 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vfunc_2` at 0x129ece0 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vfunc_3` at 0x129f1f0 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_30e622abe0b9_vtable {
-    pub const ID: u64 = 466485;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vftable` at 0x1ad56f8, id 466464 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_5912d381f85a_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vfunc_0` at 0x129e740 (rtti, high); signature (low): `ICallableBase * vfunc_0(ICallableBase * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_5912d381f85a_vtable {
-    pub const ID: u64 = 466464;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vftable` at 0x1ad5710, id 466467 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_1f07fb75429c_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vfunc_0` at 0x129e7a0 (rtti, high); signature (low): `ICopyableCallable * vfunc_0(ICopyableCallable * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_1f07fb75429c_vtable {
-    pub const ID: u64 = 466467;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_>::vftable` at 0x1aefee8, id 537473 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_a586519434b0_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_>::vfunc_0` at 0x1337e10 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_>::vfunc_1` at 0x133a500 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_a586519434b0_vtable {
-    pub const ID: u64 = 537473;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vftable` at 0x1aefe48, id 537468 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_37a46b686ea9_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vfunc_0` at 0x1337e50 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vfunc_1` at 0x133a5c0 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_37a46b686ea9_vtable {
-    pub const ID: u64 = 537468;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_eb78b71c8d6cc9908f9dee665c73db75>_>::vftable` at 0x1aefda8, id 537460 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_268a060425ab_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_eb78b71c8d6cc9908f9dee665c73db75>_>::vfunc_0` at 0x1337ed0 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_eb78b71c8d6cc9908f9dee665c73db75>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_eb78b71c8d6cc9908f9dee665c73db75>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_eb78b71c8d6cc9908f9dee665c73db75>_>::vfunc_1` at 0x133a5f0 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_eb78b71c8d6cc9908f9dee665c73db75>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_268a060425ab_vtable {
-    pub const ID: u64 = 537460;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f5038a3a46b07fd433adb1813db79985>_>::vftable` at 0x1af00c8, id 537482 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_d91aefc204e7_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f5038a3a46b07fd433adb1813db79985>_>::vfunc_0` at 0x1337f00 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f5038a3a46b07fd433adb1813db79985>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f5038a3a46b07fd433adb1813db79985>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f5038a3a46b07fd433adb1813db79985>_>::vfunc_1` at 0x133a660 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f5038a3a46b07fd433adb1813db79985>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_d91aefc204e7_vtable {
-    pub const ID: u64 = 537482;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_>::vftable` at 0x1aeff10, id 537475 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_b598d94cad70_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_>::vfunc_0` at 0x1338680 (rtti, high); signature (low): `CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_> * vfunc_0(CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_>::vfunc_1` at 0x133a500 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_>::vfunc_2` at 0x1339560 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_>::vfunc_3` at 0x133afc0 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_b598d94cad70_vtable {
-    pub const ID: u64 = 537475;
-}
-
-/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vftable` at 0x1aefe70, id 537470 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_9cb166b5828e_vtable {
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vfunc_0` at 0x13387e0 (rtti, high); signature (low): `CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * vfunc_0(CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_0: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vfunc_1` at 0x133a5c0 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
-    #[doc(hidden)]
-    pub __slot_1: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vfunc_2` at 0x1339850 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_2: *const c_void,
-    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vfunc_3` at 0x133b1a0 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
-    #[doc(hidden)]
-    pub __slot_3: *const c_void,
-}
-impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_9cb166b5828e_vtable {
-    pub const ID: u64 = 537470;
 }
 

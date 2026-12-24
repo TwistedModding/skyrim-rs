@@ -21,6 +21,14 @@ impl crate::CameraMatrixEntry {
     pub fn camera(&self) -> Option<&crate::NiCamera> { unsafe { { self.camera }.as_ref() } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_eyePosition(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "CameraMatrixEntry.eyePosition", 0x260, crate::NiPoint3) } }
+    /// `CameraMatrixEntry::eyePosition`, at +0x260 on 1.7.104.
+    #[inline]
+    pub fn eyePosition(&self) -> &crate::NiPoint3 { unsafe { &*Self::__member_eyePosition(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn eyePosition_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_eyePosition(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_previousViewProjection(this: *const Self) -> *mut [u8; 64] { unsafe { member!(this, "CameraMatrixEntry.previousViewProjection", 0x100, [u8; 64]) } }
     /// `CameraMatrixEntry::previousViewProjection`, at +0x100 on 1.7.104.
     #[inline]
@@ -29,6 +37,26 @@ impl crate::CameraMatrixEntry {
     pub fn set_previousViewProjection(&mut self, value: [u8; 64]) { unsafe { Self::__member_previousViewProjection(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousViewProjection_ptr(&self) -> *mut [u8; 64] { Self::__member_previousViewProjection(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_projection(this: *const Self) -> *mut [u8; 64] { unsafe { member!(this, "CameraMatrixEntry.projection", 0x80, [u8; 64]) } }
+    /// `CameraMatrixEntry::projection`, at +0x80 on 1.7.104.
+    #[inline]
+    pub fn projection(&self) -> [u8; 64] { unsafe { Self::__member_projection(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_projection(&mut self, value: [u8; 64]) { unsafe { Self::__member_projection(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn projection_ptr(&self) -> *mut [u8; 64] { Self::__member_projection(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_projectionUnjittered(this: *const Self) -> *mut [u8; 64] { unsafe { member!(this, "CameraMatrixEntry.projectionUnjittered", 0x1C0, [u8; 64]) } }
+    /// `CameraMatrixEntry::projectionUnjittered`, at +0x1C0 on 1.7.104.
+    #[inline]
+    pub fn projectionUnjittered(&self) -> [u8; 64] { unsafe { Self::__member_projectionUnjittered(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_projectionUnjittered(&mut self, value: [u8; 64]) { unsafe { Self::__member_projectionUnjittered(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn projectionUnjittered_ptr(&self) -> *mut [u8; 64] { Self::__member_projectionUnjittered(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_view(this: *const Self) -> *mut [u8; 64] { unsafe { member!(this, "CameraMatrixEntry.view", 0x40, [u8; 64]) } }
@@ -49,6 +77,49 @@ impl crate::CameraMatrixEntry {
     pub fn set_viewProjectionUnjittered(&mut self, value: [u8; 64]) { unsafe { Self::__member_viewProjectionUnjittered(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn viewProjectionUnjittered_ptr(&self) -> *mut [u8; 64] { Self::__member_viewProjectionUnjittered(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_worldRotation(this: *const Self) -> *mut [u8; 48] { unsafe { member!(this, "CameraMatrixEntry.worldRotation", 0x10, [u8; 48]) } }
+    /// `CameraMatrixEntry::worldRotation`, at +0x10 on 1.7.104.
+    #[inline]
+    pub fn worldRotation(&self) -> [u8; 48] { unsafe { Self::__member_worldRotation(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_worldRotation(&mut self, value: [u8; 48]) { unsafe { Self::__member_worldRotation(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn worldRotation_ptr(&self) -> *mut [u8; 48] { Self::__member_worldRotation(core::ptr::from_ref(self)) }
+}
+
+impl crate::CurrentCameraState {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_projection(this: *const Self) -> *mut [u8; 64] { unsafe { member!(this, "CurrentCameraState.projection", 0x70, [u8; 64]) } }
+    /// `CurrentCameraState::projection`, at +0x70 on 1.7.104.
+    #[inline]
+    pub fn projection(&self) -> [u8; 64] { unsafe { Self::__member_projection(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_projection(&mut self, value: [u8; 64]) { unsafe { Self::__member_projection(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn projection_ptr(&self) -> *mut [u8; 64] { Self::__member_projection(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_view(this: *const Self) -> *mut [u8; 64] { unsafe { member!(this, "CurrentCameraState.view", 0x30, [u8; 64]) } }
+    /// `CurrentCameraState::view`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn view(&self) -> [u8; 64] { unsafe { Self::__member_view(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_view(&mut self, value: [u8; 64]) { unsafe { Self::__member_view(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn view_ptr(&self) -> *mut [u8; 64] { Self::__member_view(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_viewProjection(this: *const Self) -> *mut [u8; 64] { unsafe { member!(this, "CurrentCameraState.viewProjection", 0xB0, [u8; 64]) } }
+    /// `CurrentCameraState::viewProjection`, at +0xB0 on 1.7.104.
+    #[inline]
+    pub fn viewProjection(&self) -> [u8; 64] { unsafe { Self::__member_viewProjection(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_viewProjection(&mut self, value: [u8; 64]) { unsafe { Self::__member_viewProjection(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn viewProjection_ptr(&self) -> *mut [u8; 64] { Self::__member_viewProjection(core::ptr::from_ref(self)) }
 }
 
 impl crate::ImageSpaceModifierInstanceForm {

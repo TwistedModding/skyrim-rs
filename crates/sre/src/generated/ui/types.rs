@@ -477,7 +477,8 @@ pub struct CursorMenu {
     /// +0x2C `undefined4`, base GRefCountImplCore
     pub field_2C: u32,
     /// +0x30 `class:MenuEventHandler`, semantic; vtable 0x19745d8; +0x38 refCount, +0x3c enabled, +0x3d processWhileModal (1) (high)
-    pub inputHandler: crate::MenuEventHandler,
+    #[doc(hidden)]
+    pub __inputHandler: [u8; 16],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -494,7 +495,7 @@ const _: () = assert!(core::mem::offset_of!(CursorMenu, field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(CursorMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(CursorMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(CursorMenu, field_2C) == 0x2C);
-const _: () = assert!(core::mem::offset_of!(CursorMenu, inputHandler) == 0x30);
+const _: () = assert!(core::mem::offset_of!(CursorMenu, __inputHandler) == 0x30);
 
 /// `DialogueMenu`: size 0x50 (exact, high); primary base `IMenu`.
 /// Meaning: dialogue menu; registered as 'Dialogue Menu', movie 'DialogueMenu' (high, ui pass).
@@ -533,7 +534,8 @@ pub struct DialogueMenu {
     /// +0x2C `undefined4`, base GRefCountImplCore
     pub field_2C: u32,
     /// +0x30 `class:BSTEventSink<MenuOpenCloseEvent>`, semantic; sink on the UI's MenuOpenCloseEvent source (high)
-    pub menuOpenCloseSink: crate::BSTEventSink_MenuOpenCloseEvent,
+    #[doc(hidden)]
+    pub __menuOpenCloseSink: [u8; 8],
     /// +0x38 `class:BSTArray`, base GRefCountImplCore, semantic; zero-initialised BSTArray (low)
     pub array38: crate::BSTArray,
     #[doc(hidden)]
@@ -552,7 +554,7 @@ const _: () = assert!(core::mem::offset_of!(DialogueMenu, field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(DialogueMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(DialogueMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(DialogueMenu, field_2C) == 0x2C);
-const _: () = assert!(core::mem::offset_of!(DialogueMenu, menuOpenCloseSink) == 0x30);
+const _: () = assert!(core::mem::offset_of!(DialogueMenu, __menuOpenCloseSink) == 0x30);
 const _: () = assert!(core::mem::offset_of!(DialogueMenu, array38) == 0x38);
 
 /// `GFxFunctionHandler`: size 0x10 (exact, high); primary base `GRefCountBase<GFxFunctionHandler,2>`.
@@ -924,9 +926,11 @@ pub struct HUDMenu {
     /// +0x2C `undefined4`, base GRefCountImplCore
     pub field_2C: u32,
     /// +0x30 `ptr:BSTEventSink<UserEventEnabledEvent>`, semantic; vtable 0x1976758 (high)
-    pub userEventEnabledSink: *mut crate::BSTEventSink_UserEventEnabledEvent,
+    #[doc(hidden)]
+    pub __userEventEnabledSink: [u8; 8],
     /// +0x38 `ptr:BSTEventSink<BSRemoteGamepadEvent>`, semantic; vtable 0x1976770 (high)
-    pub remoteGamepadSink: *mut crate::BSTEventSink_BSRemoteGamepadEvent,
+    #[doc(hidden)]
+    pub __remoteGamepadSink: [u8; 8],
     /// +0x40 `class:BSTArray`, base GRefCountImplCore, semantic; the HUD components (meters, EnemyHealth, Compass, HUDNotifications, StealthMeter, HUDChargeMeter, FloatingQuestMarker), each holding a reference to the HUD movie (data +0x40, capacity +0x48, size +0x50) (high)
     pub objects: crate::BSTArray,
     /// +0x58 `ptr:ActorValueMeter`, base GRefCountImplCore, semantic; health bar (actor value 0x18 = Health) (high)
@@ -960,8 +964,8 @@ const _: () = assert!(core::mem::offset_of!(HUDMenu, field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(HUDMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(HUDMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(HUDMenu, field_2C) == 0x2C);
-const _: () = assert!(core::mem::offset_of!(HUDMenu, userEventEnabledSink) == 0x30);
-const _: () = assert!(core::mem::offset_of!(HUDMenu, remoteGamepadSink) == 0x38);
+const _: () = assert!(core::mem::offset_of!(HUDMenu, __userEventEnabledSink) == 0x30);
+const _: () = assert!(core::mem::offset_of!(HUDMenu, __remoteGamepadSink) == 0x38);
 const _: () = assert!(core::mem::offset_of!(HUDMenu, objects) == 0x40);
 const _: () = assert!(core::mem::offset_of!(HUDMenu, healthMeter) == 0x58);
 const _: () = assert!(core::mem::offset_of!(HUDMenu, staminaMeter) == 0x60);
@@ -1535,7 +1539,8 @@ pub struct MainMenu {
     /// +0x68 `undefined4`, base GRefCountImplCore
     pub field_68: u32,
     /// +0x6C `undefined4`, base GRefCountImplCore
-    pub field_6C: u32,
+    #[doc(hidden)]
+    pub __field_6C: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -1563,7 +1568,7 @@ const _: () = assert!(core::mem::offset_of!(MainMenu, field_5C) == 0x5C);
 const _: () = assert!(core::mem::offset_of!(MainMenu, field_60) == 0x60);
 const _: () = assert!(core::mem::offset_of!(MainMenu, field_64) == 0x64);
 const _: () = assert!(core::mem::offset_of!(MainMenu, field_68) == 0x68);
-const _: () = assert!(core::mem::offset_of!(MainMenu, field_6C) == 0x6C);
+const _: () = assert!(core::mem::offset_of!(MainMenu, __field_6C) == 0x6C);
 
 /// `MenuControls`: size 0x88 (exact, high); primary base `BSTEventSink<InputEvent*___ptr64>`.
 /// Meaning: the menu input layer: an InputEvent* sink that offers each event to its MenuEventHandler list and turns unhandled events into UI messages for the 'Top Menu' (high, ui pass).
@@ -1597,9 +1602,11 @@ pub struct MenuControls {
     /// +0x78 `ptr:ScreenshotHandler`, semantic; its +0x10/+0x11 bytes are the screenshot and camera-path requests RenderFrame tests and clears (high)
     pub screenshotHandler: *mut crate::ScreenshotHandler,
     /// +0x80 `undefined1`, semantic; set while the handler list is iterated; Add/RemoveHandler defer while set (high)
-    pub dispatching: u8,
+    #[doc(hidden)]
+    pub __dispatching: [u8; 1],
     /// +0x81 `undefined1`, semantic; when set MenuOpenHandler refuses the tween menu (shows sTweenDisabledMessage); also read by FavoritesHandler, TryStartVATS and the speech-recognition sink (low)
-    pub menuHotkeysDisabled: u8,
+    #[doc(hidden)]
+    pub __menuHotkeysDisabled: [u8; 1],
     /// +0x82 `undefined1`, semantic; skips handler dispatch and the user-event messages (only the Scaleform translation runs) (medium)
     #[doc(hidden)]
     pub __remapMode: [u8; 1],
@@ -1622,8 +1629,8 @@ const _: () = assert!(core::mem::offset_of!(MenuControls, quickSaveLoadHandler) 
 const _: () = assert!(core::mem::offset_of!(MenuControls, menuOpenHandler) == 0x68);
 const _: () = assert!(core::mem::offset_of!(MenuControls, favoritesHandler) == 0x70);
 const _: () = assert!(core::mem::offset_of!(MenuControls, screenshotHandler) == 0x78);
-const _: () = assert!(core::mem::offset_of!(MenuControls, dispatching) == 0x80);
-const _: () = assert!(core::mem::offset_of!(MenuControls, menuHotkeysDisabled) == 0x81);
+const _: () = assert!(core::mem::offset_of!(MenuControls, __dispatching) == 0x80);
+const _: () = assert!(core::mem::offset_of!(MenuControls, __menuHotkeysDisabled) == 0x81);
 const _: () = assert!(core::mem::offset_of!(MenuControls, __remapMode) == 0x82);
 const _: () = assert!(core::mem::offset_of!(MenuControls, __ignoreInput) == 0x83);
 
@@ -1738,7 +1745,8 @@ pub struct MessageBoxData {
     /// +0x40 `ptr:IMessageBoxCallback`, semantic; answer callback (ref counted) (high)
     pub callback: *mut crate::IMessageBoxCallback,
     /// +0x48 `undefined4`, semantic; sort key and the menu depth used while shown (high)
-    pub depth: u32,
+    #[doc(hidden)]
+    pub __depth: [u8; 4],
     /// +0x4C `undefined1`, semantic; added to the pressed index before the callback (high)
     #[doc(hidden)]
     pub __buttonBase: [u8; 1],
@@ -1762,7 +1770,7 @@ const _: () = assert!(core::mem::offset_of!(MessageBoxData, __buttons) == 0x20);
 const _: () = assert!(core::mem::offset_of!(MessageBoxData, type_) == 0x38);
 const _: () = assert!(core::mem::offset_of!(MessageBoxData, cancelArg) == 0x3C);
 const _: () = assert!(core::mem::offset_of!(MessageBoxData, callback) == 0x40);
-const _: () = assert!(core::mem::offset_of!(MessageBoxData, depth) == 0x48);
+const _: () = assert!(core::mem::offset_of!(MessageBoxData, __depth) == 0x48);
 const _: () = assert!(core::mem::offset_of!(MessageBoxData, __buttonBase) == 0x4C);
 const _: () = assert!(core::mem::offset_of!(MessageBoxData, __textFlag) == 0x4D);
 const _: () = assert!(core::mem::offset_of!(MessageBoxData, __isVertical) == 0x4E);

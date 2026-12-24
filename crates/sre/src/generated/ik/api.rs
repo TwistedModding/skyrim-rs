@@ -1216,6 +1216,26 @@ impl crate::JobList {
     pub fn activeExecutors_ptr(&self) -> *mut u64 { Self::__member_activeExecutors(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_countAtLastSignal(this: *const Self) -> *mut u32 { unsafe { member!(this, "JobList.countAtLastSignal", 0xC4, u32) } }
+    /// `JobList::countAtLastSignal`, at +0xC4 on 1.7.104.
+    #[inline]
+    pub fn countAtLastSignal(&self) -> u32 { unsafe { Self::__member_countAtLastSignal(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_countAtLastSignal(&mut self, value: u32) { unsafe { Self::__member_countAtLastSignal(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn countAtLastSignal_ptr(&self) -> *mut u32 { Self::__member_countAtLastSignal(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "JobList.flags", 0xD0, u32) } }
+    /// `JobList::flags`, at +0xD0 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_idleEvent(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "JobList.idleEvent", 0x68, *mut c_void) } }
     /// `JobList::idleEvent`, at +0x68 on 1.7.104.
     #[inline]

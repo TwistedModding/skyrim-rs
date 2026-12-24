@@ -7,6 +7,677 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `IronSightsState::vftable` at 0x196da80, id 214867 (rtti, high); 9 slots.
+#[repr(C)]
+pub struct IronSightsState_vtable {
+    /// `IronSightsState::Destroy` at 0x8fc630 (semantic, high); signature (low): `IronSightsState * Destroy(IronSightsState * this, uint param_1, undefined8 param_2, undefined8 param_3)`; `Destroy`: scalar deleting destructor: calls 0x8f76c0 (destructor body: vtable = TESCameraState::vftable), frees 0x28 when flags & 1 (high); semantic signature: `IronSightsState* (IronSightsState* this, u32 flags)`
+    pub slot_0: *const c_void,
+    /// `IronSightsState::Begin` at 0x8f76e0 (semantic, high); signature (low): `undefined Begin(IronSightsState * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`; `Begin`: SetFirstPerson(true) (high); semantic signature: `void (TESCameraState* this)`
+    pub slot_1: *const c_void,
+    /// `TESCameraState::End` at 0x24a010 (semantic, high); signature (low): `undefined End(void)`
+    pub slot_2: *const c_void,
+    /// `IronSightsState::Update` at 0x8f7700 (semantic, high); signature (low): `undefined Update(IronSightsState * this, undefined8 param_2, undefined4 param_3, undefined4 param_4)`; `Update`: writes the root from slots 4/5 (high); semantic signature: `void (TESCameraState* this, BSTSmartPointer<TESCameraState>* next)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `IronSightsState::GetRotation` at 0x8f7970 (semantic, high); signature (low): `undefined GetRotation(IronSightsState * this, float * param_1)`; `GetRotation` (high); semantic signature: `void (IronSightsState* this, NiQuaternion* out)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `IronSightsState::GetTranslation` at 0x8f79a0 (semantic, high); signature (low): `undefined GetTranslation(IronSightsState * this, undefined4 * param_1)`; `GetTranslation` (high); semantic signature: `void (IronSightsState* this, NiPoint3* out)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+    /// `TESCameraState::SaveGame` at 0x24a080 (semantic, high); signature (low): `undefined SaveGame(void)`
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
+    /// `TESCameraState::LoadGame` at 0x24a060 (semantic, high); signature (low): `undefined LoadGame(void)`
+    #[doc(hidden)]
+    pub __slot_7: *const c_void,
+    /// `TESCameraState::Revert` at 0x24a070 (semantic, high); signature (low): `undefined Revert(void)`
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
+}
+impl IronSightsState_vtable {
+    pub const ID: u64 = 214867;
+    pub const SLOT_Destroy: usize = 0;
+    /// Slot 0 as `IronSightsState_vtable_Destroy`, `None` when the slot is null.
+    #[must_use]
+    pub fn Destroy(&self) -> Option<IronSightsState_vtable_Destroy> {
+        unsafe { core::mem::transmute::<*const c_void, Option<IronSightsState_vtable_Destroy>>(self.slot_0) }
+    }
+    pub const SLOT_Begin: usize = 1;
+    /// Slot 1 as `IronSightsState_vtable_Begin`, `None` when the slot is null.
+    #[must_use]
+    pub fn Begin(&self) -> Option<IronSightsState_vtable_Begin> {
+        unsafe { core::mem::transmute::<*const c_void, Option<IronSightsState_vtable_Begin>>(self.slot_1) }
+    }
+    /// The slot's index on the running game; 3 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Update() -> usize { slot_at!("IronSightsState", 0x0, 3) }
+    /// Slot 3 as `IronSightsState_vtable_Update`, `None` when the slot is null.
+    #[must_use]
+    pub fn Update(&self) -> Option<IronSightsState_vtable_Update> {
+        unsafe { core::mem::transmute::<*const c_void, Option<IronSightsState_vtable_Update>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("IronSightsState", 0x0, 3))) }
+    }
+    /// The slot's index on the running game; 4 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetRotation() -> usize { slot_at!("IronSightsState", 0x0, 4) }
+    /// Slot 4 as `IronSightsState_vtable_GetRotation`, `None` when the slot is null.
+    #[must_use]
+    pub fn GetRotation(&self) -> Option<IronSightsState_vtable_GetRotation> {
+        unsafe { core::mem::transmute::<*const c_void, Option<IronSightsState_vtable_GetRotation>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("IronSightsState", 0x0, 4))) }
+    }
+    /// The slot's index on the running game; 5 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetTranslation() -> usize { slot_at!("IronSightsState", 0x0, 5) }
+    /// Slot 5 as `IronSightsState_vtable_GetTranslation`, `None` when the slot is null.
+    #[must_use]
+    pub fn GetTranslation(&self) -> Option<IronSightsState_vtable_GetTranslation> {
+        unsafe { core::mem::transmute::<*const c_void, Option<IronSightsState_vtable_GetTranslation>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("IronSightsState", 0x0, 5))) }
+    }
+}
+/// `IronSightsState::Destroy`, slot 0: scalar deleting destructor: calls 0x8f76c0 (destructor body: vtable = TESCameraState::vftable), frees 0x28 when flags & 1 (high).
+pub type IronSightsState_vtable_Destroy = unsafe extern "C" fn(this: *mut crate::IronSightsState, flags: u32) -> *mut crate::IronSightsState;
+/// `IronSightsState::Begin`, slot 1: SetFirstPerson(true) (high).
+pub type IronSightsState_vtable_Begin = unsafe extern "C" fn(this: *mut crate::TESCameraState);
+/// `IronSightsState::Update`, slot 3: writes the root from slots 4/5 (high).
+pub type IronSightsState_vtable_Update = unsafe extern "C" fn(this: *mut crate::TESCameraState, next: *mut c_void);
+/// `IronSightsState::GetRotation`, slot 4 (high).
+pub type IronSightsState_vtable_GetRotation = unsafe extern "C" fn(this: *mut crate::IronSightsState, out: *mut crate::NiQuaternion);
+/// `IronSightsState::GetTranslation`, slot 5 (high).
+pub type IronSightsState_vtable_GetTranslation = unsafe extern "C" fn(this: *mut crate::IronSightsState, out: *mut crate::NiPoint3);
+
+/// `IsSpellTargetFunctor::vftable` at 0x18f8d60, id 205918 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct IsSpellTargetFunctor_vtable {
+    /// `IsSpellTargetFunctor::vdtor` at 0x5d4920 (layout_inference, medium); signature (low): `IsSpellTargetFunctor * vdtor(IsSpellTargetFunctor * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `IsSpellTargetFunctor::vfunc_1` at 0x5d44d0 (rtti, high); signature (low): `byte vfunc_1(IsSpellTargetFunctor * this, longlong param_1)`
+    pub slot_1: *const c_void,
+}
+impl IsSpellTargetFunctor_vtable {
+    pub const ID: u64 = 205918;
+}
+
+/// `IsSpellTypeTargetFunctor::vftable` at 0x18f8d78, id 205920 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct IsSpellTypeTargetFunctor_vtable {
+    /// `IsSpellTypeTargetFunctor::vdtor` at 0x5d4950 (layout_inference, medium); signature (low): `IsSpellTypeTargetFunctor * vdtor(IsSpellTypeTargetFunctor * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `IsSpellTypeTargetFunctor::vfunc_1` at 0x5d4520 (rtti, high); signature (low): `byte vfunc_1(IsSpellTypeTargetFunctor * this, longlong param_1)`
+    pub slot_1: *const c_void,
+}
+impl IsSpellTypeTargetFunctor_vtable {
+    pub const ID: u64 = 205920;
+}
+
+/// `JobListManager::ServingThread::vftable` at 0x19063c0, id 206313 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct JobListManager__ServingThread_vtable {
+    /// `JobListManager::ServingThread::vdtor` at 0x60f130 (layout_inference, medium); signature (low): `ServingThread * vdtor(ServingThread * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `JobListManager::ServingThread::Run` at 0x60f1e0 (semantic, high); signature (low): `undefined8 Run(ServingThread * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_1: *const c_void,
+    /// `BSThread::vfunc_2` at 0x60f1d0 (rtti, medium); signature (low): `undefined vfunc_2(void)`
+    pub slot_2: *const c_void,
+}
+impl JobListManager__ServingThread_vtable {
+    pub const ID: u64 = 206313;
+}
+
+/// `JournalInputMapping::RemapHandler::vftable` at 0x1988ce8, id 216637 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct JournalInputMapping__RemapHandler_vtable {
+    /// `JournalInputMapping::RemapHandler::vdtor` at 0x9a8150 (layout_inference, medium); signature (low): `RemapHandler * vdtor(RemapHandler * this, uint param_1, RemapHandler_vtbl * param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `JournalInputMapping::RemapHandler::vfunc_1` at 0x9a8140 (rtti, high); signature (untiered): `undefined8 vfunc_1(longlong param_1, longlong * param_2)`
+    pub slot_1: *const c_void,
+}
+impl JournalInputMapping__RemapHandler_vtable {
+    pub const ID: u64 = 216637;
+}
+
+/// `JournalMenu::vftable` at 0x1989d98, id 216685 (rtti, high); 9 slots.
+#[repr(C)]
+pub struct JournalMenu_vtable {
+    /// `JournalMenu::vdtor` at 0x9ad350 (slot_propagation, medium); signature (low): `JournalMenu * vdtor(JournalMenu * this, uint param_1, ulonglong param_2, ulonglong param_3)`
+    pub slot_0: *const c_void,
+    /// `JournalMenu::vfunc_1` at 0x9ac4d0 (rtti, high); signature (low): `undefined vfunc_1(JournalMenu * this, longlong * param_1)`
+    pub slot_1: *const c_void,
+    /// `IMenu::PostCreate` at 0x57b440 (semantic, high); signature (low): `undefined PostCreate(void)`
+    pub slot_2: *const c_void,
+    /// `IMenu::Refresh` at 0x57b450 (semantic, low); signature (low): `undefined Refresh(void)`
+    pub slot_3: *const c_void,
+    /// `JournalMenu::vfunc_4` at 0x9abe30 (rtti, high); signature (low): `UISaveLoadManager_vtbl_8 * * vfunc_4(JournalMenu * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_4: *const c_void,
+    /// `JournalMenu::vfunc_5` at 0x9ac440 (rtti, high); signature (low): `undefined vfunc_5(JournalMenu * this, undefined4 param_2, uint param_3)`
+    pub slot_5: *const c_void,
+    /// `JournalMenu::PostDisplay` at 0x9ac480 (semantic, high); signature (high): `undefined PostDisplay(JournalMenu * this)`
+    pub slot_6: *const c_void,
+    /// `IMenu::PreDisplay` at 0x116eee0 (semantic, high); signature (low): `undefined PreDisplay(void)`
+    pub slot_7: *const c_void,
+    /// `IMenu::RefreshPlatform` at 0x116eef0 (semantic, high); signature (low): `undefined RefreshPlatform(IMenu * this, undefined8 param_1, longlong param_2, undefined * param_3)`
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
+}
+impl JournalMenu_vtable {
+    pub const ID: u64 = 216685;
+}
+
+/// `JournalMenu::vftable_30` at 0x1989de8, id 216687 (rtti, high); 8 slots.
+#[repr(C)]
+pub struct JournalMenu_vtable_30 {
+    /// `JournalMenu::MenuEventHandler_vdtor` at 0x9ad308 (slot_propagation, medium); signature (high): `undefined MenuEventHandler_vdtor(JournalMenu * this)`
+    pub slot_0: *const c_void,
+    /// `JournalMenu::MenuEventHandler_vfunc_1` at 0x9acd50 (rtti, high); signature (low): `undefined8 MenuEventHandler_vfunc_1(JournalMenu * this, longlong param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `MenuEventHandler::Unk2` at 0x5825e0 (semantic, low); signature (low): `undefined1 Unk2(void)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `MenuEventHandler::ProcessSixaxisEvent` at 0x582600 (semantic, medium); signature (low): `undefined1 ProcessSixaxisEvent(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `MenuEventHandler::ProcessKinectEvent` at 0x5825d0 (semantic, medium); signature (low): `undefined1 ProcessKinectEvent(void)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `JournalMenu::MenuEventHandler_vfunc_5` at 0x9acd90 (rtti, high); signature (low): `undefined8 MenuEventHandler_vfunc_5(JournalMenu * this, longlong param_1)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+    /// `MenuEventHandler::ProcessMouseMoveEvent` at 0x5825f0 (semantic, medium); signature (low): `undefined1 ProcessMouseMoveEvent(void)`
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
+    /// `MenuEventHandler::ProcessButtonEvent` at 0x5825c0 (semantic, medium); signature (low): `undefined1 ProcessButtonEvent(void)`
+    #[doc(hidden)]
+    pub __slot_7: *const c_void,
+}
+impl JournalMenu_vtable_30 {
+    pub const ID: u64 = 216687;
+}
+
+/// `JournalMenu::vftable_40` at 0x1989e30, id 216689 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct JournalMenu_vtable_40 {
+    /// `JournalMenu::BSTEventSink_BSSystemEvent_vdtor` at 0x9ad314 (slot_propagation, medium); signature (high): `undefined BSTEventSink_BSSystemEvent_vdtor(JournalMenu * this)`
+    pub slot_0: *const c_void,
+    /// `JournalMenu::BSTEventSink_BSSystemEvent_vfunc_1` at 0x9ad160 (rtti, high); signature (low): `undefined8 BSTEventSink_BSSystemEvent_vfunc_1(JournalMenu * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_1: *const c_void,
+}
+impl JournalMenu_vtable_40 {
+    pub const ID: u64 = 216689;
+}
+
+/// `JournalTab::vftable` at 0x1987ef0, id 216556 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct JournalTab_vtable {
+    /// `JournalTab::vdtor` at 0x9a3180 (layout_inference, medium); signature (low): `JournalTab * vdtor(JournalTab * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    pub slot_1: *const c_void,
+    /// `JournalTab::vfunc_2` at 0x9a3340 (rtti, medium); signature (low): `undefined vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `JournalTab::vfunc_3` at 0x9a33a0 (rtti, medium); signature (low): `undefined vfunc_3(void)`
+    pub slot_3: *const c_void,
+}
+impl JournalTab_vtable {
+    pub const ID: u64 = 216556;
+}
+
+/// `Journal_QuestsTab::vftable` at 0x1987f18, id 216558 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct Journal_QuestsTab_vtable {
+    /// `Journal_QuestsTab::vdtor` at 0x9a3210 (layout_inference, medium); signature (low): `Journal_QuestsTab * vdtor(Journal_QuestsTab * this, uint param_1, longlong * param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `Journal_QuestsTab::vfunc_1` at 0x9a1540 (rtti, high); signature (low): `undefined vfunc_1(Journal_QuestsTab * this, longlong * param_1)`
+    pub slot_1: *const c_void,
+    /// `JournalTab::vfunc_2` at 0x9a3340 (rtti, medium); signature (low): `undefined vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `JournalTab::vfunc_3` at 0x9a33a0 (rtti, medium); signature (low): `undefined vfunc_3(void)`
+    pub slot_3: *const c_void,
+}
+impl Journal_QuestsTab_vtable {
+    pub const ID: u64 = 216558;
+}
+
+/// `Journal_StatsTab::vftable` at 0x1989d70, id 216683 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct Journal_StatsTab_vtable {
+    /// `Journal_StatsTab::vdtor` at 0x9ad510 (layout_inference, medium); signature (low): `Journal_StatsTab * vdtor(Journal_StatsTab * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `Journal_StatsTab::vfunc_1` at 0x9a3930 (rtti, high); signature (low): `undefined vfunc_1(Journal_StatsTab * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_1: *const c_void,
+    /// `JournalTab::vfunc_2` at 0x9a3340 (rtti, medium); signature (low): `undefined vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `JournalTab::vfunc_3` at 0x9a33a0 (rtti, medium); signature (low): `undefined vfunc_3(void)`
+    pub slot_3: *const c_void,
+}
+impl Journal_StatsTab_vtable {
+    pub const ID: u64 = 216683;
+}
+
+/// `Journal_SystemTab::vftable` at 0x1988b00, id 216611 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct Journal_SystemTab_vtable {
+    /// `Journal_SystemTab::vdtor` at 0x9a7f90 (slot_propagation, medium); signature (low): `Journal_SystemTab * vdtor(Journal_SystemTab * this, uint param_1, ulonglong param_2, ulonglong param_3)`
+    pub slot_0: *const c_void,
+    /// `Journal_SystemTab::vfunc_1` at 0x9a5f60 (rtti, high); signature (low): `undefined vfunc_1(Journal_SystemTab * this, longlong * param_1)`
+    pub slot_1: *const c_void,
+    /// `JournalTab::vfunc_2` at 0x9a3340 (rtti, medium); signature (low): `undefined vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `JournalTab::vfunc_3` at 0x9a33a0 (rtti, medium); signature (low): `undefined vfunc_3(void)`
+    pub slot_3: *const c_void,
+}
+impl Journal_SystemTab_vtable {
+    pub const ID: u64 = 216611;
+}
+
+/// `Journal_SystemTab::vftable_18` at 0x1988b28, id 216613 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Journal_SystemTab_vtable_18 {
+    /// `Journal_SystemTab::BSTEventSink_BSSaveDataEvent_vdtor` at 0x9a7f2c (slot_propagation, medium); signature (high): `undefined BSTEventSink_BSSaveDataEvent_vdtor(Journal_SystemTab * this)`
+    pub slot_0: *const c_void,
+    /// `Journal_SystemTab::BSTEventSink_BSSaveDataEvent_vfunc_1` at 0x9a78d0 (rtti, high); signature (low): `undefined8 BSTEventSink_BSSaveDataEvent_vfunc_1(Journal_SystemTab * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_1: *const c_void,
+}
+impl Journal_SystemTab_vtable_18 {
+    pub const ID: u64 = 216613;
+}
+
+/// `Journal_SystemTab::vftable_20` at 0x1988b40, id 216615 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Journal_SystemTab_vtable_20 {
+    /// `Journal_SystemTab::BSTEventSink_BSGamerProfileEvent_vdtor` at 0x9a7f38 (slot_propagation, medium); signature (high): `undefined BSTEventSink_BSGamerProfileEvent_vdtor(Journal_SystemTab * this)`
+    pub slot_0: *const c_void,
+    /// `Journal_SystemTab::BSTEventSink_BSGamerProfileEvent_vfunc_1` at 0x9a7a90 (rtti, high); signature (low): `undefined8 BSTEventSink_BSGamerProfileEvent_vfunc_1(Journal_SystemTab * this, undefined2 * param_1)`
+    pub slot_1: *const c_void,
+}
+impl Journal_SystemTab_vtable_20 {
+    pub const ID: u64 = 216615;
+}
+
+/// `Journal_SystemTab::vftable_28` at 0x1988b58, id 216617 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Journal_SystemTab_vtable_28 {
+    /// `Journal_SystemTab::BSTEventSink_BGSSaveLoadManagerEvent_vdtor` at 0x9a7f44 (slot_propagation, medium); signature (high): `undefined BSTEventSink_BGSSaveLoadManagerEvent_vdtor(Journal_SystemTab * this)`
+    pub slot_0: *const c_void,
+    /// `Journal_SystemTab::BSTEventSink_BGSSaveLoadManagerEvent_vfunc_1` at 0x9a7b20 (rtti, high); signature (low): `undefined8 BSTEventSink_BGSSaveLoadManagerEvent_vfunc_1(Journal_SystemTab * this, char * param_1)`
+    pub slot_1: *const c_void,
+}
+impl Journal_SystemTab_vtable_28 {
+    pub const ID: u64 = 216617;
+}
+
+/// `Journal_SystemTab::vftable_30` at 0x1988b70, id 216619 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Journal_SystemTab_vtable_30 {
+    /// `Journal_SystemTab::BSTEventSink_BSRemoteGamepadEvent_vdtor` at 0x9a7f50 (slot_propagation, medium); signature (high): `undefined BSTEventSink_BSRemoteGamepadEvent_vdtor(Journal_SystemTab * this)`
+    pub slot_0: *const c_void,
+    /// `Journal_SystemTab::BSTEventSink_BSRemoteGamepadEvent_vfunc_1` at 0x9a7b60 (rtti, high); signature (low): `undefined8 BSTEventSink_BSRemoteGamepadEvent_vfunc_1(void)`
+    pub slot_1: *const c_void,
+}
+impl Journal_SystemTab_vtable_30 {
+    pub const ID: u64 = 216619;
+}
+
+/// `Json::BuiltStyledStreamWriter::vftable` at 0x19b68f0, id 465747 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Json__BuiltStyledStreamWriter_vtable {
+    /// `Json::BuiltStyledStreamWriter::vdtor` at 0xa7e0c0 (slot_propagation, medium); signature (low): `BuiltStyledStreamWriter * vdtor(BuiltStyledStreamWriter * this, ulonglong param_1, void * param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `Json::BuiltStyledStreamWriter::vfunc_1` at 0xa91490 (rtti, high); signature (low): `undefined8 vfunc_1(BuiltStyledStreamWriter * this, double * param_1, undefined8 param_2, undefined8 * param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl Json__BuiltStyledStreamWriter_vtable {
+    pub const ID: u64 = 465747;
+}
+
+/// `Json::CharReader::vftable` at 0x19b59c8, id 465623 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Json__CharReader_vtable {
+    /// `Json::CharReader::vdtor` at 0xa7e100 (layout_inference, medium); signature (low): `CharReader * vdtor(CharReader * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl Json__CharReader_vtable {
+    pub const ID: u64 = 465623;
+}
+
+/// `Json::CharReader::Factory::vftable` at 0x19b59b0, id 465621 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Json__CharReader__Factory_vtable {
+    /// `Json::CharReader::Factory::vdtor` at 0xa7e1c0 (layout_inference, medium); signature (low): `Factory * vdtor(Factory * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl Json__CharReader__Factory_vtable {
+    pub const ID: u64 = 465621;
+}
+
+/// `Json::CharReaderBuilder::vftable` at 0x19b59e0, id 465625 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Json__CharReaderBuilder_vtable {
+    /// `Json::CharReaderBuilder::vdtor` at 0xa7e130 (layout_inference, medium); signature (low): `CharReaderBuilder * vdtor(CharReaderBuilder * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `Json::CharReaderBuilder::vfunc_1` at 0xa87f50 (rtti, high); signature (low): `undefined8 * vfunc_1(CharReaderBuilder * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl Json__CharReaderBuilder_vtable {
+    pub const ID: u64 = 465625;
+}
+
+/// `Json::Exception::vftable` at 0x19b60e0, id 465684 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Json__Exception_vtable {
+    /// `Json::Exception::vdtor` at 0xa7e180 (slot_propagation, medium); signature (low): `Exception * vdtor(Exception * this, ulonglong param_1, Exception_vtbl * param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `Json::Exception::vfunc_1` at 0xa91460 (rtti, medium); signature (high): `Exception * vfunc_1(Exception * this)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl Json__Exception_vtable {
+    pub const ID: u64 = 465684;
+}
+
+/// `Json::FastWriter::vftable` at 0x19b5a58, id 465635 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Json__FastWriter_vtable {
+    /// `Json::FastWriter::vdtor` at 0xa7e220 (layout_inference, medium); signature (low): `FastWriter * vdtor(FastWriter * this, uint param_1, FastWriter_vtbl * param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `Json::FastWriter::vfunc_1` at 0xa91570 (rtti, high); signature (low): `undefined8 * vfunc_1(FastWriter * this, undefined8 * param_1, undefined8 param_2, undefined * param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl Json__FastWriter_vtable {
+    pub const ID: u64 = 465635;
+}
+
+/// `Json::LogicError::vftable` at 0x19b6110, id 465688 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Json__LogicError_vtable {
+    /// `Json::LogicError::vdtor` at 0xa7e2c0 (slot_propagation, medium); signature (low): `LogicError * vdtor(LogicError * this, ulonglong param_1, Exception_vtbl * param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `Json::Exception::vfunc_1` at 0xa91460 (rtti, medium); signature (high): `Exception * vfunc_1(Exception * this)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl Json__LogicError_vtable {
+    pub const ID: u64 = 465688;
+}
+
+/// `Json::OurCharReader::vftable` at 0x19b5eb8, id 465667 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Json__OurCharReader_vtable {
+    /// `Json::OurCharReader::vdtor` at 0xa7e300 (layout_inference, medium); signature (low): `OurCharReader * vdtor(OurCharReader * this, ulonglong param_1, void * param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `Json::OurCharReader::vfunc_1` at 0xa88780 (rtti, high); signature (low): `undefined vfunc_1(OurCharReader * this, undefined8 param_1, void * param_2, undefined8 param_3, longlong * param_4)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl Json__OurCharReader_vtable {
+    pub const ID: u64 = 465667;
+}
+
+/// `Json::RuntimeError::vftable` at 0x19b60f8, id 465686 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Json__RuntimeError_vtable {
+    /// `Json::RuntimeError::vdtor` at 0xa7e350 (slot_propagation, medium); signature (low): `RuntimeError * vdtor(RuntimeError * this, ulonglong param_1, Exception_vtbl * param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `Json::Exception::vfunc_1` at 0xa91460 (rtti, medium); signature (high): `Exception * vfunc_1(Exception * this)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl Json__RuntimeError_vtable {
+    pub const ID: u64 = 465686;
+}
+
+/// `Json::StreamWriter::vftable` at 0x19b5a10, id 465629 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Json__StreamWriter_vtable {
+    /// `Json::StreamWriter::vdtor` at 0xa7e390 (layout_inference, medium); signature (low): `StreamWriter * vdtor(StreamWriter * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl Json__StreamWriter_vtable {
+    pub const ID: u64 = 465629;
+}
+
+/// `Json::StreamWriter::Factory::vftable` at 0x19b59f8, id 465627 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Json__StreamWriter__Factory_vtable {
+    /// `Json::StreamWriter::Factory::vdtor` at 0xa7e1f0 (layout_inference, medium); signature (low): `Factory * vdtor(Factory * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl Json__StreamWriter__Factory_vtable {
+    pub const ID: u64 = 465627;
+}
+
+/// `Json::StreamWriterBuilder::vftable` at 0x19b5a28, id 465631 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Json__StreamWriterBuilder_vtable {
+    /// `Json::StreamWriterBuilder::vdtor` at 0xa7e3c0 (layout_inference, medium); signature (low): `StreamWriterBuilder * vdtor(StreamWriterBuilder * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `Json::StreamWriterBuilder::vfunc_1` at 0xa88210 (rtti, high); signature (low): `undefined vfunc_1(StreamWriterBuilder * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl Json__StreamWriterBuilder_vtable {
+    pub const ID: u64 = 465631;
+}
+
+/// `Json::StyledWriter::vftable` at 0x19b5a70, id 465637 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Json__StyledWriter_vtable {
+    /// `Json::StyledWriter::vdtor` at 0xa7e410 (slot_propagation, medium); signature (low): `StyledWriter * vdtor(StyledWriter * this, ulonglong param_1, StyledWriter_vtbl * param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `Json::StyledWriter::vfunc_1` at 0xa91700 (rtti, high); signature (low): `undefined8 * vfunc_1(StyledWriter * this, undefined8 * param_1, double * param_2, undefined8 * param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl Json__StyledWriter_vtable {
+    pub const ID: u64 = 465637;
+}
+
+/// `Json::Writer::vftable` at 0x19b5a40, id 465633 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct Json__Writer_vtable {
+    /// `Json::Writer::vdtor` at 0xa7e450 (layout_inference, medium); signature (low): `Writer * vdtor(Writer * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl Json__Writer_vtable {
+    pub const ID: u64 = 465633;
+}
+
+/// `JumpAnimEventHandler::vftable` at 0x19385f8, id 208973 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct JumpAnimEventHandler_vtable {
+    /// `JumpAnimEventHandler::vdtor` at 0x7d4210 (layout_inference, medium); signature (low): `JumpAnimEventHandler * vdtor(JumpAnimEventHandler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `JumpAnimEventHandler::vfunc_1` at 0x7cf1e0 (rtti, high); signature (low): `undefined8 vfunc_1(JumpAnimEventHandler * this, longlong param_1)`
+    pub slot_1: *const c_void,
+}
+impl JumpAnimEventHandler_vtable {
+    pub const ID: u64 = 208973;
+}
+
+/// `JumpHandler::vftable` at 0x19354a8, id 208731 (rtti, high); 7 slots.
+#[repr(C)]
+pub struct JumpHandler_vtable {
+    /// `JumpHandler::vdtor` at 0x7b1b90 (layout_inference, medium); signature (low): `JumpHandler * vdtor(JumpHandler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `JumpHandler::CanProcess` at 0x7b4f10 (semantic, high); signature (low): `bool CanProcess(JumpHandler * this, longlong * param_1)`; `CanProcess`: Jump (high); semantic signature: `bool (JumpHandler* this, InputEvent* event)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `PlayerInputHandler::ProcessMotionGesture` at 0x55d5d0 (semantic, high); signature (low): `undefined ProcessMotionGesture(void)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `PlayerInputHandler::ProcessSixaxis` at 0x55d5f0 (semantic, high); signature (low): `undefined ProcessSixaxis(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `PlayerInputHandler::ProcessThumbstick` at 0x55d600 (semantic, high); signature (low): `undefined ProcessThumbstick(void)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `PlayerInputHandler::ProcessMouseMove` at 0x55d5e0 (semantic, high); signature (low): `undefined ProcessMouseMove(void)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+    /// `JumpHandler::vfunc_6` at 0x7b3150 (rtti, high); signature (low): `undefined vfunc_6(JumpHandler * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
+}
+impl JumpHandler_vtable {
+    pub const ID: u64 = 208731;
+    /// The slot's index on the running game; 1 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_CanProcess() -> usize { slot_at!("JumpHandler", 0x0, 1) }
+    /// Slot 1 as `JumpHandler_vtable_CanProcess`, `None` when the slot is null.
+    #[must_use]
+    pub fn CanProcess(&self) -> Option<JumpHandler_vtable_CanProcess> {
+        unsafe { core::mem::transmute::<*const c_void, Option<JumpHandler_vtable_CanProcess>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("JumpHandler", 0x0, 1))) }
+    }
+}
+/// `JumpHandler::CanProcess`, slot 1: Jump (high).
+pub type JumpHandler_vtable_CanProcess = unsafe extern "C" fn(this: *mut crate::JumpHandler, event: *mut crate::InputEvent) -> bool;
+
+/// `KeywordDispelFunctor::vftable` at 0x18f8d48, id 205916 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct KeywordDispelFunctor_vtable {
+    /// `KeywordDispelFunctor::vdtor` at 0x5d4980 (layout_inference, medium); signature (low): `KeywordDispelFunctor * vdtor(KeywordDispelFunctor * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `KeywordDispelFunctor::vfunc_1` at 0x5d4570 (rtti, high); signature (low): `undefined8 vfunc_1(KeywordDispelFunctor * this, longlong param_1)`
+    pub slot_1: *const c_void,
+}
+impl KeywordDispelFunctor_vtable {
+    pub const ID: u64 = 205916;
+}
+
+/// `KillActorHandler::vftable` at 0x19380e8, id 208865 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct KillActorHandler_vtable {
+    /// `KillActorHandler::vdtor` at 0x7d4240 (layout_inference, medium); signature (low): `KillActorHandler * vdtor(KillActorHandler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `KillActorHandler::vfunc_1` at 0x7cd430 (rtti, high); signature (low): `undefined8 vfunc_1(KillActorHandler * this, longlong param_1)`
+    pub slot_1: *const c_void,
+}
+impl KillActorHandler_vtable {
+    pub const ID: u64 = 208865;
+}
+
+/// `KillMoveEndHandler::vftable` at 0x1938400, id 208931 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct KillMoveEndHandler_vtable {
+    /// `KillMoveEndHandler::vdtor` at 0x7d4270 (layout_inference, medium); signature (low): `KillMoveEndHandler * vdtor(KillMoveEndHandler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `KillMoveEndHandler::vfunc_1` at 0x7ce420 (rtti, high); signature (low): `undefined1 vfunc_1(KillMoveEndHandler * this, longlong param_1)`
+    pub slot_1: *const c_void,
+}
+impl KillMoveEndHandler_vtable {
+    pub const ID: u64 = 208931;
+}
+
+/// `KillMoveStartHandler::vftable` at 0x19383e8, id 208929 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct KillMoveStartHandler_vtable {
+    /// `KillMoveStartHandler::vdtor` at 0x7d42a0 (layout_inference, medium); signature (low): `KillMoveStartHandler * vdtor(KillMoveStartHandler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `KillMoveStartHandler::vfunc_1` at 0x7ce410 (rtti, high); signature (low): `undefined1 vfunc_1(void)`
+    pub slot_1: *const c_void,
+}
+impl KillMoveStartHandler_vtable {
+    pub const ID: u64 = 208929;
+}
+
+/// `KinectEvent::vftable` at 0x1a23c20, id 236709 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct KinectEvent_vtable {
+    /// `KinectEvent::vdtor` at 0xcfa560 (layout_inference, medium); signature (low): `KinectEvent * vdtor(KinectEvent * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `IDEvent::vfunc_1` at 0x7b4470 (rtti, medium); signature (low): `undefined1 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `IDEvent::vfunc_2` at 0x7b4830 (rtti, medium); signature (high): `IDEvent * vfunc_2(IDEvent * this)`
+    pub slot_2: *const c_void,
+}
+impl KinectEvent_vtable {
+    pub const ID: u64 = 236709;
+}
+
+/// `KinectMenu::vftable` at 0x18f4df0, id 205770 (rtti, high); 9 slots.
+#[repr(C)]
+pub struct KinectMenu_vtable {
+    /// `KinectMenu::vdtor` at 0x5b8a40 (layout_inference, medium); signature (low): `KinectMenu * vdtor(KinectMenu * this, uint param_1, longlong * param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `IMenu::Accept` at 0x57b460 (semantic, high); signature (low): `undefined Accept(void)`
+    pub slot_1: *const c_void,
+    /// `IMenu::PostCreate` at 0x57b440 (semantic, high); signature (low): `undefined PostCreate(void)`
+    pub slot_2: *const c_void,
+    /// `IMenu::Refresh` at 0x57b450 (semantic, low); signature (low): `undefined Refresh(void)`
+    pub slot_3: *const c_void,
+    /// `KinectMenu::vfunc_4` at 0x5b83f0 (rtti, high); signature (low): `longlong * vfunc_4(KinectMenu * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_4: *const c_void,
+    /// `IMenu::AdvanceMovie` at 0x116ee30 (semantic, high); signature (low): `undefined AdvanceMovie(IMenu * this, undefined4 param_2, uint param_3)`
+    pub slot_5: *const c_void,
+    /// `IMenu::PostDisplay` at 0x57b470 (semantic, high); signature (high): `undefined PostDisplay(IMenu * this)`
+    pub slot_6: *const c_void,
+    /// `IMenu::PreDisplay` at 0x116eee0 (semantic, high); signature (low): `undefined PreDisplay(void)`
+    pub slot_7: *const c_void,
+    /// `IMenu::RefreshPlatform` at 0x116eef0 (semantic, high); signature (low): `undefined RefreshPlatform(IMenu * this, undefined8 param_1, longlong param_2, undefined * param_3)`
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
+}
+impl KinectMenu_vtable {
+    pub const ID: u64 = 205770;
+}
+
+/// `KinectMenu::vftable_30` at 0x18f4e40, id 205772 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct KinectMenu_vtable_30 {
+    /// `KinectMenu::BSTEventSink_MenuOpenCloseEvent_vdtor` at 0x5b8a34 (slot_propagation, medium); signature (high): `undefined BSTEventSink_MenuOpenCloseEvent_vdtor(KinectMenu * this)`
+    pub slot_0: *const c_void,
+    /// `KinectMenu::BSTEventSink_MenuOpenCloseEvent_vfunc_1` at 0x5b8600 (rtti, high); signature (high): `undefined8 BSTEventSink_MenuOpenCloseEvent_vfunc_1(KinectMenu * this)`
+    pub slot_1: *const c_void,
+}
+impl KinectMenu_vtable_30 {
+    pub const ID: u64 = 205772;
+}
+
+/// `KinectStateChangeData::vftable` at 0x19849b8, id 216354 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct KinectStateChangeData_vtable {
+    /// `KinectStateChangeData::vdtor` at 0x98d960 (layout_inference, medium); signature (low): `KinectStateChangeData * vdtor(KinectStateChangeData * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+}
+impl KinectStateChangeData_vtable {
+    pub const ID: u64 = 216354;
+}
+
 /// `KinectUserEventData::vftable` at 0x19849c8, id 216356 (rtti, high); 1 slots.
 #[repr(C)]
 pub struct KinectUserEventData_vtable {
@@ -706,7 +1377,8 @@ pub struct LoadWaitSpinner_vtable {
     /// `IMenu::PreDisplay` at 0x116eee0 (semantic, high); signature (low): `undefined PreDisplay(void)`
     pub slot_7: *const c_void,
     /// `IMenu::RefreshPlatform` at 0x116eef0 (semantic, high); signature (low): `undefined RefreshPlatform(IMenu * this, undefined8 param_1, longlong param_2, undefined * param_3)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
 }
 impl LoadWaitSpinner_vtable {
     pub const ID: u64 = 205791;
@@ -780,7 +1452,8 @@ pub struct LoadingMenu_vtable {
     /// `IMenu::PreDisplay` at 0x116eee0 (semantic, high); signature (low): `undefined PreDisplay(void)`
     pub slot_7: *const c_void,
     /// `IMenu::RefreshPlatform` at 0x116eef0 (semantic, high); signature (low): `undefined RefreshPlatform(IMenu * this, undefined8 param_1, longlong param_2, undefined * param_3)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
 }
 impl LoadingMenu_vtable {
     pub const ID: u64 = 215573;
@@ -828,17 +1501,23 @@ pub struct LocalMapCamera__DefaultState_vtable {
     /// `TESCameraState::End` at 0x24a010 (semantic, high); signature (low): `undefined End(void)`
     pub slot_2: *const c_void,
     /// `LocalMapCamera::DefaultState::Update` at 0x248dc0 (semantic, high); signature (high): `undefined Update(DefaultState * this)`; `Update`: rotates the area corners by northRotation, applies zoom and pan input, sets the NiCamera's orthographic frustum {-w, w, w*r, -w*r, near 100, far = boundMax.z - boundMin.z + 100, ortho 1} (boundMax.z already includes fMapLocalHeight), clamps the pan, places the root at (center + panOffset).xy, z = boundMax.z + 100, UpdateNode (high); semantic signature: `void (LocalMapCamera::DefaultState* this, BSTSmartPointer<TESCameraState>* next)`
-    pub slot_3: *const c_void,
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
     /// `TESCameraState::GetRotation` at 0x24a020 (semantic, high); signature (low): `undefined GetRotation(TESCameraState * this, undefined8 * param_1)`
-    pub slot_4: *const c_void,
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
     /// `TESCameraState::GetTranslation` at 0x24a030 (semantic, high); signature (low): `undefined GetTranslation(TESCameraState * this, undefined4 * param_1)`
-    pub slot_5: *const c_void,
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
     /// `TESCameraState::SaveGame` at 0x24a080 (semantic, high); signature (low): `undefined SaveGame(void)`
-    pub slot_6: *const c_void,
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
     /// `TESCameraState::LoadGame` at 0x24a060 (semantic, high); signature (low): `undefined LoadGame(void)`
-    pub slot_7: *const c_void,
+    #[doc(hidden)]
+    pub __slot_7: *const c_void,
     /// `TESCameraState::Revert` at 0x24a070 (semantic, high); signature (low): `undefined Revert(void)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
 }
 impl LocalMapCamera__DefaultState_vtable {
     pub const ID: u64 = 188661;
@@ -854,11 +1533,14 @@ impl LocalMapCamera__DefaultState_vtable {
     pub fn Begin(&self) -> Option<LocalMapCamera__DefaultState_vtable_Begin> {
         unsafe { core::mem::transmute::<*const c_void, Option<LocalMapCamera__DefaultState_vtable_Begin>>(self.slot_1) }
     }
-    pub const SLOT_Update: usize = 3;
+    /// The slot's index on the running game; 3 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Update() -> usize { slot_at!("LocalMapCamera::DefaultState", 0x0, 3) }
     /// Slot 3 as `LocalMapCamera__DefaultState_vtable_Update`, `None` when the slot is null.
     #[must_use]
     pub fn Update(&self) -> Option<LocalMapCamera__DefaultState_vtable_Update> {
-        unsafe { core::mem::transmute::<*const c_void, Option<LocalMapCamera__DefaultState_vtable_Update>>(self.slot_3) }
+        unsafe { core::mem::transmute::<*const c_void, Option<LocalMapCamera__DefaultState_vtable_Update>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("LocalMapCamera::DefaultState", 0x0, 3))) }
     }
 }
 /// `LocalMapCamera::DefaultState::Destroy`, slot 0: resets the vtable to TESCameraState's and frees 0x48 when flags & 1 (high).
@@ -874,7 +1556,8 @@ pub struct LocalMapMenu__InputHandler_vtable {
     /// `LocalMapMenu::InputHandler::vdtor` at 0x995ea0 (layout_inference, medium); signature (low): `InputHandler * vdtor(InputHandler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
     pub slot_0: *const c_void,
     /// `LocalMapMenu::InputHandler::vfunc_1` at 0x9948a0 (rtti, high); signature (low): `ulonglong vfunc_1(InputHandler * this, longlong * param_1)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `MenuEventHandler::Unk2` at 0x5825e0 (semantic, low); signature (low): `undefined1 Unk2(void)`
     #[doc(hidden)]
     pub __slot_2: *const c_void,
@@ -987,9 +1670,11 @@ impl LockpickingMenu_vtable {
 #[repr(C)]
 pub struct LockpickingMenu_vtable_30 {
     /// `LockpickingMenu::MenuEventHandler_vdtor` at 0x9506c8 (slot_propagation, medium); signature (high): `undefined MenuEventHandler_vdtor(LockpickingMenu * this)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `LockpickingMenu::MenuEventHandler_vfunc_1` at 0x94d640 (rtti, high); signature (low): `undefined8 MenuEventHandler_vfunc_1(LockpickingMenu * this, longlong * param_1)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `MenuEventHandler::Unk2` at 0x5825e0 (semantic, low); signature (low): `undefined1 Unk2(void)`
     #[doc(hidden)]
     pub __slot_2: *const c_void,
@@ -1106,7 +1791,8 @@ pub struct LookHandler_vtable {
     /// `LookHandler::Destroy` at 0x7b1bc0 (semantic, high); signature (low): `LookHandler * Destroy(LookHandler * this, uint param_1, undefined8 param_2, undefined8 param_3)`; `Destroy`: releases the embedded event's string, resets the embedded vtable and its own, frees 0xb8 when flags bit 0 (high); semantic signature: `LookHandler* (LookHandler* this, u32 flags)`
     pub slot_0: *const c_void,
     /// `LookHandler::CanProcess` at 0x7b4f40 (semantic, high); signature (low): `undefined8 CanProcess(LookHandler * this, longlong * param_1)`; `CanProcess`: Look, or a type-6 (motion) event that 0x7b5200 accepts (bEnableSixaxisBowAiming/bEnableSixaxisMagicAiming with a matching equipped weapon or spell) (high); semantic signature: `bool (LookHandler* this, InputEvent* event)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `PlayerInputHandler::ProcessMotionGesture` at 0x55d5d0 (semantic, high); signature (low): `undefined ProcessMotionGesture(void)`
     #[doc(hidden)]
     pub __slot_2: *const c_void,
@@ -1131,11 +1817,14 @@ impl LookHandler_vtable {
     pub fn Destroy(&self) -> Option<LookHandler_vtable_Destroy> {
         unsafe { core::mem::transmute::<*const c_void, Option<LookHandler_vtable_Destroy>>(self.slot_0) }
     }
-    pub const SLOT_CanProcess: usize = 1;
+    /// The slot's index on the running game; 1 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_CanProcess() -> usize { slot_at!("LookHandler", 0x0, 1) }
     /// Slot 1 as `LookHandler_vtable_CanProcess`, `None` when the slot is null.
     #[must_use]
     pub fn CanProcess(&self) -> Option<LookHandler_vtable_CanProcess> {
-        unsafe { core::mem::transmute::<*const c_void, Option<LookHandler_vtable_CanProcess>>(self.slot_1) }
+        unsafe { core::mem::transmute::<*const c_void, Option<LookHandler_vtable_CanProcess>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("LookHandler", 0x0, 1))) }
     }
     /// The slot's index on the running game; 3 on 1.7.104.
     #[inline]
@@ -1248,7 +1937,8 @@ pub struct MagicCaster_vtable {
     /// `MagicCaster::vfunc_27` at 0x5cd990 (rtti, medium); signature (low): `undefined vfunc_27(MagicCaster * this, uint param_1, longlong * param_2)`
     pub slot_27: *const c_void,
     /// `MagicCaster::vfunc_28` at 0x5cee80 (rtti, medium); signature (low): `undefined vfunc_28(MagicCaster * this, longlong param_1, float param_2, char param_3)`
-    pub slot_28: *const c_void,
+    #[doc(hidden)]
+    pub __slot_28: *const c_void,
 }
 impl MagicCaster_vtable {
     pub const ID: u64 = 205907;
@@ -1656,7 +2346,8 @@ pub struct MagicMenu_vtable {
     /// `IMenu::PreDisplay` at 0x116eee0 (semantic, high); signature (low): `undefined PreDisplay(void)`
     pub slot_7: *const c_void,
     /// `IMenu::RefreshPlatform` at 0x116eef0 (semantic, high); signature (low): `undefined RefreshPlatform(IMenu * this, undefined8 param_1, longlong param_2, undefined * param_3)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
 }
 impl MagicMenu_vtable {
     pub const ID: u64 = 215652;
@@ -1754,9 +2445,11 @@ impl Main_vtable {
 #[repr(C)]
 pub struct Main_vtable_8 {
     /// `Main::BSTEventSink_BSGamerProfileEvent_vdtor` at 0x661a8c (slot_propagation, medium); signature (high): `undefined BSTEventSink_BSGamerProfileEvent_vdtor(Main * this)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `Main::BSTEventSink_BSGamerProfileEvent_vfunc_1` at 0x65cdf0 (rtti, high); signature (low): `undefined8 BSTEventSink_BSGamerProfileEvent_vfunc_1(Main * this, undefined2 * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
 }
 impl Main_vtable_8 {
     pub const ID: u64 = 207107;
@@ -1782,7 +2475,8 @@ pub struct MainMenu_vtable {
     /// `IMenu::PreDisplay` at 0x116eee0 (semantic, high); signature (low): `undefined PreDisplay(void)`
     pub slot_7: *const c_void,
     /// `IMenu::RefreshPlatform` at 0x116eef0 (semantic, high); signature (low): `undefined RefreshPlatform(IMenu * this, undefined8 param_1, longlong param_2, undefined * param_3)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
 }
 impl MainMenu_vtable {
     pub const ID: u64 = 215698;
@@ -1792,9 +2486,11 @@ impl MainMenu_vtable {
 #[repr(C)]
 pub struct MainMenu_vtable_30 {
     /// `MainMenu::BSTEventSink_BSSystemEvent_vdtor` at 0x95e344 (slot_propagation, medium); signature (high): `undefined BSTEventSink_BSSystemEvent_vdtor(MainMenu * this)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `MainMenu::BSTEventSink_BSSystemEvent_vfunc_1` at 0x958340 (rtti, high); signature (low): `undefined8 BSTEventSink_BSSystemEvent_vfunc_1(MainMenu * this, longlong param_1, ulonglong param_2, ulonglong param_3)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
 }
 impl MainMenu_vtable_30 {
     pub const ID: u64 = 215700;
@@ -1804,9 +2500,11 @@ impl MainMenu_vtable_30 {
 #[repr(C)]
 pub struct MainMenu_vtable_38 {
     /// `MainMenu::BSTEventSink_BSSaveDataEvent_vdtor` at 0x95e350 (slot_propagation, medium); signature (high): `undefined BSTEventSink_BSSaveDataEvent_vdtor(MainMenu * this)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `MainMenu::BSTEventSink_BSSaveDataEvent_vfunc_1` at 0x9585b0 (rtti, high); signature (low): `undefined8 BSTEventSink_BSSaveDataEvent_vfunc_1(MainMenu * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
 }
 impl MainMenu_vtable_38 {
     pub const ID: u64 = 215702;
@@ -1816,9 +2514,11 @@ impl MainMenu_vtable_38 {
 #[repr(C)]
 pub struct MainMenu_vtable_40 {
     /// `MainMenu::GFxFunctionHandler_vdtor` at 0x95e35c (slot_propagation, medium); signature (high): `undefined GFxFunctionHandler_vdtor(MainMenu * this)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `MainMenu::GFxFunctionHandler_vfunc_1` at 0x95b130 (rtti, high); signature (low): `undefined GFxFunctionHandler_vfunc_1(MainMenu * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
 }
 impl MainMenu_vtable_40 {
     pub const ID: u64 = 215704;
@@ -1828,27 +2528,37 @@ impl MainMenu_vtable_40 {
 #[repr(C)]
 pub struct MapCamera_vtable {
     /// `MapCamera::Destroy` at 0x997240 (semantic, high); signature (low): `MapCamera * Destroy(MapCamera * this, uint param_1, undefined8 param_2, undefined8 param_3)`; `Destroy`: releases transition and exit states, destroys worldStates, TESCamera::dtor, frees 0x90 when flags & 1 (high); semantic signature: `MapCamera* (MapCamera* this, u32 flags)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `TESCamera::SetCameraRoot` at 0x558dd0 (semantic, high); signature (low): `undefined SetCameraRoot(TESCamera * this, longlong * param_1)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `TESCamera::Update` at 0x558e70 (semantic, high); signature (low): `undefined Update(TESCamera * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_2: *const c_void,
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
     /// `MapCamera::Enter` at 0x996740 (runtime, high); signature (low): `undefined Enter(MapCamera * this, longlong * param_1, float * param_2)`; `Enter`: sets the root; with a root and a worldspace: hides the player's first-person 3D, orients the root by the map's default pitch, places it at position, configures worldStates[index] around position, starts the Transition (mode 1) into it (high); semantic signature: `void (MapCamera* this, NiNode* root, const NiPoint3* position)`
-    pub slot_3: *const c_void,
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
 }
 impl MapCamera_vtable {
     pub const ID: u64 = 216441;
-    pub const SLOT_Destroy: usize = 0;
+    /// The slot's index on the running game; 0 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Destroy() -> usize { slot_at!("MapCamera", 0x0, 0) }
     /// Slot 0 as `MapCamera_vtable_Destroy`, `None` when the slot is null.
     #[must_use]
     pub fn Destroy(&self) -> Option<MapCamera_vtable_Destroy> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCamera_vtable_Destroy>>(self.slot_0) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCamera_vtable_Destroy>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCamera", 0x0, 0))) }
     }
-    pub const SLOT_Enter: usize = 3;
+    /// The slot's index on the running game; 3 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Enter() -> usize { slot_at!("MapCamera", 0x0, 3) }
     /// Slot 3 as `MapCamera_vtable_Enter`, `None` when the slot is null.
     #[must_use]
     pub fn Enter(&self) -> Option<MapCamera_vtable_Enter> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCamera_vtable_Enter>>(self.slot_3) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCamera_vtable_Enter>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCamera", 0x0, 3))) }
     }
 }
 /// `MapCamera::Destroy`, slot 0: releases transition and exit states, destroys worldStates, TESCamera::dtor, frees 0x90 when flags & 1 (high).
@@ -1860,55 +2570,79 @@ pub type MapCamera_vtable_Enter = unsafe extern "C" fn(this: *mut crate::MapCame
 #[repr(C)]
 pub struct MapCameraStates__Exit_vtable {
     /// `MapCameraStates::Exit::Destroy` at 0x9971e0 (semantic, high); signature (low): `Exit * Destroy(Exit * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`; `Destroy`: frees 0x20 when flags & 1 (high); semantic signature: `MapCameraStates::Exit* (MapCameraStates::Exit* this, u32 flags)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `MapCameraStates::Exit::Begin` at 0x9988b0 (semantic, high); signature (high): `undefined Begin(Exit * this)`; `Begin`: tail-calls camera->callbacks slot 1 (OnExitBegin; empty in MapMenu) (high); semantic signature: `void (MapCameraStates::Exit* this)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `TESCameraState::End` at 0x24a010 (semantic, high); signature (low): `undefined End(void)`
-    pub slot_2: *const c_void,
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
     /// `MapCameraStates::Exit::Update` at 0x9988d0 (semantic, high); signature (low): `undefined Update(void)`; `Update`: queues {MapMenu, hide (3)} and {HUD Menu, show (1)} on every Update (high); semantic signature: `void (MapCameraStates::Exit* this, BSTSmartPointer<TESCameraState>* next)`
-    pub slot_3: *const c_void,
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
     /// `MapCameraStates::Exit::GetRotation` at 0x998970 (semantic, high); signature (low): `undefined GetRotation(Exit * this, undefined4 * param_1)`; `GetRotation`: a rotation about one axis by the map's default pitch: SinCos(mapData+0x18 * -pi/360) into the first two components, the last two 0; unchanged when the camera has no worldspace (high); semantic signature: `void (const MapCameraStates::Exit* this, NiQuaternion* out)`
-    pub slot_4: *const c_void,
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
     /// `MapCameraStates::Exit::GetTranslation` at 0x9989c0 (semantic, high); signature (low): `undefined GetTranslation(Exit * this, undefined4 * param_1)`; `GetTranslation`: *out = camera->entryPosition (+0x40) (high); semantic signature: `void (const MapCameraStates::Exit* this, NiPoint3* out)`
-    pub slot_5: *const c_void,
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
     /// `TESCameraState::SaveGame` at 0x24a080 (semantic, high); signature (low): `undefined SaveGame(void)`
-    pub slot_6: *const c_void,
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
     /// `TESCameraState::LoadGame` at 0x24a060 (semantic, high); signature (low): `undefined LoadGame(void)`
-    pub slot_7: *const c_void,
+    #[doc(hidden)]
+    pub __slot_7: *const c_void,
     /// `TESCameraState::Revert` at 0x24a070 (semantic, high); signature (low): `undefined Revert(void)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
 }
 impl MapCameraStates__Exit_vtable {
     pub const ID: u64 = 216445;
-    pub const SLOT_Destroy: usize = 0;
+    /// The slot's index on the running game; 0 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Destroy() -> usize { slot_at!("MapCameraStates::Exit", 0x0, 0) }
     /// Slot 0 as `MapCameraStates__Exit_vtable_Destroy`, `None` when the slot is null.
     #[must_use]
     pub fn Destroy(&self) -> Option<MapCameraStates__Exit_vtable_Destroy> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Exit_vtable_Destroy>>(self.slot_0) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Exit_vtable_Destroy>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCameraStates::Exit", 0x0, 0))) }
     }
-    pub const SLOT_Begin: usize = 1;
+    /// The slot's index on the running game; 1 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Begin() -> usize { slot_at!("MapCameraStates::Exit", 0x0, 1) }
     /// Slot 1 as `MapCameraStates__Exit_vtable_Begin`, `None` when the slot is null.
     #[must_use]
     pub fn Begin(&self) -> Option<MapCameraStates__Exit_vtable_Begin> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Exit_vtable_Begin>>(self.slot_1) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Exit_vtable_Begin>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCameraStates::Exit", 0x0, 1))) }
     }
-    pub const SLOT_Update: usize = 3;
+    /// The slot's index on the running game; 3 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Update() -> usize { slot_at!("MapCameraStates::Exit", 0x0, 3) }
     /// Slot 3 as `MapCameraStates__Exit_vtable_Update`, `None` when the slot is null.
     #[must_use]
     pub fn Update(&self) -> Option<MapCameraStates__Exit_vtable_Update> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Exit_vtable_Update>>(self.slot_3) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Exit_vtable_Update>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCameraStates::Exit", 0x0, 3))) }
     }
-    pub const SLOT_GetRotation: usize = 4;
+    /// The slot's index on the running game; 4 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetRotation() -> usize { slot_at!("MapCameraStates::Exit", 0x0, 4) }
     /// Slot 4 as `MapCameraStates__Exit_vtable_GetRotation`, `None` when the slot is null.
     #[must_use]
     pub fn GetRotation(&self) -> Option<MapCameraStates__Exit_vtable_GetRotation> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Exit_vtable_GetRotation>>(self.slot_4) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Exit_vtable_GetRotation>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCameraStates::Exit", 0x0, 4))) }
     }
-    pub const SLOT_GetTranslation: usize = 5;
+    /// The slot's index on the running game; 5 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetTranslation() -> usize { slot_at!("MapCameraStates::Exit", 0x0, 5) }
     /// Slot 5 as `MapCameraStates__Exit_vtable_GetTranslation`, `None` when the slot is null.
     #[must_use]
     pub fn GetTranslation(&self) -> Option<MapCameraStates__Exit_vtable_GetTranslation> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Exit_vtable_GetTranslation>>(self.slot_5) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Exit_vtable_GetTranslation>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCameraStates::Exit", 0x0, 5))) }
     }
 }
 /// `MapCameraStates::Exit::Destroy`, slot 0: frees 0x20 when flags & 1 (high).
@@ -1926,43 +2660,61 @@ pub type MapCameraStates__Exit_vtable_GetTranslation = unsafe extern "C" fn(this
 #[repr(C)]
 pub struct MapCameraStates__Transition_vtable {
     /// `MapCameraStates::Transition::Destroy` at 0x997330 (semantic, high); signature (low): `Transition * Destroy(Transition * this, uint param_1, undefined8 param_2, undefined8 param_3)`; `Destroy`: releases targetState, frees 0x88 when flags & 1 (high); semantic signature: `MapCameraStates::Transition* (MapCameraStates::Transition* this, u32 flags)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `MapCameraStates::Transition::Begin` at 0x9987c0 (semantic, high); signature (high): `undefined Begin(Transition * this)`; `Begin`: TransitionState::Begin, heightEventFired = 0 (high); semantic signature: `void (MapCameraStates::Transition* this)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `TESCameraState::End` at 0x24a010 (semantic, high); signature (low): `undefined End(void)`
-    pub slot_2: *const c_void,
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
     /// `MapCameraStates::Transition::Update` at 0x9987e0 (semantic, high); signature (low): `undefined Update(Transition * this, longlong * param_1, float * param_2, longlong * param_3)`; `Update`: for a World target (id 0): UpdateHeightAtClampedPosition(target) and re-read its translation and rotation; TransitionState::Update; then the one-shot height event per mode (high); semantic signature: `void (MapCameraStates::Transition* this, BSTSmartPointer<TESCameraState>* next)`
-    pub slot_3: *const c_void,
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
     /// `TESCameraState::GetRotation` at 0x24a020 (semantic, high); signature (low): `undefined GetRotation(TESCameraState * this, undefined8 * param_1)`
-    pub slot_4: *const c_void,
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
     /// `TransitionState::GetTranslation` at 0x9973f0 (semantic, high); signature (low): `undefined GetTranslation(TransitionState * this, undefined4 * param_1)`
-    pub slot_5: *const c_void,
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
     /// `TESCameraState::SaveGame` at 0x24a080 (semantic, high); signature (low): `undefined SaveGame(void)`
-    pub slot_6: *const c_void,
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
     /// `TESCameraState::LoadGame` at 0x24a060 (semantic, high); signature (low): `undefined LoadGame(void)`
-    pub slot_7: *const c_void,
+    #[doc(hidden)]
+    pub __slot_7: *const c_void,
     /// `TESCameraState::Revert` at 0x24a070 (semantic, high); signature (low): `undefined Revert(void)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
 }
 impl MapCameraStates__Transition_vtable {
     pub const ID: u64 = 216443;
-    pub const SLOT_Destroy: usize = 0;
+    /// The slot's index on the running game; 0 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Destroy() -> usize { slot_at!("MapCameraStates::Transition", 0x0, 0) }
     /// Slot 0 as `MapCameraStates__Transition_vtable_Destroy`, `None` when the slot is null.
     #[must_use]
     pub fn Destroy(&self) -> Option<MapCameraStates__Transition_vtable_Destroy> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Transition_vtable_Destroy>>(self.slot_0) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Transition_vtable_Destroy>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCameraStates::Transition", 0x0, 0))) }
     }
-    pub const SLOT_Begin: usize = 1;
+    /// The slot's index on the running game; 1 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Begin() -> usize { slot_at!("MapCameraStates::Transition", 0x0, 1) }
     /// Slot 1 as `MapCameraStates__Transition_vtable_Begin`, `None` when the slot is null.
     #[must_use]
     pub fn Begin(&self) -> Option<MapCameraStates__Transition_vtable_Begin> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Transition_vtable_Begin>>(self.slot_1) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Transition_vtable_Begin>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCameraStates::Transition", 0x0, 1))) }
     }
-    pub const SLOT_Update: usize = 3;
+    /// The slot's index on the running game; 3 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Update() -> usize { slot_at!("MapCameraStates::Transition", 0x0, 3) }
     /// Slot 3 as `MapCameraStates__Transition_vtable_Update`, `None` when the slot is null.
     #[must_use]
     pub fn Update(&self) -> Option<MapCameraStates__Transition_vtable_Update> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Transition_vtable_Update>>(self.slot_3) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__Transition_vtable_Update>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCameraStates::Transition", 0x0, 3))) }
     }
 }
 /// `MapCameraStates::Transition::Destroy`, slot 0: releases targetState, frees 0x88 when flags & 1 (high).
@@ -1976,55 +2728,79 @@ pub type MapCameraStates__Transition_vtable_Update = unsafe extern "C" fn(this: 
 #[repr(C)]
 pub struct MapCameraStates__World_vtable {
     /// `MapCameraStates::World::Destroy` at 0x9989f0 (semantic, high); signature (low): `World * Destroy(World * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`; `Destroy`: frees boundsPolygon, frees 0x78 when flags & 1 (high); semantic signature: `MapCameraStates::World* (MapCameraStates::World* this, u32 flags)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `MapCameraStates::World::Begin` at 0x997f50 (semantic, high); signature (high): `undefined Begin(World * this)`; `Begin`: reads yaw and pitch back from the root's world rotation; calls callbacks slot 0 when notifyOnBegin (high); semantic signature: `void (MapCameraStates::World* this)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `TESCameraState::End` at 0x24a010 (semantic, high); signature (low): `undefined End(void)`
-    pub slot_2: *const c_void,
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
     /// `MapCameraStates::World::Update` at 0x997a50 (runtime, high); signature (high): `undefined Update(World * this)`; `Update`: the map camera step: delta = min(frameDelta, 0.033); yaw/pitch with soft limits; root local rotation = BuildRotationMatrixFromAngles_2 0xede800(yaw, 0, pitch); pan; bounds; terrain-height follow; zoom; root local translation = position; UpdateNode (high); semantic signature: `void (MapCameraStates::World* this, BSTSmartPointer<TESCameraState>* next)`
-    pub slot_3: *const c_void,
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
     /// `MapCameraStates::World::GetRotation` at 0x997890 (semantic, high); signature (low): `undefined GetRotation(World * this, float * param_1)`; `GetRotation`: quaternion looking from GetTranslation toward basePosition (high); semantic signature: `void (const MapCameraStates::World* this, NiQuaternion* out)`
-    pub slot_4: *const c_void,
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
     /// `MapCameraStates::World::GetTranslation` at 0x9979e0 (semantic, high); signature (low): `undefined GetTranslation(World * this, float * param_1)`; `GetTranslation`: camera position: basePosition.xy + panOffset.xy + heightOffset.xy + zoom * zoomAxis.xy; z = panOffset.z + terrainHeight + heightOffset.z + zoom * zoomAxis.z (high); semantic signature: `void (const MapCameraStates::World* this, NiPoint3* out)`
-    pub slot_5: *const c_void,
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
     /// `TESCameraState::SaveGame` at 0x24a080 (semantic, high); signature (low): `undefined SaveGame(void)`
-    pub slot_6: *const c_void,
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
     /// `TESCameraState::LoadGame` at 0x24a060 (semantic, high); signature (low): `undefined LoadGame(void)`
-    pub slot_7: *const c_void,
+    #[doc(hidden)]
+    pub __slot_7: *const c_void,
     /// `TESCameraState::Revert` at 0x24a070 (semantic, high); signature (low): `undefined Revert(void)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
 }
 impl MapCameraStates__World_vtable {
     pub const ID: u64 = 216457;
-    pub const SLOT_Destroy: usize = 0;
+    /// The slot's index on the running game; 0 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Destroy() -> usize { slot_at!("MapCameraStates::World", 0x0, 0) }
     /// Slot 0 as `MapCameraStates__World_vtable_Destroy`, `None` when the slot is null.
     #[must_use]
     pub fn Destroy(&self) -> Option<MapCameraStates__World_vtable_Destroy> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__World_vtable_Destroy>>(self.slot_0) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__World_vtable_Destroy>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCameraStates::World", 0x0, 0))) }
     }
-    pub const SLOT_Begin: usize = 1;
+    /// The slot's index on the running game; 1 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Begin() -> usize { slot_at!("MapCameraStates::World", 0x0, 1) }
     /// Slot 1 as `MapCameraStates__World_vtable_Begin`, `None` when the slot is null.
     #[must_use]
     pub fn Begin(&self) -> Option<MapCameraStates__World_vtable_Begin> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__World_vtable_Begin>>(self.slot_1) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__World_vtable_Begin>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCameraStates::World", 0x0, 1))) }
     }
-    pub const SLOT_Update: usize = 3;
+    /// The slot's index on the running game; 3 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Update() -> usize { slot_at!("MapCameraStates::World", 0x0, 3) }
     /// Slot 3 as `MapCameraStates__World_vtable_Update`, `None` when the slot is null.
     #[must_use]
     pub fn Update(&self) -> Option<MapCameraStates__World_vtable_Update> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__World_vtable_Update>>(self.slot_3) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__World_vtable_Update>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCameraStates::World", 0x0, 3))) }
     }
-    pub const SLOT_GetRotation: usize = 4;
+    /// The slot's index on the running game; 4 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetRotation() -> usize { slot_at!("MapCameraStates::World", 0x0, 4) }
     /// Slot 4 as `MapCameraStates__World_vtable_GetRotation`, `None` when the slot is null.
     #[must_use]
     pub fn GetRotation(&self) -> Option<MapCameraStates__World_vtable_GetRotation> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__World_vtable_GetRotation>>(self.slot_4) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__World_vtable_GetRotation>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCameraStates::World", 0x0, 4))) }
     }
-    pub const SLOT_GetTranslation: usize = 5;
+    /// The slot's index on the running game; 5 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetTranslation() -> usize { slot_at!("MapCameraStates::World", 0x0, 5) }
     /// Slot 5 as `MapCameraStates__World_vtable_GetTranslation`, `None` when the slot is null.
     #[must_use]
     pub fn GetTranslation(&self) -> Option<MapCameraStates__World_vtable_GetTranslation> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__World_vtable_GetTranslation>>(self.slot_5) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MapCameraStates__World_vtable_GetTranslation>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MapCameraStates::World", 0x0, 5))) }
     }
 }
 /// `MapCameraStates::World::Destroy`, slot 0: frees boundsPolygon, frees 0x78 when flags & 1 (high).
@@ -2074,7 +2850,8 @@ pub struct MapLookHandler_vtable {
     /// `MapLookHandler::vdtor` at 0x99f920 (layout_inference, medium); signature (low): `MapLookHandler * vdtor(MapLookHandler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
     pub slot_0: *const c_void,
     /// `MapLookHandler::vfunc_1` at 0x998af0 (rtti, high); signature (low): `undefined8 vfunc_1(MapLookHandler * this, longlong * param_1)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `MenuEventHandler::Unk2` at 0x5825e0 (semantic, low); signature (low): `undefined1 Unk2(void)`
     #[doc(hidden)]
     pub __slot_2: *const c_void,
@@ -2140,11 +2917,14 @@ impl MapMenu_vtable_30 {
 #[repr(C)]
 pub struct MapMenu_vtable_38 {
     /// `MapMenu::OnWorldStateBegin` at 0x99f000 (runtime, high); signature (low): `undefined OnWorldStateBegin(MapMenu * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `MapMenu::OnExitBegin` at 0x99f170 (semantic, high); signature (low): `undefined OnExitBegin(void)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `MapMenu::IMapCameraCallbacks_Destroy` at 0x99f87c (semantic, high); signature (low): `undefined IMapCameraCallbacks_Destroy(MapMenu * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_2: *const c_void,
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
 }
 impl MapMenu_vtable_38 {
     pub const ID: u64 = 216506;
@@ -2186,7 +2966,8 @@ pub struct MapZoomHandler_vtable {
     /// `MapZoomHandler::Destroy` at 0x99f9f0 (semantic, high); signature (low): `MapZoomHandler * Destroy(MapZoomHandler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
     pub slot_0: *const c_void,
     /// `MapZoomHandler::CanProcess` at 0x998f80 (semantic, high); signature (low): `undefined8 CanProcess(MapZoomHandler * this, longlong * param_1)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `MenuEventHandler::Unk2` at 0x5825e0 (semantic, low); signature (low): `undefined1 Unk2(void)`
     #[doc(hidden)]
     pub __slot_2: *const c_void,
@@ -2651,7 +3432,8 @@ pub struct MenuOpenHandler_vtable {
     /// `MenuOpenHandler::vdtor` at 0x960c20 (layout_inference, medium); signature (low): `MenuOpenHandler * vdtor(MenuOpenHandler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
     pub slot_0: *const c_void,
     /// `MenuOpenHandler::CanProcess` at 0x962180 (semantic, high); signature (low): `char CanProcess(MenuOpenHandler * this, longlong * param_1)`; `CanProcess` (high); semantic signature: `bool (MenuOpenHandler* this, InputEvent* event)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `MenuEventHandler::Unk2` at 0x5825e0 (semantic, low); signature (low): `undefined1 Unk2(void)`
     #[doc(hidden)]
     pub __slot_2: *const c_void,
@@ -2673,11 +3455,14 @@ pub struct MenuOpenHandler_vtable {
 }
 impl MenuOpenHandler_vtable {
     pub const ID: u64 = 215783;
-    pub const SLOT_CanProcess: usize = 1;
+    /// The slot's index on the running game; 1 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_CanProcess() -> usize { slot_at!("MenuOpenHandler", 0x0, 1) }
     /// Slot 1 as `MenuOpenHandler_vtable_CanProcess`, `None` when the slot is null.
     #[must_use]
     pub fn CanProcess(&self) -> Option<MenuOpenHandler_vtable_CanProcess> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MenuOpenHandler_vtable_CanProcess>>(self.slot_1) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MenuOpenHandler_vtable_CanProcess>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MenuOpenHandler", 0x0, 1))) }
     }
     /// The slot's index on the running game; 4 on 1.7.104.
     #[inline]
@@ -2752,7 +3537,8 @@ pub struct MessageBoxMenu_vtable {
     /// `IMenu::PreDisplay` at 0x116eee0 (semantic, high); signature (low): `undefined PreDisplay(void)`
     pub slot_7: *const c_void,
     /// `IMenu::RefreshPlatform` at 0x116eef0 (semantic, high); signature (low): `undefined RefreshPlatform(IMenu * this, undefined8 param_1, longlong param_2, undefined * param_3)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
 }
 impl MessageBoxMenu_vtable {
     pub const ID: u64 = 215795;
@@ -3108,137 +3894,203 @@ pub struct MissileProjectile_vtable {
     /// `TESObjectREFR::vfunc_129` at 0x2ef680 (rtti, medium); signature (low): `undefined vfunc_129(void)`
     pub slot_129: *const c_void,
     /// `TESObjectREFR::vfunc_130` at 0x2ef9d0 (rtti, medium); signature (low): `undefined vfunc_130(void)`
-    pub slot_130: *const c_void,
+    #[doc(hidden)]
+    pub __slot_130: *const c_void,
     /// `TESObjectREFR::vfunc_131` at 0x2fbdc0 (rtti, medium); signature (low): `undefined vfunc_131(void)`
-    pub slot_131: *const c_void,
+    #[doc(hidden)]
+    pub __slot_131: *const c_void,
     /// `TESObjectREFR::vfunc_132` at 0x2f0c00 (rtti, medium); signature (low): `undefined vfunc_132(TESObjectREFR * this, undefined8 param_1)`
-    pub slot_132: *const c_void,
+    #[doc(hidden)]
+    pub __slot_132: *const c_void,
     /// `Projectile::vfunc_133` at 0x7fa350 (rtti, medium); signature (low): `undefined vfunc_133(void)`
-    pub slot_133: *const c_void,
+    #[doc(hidden)]
+    pub __slot_133: *const c_void,
     /// `Projectile::vfunc_134` at 0x7fe5d0 (rtti, medium); signature (low): `undefined vfunc_134(Projectile * this, float * param_1)`
-    pub slot_134: *const c_void,
+    #[doc(hidden)]
+    pub __slot_134: *const c_void,
     /// `TESObjectREFR::vfunc_135` at 0x2fbd80 (rtti, medium); signature (low): `undefined vfunc_135(void)`
-    pub slot_135: *const c_void,
+    #[doc(hidden)]
+    pub __slot_135: *const c_void,
     /// `TESObjectREFR::vfunc_136` at 0x2fbdb0 (rtti, medium); signature (low): `undefined vfunc_136(void)`
-    pub slot_136: *const c_void,
+    #[doc(hidden)]
+    pub __slot_136: *const c_void,
     /// `TESObjectREFR::Disable` at 0x2f2d70 (semantic, high); signature (low): `undefined Disable(TESObjectREFR * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_137: *const c_void,
+    #[doc(hidden)]
+    pub __slot_137: *const c_void,
     /// `TESObjectREFR::vfunc_138` at 0x2f3330 (rtti, medium); signature (low): `undefined vfunc_138(TESObjectREFR * this, longlong * param_1, undefined8 param_2, longlong * param_3)`
-    pub slot_138: *const c_void,
+    #[doc(hidden)]
+    pub __slot_138: *const c_void,
     /// `Projectile::vfunc_139` at 0x7fe7b0 (rtti, medium); signature (low): `longlong vfunc_139(Projectile * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_139: *const c_void,
+    #[doc(hidden)]
+    pub __slot_139: *const c_void,
     /// `TESObjectREFR::vfunc_140` at 0x2fbda0 (rtti, medium); signature (low): `undefined vfunc_140(void)`
-    pub slot_140: *const c_void,
+    #[doc(hidden)]
+    pub __slot_140: *const c_void,
     /// `TESObjectREFR::vfunc_141` at 0x2f9f60 (rtti, medium); signature (high): `undefined vfunc_141(TESObjectREFR * this)`
-    pub slot_141: *const c_void,
+    #[doc(hidden)]
+    pub __slot_141: *const c_void,
     /// `TESObjectREFR::vfunc_142` at 0x2fa320 (rtti, medium); signature (low): `undefined8 vfunc_142(void)`
-    pub slot_142: *const c_void,
+    #[doc(hidden)]
+    pub __slot_142: *const c_void,
     /// `Projectile::vfunc_143` at 0x7fafb0 (rtti, medium); signature (high): `Projectile * vfunc_143(Projectile * this)`
-    pub slot_143: *const c_void,
+    #[doc(hidden)]
+    pub __slot_143: *const c_void,
     /// `Projectile::vfunc_144` at 0x7fafc0 (rtti, medium); signature (low): `undefined1 vfunc_144(void)`
-    pub slot_144: *const c_void,
+    #[doc(hidden)]
+    pub __slot_144: *const c_void,
     /// `TESObjectREFR::vfunc_145` at 0x2f9f10 (rtti, medium); signature (low): `undefined vfunc_145(void)`
-    pub slot_145: *const c_void,
+    #[doc(hidden)]
+    pub __slot_145: *const c_void,
     /// `TESObjectREFR::vfunc_146` at 0x2fbf30 (rtti, medium); signature (low): `undefined vfunc_146(void)`
-    pub slot_146: *const c_void,
+    #[doc(hidden)]
+    pub __slot_146: *const c_void,
     /// `TESObjectREFR::vfunc_147` at 0x2fbf20 (rtti, medium); signature (low): `undefined1 vfunc_147(void)`
-    pub slot_147: *const c_void,
+    #[doc(hidden)]
+    pub __slot_147: *const c_void,
     /// `TESObjectREFR::vfunc_148` at 0x2fbd90 (rtti, medium); signature (low): `undefined vfunc_148(void)`
-    pub slot_148: *const c_void,
+    #[doc(hidden)]
+    pub __slot_148: *const c_void,
     /// `TESObjectREFR::vfunc_149` at 0x2fbf40 (rtti, medium); signature (low): `undefined vfunc_149(void)`
-    pub slot_149: *const c_void,
+    #[doc(hidden)]
+    pub __slot_149: *const c_void,
     /// `TESObjectREFR::vfunc_150` at 0x2f39f0 (rtti, medium); signature (low): `undefined vfunc_150(TESObjectREFR * this, TESObjectREFR * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_150: *const c_void,
+    #[doc(hidden)]
+    pub __slot_150: *const c_void,
     /// `TESObjectREFR::vfunc_151` at 0x2f3e40 (rtti, medium); signature (high): `undefined vfunc_151(TESObjectREFR * this)`
-    pub slot_151: *const c_void,
+    #[doc(hidden)]
+    pub __slot_151: *const c_void,
     /// `TESObjectREFR::vfunc_152` at 0x2f3e70 (rtti, medium); signature (low): `undefined vfunc_152(TESObjectREFR * this, longlong param_1)`
-    pub slot_152: *const c_void,
+    #[doc(hidden)]
+    pub __slot_152: *const c_void,
     /// `TESObjectREFR::IsDead` at 0x2f4060 (slot_propagation, high); signature (high): `uint IsDead(TESObjectREFR * this)`
-    pub slot_153: *const c_void,
+    #[doc(hidden)]
+    pub __slot_153: *const c_void,
     /// `TESObjectREFR::vfunc_154` at 0x2f5520 (rtti, medium); signature (low): `longlong vfunc_154(TESObjectREFR * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_154: *const c_void,
+    #[doc(hidden)]
+    pub __slot_154: *const c_void,
     /// `TESObjectREFR::vfunc_155` at 0x2f56b0 (rtti, medium); signature (high): `longlong vfunc_155(TESObjectREFR * this)`
-    pub slot_155: *const c_void,
+    #[doc(hidden)]
+    pub __slot_155: *const c_void,
     /// `TESObjectREFR::vfunc_156` at 0x2f58a0 (rtti, medium); signature (low): `ulonglong vfunc_156(undefined8 param_1, longlong param_2, float param_3, undefined4 param_4)`
-    pub slot_156: *const c_void,
+    #[doc(hidden)]
+    pub __slot_156: *const c_void,
     /// `TESObjectREFR::vfunc_157` at 0x2f5920 (rtti, medium); signature (low): `undefined1 vfunc_157(void)`
-    pub slot_157: *const c_void,
+    #[doc(hidden)]
+    pub __slot_157: *const c_void,
     /// `TESObjectREFR::vfunc_158` at 0x2f9f70 (rtti, medium); signature (low): `undefined8 vfunc_158(void)`
-    pub slot_158: *const c_void,
+    #[doc(hidden)]
+    pub __slot_158: *const c_void,
     /// `TESObjectREFR::vfunc_159` at 0x2f6280 (rtti, medium); signature (high): `longlong vfunc_159(TESObjectREFR * this)`
-    pub slot_159: *const c_void,
+    #[doc(hidden)]
+    pub __slot_159: *const c_void,
     /// `TESObjectREFR::vfunc_160` at 0x2f62e0 (rtti, medium); signature (low): `undefined vfunc_160(TESObjectREFR * this, longlong param_1, float * param_2, uint * param_3)`
-    pub slot_160: *const c_void,
+    #[doc(hidden)]
+    pub __slot_160: *const c_void,
     /// `TESObjectREFR::vfunc_161` at 0x2f6410 (rtti, medium); signature (low): `undefined vfunc_161(void)`
-    pub slot_161: *const c_void,
+    #[doc(hidden)]
+    pub __slot_161: *const c_void,
     /// `MissileProjectile::vfunc_162` at 0x7f2140 (rtti, medium); signature (low): `undefined1 vfunc_162(void)`
-    pub slot_162: *const c_void,
+    #[doc(hidden)]
+    pub __slot_162: *const c_void,
     /// `Projectile::vfunc_163` at 0x7f92b0 (rtti, medium); signature (low): `undefined1 vfunc_163(void)`
-    pub slot_163: *const c_void,
+    #[doc(hidden)]
+    pub __slot_163: *const c_void,
     /// `Projectile::vfunc_164` at 0x7f92c0 (rtti, medium); signature (low): `undefined1 vfunc_164(void)`
-    pub slot_164: *const c_void,
+    #[doc(hidden)]
+    pub __slot_164: *const c_void,
     /// `Projectile::vfunc_165` at 0x7f92d0 (rtti, medium); signature (low): `undefined1 vfunc_165(void)`
-    pub slot_165: *const c_void,
+    #[doc(hidden)]
+    pub __slot_165: *const c_void,
     /// `Projectile::vfunc_166` at 0x7f92e0 (rtti, medium); signature (low): `undefined1 vfunc_166(void)`
-    pub slot_166: *const c_void,
+    #[doc(hidden)]
+    pub __slot_166: *const c_void,
     /// `Projectile::vfunc_167` at 0x7f92f0 (rtti, medium); signature (low): `undefined1 vfunc_167(void)`
-    pub slot_167: *const c_void,
+    #[doc(hidden)]
+    pub __slot_167: *const c_void,
     /// `Projectile::vfunc_168` at 0x7f9e30 (rtti, medium); signature (low): `undefined vfunc_168(void)`
-    pub slot_168: *const c_void,
+    #[doc(hidden)]
+    pub __slot_168: *const c_void,
     /// `MissileProjectile::vfunc_169` at 0x7f2150 (rtti, medium); signature (high): `undefined vfunc_169(MissileProjectile * this)`
-    pub slot_169: *const c_void,
+    #[doc(hidden)]
+    pub __slot_169: *const c_void,
     /// `Projectile::vfunc_170` at 0x7fa510 (rtti, medium); signature (low): `undefined vfunc_170(Projectile * this, longlong param_1)`
-    pub slot_170: *const c_void,
+    #[doc(hidden)]
+    pub __slot_170: *const c_void,
     /// `MissileProjectile::vfunc_171` at 0x7f2310 (rtti, high); signature (low): `undefined vfunc_171(MissileProjectile * this, float param_1, float * param_2, float param_3)`
-    pub slot_171: *const c_void,
+    #[doc(hidden)]
+    pub __slot_171: *const c_void,
     /// `MissileProjectile::vfunc_172` at 0x7f2ab0 (rtti, high); signature (high): `char vfunc_172(MissileProjectile * this)`
-    pub slot_172: *const c_void,
+    #[doc(hidden)]
+    pub __slot_172: *const c_void,
     /// `Projectile::vfunc_173` at 0x7faf50 (rtti, medium); signature (high): `undefined vfunc_173(Projectile * this)`
-    pub slot_173: *const c_void,
+    #[doc(hidden)]
+    pub __slot_173: *const c_void,
     /// `Projectile::vfunc_174` at 0x7fafd0 (rtti, medium); signature (low): `undefined1 vfunc_174(void)`
-    pub slot_174: *const c_void,
+    #[doc(hidden)]
+    pub __slot_174: *const c_void,
     /// `Projectile::vfunc_175` at 0x7fc000 (rtti, medium); signature (low): `undefined4 vfunc_175(Projectile * this)`
-    pub slot_175: *const c_void,
+    #[doc(hidden)]
+    pub __slot_175: *const c_void,
     /// `Projectile::vfunc_176` at 0x7fc030 (rtti, medium); signature (low): `undefined4 vfunc_176(void)`
-    pub slot_176: *const c_void,
+    #[doc(hidden)]
+    pub __slot_176: *const c_void,
     /// `Projectile::vfunc_177` at 0x7fc130 (rtti, medium); signature (low): `undefined1 vfunc_177(void)`
-    pub slot_177: *const c_void,
+    #[doc(hidden)]
+    pub __slot_177: *const c_void,
     /// `Projectile::vfunc_178` at 0x7fc330 (rtti, medium); signature (low): `undefined vfunc_178(void)`
-    pub slot_178: *const c_void,
+    #[doc(hidden)]
+    pub __slot_178: *const c_void,
     /// `Projectile::vfunc_179` at 0x7fc340 (rtti, medium); signature (low): `undefined8 vfunc_179(Projectile * this, undefined8 param_1, char param_2)`
-    pub slot_179: *const c_void,
+    #[doc(hidden)]
+    pub __slot_179: *const c_void,
     /// `Projectile::vfunc_180` at 0x7fc440 (rtti, medium); signature (high): `bool vfunc_180(Projectile * this)`
-    pub slot_180: *const c_void,
+    #[doc(hidden)]
+    pub __slot_180: *const c_void,
     /// `Projectile::vfunc_181` at 0x7fc640 (rtti, medium); signature (low): `undefined4 vfunc_181(Projectile * this)`
-    pub slot_181: *const c_void,
+    #[doc(hidden)]
+    pub __slot_181: *const c_void,
     /// `Projectile::vfunc_182` at 0x7fcf80 (rtti, medium); signature (low): `undefined vfunc_182(Projectile * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_182: *const c_void,
+    #[doc(hidden)]
+    pub __slot_182: *const c_void,
     /// `Projectile::vfunc_183` at 0x7fd020 (rtti, medium); signature (low): `undefined1 * vfunc_183(Projectile * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_183: *const c_void,
+    #[doc(hidden)]
+    pub __slot_183: *const c_void,
     /// `MissileProjectile::vfunc_184` at 0x7f4d40 (rtti, medium); signature (high): `bool vfunc_184(MissileProjectile * this)`
-    pub slot_184: *const c_void,
+    #[doc(hidden)]
+    pub __slot_184: *const c_void,
     /// `Projectile::vfunc_185` at 0x7fe570 (rtti, medium); signature (low): `undefined1 vfunc_185(void)`
-    pub slot_185: *const c_void,
+    #[doc(hidden)]
+    pub __slot_185: *const c_void,
     /// `Projectile::vfunc_186` at 0x7fe580 (rtti, medium); signature (low): `undefined1 vfunc_186(void)`
-    pub slot_186: *const c_void,
+    #[doc(hidden)]
+    pub __slot_186: *const c_void,
     /// `Projectile::vfunc_187` at 0x7ff590 (rtti, medium); signature (high): `ulonglong vfunc_187(Projectile * this)`
-    pub slot_187: *const c_void,
+    #[doc(hidden)]
+    pub __slot_187: *const c_void,
     /// `Projectile::vfunc_188` at 0x7ff6a0 (rtti, medium); signature (low): `bhkSphereShape * vfunc_188(Projectile * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_188: *const c_void,
+    #[doc(hidden)]
+    pub __slot_188: *const c_void,
     /// `MissileProjectile::vfunc_189` at 0x7f4f90 (rtti, high); signature (low): `longlong vfunc_189(MissileProjectile * this, longlong param_1, undefined8 param_2, undefined8 param_3, longlong param_4, undefined4 param_5, undefined1 param_6)`
-    pub slot_189: *const c_void,
+    #[doc(hidden)]
+    pub __slot_189: *const c_void,
     /// `Projectile::vfunc_190` at 0x8009c0 (rtti, medium); signature (low): `undefined8 vfunc_190(Projectile * this, longlong param_1)`
-    pub slot_190: *const c_void,
+    #[doc(hidden)]
+    pub __slot_190: *const c_void,
     /// `Projectile::vfunc_191` at 0x801500 (rtti, medium); signature (low): `undefined vfunc_191(void)`
-    pub slot_191: *const c_void,
+    #[doc(hidden)]
+    pub __slot_191: *const c_void,
     /// `MissileProjectile::vfunc_192` at 0x7f5090 (rtti, high); signature (high): `undefined vfunc_192(MissileProjectile * this)`
-    pub slot_192: *const c_void,
+    #[doc(hidden)]
+    pub __slot_192: *const c_void,
     /// `Projectile::vfunc_193` at 0x803a00 (rtti, medium); signature (low): `undefined1 vfunc_193(void)`
-    pub slot_193: *const c_void,
+    #[doc(hidden)]
+    pub __slot_193: *const c_void,
     /// `MissileProjectile::vfunc_194` at 0x7f5660 (rtti, high); signature (low): `undefined1 vfunc_194(void)`
-    pub slot_194: *const c_void,
+    #[doc(hidden)]
+    pub __slot_194: *const c_void,
     /// `MissileProjectile::vfunc_195` at 0x7f4d60 (rtti, high); signature (low): `undefined1 vfunc_195(void)`
-    pub slot_195: *const c_void,
+    #[doc(hidden)]
+    pub __slot_195: *const c_void,
 }
 impl MissileProjectile_vtable {
     pub const ID: u64 = 209980;
@@ -3405,7 +4257,8 @@ pub struct MistMenu_vtable {
     /// `IMenu::PreDisplay` at 0x116eee0 (semantic, high); signature (low): `undefined PreDisplay(void)`
     pub slot_7: *const c_void,
     /// `IMenu::RefreshPlatform` at 0x116eef0 (semantic, high); signature (low): `undefined RefreshPlatform(IMenu * this, undefined8 param_1, longlong param_2, undefined * param_3)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
 }
 impl MistMenu_vtable {
     pub const ID: u64 = 215848;
@@ -3615,7 +4468,8 @@ pub struct ModManagerMenu_vtable {
     /// `IMenu::PreDisplay` at 0x116eee0 (semantic, high); signature (low): `undefined PreDisplay(void)`
     pub slot_7: *const c_void,
     /// `IMenu::RefreshPlatform` at 0x116eef0 (semantic, high); signature (low): `undefined RefreshPlatform(IMenu * this, undefined8 param_1, longlong param_2, undefined * param_3)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
 }
 impl ModManagerMenu_vtable {
     pub const ID: u64 = 205638;
@@ -4676,21 +5530,29 @@ pub struct MovementArbiter_vtable {
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
     pub slot_9: *const c_void,
     /// `MovementArbiter::vfunc_10` at 0x12208f0 (rtti, medium); signature (low): `undefined vfunc_10(void)`
-    pub slot_10: *const c_void,
+    #[doc(hidden)]
+    pub __slot_10: *const c_void,
     /// `MovementArbiter::vfunc_11` at 0x1220900 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
+    #[doc(hidden)]
+    pub __slot_11: *const c_void,
     /// `MovementArbiter::vfunc_12` at 0x1220910 (rtti, high); signature (low): `undefined vfunc_12(void)`
-    pub slot_12: *const c_void,
+    #[doc(hidden)]
+    pub __slot_12: *const c_void,
     /// `MovementArbiter::vfunc_13` at 0x1220920 (rtti, high); signature (low): `undefined vfunc_13(void)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `MovementArbiter::vfunc_14` at 0x1220930 (rtti, high); signature (low): `undefined vfunc_14(void)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
     /// `MovementArbiter::vfunc_15` at 0x1220940 (rtti, medium); signature (low): `undefined1 vfunc_15(void)`
-    pub slot_15: *const c_void,
+    #[doc(hidden)]
+    pub __slot_15: *const c_void,
     /// `MovementArbiter::vfunc_16` at 0x1220950 (rtti, medium); signature (low): `undefined1 vfunc_16(void)`
-    pub slot_16: *const c_void,
+    #[doc(hidden)]
+    pub __slot_16: *const c_void,
     /// `MovementArbiter::vfunc_17` at 0x1220960 (rtti, medium); signature (low): `undefined vfunc_17(void)`
-    pub slot_17: *const c_void,
+    #[doc(hidden)]
+    pub __slot_17: *const c_void,
 }
 impl MovementArbiter_vtable {
     pub const ID: u64 = 246344;
@@ -4880,7 +5742,8 @@ pub struct MovementControllerAI_vtable {
     /// `MovementControllerAI::vfunc_8` at 0x12133a0 (rtti, medium); signature (low): `undefined vfunc_8(MovementControllerAI * this, undefined4 param_2, longlong * param_3, undefined8 param_4)`
     pub slot_8: *const c_void,
     /// `MovementControllerAI::vfunc_9` at 0x1215890 (rtti, high); signature (low): `undefined1 vfunc_9(void)`
-    pub slot_9: *const c_void,
+    #[doc(hidden)]
+    pub __slot_9: *const c_void,
 }
 impl MovementControllerAI_vtable {
     pub const ID: u64 = 246112;
@@ -4908,29 +5771,41 @@ pub struct MovementControllerNPC_vtable {
     /// `MovementControllerAI::vfunc_8` at 0x12133a0 (rtti, medium); signature (low): `undefined vfunc_8(MovementControllerAI * this, undefined4 param_2, longlong * param_3, undefined8 param_4)`; `IMovementMotionDrivenControl_IsAllowRotation`: mode in {4, 5, 9} (high); semantic signature: `bool (const IMovementMotionDrivenControl*)`
     pub slot_8: *const c_void,
     /// `MovementControllerNPC::vfunc_9` at 0x798d20 (rtti, high); signature (low): `undefined1 vfunc_9(void)`
-    pub slot_9: *const c_void,
+    #[doc(hidden)]
+    pub __slot_9: *const c_void,
     /// `MovementControllerNPC::vfunc_10` at 0x7963c0 (rtti, high); signature (low): `undefined vfunc_10(MovementControllerNPC * this, undefined1 param_1)`
-    pub slot_10: *const c_void,
+    #[doc(hidden)]
+    pub __slot_10: *const c_void,
     /// `MovementControllerNPC::vfunc_11` at 0x796410 (rtti, high); signature (high): `undefined vfunc_11(MovementControllerNPC * this)`
-    pub slot_11: *const c_void,
+    #[doc(hidden)]
+    pub __slot_11: *const c_void,
     /// `MovementControllerNPC::SetAIDriven` at 0x796940 (runtime, high); signature (low): `undefined SetAIDriven(MovementControllerNPC * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`; `SetAIDriven`: controlsDriven = 0; if it changed: the IMovementSetGoal interface (slot 3 lookup with the name 0x3350980) gets its slot 3, then the motion-driven sub-object's slot 4 when its slot 6 is true (high); semantic signature: `void (MovementControllerNPC* this)`
-    pub slot_12: *const c_void,
+    #[doc(hidden)]
+    pub __slot_12: *const c_void,
     /// `MovementControllerNPC::SetControlsDriven` at 0x7969f0 (runtime, high); signature (low): `undefined SetControlsDriven(MovementControllerNPC * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`; `SetControlsDriven`: controlsDriven = 1; same notifications as slot 12 (high); semantic signature: `void (MovementControllerNPC* this)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `MovementControllerNPC::IsAIDriven` at 0x796aa0 (semantic, high); signature (high): `bool IsAIDriven(MovementControllerNPC * this)`; `IsAIDriven`: controlsDriven == 0 (high); semantic signature: `bool (MovementControllerNPC* this)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
     /// `MovementControllerNPC::IsControlsDriven` at 0x796ac0 (semantic, high); signature (high): `undefined1 IsControlsDriven(MovementControllerNPC * this)`; `IsControlsDriven`: controlsDriven (high); semantic signature: `bool (MovementControllerNPC* this)`
-    pub slot_15: *const c_void,
+    #[doc(hidden)]
+    pub __slot_15: *const c_void,
     /// `MovementControllerNPC::vfunc_16` at 0x796ad0 (rtti, high); signature (low): `undefined vfunc_16(MovementControllerNPC * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_16: *const c_void,
+    #[doc(hidden)]
+    pub __slot_16: *const c_void,
     /// `MovementControllerNPC::vfunc_17` at 0x796b50 (rtti, high); signature (low): `undefined vfunc_17(MovementControllerNPC * this, char param_1)`
-    pub slot_17: *const c_void,
+    #[doc(hidden)]
+    pub __slot_17: *const c_void,
     /// `MovementControllerNPC::vfunc_18` at 0x796be0 (rtti, high); signature (low): `undefined vfunc_18(MovementControllerNPC * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_18: *const c_void,
+    #[doc(hidden)]
+    pub __slot_18: *const c_void,
     /// `MovementControllerNPC::vfunc_19` at 0x7972f0 (rtti, high); signature (low): `undefined vfunc_19(MovementControllerNPC * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_19: *const c_void,
+    #[doc(hidden)]
+    pub __slot_19: *const c_void,
     /// `MovementControllerNPC::vfunc_20` at 0x798fa0 (rtti, high); signature (low): `undefined8 * vfunc_20(MovementControllerNPC * this, longlong * param_1)`
-    pub slot_20: *const c_void,
+    #[doc(hidden)]
+    pub __slot_20: *const c_void,
 }
 impl MovementControllerNPC_vtable {
     pub const ID: u64 = 208285;
@@ -4952,29 +5827,41 @@ impl MovementControllerNPC_vtable {
     pub fn IMovementMotionDrivenControl_IsAllowRotation(&self) -> Option<MovementControllerNPC_vtable_IMovementMotionDrivenControl_IsAllowRotation> {
         unsafe { core::mem::transmute::<*const c_void, Option<MovementControllerNPC_vtable_IMovementMotionDrivenControl_IsAllowRotation>>(self.slot_8) }
     }
-    pub const SLOT_SetAIDriven: usize = 12;
+    /// The slot's index on the running game; 12 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_SetAIDriven() -> usize { slot_at!("MovementControllerNPC", 0x0, 12) }
     /// Slot 12 as `MovementControllerNPC_vtable_SetAIDriven`, `None` when the slot is null.
     #[must_use]
     pub fn SetAIDriven(&self) -> Option<MovementControllerNPC_vtable_SetAIDriven> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MovementControllerNPC_vtable_SetAIDriven>>(self.slot_12) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MovementControllerNPC_vtable_SetAIDriven>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MovementControllerNPC", 0x0, 12))) }
     }
-    pub const SLOT_SetControlsDriven: usize = 13;
+    /// The slot's index on the running game; 13 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_SetControlsDriven() -> usize { slot_at!("MovementControllerNPC", 0x0, 13) }
     /// Slot 13 as `MovementControllerNPC_vtable_SetControlsDriven`, `None` when the slot is null.
     #[must_use]
     pub fn SetControlsDriven(&self) -> Option<MovementControllerNPC_vtable_SetControlsDriven> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MovementControllerNPC_vtable_SetControlsDriven>>(self.slot_13) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MovementControllerNPC_vtable_SetControlsDriven>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MovementControllerNPC", 0x0, 13))) }
     }
-    pub const SLOT_IsAIDriven: usize = 14;
+    /// The slot's index on the running game; 14 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_IsAIDriven() -> usize { slot_at!("MovementControllerNPC", 0x0, 14) }
     /// Slot 14 as `MovementControllerNPC_vtable_IsAIDriven`, `None` when the slot is null.
     #[must_use]
     pub fn IsAIDriven(&self) -> Option<MovementControllerNPC_vtable_IsAIDriven> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MovementControllerNPC_vtable_IsAIDriven>>(self.slot_14) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MovementControllerNPC_vtable_IsAIDriven>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MovementControllerNPC", 0x0, 14))) }
     }
-    pub const SLOT_IsControlsDriven: usize = 15;
+    /// The slot's index on the running game; 15 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_IsControlsDriven() -> usize { slot_at!("MovementControllerNPC", 0x0, 15) }
     /// Slot 15 as `MovementControllerNPC_vtable_IsControlsDriven`, `None` when the slot is null.
     #[must_use]
     pub fn IsControlsDriven(&self) -> Option<MovementControllerNPC_vtable_IsControlsDriven> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MovementControllerNPC_vtable_IsControlsDriven>>(self.slot_15) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MovementControllerNPC_vtable_IsControlsDriven>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MovementControllerNPC", 0x0, 15))) }
     }
 }
 /// `MovementControllerNPC::IMovementMotionDrivenControl_StartAllowRotation`, slot 5: sets mode 5 / 9 / 4 (see the function row) (high).
@@ -5130,7 +6017,8 @@ pub struct MovementHandler_vtable {
     /// `MovementHandler::vdtor` at 0x7b1c10 (layout_inference, medium); signature (low): `MovementHandler * vdtor(MovementHandler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
     pub slot_0: *const c_void,
     /// `MovementHandler::CanProcess` at 0x7b4fb0 (semantic, high); signature (low): `undefined8 CanProcess(MovementHandler * this, longlong * param_1)`; `CanProcess`: Forward/Back/Strafe Left/Strafe Right/Move (high); semantic signature: `bool (MovementHandler* this, InputEvent* event)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `PlayerInputHandler::ProcessMotionGesture` at 0x55d5d0 (semantic, high); signature (low): `undefined ProcessMotionGesture(void)`
     #[doc(hidden)]
     pub __slot_2: *const c_void,
@@ -5149,11 +6037,14 @@ pub struct MovementHandler_vtable {
 }
 impl MovementHandler_vtable {
     pub const ID: u64 = 208715;
-    pub const SLOT_CanProcess: usize = 1;
+    /// The slot's index on the running game; 1 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_CanProcess() -> usize { slot_at!("MovementHandler", 0x0, 1) }
     /// Slot 1 as `MovementHandler_vtable_CanProcess`, `None` when the slot is null.
     #[must_use]
     pub fn CanProcess(&self) -> Option<MovementHandler_vtable_CanProcess> {
-        unsafe { core::mem::transmute::<*const c_void, Option<MovementHandler_vtable_CanProcess>>(self.slot_1) }
+        unsafe { core::mem::transmute::<*const c_void, Option<MovementHandler_vtable_CanProcess>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("MovementHandler", 0x0, 1))) }
     }
 }
 /// `MovementHandler::CanProcess`, slot 1: Forward/Back/Strafe Left/Strafe Right/Move (high).
@@ -5925,21 +6816,29 @@ pub struct MovementHandlerArbiter_vtable {
     /// `MovementHandlerArbiter::vfunc_9` at 0x1223b80 (rtti, high); signature (low): `undefined vfunc_9(MovementHandlerArbiter * this, longlong param_1)`
     pub slot_9: *const c_void,
     /// `MovementArbiter::vfunc_10` at 0x12208f0 (rtti, medium); signature (low): `undefined vfunc_10(void)`
-    pub slot_10: *const c_void,
+    #[doc(hidden)]
+    pub __slot_10: *const c_void,
     /// `MovementArbiter::vfunc_11` at 0x1220900 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
+    #[doc(hidden)]
+    pub __slot_11: *const c_void,
     /// `MovementHandlerArbiter::vfunc_12` at 0x1223910 (rtti, high); signature (high): `undefined vfunc_12(MovementHandlerArbiter * this)`
-    pub slot_12: *const c_void,
+    #[doc(hidden)]
+    pub __slot_12: *const c_void,
     /// `MovementHandlerArbiter::vfunc_13` at 0x1223d90 (rtti, high); signature (low): `undefined vfunc_13(void)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `MovementHandlerArbiter::vfunc_14` at 0x1223da0 (rtti, high); signature (low): `undefined vfunc_14(void)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
     /// `MovementHandlerArbiter::vfunc_15` at 0x1223be0 (rtti, high); signature (low): `ulonglong vfunc_15(MovementHandlerArbiter * this, longlong * param_1)`
-    pub slot_15: *const c_void,
+    #[doc(hidden)]
+    pub __slot_15: *const c_void,
     /// `MovementHandlerArbiter::vfunc_16` at 0x1223c90 (rtti, high); signature (low): `ulonglong vfunc_16(MovementHandlerArbiter * this, longlong * param_1)`
-    pub slot_16: *const c_void,
+    #[doc(hidden)]
+    pub __slot_16: *const c_void,
     /// `MovementHandlerArbiter::vfunc_17` at 0x1223d70 (rtti, high); signature (high): `undefined vfunc_17(MovementHandlerArbiter * this)`
-    pub slot_17: *const c_void,
+    #[doc(hidden)]
+    pub __slot_17: *const c_void,
 }
 impl MovementHandlerArbiter_vtable {
     pub const ID: u64 = 246407;
@@ -6667,21 +7566,29 @@ pub struct MovementPathManagerArbiter_vtable {
     /// `MovementPathManagerArbiter::vfunc_9` at 0x11d36b0 (rtti, high); signature (untiered): `undefined vfunc_9(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4)`
     pub slot_9: *const c_void,
     /// `MovementArbiter::vfunc_10` at 0x12208f0 (rtti, medium); signature (low): `undefined vfunc_10(void)`
-    pub slot_10: *const c_void,
+    #[doc(hidden)]
+    pub __slot_10: *const c_void,
     /// `MovementArbiter::vfunc_11` at 0x1220900 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
+    #[doc(hidden)]
+    pub __slot_11: *const c_void,
     /// `MovementPathManagerArbiter::vfunc_12` at 0x11d3620 (rtti, high); signature (low): `undefined vfunc_12(MovementPathManagerArbiter * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_12: *const c_void,
+    #[doc(hidden)]
+    pub __slot_12: *const c_void,
     /// `MovementPathManagerArbiter::vfunc_13` at 0x11d42c0 (rtti, high); signature (low): `undefined vfunc_13(MovementPathManagerArbiter * this, longlong * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `MovementPathManagerArbiter::vfunc_14` at 0x11d4310 (rtti, high); signature (low): `undefined vfunc_14(MovementPathManagerArbiter * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
     /// `MovementPathManagerArbiter::vfunc_15` at 0x11d36c0 (rtti, high); signature (low): `bool vfunc_15(MovementPathManagerArbiter * this, longlong * param_1)`
-    pub slot_15: *const c_void,
+    #[doc(hidden)]
+    pub __slot_15: *const c_void,
     /// `MovementPathManagerArbiter::vfunc_16` at 0x11d37d0 (rtti, high); signature (low): `bool vfunc_16(MovementPathManagerArbiter * this, longlong * param_1)`
-    pub slot_16: *const c_void,
+    #[doc(hidden)]
+    pub __slot_16: *const c_void,
     /// `MovementPathManagerArbiter::vfunc_17` at 0x11d38c0 (rtti, high); signature (high): `undefined vfunc_17(MovementPathManagerArbiter * this)`
-    pub slot_17: *const c_void,
+    #[doc(hidden)]
+    pub __slot_17: *const c_void,
 }
 impl MovementPathManagerArbiter_vtable {
     pub const ID: u64 = 245850;
@@ -7131,21 +8038,29 @@ pub struct MovementPlannerArbiter_vtable {
     /// `MovementPlannerArbiter::vfunc_9` at 0x1224c80 (rtti, high); signature (low): `undefined vfunc_9(MovementPlannerArbiter * this, longlong param_1)`
     pub slot_9: *const c_void,
     /// `MovementArbiter::vfunc_10` at 0x12208f0 (rtti, medium); signature (low): `undefined vfunc_10(void)`
-    pub slot_10: *const c_void,
+    #[doc(hidden)]
+    pub __slot_10: *const c_void,
     /// `MovementArbiter::vfunc_11` at 0x1220900 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
+    #[doc(hidden)]
+    pub __slot_11: *const c_void,
     /// `MovementPlannerArbiter::vfunc_12` at 0x1224c20 (rtti, high); signature (high): `undefined vfunc_12(MovementPlannerArbiter * this)`
-    pub slot_12: *const c_void,
+    #[doc(hidden)]
+    pub __slot_12: *const c_void,
     /// `MovementPlannerArbiter::vfunc_13` at 0x1225060 (rtti, high); signature (low): `undefined vfunc_13(MovementPlannerArbiter * this, longlong * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `MovementPlannerArbiter::vfunc_14` at 0x1225080 (rtti, high); signature (low): `undefined vfunc_14(MovementPlannerArbiter * this, longlong * param_1)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
     /// `MovementPlannerArbiter::vfunc_15` at 0x1224da0 (rtti, high); signature (low): `ulonglong vfunc_15(MovementPlannerArbiter * this, longlong * param_1)`
-    pub slot_15: *const c_void,
+    #[doc(hidden)]
+    pub __slot_15: *const c_void,
     /// `MovementPlannerArbiter::vfunc_16` at 0x1224e50 (rtti, high); signature (low): `ulonglong vfunc_16(MovementPlannerArbiter * this, longlong * param_1)`
-    pub slot_16: *const c_void,
+    #[doc(hidden)]
+    pub __slot_16: *const c_void,
     /// `MovementPlannerArbiter::vfunc_17` at 0x1224f20 (rtti, high); signature (high): `undefined vfunc_17(MovementPlannerArbiter * this)`
-    pub slot_17: *const c_void,
+    #[doc(hidden)]
+    pub __slot_17: *const c_void,
 }
 impl MovementPlannerArbiter_vtable {
     pub const ID: u64 = 246443;
@@ -7197,21 +8112,29 @@ pub struct MovementPostUpdateArbiter_vtable {
     /// `MovementPostUpdateArbiter::vfunc_9` at 0x121bb70 (rtti, high); signature (low): `undefined vfunc_9(MovementPostUpdateArbiter * this, undefined4 * param_1)`
     pub slot_9: *const c_void,
     /// `MovementArbiter::vfunc_10` at 0x12208f0 (rtti, medium); signature (low): `undefined vfunc_10(void)`
-    pub slot_10: *const c_void,
+    #[doc(hidden)]
+    pub __slot_10: *const c_void,
     /// `MovementArbiter::vfunc_11` at 0x1220900 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
+    #[doc(hidden)]
+    pub __slot_11: *const c_void,
     /// `MovementPostUpdateArbiter::vfunc_12` at 0x121ba60 (rtti, high); signature (high): `undefined vfunc_12(MovementPostUpdateArbiter * this)`
-    pub slot_12: *const c_void,
+    #[doc(hidden)]
+    pub __slot_12: *const c_void,
     /// `MovementPostUpdateArbiter::vfunc_13` at 0x121bc10 (rtti, high); signature (low): `undefined vfunc_13(MovementPostUpdateArbiter * this, longlong * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `MovementPostUpdateArbiter::vfunc_14` at 0x121bd00 (rtti, high); signature (low): `undefined vfunc_14(MovementPostUpdateArbiter * this, longlong * param_1)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
     /// `MovementArbiter::vfunc_15` at 0x1220940 (rtti, medium); signature (low): `undefined1 vfunc_15(void)`
-    pub slot_15: *const c_void,
+    #[doc(hidden)]
+    pub __slot_15: *const c_void,
     /// `MovementArbiter::vfunc_16` at 0x1220950 (rtti, medium); signature (low): `undefined1 vfunc_16(void)`
-    pub slot_16: *const c_void,
+    #[doc(hidden)]
+    pub __slot_16: *const c_void,
     /// `MovementArbiter::vfunc_17` at 0x1220960 (rtti, medium); signature (low): `undefined vfunc_17(void)`
-    pub slot_17: *const c_void,
+    #[doc(hidden)]
+    pub __slot_17: *const c_void,
 }
 impl MovementPostUpdateArbiter_vtable {
     pub const ID: u64 = 246269;
@@ -7671,21 +8594,29 @@ pub struct MovementTweenerArbiter_vtable {
     /// `MovementTweenerArbiter::vfunc_9` at 0x1230e40 (rtti, high); signature (low): `undefined vfunc_9(void)`
     pub slot_9: *const c_void,
     /// `MovementArbiter::vfunc_10` at 0x12208f0 (rtti, medium); signature (low): `undefined vfunc_10(void)`
-    pub slot_10: *const c_void,
+    #[doc(hidden)]
+    pub __slot_10: *const c_void,
     /// `MovementArbiter::vfunc_11` at 0x1220900 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
+    #[doc(hidden)]
+    pub __slot_11: *const c_void,
     /// `MovementTweenerArbiter::vfunc_12` at 0x1230d50 (rtti, high); signature (high): `undefined vfunc_12(MovementTweenerArbiter * this)`
-    pub slot_12: *const c_void,
+    #[doc(hidden)]
+    pub __slot_12: *const c_void,
     /// `MovementTweenerArbiter::vfunc_13` at 0x12313e0 (rtti, high); signature (low): `undefined vfunc_13(MovementTweenerArbiter * this, longlong * param_1)`
-    pub slot_13: *const c_void,
+    #[doc(hidden)]
+    pub __slot_13: *const c_void,
     /// `MovementTweenerArbiter::vfunc_14` at 0x12315b0 (rtti, high); signature (low): `undefined vfunc_14(MovementTweenerArbiter * this, longlong * param_1)`
-    pub slot_14: *const c_void,
+    #[doc(hidden)]
+    pub __slot_14: *const c_void,
     /// `MovementTweenerArbiter::vfunc_15` at 0x1231110 (rtti, high); signature (low): `void * vfunc_15(MovementTweenerArbiter * this, longlong * param_1)`
-    pub slot_15: *const c_void,
+    #[doc(hidden)]
+    pub __slot_15: *const c_void,
     /// `MovementTweenerArbiter::vfunc_16` at 0x12312a0 (rtti, high); signature (low): `ulonglong vfunc_16(MovementTweenerArbiter * this, longlong * param_1)`
-    pub slot_16: *const c_void,
+    #[doc(hidden)]
+    pub __slot_16: *const c_void,
     /// `MovementTweenerArbiter::vfunc_17` at 0x12313c0 (rtti, high); signature (high): `undefined vfunc_17(MovementTweenerArbiter * this)`
-    pub slot_17: *const c_void,
+    #[doc(hidden)]
+    pub __slot_17: *const c_void,
 }
 impl MovementTweenerArbiter_vtable {
     pub const ID: u64 = 246723;
@@ -8379,35 +9310,50 @@ pub struct NiAVObject_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`; `UpdateControllers`: runs each controller's slot 39 when data->flags bit 0 is set; NiNode 0xee2420 also recurses into the children's slot 37 (high); semantic signature: `void (NiAVObject* this, NiUpdateData* data)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`; `AcceptVisitor`: calls v->slot1(this); NiNode 0xee2310 recurses into the children only when that returns true (medium); semantic signature: `void (NiAVObject* this, Visitor* v)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiAVObject::Slot39Recursive` at 0xee1300 (semantic, low); signature (low): `undefined Slot39Recursive(void)`; `Slot39Recursive`: no-op on NiAVObject; NiNode 0xee3010 forwards the argument to every child's slot 39 (low); semantic signature: `void (NiAVObject* this, void* arg)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`; `GetObjectByName`: this when this->name == *name (pointer compare), else null; NiNode 0xee23a0 then searches the children depth-first in array order (high); semantic signature: `NiAVObject* (NiAVObject* this, const BSFixedString* name)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiAVObject::SetSelectiveUpdateFlags` at 0xee0a60 (semantic, medium); signature (low): `undefined SetSelectiveUpdateFlags(NiAVObject * this, char * param_1, byte param_2, byte * param_3)`; `SetSelectiveUpdateFlags`: recomputes flags bit 1 (selected for update), bit 2 (update transforms) and bit 4 (rigid: set by NiAVObject, cleared by NiNode 0xee2e30) from the controllers and flag bit 7 (medium); semantic signature: `void (NiAVObject* this, bool* selectiveUpdate, bool updateTransforms, bool* rigid)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiAVObject::UpdateDownwardPass` at 0xee0b30 (semantic, high); signature (low): `undefined UpdateDownwardPass(NiAVObject * this, longlong param_1)`; `UpdateDownwardPass`: full update of the subtree: controllers (data bit 0), UpdateWorldData (slot 48), bound; NiNode 0xee24d0 runs slot 44 on every child and merges their bounds (unless flags bit 13) (high); semantic signature: `void (NiAVObject* this, NiUpdateData* data, u32 parentFlags)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiAVObject::UpdateSelectedDownwardPass` at 0xee0bb0 (semantic, high); signature (low): `undefined UpdateSelectedDownwardPass(NiAVObject * this, longlong param_1)`; `UpdateSelectedDownwardPass`: selective update: controllers only with flags bit 3, transforms only with flags bit 2 and data bit 1 clear; NiNode 0xee2680 visits only children with flags bit 1, through slot 46 for children with bit 4 (high); semantic signature: `void (NiAVObject* this, NiUpdateData* data, u32 parentFlags)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiAVObject::UpdateRigidDownwardPass` at 0xee0c90 (semantic, high); signature (low): `undefined UpdateRigidDownwardPass(NiAVObject * this, longlong param_1)`; `UpdateRigidDownwardPass`: as slot 45 for rigid subtrees: NiNode 0xee2a40 recurses with slot 46 into children with flags bit 1 and does not rebuild the bound (high); semantic signature: `void (NiAVObject* this, NiUpdateData* data, u32 parentFlags)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiAVObject::UpdateWorldBound` at 0xee1320 (semantic, high); signature (low): `undefined UpdateWorldBound(void)`; `UpdateWorldBound`: rebuilds worldBound: no-op on NiAVObject, union of the children on NiNode 0xee2920 (skipped with flags bit 13), the camera position on NiCamera 0xef1950 (high); semantic signature: `void (NiAVObject* this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`; `UpdateWorldData`: snapshots previousWorld once per render frame, then world = parent.world * local (MultiplyTransforms 0x3059a0), world = parent.world with flags bit 9, world = local without a parent, or the collision object's slot 38 when +0x40 is set (high); semantic signature: `void (NiAVObject* this, NiUpdateData* data)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`; `UpdateTransformsAndBound`: update without controllers: UpdateWorldData when flags bit 2, then UpdateWorldBound; NiNode 0xee2b70 recurses with slot 49 and merges bounds (medium); semantic signature: `void (NiAVObject* this, NiUpdateData* data)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`; `UpdateDownwardPassUnderParent`: temporarily sets parent, runs slot 44, clears parent (medium); semantic signature: `void (NiAVObject* this, NiNode* parent, NiUpdateData* data)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`; `UpdateUpwardPass`: asks the parent to rebuild its bound upward (parent slot 61) (high); semantic signature: `void (NiAVObject* this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiAVObject::vfunc_52` at 0xee0f60 (rtti, medium); signature (low): `undefined vfunc_52(void)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
 }
 impl NiAVObject_vtable {
     pub const ID: u64 = 237091;
@@ -8423,52 +9369,88 @@ impl NiAVObject_vtable {
     pub fn UpdateControllers(&self) -> Option<NiAVObject_vtable_UpdateControllers> {
         unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_UpdateControllers>>(self.slot_37) }
     }
-    pub const SLOT_AcceptVisitor: usize = 38;
-    pub const SLOT_Slot39Recursive: usize = 39;
-    pub const SLOT_GetObjectByName: usize = 42;
+    /// The slot's index on the running game; 38 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_AcceptVisitor() -> usize { slot_at!("NiAVObject", 0x0, 38) }
+    /// The slot's index on the running game; 39 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Slot39Recursive() -> usize { slot_at!("NiAVObject", 0x0, 39) }
+    /// The slot's index on the running game; 42 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetObjectByName() -> usize { slot_at!("NiAVObject", 0x0, 42) }
     /// Slot 42 as `NiAVObject_vtable_GetObjectByName`, `None` when the slot is null.
     #[must_use]
     pub fn GetObjectByName(&self) -> Option<NiAVObject_vtable_GetObjectByName> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_GetObjectByName>>(self.slot_42) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_GetObjectByName>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiAVObject", 0x0, 42))) }
     }
-    pub const SLOT_SetSelectiveUpdateFlags: usize = 43;
-    pub const SLOT_UpdateDownwardPass: usize = 44;
+    /// The slot's index on the running game; 43 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_SetSelectiveUpdateFlags() -> usize { slot_at!("NiAVObject", 0x0, 43) }
+    /// The slot's index on the running game; 44 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateDownwardPass() -> usize { slot_at!("NiAVObject", 0x0, 44) }
     /// Slot 44 as `NiAVObject_vtable_UpdateDownwardPass`, `None` when the slot is null.
     #[must_use]
     pub fn UpdateDownwardPass(&self) -> Option<NiAVObject_vtable_UpdateDownwardPass> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_UpdateDownwardPass>>(self.slot_44) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_UpdateDownwardPass>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiAVObject", 0x0, 44))) }
     }
-    pub const SLOT_UpdateSelectedDownwardPass: usize = 45;
+    /// The slot's index on the running game; 45 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateSelectedDownwardPass() -> usize { slot_at!("NiAVObject", 0x0, 45) }
     /// Slot 45 as `NiAVObject_vtable_UpdateSelectedDownwardPass`, `None` when the slot is null.
     #[must_use]
     pub fn UpdateSelectedDownwardPass(&self) -> Option<NiAVObject_vtable_UpdateSelectedDownwardPass> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_UpdateSelectedDownwardPass>>(self.slot_45) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_UpdateSelectedDownwardPass>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiAVObject", 0x0, 45))) }
     }
-    pub const SLOT_UpdateRigidDownwardPass: usize = 46;
+    /// The slot's index on the running game; 46 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateRigidDownwardPass() -> usize { slot_at!("NiAVObject", 0x0, 46) }
     /// Slot 46 as `NiAVObject_vtable_UpdateRigidDownwardPass`, `None` when the slot is null.
     #[must_use]
     pub fn UpdateRigidDownwardPass(&self) -> Option<NiAVObject_vtable_UpdateRigidDownwardPass> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_UpdateRigidDownwardPass>>(self.slot_46) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_UpdateRigidDownwardPass>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiAVObject", 0x0, 46))) }
     }
-    pub const SLOT_UpdateWorldBound: usize = 47;
+    /// The slot's index on the running game; 47 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateWorldBound() -> usize { slot_at!("NiAVObject", 0x0, 47) }
     /// Slot 47 as `NiAVObject_vtable_UpdateWorldBound`, `None` when the slot is null.
     #[must_use]
     pub fn UpdateWorldBound(&self) -> Option<NiAVObject_vtable_UpdateWorldBound> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_UpdateWorldBound>>(self.slot_47) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_UpdateWorldBound>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiAVObject", 0x0, 47))) }
     }
-    pub const SLOT_UpdateWorldData: usize = 48;
+    /// The slot's index on the running game; 48 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateWorldData() -> usize { slot_at!("NiAVObject", 0x0, 48) }
     /// Slot 48 as `NiAVObject_vtable_UpdateWorldData`, `None` when the slot is null.
     #[must_use]
     pub fn UpdateWorldData(&self) -> Option<NiAVObject_vtable_UpdateWorldData> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_UpdateWorldData>>(self.slot_48) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_UpdateWorldData>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiAVObject", 0x0, 48))) }
     }
-    pub const SLOT_UpdateTransformsAndBound: usize = 49;
-    pub const SLOT_UpdateDownwardPassUnderParent: usize = 50;
-    pub const SLOT_UpdateUpwardPass: usize = 51;
+    /// The slot's index on the running game; 49 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateTransformsAndBound() -> usize { slot_at!("NiAVObject", 0x0, 49) }
+    /// The slot's index on the running game; 50 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateDownwardPassUnderParent() -> usize { slot_at!("NiAVObject", 0x0, 50) }
+    /// The slot's index on the running game; 51 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateUpwardPass() -> usize { slot_at!("NiAVObject", 0x0, 51) }
     /// Slot 51 as `NiAVObject_vtable_UpdateUpwardPass`, `None` when the slot is null.
     #[must_use]
     pub fn UpdateUpwardPass(&self) -> Option<NiAVObject_vtable_UpdateUpwardPass> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_UpdateUpwardPass>>(self.slot_51) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiAVObject_vtable_UpdateUpwardPass>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiAVObject", 0x0, 51))) }
     }
 }
 /// `NiAVObject::CreateClone`, slot 23: allocates a copy (NiNode's version 0x128 bytes, NiCamera's 0x188, BSFadeNode's 0x158) (high).
@@ -9039,35 +10021,50 @@ pub struct NiAmbientLight_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiAVObject::Slot39Recursive` at 0xee1300 (semantic, low); signature (low): `undefined Slot39Recursive(void)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiAVObject::SetSelectiveUpdateFlags` at 0xee0a60 (semantic, medium); signature (low): `undefined SetSelectiveUpdateFlags(NiAVObject * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiAVObject::UpdateDownwardPass` at 0xee0b30 (semantic, high); signature (low): `undefined UpdateDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiAVObject::UpdateSelectedDownwardPass` at 0xee0bb0 (semantic, high); signature (low): `undefined UpdateSelectedDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiAVObject::UpdateRigidDownwardPass` at 0xee0c90 (semantic, high); signature (low): `undefined UpdateRigidDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiAVObject::UpdateWorldBound` at 0xee1320 (semantic, high); signature (low): `undefined UpdateWorldBound(void)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiAVObject::vfunc_52` at 0xee0f60 (rtti, medium); signature (low): `undefined vfunc_52(void)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
 }
 impl NiAmbientLight_vtable {
     pub const ID: u64 = 237413;
@@ -9257,53 +10254,77 @@ pub struct NiBSPNode_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiNode::vfunc_44` at 0xee24d0 (rtti, medium); signature (low): `undefined vfunc_44(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiNode::vfunc_45` at 0xee2680 (rtti, medium); signature (low): `undefined vfunc_45(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiNode::vfunc_46` at 0xee2a40 (rtti, medium); signature (low): `undefined vfunc_46(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiNode::vfunc_47` at 0xee2920 (rtti, medium); signature (high): `undefined vfunc_47(NiNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiBSPNode::vfunc_48` at 0xf10590 (rtti, high); signature (low): `undefined vfunc_48(NiBSPNode * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiBSPNode::vfunc_52` at 0xf10460 (rtti, high); signature (low): `undefined vfunc_52(NiBSPNode * this, longlong * param_1)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
 }
 impl NiBSPNode_vtable {
     pub const ID: u64 = 237419;
@@ -10905,53 +11926,77 @@ pub struct NiBillboardNode_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiNode::vfunc_44` at 0xee24d0 (rtti, medium); signature (low): `undefined vfunc_44(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiNode::vfunc_45` at 0xee2680 (rtti, medium); signature (low): `undefined vfunc_45(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiNode::vfunc_46` at 0xee2a40 (rtti, medium); signature (low): `undefined vfunc_46(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiBillboardNode::vfunc_47` at 0xf02ed0 (rtti, high); signature (high): `undefined vfunc_47(NiBillboardNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiBillboardNode::vfunc_48` at 0xf02f60 (rtti, high); signature (high): `undefined vfunc_48(NiBillboardNode * this)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiBillboardNode::vfunc_52` at 0xf041d0 (rtti, high); signature (low): `undefined vfunc_52(NiBillboardNode * this, longlong * param_1)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
 }
 impl NiBillboardNode_vtable {
     pub const ID: u64 = 196539;
@@ -12866,35 +13911,50 @@ pub struct NiCamera_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiAVObject::Slot39Recursive` at 0xee1300 (semantic, low); signature (low): `undefined Slot39Recursive(void)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiAVObject::SetSelectiveUpdateFlags` at 0xee0a60 (semantic, medium); signature (low): `undefined SetSelectiveUpdateFlags(NiAVObject * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiAVObject::UpdateDownwardPass` at 0xee0b30 (semantic, high); signature (low): `undefined UpdateDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiAVObject::UpdateSelectedDownwardPass` at 0xee0bb0 (semantic, high); signature (low): `undefined UpdateSelectedDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiAVObject::UpdateRigidDownwardPass` at 0xee0c90 (semantic, high); signature (low): `undefined UpdateRigidDownwardPass(NiAVObject * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiCamera::UpdateWorldBound` at 0xef1950 (semantic, high); signature (high): `undefined UpdateWorldBound(NiCamera * this)`; `UpdateWorldBound`: bound centre = world translation (high); semantic signature: `void (NiCamera* this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiCamera::UpdateWorldData` at 0xef1770 (semantic, high); signature (low): `undefined UpdateWorldData(NiCamera * this, longlong param_1)`; `UpdateWorldData`: NiAVObject::UpdateWorldData then UpdateWorldToCamera 0xef1310 (high); semantic signature: `void (NiCamera* this, NiUpdateData* data)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiAVObject::vfunc_52` at 0xee0f60 (rtti, medium); signature (low): `undefined vfunc_52(void)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
 }
 impl NiCamera_vtable {
     pub const ID: u64 = 237191;
@@ -12946,17 +14006,23 @@ impl NiCamera_vtable {
     pub fn IsEqual(&self) -> Option<NiCamera_vtable_IsEqual> {
         unsafe { core::mem::transmute::<*const c_void, Option<NiCamera_vtable_IsEqual>>(self.slot_28) }
     }
-    pub const SLOT_UpdateWorldBound: usize = 47;
+    /// The slot's index on the running game; 47 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateWorldBound() -> usize { slot_at!("NiCamera", 0x0, 47) }
     /// Slot 47 as `NiCamera_vtable_UpdateWorldBound`, `None` when the slot is null.
     #[must_use]
     pub fn UpdateWorldBound(&self) -> Option<NiCamera_vtable_UpdateWorldBound> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiCamera_vtable_UpdateWorldBound>>(self.slot_47) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiCamera_vtable_UpdateWorldBound>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiCamera", 0x0, 47))) }
     }
-    pub const SLOT_UpdateWorldData: usize = 48;
+    /// The slot's index on the running game; 48 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateWorldData() -> usize { slot_at!("NiCamera", 0x0, 48) }
     /// Slot 48 as `NiCamera_vtable_UpdateWorldData`, `None` when the slot is null.
     #[must_use]
     pub fn UpdateWorldData(&self) -> Option<NiCamera_vtable_UpdateWorldData> {
-        unsafe { core::mem::transmute::<*const c_void, Option<NiCamera_vtable_UpdateWorldData>>(self.slot_48) }
+        unsafe { core::mem::transmute::<*const c_void, Option<NiCamera_vtable_UpdateWorldData>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("NiCamera", 0x0, 48))) }
     }
 }
 /// `NiCamera::Destroy`, slot 0: NiAVObject::dtor, frees 0x188 when flags & 1 (high).
@@ -13157,733 +14223,5 @@ pub struct NiCollisionData_vtable {
 }
 impl NiCollisionData_vtable {
     pub const ID: u64 = 237495;
-}
-
-/// `NiCollisionObject::vftable` at 0x1b4af80, id 255341 (rtti, high); 42 slots.
-#[repr(C)]
-pub struct NiCollisionObject_vtable {
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `NiCollisionObject::vfunc_2` at 0x156b020 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
-    pub slot_12: *const c_void,
-    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `NiAVObject::CreateClone` at 0xedc740 (semantic, high); signature (untiered): `NiObject * CreateClone(NiAVObject * this)`
-    pub slot_23: *const c_void,
-    /// `NiCollisionObject::vfunc_24` at 0x156ad70 (rtti, high); signature (low): `undefined vfunc_24(NiCollisionObject * this, longlong param_1)`
-    pub slot_24: *const c_void,
-    /// `NiCollisionObject::vfunc_25` at 0x156ada0 (rtti, high); signature (low): `undefined vfunc_25(NiCollisionObject * this, longlong param_1)`
-    pub slot_25: *const c_void,
-    /// `NiCollisionObject::vfunc_26` at 0x156ade0 (rtti, high); signature (low): `undefined1 vfunc_26(NiCollisionObject * this, longlong * param_1)`
-    pub slot_26: *const c_void,
-    /// `NiCollisionObject::vfunc_27` at 0x156ae30 (rtti, high); signature (low): `undefined vfunc_27(NiCollisionObject * this, longlong * param_1)`
-    pub slot_27: *const c_void,
-    /// `NiCollisionObject::vfunc_28` at 0x156ae70 (rtti, high); signature (low): `undefined8 vfunc_28(NiCollisionObject * this, longlong * param_1)`
-    pub slot_28: *const c_void,
-    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
-    pub slot_29: *const c_void,
-    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
-    pub slot_30: *const c_void,
-    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
-    pub slot_31: *const c_void,
-    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
-    pub slot_32: *const c_void,
-    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
-    pub slot_33: *const c_void,
-    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
-    pub slot_34: *const c_void,
-    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
-    pub slot_35: *const c_void,
-    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
-    pub slot_36: *const c_void,
-    /// `NiCollisionObject::vfunc_37` at 0x156af80 (rtti, high); signature (low): `undefined vfunc_37(NiCollisionObject * this, longlong param_1)`
-    pub slot_37: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_38: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_39: *const c_void,
-    /// `NiCollisionObject::vfunc_40` at 0x2fa2c0 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
-    /// `NiCollisionObject::vfunc_41` at 0x2f9e90 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
-}
-impl NiCollisionObject_vtable {
-    pub const ID: u64 = 255341;
-}
-
-/// `NiCollisionTraversals::IFindIntersections::vftable` at 0x1a50a70, id 237492 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct NiCollisionTraversals__IFindIntersections_vtable {
-    /// `NiCollisionTraversals::IFindIntersections::vdtor` at 0xf22f30 (layout_inference, medium); signature (low): `IFindIntersections * vdtor(IFindIntersections * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_2: *const c_void,
-}
-impl NiCollisionTraversals__IFindIntersections_vtable {
-    pub const ID: u64 = 237492;
-}
-
-/// `NiColorData::vftable` at 0x181fb48, id 190023 (rtti, high); 37 slots.
-#[repr(C)]
-pub struct NiColorData_vtable {
-    /// `NiColorData::vdtor` at 0x2a8d70 (slot_propagation, medium); signature (low): `NiColorData * vdtor(NiColorData * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `NiColorData::vfunc_2` at 0x2a8e50 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
-    pub slot_12: *const c_void,
-    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `NiAVObject::CreateClone` at 0xedc740 (semantic, high); signature (untiered): `NiObject * CreateClone(NiAVObject * this)`
-    pub slot_23: *const c_void,
-    /// `NiColorData::vfunc_24` at 0xf61c00 (rtti, high); signature (low): `undefined vfunc_24(NiColorData * this, longlong param_1)`
-    pub slot_24: *const c_void,
-    /// `NiColorData::vfunc_25` at 0xf61cc0 (rtti, high); signature (untiered): `undefined vfunc_25(void)`
-    pub slot_25: *const c_void,
-    /// `NiColorData::vfunc_26` at 0xf61cd0 (rtti, high); signature (untiered): `undefined vfunc_26(NiColorData * this, longlong * param_1)`
-    pub slot_26: *const c_void,
-    /// `NiColorData::vfunc_27` at 0xf61ce0 (rtti, high); signature (low): `undefined vfunc_27(NiColorData * this, longlong param_1)`
-    pub slot_27: *const c_void,
-    /// `NiColorData::vfunc_28` at 0xf61da0 (rtti, high); signature (low): `undefined8 vfunc_28(NiColorData * this, longlong * param_1)`
-    pub slot_28: *const c_void,
-    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
-    pub slot_29: *const c_void,
-    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
-    pub slot_30: *const c_void,
-    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
-    pub slot_31: *const c_void,
-    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
-    pub slot_32: *const c_void,
-    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
-    pub slot_33: *const c_void,
-    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
-    pub slot_34: *const c_void,
-    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
-    pub slot_35: *const c_void,
-    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
-    pub slot_36: *const c_void,
-}
-impl NiColorData_vtable {
-    pub const ID: u64 = 190023;
-}
-
-/// `NiColorExtraData::vftable` at 0x1a4d288, id 237421 (rtti, high); 39 slots.
-#[repr(C)]
-pub struct NiColorExtraData_vtable {
-    /// `NiColorExtraData::vdtor` at 0xf10d50 (layout_inference, medium); signature (low): `NiColorExtraData * vdtor(NiColorExtraData * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `NiColorExtraData::vfunc_2` at 0xf10d90 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
-    pub slot_12: *const c_void,
-    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `NiColorExtraData::vfunc_23` at 0xf108f0 (rtti, high); signature (low): `NiExtraData * vfunc_23(NiColorExtraData * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_23: *const c_void,
-    /// `NiColorExtraData::vfunc_24` at 0xf10a10 (rtti, high); signature (low): `undefined vfunc_24(NiColorExtraData * this, longlong param_1)`
-    pub slot_24: *const c_void,
-    /// `NiColorExtraData::vfunc_25` at 0xf10a50 (rtti, high); signature (untiered): `undefined vfunc_25(void)`
-    pub slot_25: *const c_void,
-    /// `NiColorExtraData::vfunc_26` at 0xf10a60 (rtti, high); signature (untiered): `undefined8 vfunc_26(NiColorExtraData * this, longlong * param_1)`
-    pub slot_26: *const c_void,
-    /// `NiColorExtraData::vfunc_27` at 0xf10a70 (rtti, high); signature (low): `undefined vfunc_27(NiColorExtraData * this, longlong param_1)`
-    pub slot_27: *const c_void,
-    /// `NiColorExtraData::vfunc_28` at 0xf10ab0 (rtti, high); signature (low): `undefined1 vfunc_28(NiColorExtraData * this, longlong param_1)`
-    pub slot_28: *const c_void,
-    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
-    pub slot_29: *const c_void,
-    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
-    pub slot_30: *const c_void,
-    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
-    pub slot_31: *const c_void,
-    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
-    pub slot_32: *const c_void,
-    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
-    pub slot_33: *const c_void,
-    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
-    pub slot_34: *const c_void,
-    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
-    pub slot_35: *const c_void,
-    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
-    pub slot_36: *const c_void,
-    /// `NiExtraData::IsStreamable` at 0xef9b60 (semantic, medium); signature (low): `undefined1 IsStreamable(void)`
-    pub slot_37: *const c_void,
-    /// `NiExtraData::Slot38ReturnsTrue` at 0xef9b70 (semantic, low); signature (low): `undefined1 Slot38ReturnsTrue(void)`
-    pub slot_38: *const c_void,
-}
-impl NiColorExtraData_vtable {
-    pub const ID: u64 = 237421;
-}
-
-/// `NiColorExtraDataController::vftable` at 0x1a58d60, id 237733 (rtti, high); 61 slots.
-#[repr(C)]
-pub struct NiColorExtraDataController_vtable {
-    /// `NiColorExtraDataController::vdtor` at 0xf7c480 (slot_propagation, medium); signature (low): `NiColorExtraDataController * vdtor(NiColorExtraDataController * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `NiColorExtraDataController::vfunc_2` at 0xf7c4c0 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
-    pub slot_12: *const c_void,
-    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `NiColorExtraDataController::vfunc_23` at 0xf7bf00 (rtti, high); signature (low): `NiExtraDataController * vfunc_23(NiColorExtraDataController * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_23: *const c_void,
-    /// `NiColorExtraDataController::vfunc_24` at 0xf7bfe0 (rtti, high); signature (untiered): `undefined vfunc_24(NiColorExtraDataController * this, longlong param_1)`
-    pub slot_24: *const c_void,
-    /// `NiColorExtraDataController::vfunc_25` at 0xf7bff0 (rtti, high); signature (untiered): `undefined vfunc_25(NiColorExtraDataController * this, longlong param_1)`
-    pub slot_25: *const c_void,
-    /// `NiColorExtraDataController::vfunc_26` at 0xf7c000 (rtti, high); signature (untiered): `undefined1 vfunc_26(NiColorExtraDataController * this, longlong * param_1)`
-    pub slot_26: *const c_void,
-    /// `NiColorExtraDataController::vfunc_27` at 0xf7c010 (rtti, high); signature (untiered): `undefined vfunc_27(NiColorExtraDataController * this, longlong * param_1)`
-    pub slot_27: *const c_void,
-    /// `NiColorExtraDataController::vfunc_28` at 0xf7c020 (rtti, high); signature (untiered): `ulonglong vfunc_28(NiColorExtraDataController * this, longlong * param_1)`
-    pub slot_28: *const c_void,
-    /// `NiExtraDataController::vfunc_29` at 0xf97060 (rtti, medium); signature (low): `undefined vfunc_29(NiExtraDataController * this, longlong param_1)`
-    pub slot_29: *const c_void,
-    /// `NiExtraDataController::vfunc_30` at 0xf97180 (rtti, medium); signature (high): `undefined vfunc_30(NiExtraDataController * this)`
-    pub slot_30: *const c_void,
-    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
-    pub slot_31: *const c_void,
-    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
-    pub slot_32: *const c_void,
-    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
-    pub slot_33: *const c_void,
-    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
-    pub slot_34: *const c_void,
-    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
-    pub slot_35: *const c_void,
-    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
-    pub slot_36: *const c_void,
-    /// `NiTimeController::vfunc_37` at 0xef8320 (rtti, medium); signature (low): `undefined vfunc_37(NiTimeController * this, undefined4 param_2)`
-    pub slot_37: *const c_void,
-    /// `NiTimeController::vfunc_38` at 0xef8340 (rtti, medium); signature (high): `undefined vfunc_38(NiTimeController * this)`
-    pub slot_38: *const c_void,
-    /// `NiColorExtraDataController::vfunc_39` at 0xf7c110 (rtti, high); signature (low): `undefined vfunc_39(NiColorExtraDataController * this, float * param_1)`
-    pub slot_39: *const c_void,
-    /// `NiExtraDataController::vfunc_40` at 0xf96fc0 (rtti, medium); signature (low): `undefined vfunc_40(NiExtraDataController * this, longlong param_1)`
-    pub slot_40: *const c_void,
-    /// `NiTimeController::vfunc_41` at 0x305d80 (rtti, medium); signature (low): `undefined1 vfunc_41(void)`
-    pub slot_41: *const c_void,
-    /// `NiTimeController::vfunc_42` at 0x305d90 (rtti, medium); signature (low): `undefined1 vfunc_42(void)`
-    pub slot_42: *const c_void,
-    /// `NiTimeController::vfunc_43` at 0xef86d0 (rtti, medium); signature (medium): `float vfunc_43(NiTimeController * this, float param_1)`
-    pub slot_43: *const c_void,
-    /// `NiTimeController::vfunc_44` at 0xef88f0 (rtti, medium); signature (low): `undefined vfunc_44(void)`
-    pub slot_44: *const c_void,
-    /// `NiTimeController::vfunc_45` at 0x305d70 (rtti, medium); signature (low): `undefined1 vfunc_45(void)`
-    pub slot_45: *const c_void,
-    /// `NiSingleInterpController::vfunc_46` at 0xf63140 (rtti, medium); signature (high): `undefined vfunc_46(NiSingleInterpController * this)`
-    pub slot_46: *const c_void,
-    /// `NiSingleInterpController::vfunc_47` at 0xf62fc0 (rtti, medium); signature (low): `undefined8 vfunc_47(void)`
-    pub slot_47: *const c_void,
-    /// `NiSingleInterpController::vfunc_48` at 0xf62fd0 (rtti, medium); signature (low): `undefined8 vfunc_48(void)`
-    pub slot_48: *const c_void,
-    /// `NiSingleInterpController::vfunc_49` at 0xf62fe0 (rtti, medium); signature (low): `undefined8 vfunc_49(void)`
-    pub slot_49: *const c_void,
-    /// `NiSingleInterpController::vfunc_50` at 0xf62ff0 (rtti, medium); signature (low): `undefined2 vfunc_50(NiSingleInterpController * this, longlong * param_1)`
-    pub slot_50: *const c_void,
-    /// `NiSingleInterpController::vfunc_51` at 0xf63010 (rtti, medium); signature (high): `undefined8 vfunc_51(NiSingleInterpController * this)`
-    pub slot_51: *const c_void,
-    /// `NiSingleInterpController::vfunc_52` at 0xf63020 (rtti, medium); signature (low): `undefined vfunc_52(NiSingleInterpController * this, longlong * param_1)`
-    pub slot_52: *const c_void,
-    /// `NiSingleInterpController::vfunc_53` at 0xf63060 (rtti, medium); signature (high): `undefined vfunc_53(NiSingleInterpController * this)`
-    pub slot_53: *const c_void,
-    /// `NiExtraDataController::vfunc_54` at 0xf971f0 (rtti, medium); signature (high): `undefined8 vfunc_54(NiExtraDataController * this)`
-    pub slot_54: *const c_void,
-    /// `NiColorExtraDataController::vfunc_55` at 0xf7c200 (rtti, high); signature (low): `NiColorInterpolator * vfunc_55(NiColorExtraDataController * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_55: *const c_void,
-    /// `NiColorExtraDataController::vfunc_56` at 0xf7c280 (rtti, high); signature (low): `undefined vfunc_56(NiColorExtraDataController * this, longlong * param_1)`
-    pub slot_56: *const c_void,
-    /// `NiColorExtraDataController::vfunc_57` at 0xf7c300 (rtti, high); signature (low): `NiBlendColorInterpolator * vfunc_57(NiColorExtraDataController * this, undefined8 param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, byte param_5)`
-    pub slot_57: *const c_void,
-    /// `NiSingleInterpController::vfunc_58` at 0xf630b0 (rtti, medium); signature (high): `undefined vfunc_58(NiSingleInterpController * this)`
-    pub slot_58: *const c_void,
-    /// `NiColorExtraDataController::vfunc_59` at 0xf7c3b0 (rtti, high); signature (low): `undefined vfunc_59(NiColorExtraDataController * this, longlong * param_1)`
-    pub slot_59: *const c_void,
-    /// `NiExtraDataController::vfunc_60` at 0xf972a0 (rtti, medium); signature (low): `undefined8 vfunc_60(NiExtraDataController * this, longlong * param_1)`
-    pub slot_60: *const c_void,
-}
-impl NiColorExtraDataController_vtable {
-    pub const ID: u64 = 237733;
-}
-
-/// `NiColorInterpolator::vftable` at 0x1a53958, id 237593 (rtti, high); 64 slots.
-#[repr(C)]
-pub struct NiColorInterpolator_vtable {
-    /// `NiColorInterpolator::vdtor` at 0xf62d10 (slot_propagation, medium); signature (low): `NiColorInterpolator * vdtor(NiColorInterpolator * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `NiColorInterpolator::vfunc_2` at 0xf62d80 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
-    pub slot_12: *const c_void,
-    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `NiColorInterpolator::vfunc_23` at 0xf622e0 (rtti, high); signature (low): `NiKeyBasedInterpolator * vfunc_23(NiColorInterpolator * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_23: *const c_void,
-    /// `NiColorInterpolator::vfunc_24` at 0xf62470 (rtti, high); signature (low): `undefined vfunc_24(NiColorInterpolator * this, longlong param_1)`
-    pub slot_24: *const c_void,
-    /// `NiColorInterpolator::vfunc_25` at 0xf624e0 (rtti, high); signature (untiered): `undefined vfunc_25(void)`
-    pub slot_25: *const c_void,
-    /// `NiColorInterpolator::vfunc_26` at 0xf624f0 (rtti, high); signature (low): `undefined1 vfunc_26(NiColorInterpolator * this, longlong * param_1)`
-    pub slot_26: *const c_void,
-    /// `NiColorInterpolator::vfunc_27` at 0xf62540 (rtti, high); signature (low): `undefined vfunc_27(NiColorInterpolator * this, longlong * param_1)`
-    pub slot_27: *const c_void,
-    /// `NiColorInterpolator::vfunc_28` at 0xf62580 (rtti, high); signature (low): `undefined8 vfunc_28(NiColorInterpolator * this, longlong * param_1)`
-    pub slot_28: *const c_void,
-    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
-    pub slot_29: *const c_void,
-    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
-    pub slot_30: *const c_void,
-    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
-    pub slot_31: *const c_void,
-    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
-    pub slot_32: *const c_void,
-    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
-    pub slot_33: *const c_void,
-    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
-    pub slot_34: *const c_void,
-    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
-    pub slot_35: *const c_void,
-    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
-    pub slot_36: *const c_void,
-    /// `NiColorInterpolator::vfunc_37` at 0xf62db0 (rtti, high); signature (untiered): `undefined1 vfunc_37(void)`
-    pub slot_37: *const c_void,
-    /// `NiColorInterpolator::vfunc_38` at 0xf62790 (rtti, high); signature (low): `undefined8 vfunc_38(NiColorInterpolator * this, float param_1, undefined8 param_2, undefined8 * param_3)`
-    pub slot_38: *const c_void,
-    /// `NiColorInterpolator::vfunc_39` at 0xf62da0 (rtti, high); signature (untiered): `undefined1 vfunc_39(void)`
-    pub slot_39: *const c_void,
-    /// `NiColorInterpolator::vfunc_40` at 0xf62dc0 (rtti, high); signature (untiered): `undefined1 vfunc_40(void)`
-    pub slot_40: *const c_void,
-    /// `NiColorInterpolator::vfunc_41` at 0xf62d90 (rtti, high); signature (untiered): `undefined1 vfunc_41(void)`
-    pub slot_41: *const c_void,
-    /// `NiColorInterpolator::vfunc_42` at 0xf62dd0 (rtti, high); signature (untiered): `undefined1 vfunc_42(void)`
-    pub slot_42: *const c_void,
-    /// `NiInterpolator::vfunc_43` at 0xf6cc80 (rtti, medium); signature (low): `undefined1 vfunc_43(void)`
-    pub slot_43: *const c_void,
-    /// `NiInterpolator::vfunc_44` at 0xf6cc90 (rtti, medium); signature (low): `undefined1 vfunc_44(void)`
-    pub slot_44: *const c_void,
-    /// `NiInterpolator::vfunc_45` at 0xf6cca0 (rtti, medium); signature (low): `undefined1 vfunc_45(void)`
-    pub slot_45: *const c_void,
-    /// `NiInterpolator::vfunc_46` at 0xf6ccb0 (rtti, medium); signature (low): `undefined1 vfunc_46(void)`
-    pub slot_46: *const c_void,
-    /// `NiColorInterpolator::vfunc_47` at 0xf628c0 (rtti, high); signature (low): `undefined1 vfunc_47(void)`
-    pub slot_47: *const c_void,
-    /// `NiInterpolator::vfunc_48` at 0xf6ccd0 (rtti, medium); signature (low): `undefined1 vfunc_48(void)`
-    pub slot_48: *const c_void,
-    /// `NiColorInterpolator::vfunc_49` at 0xf62a10 (rtti, high); signature (high): `undefined vfunc_49(NiColorInterpolator * this)`
-    pub slot_49: *const c_void,
-    /// `NiKeyBasedInterpolator::vfunc_50` at 0xf6e870 (rtti, medium); signature (low): `undefined vfunc_50(NiKeyBasedInterpolator * this, float * param_1, float * param_2)`
-    pub slot_50: *const c_void,
-    /// `NiColorInterpolator::vfunc_51` at 0xf62b50 (rtti, high); signature (low): `undefined vfunc_51(NiColorInterpolator * this, float param_2, undefined4 param_3)`
-    pub slot_51: *const c_void,
-    /// `NiColorInterpolator::vfunc_52` at 0xf62b70 (rtti, high); signature (low): `longlong * vfunc_52(NiColorInterpolator * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_52: *const c_void,
-    /// `NiInterpolator::vfunc_53` at 0xf6cd40 (rtti, medium); signature (low): `undefined1 vfunc_53(void)`
-    pub slot_53: *const c_void,
-    /// `NiInterpolator::vfunc_54` at 0xf6cd50 (rtti, medium); signature (low): `undefined1 vfunc_54(void)`
-    pub slot_54: *const c_void,
-    /// `NiInterpolator::vfunc_55` at 0xf6cd60 (rtti, medium); signature (low): `undefined1 vfunc_55(void)`
-    pub slot_55: *const c_void,
-    /// `NiInterpolator::vfunc_56` at 0xf5d5e0 (rtti, medium); signature (low): `undefined8 vfunc_56(void)`
-    pub slot_56: *const c_void,
-    /// `NiColorInterpolator::vfunc_57` at 0xf62920 (rtti, high); signature (low): `undefined8 vfunc_57(void)`
-    pub slot_57: *const c_void,
-    /// `NiColorInterpolator::vfunc_58` at 0xf62930 (rtti, high); signature (high): `undefined4 vfunc_58(NiColorInterpolator * this)`
-    pub slot_58: *const c_void,
-    /// `NiColorInterpolator::vfunc_59` at 0xf62950 (rtti, high); signature (high): `undefined4 vfunc_59(NiColorInterpolator * this)`
-    pub slot_59: *const c_void,
-    /// `NiColorInterpolator::vfunc_60` at 0xf62970 (rtti, high); signature (low): `undefined8 vfunc_60(void)`
-    pub slot_60: *const c_void,
-    /// `NiColorInterpolator::vfunc_61` at 0xf62980 (rtti, high); signature (high): `undefined8 vfunc_61(NiColorInterpolator * this)`
-    pub slot_61: *const c_void,
-    /// `NiColorInterpolator::vfunc_62` at 0xf629a0 (rtti, high); signature (high): `undefined1 vfunc_62(NiColorInterpolator * this)`
-    pub slot_62: *const c_void,
-    /// `NiColorInterpolator::vfunc_63` at 0xf629c0 (rtti, high); signature (high): `undefined1 vfunc_63(NiColorInterpolator * this)`
-    pub slot_63: *const c_void,
-}
-impl NiColorInterpolator_vtable {
-    pub const ID: u64 = 237593;
-}
-
-/// `NiControllerManager::vftable` at 0x1a51d70, id 237541 (rtti, high); 48 slots.
-#[repr(C)]
-pub struct NiControllerManager_vtable {
-    /// `NiControllerManager::vdtor` at 0xf53380 (slot_propagation, medium); signature (low): `NiControllerManager * vdtor(NiControllerManager * this, ulonglong param_1, longlong param_2, undefined * param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `NiControllerManager::vfunc_2` at 0xf53970 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
-    pub slot_12: *const c_void,
-    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `NiControllerManager::vfunc_23` at 0xf4f100 (rtti, high); signature (low): `ulonglong vfunc_23(NiControllerManager * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_23: *const c_void,
-    /// `NiControllerManager::vfunc_24` at 0xf4f360 (rtti, high); signature (low): `undefined vfunc_24(NiControllerManager * this, longlong param_1)`
-    pub slot_24: *const c_void,
-    /// `NiControllerManager::vfunc_25` at 0xf4f420 (rtti, high); signature (low): `undefined vfunc_25(NiControllerManager * this, longlong param_1)`
-    pub slot_25: *const c_void,
-    /// `NiControllerManager::vfunc_26` at 0xf4f490 (rtti, high); signature (low): `undefined1 vfunc_26(NiControllerManager * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_26: *const c_void,
-    /// `NiControllerManager::vfunc_27` at 0xf4f680 (rtti, high); signature (low): `undefined vfunc_27(NiControllerManager * this, longlong * param_1)`
-    pub slot_27: *const c_void,
-    /// `NiControllerManager::vfunc_28` at 0xf4f760 (rtti, high); signature (low): `ulonglong vfunc_28(NiControllerManager * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_28: *const c_void,
-    /// `NiControllerManager::vfunc_29` at 0xf523e0 (rtti, high); signature (low): `undefined vfunc_29(NiControllerManager * this, longlong param_1, undefined * param_2, undefined * param_3)`
-    pub slot_29: *const c_void,
-    /// `NiControllerManager::vfunc_30` at 0xf527f0 (rtti, high); signature (high): `undefined vfunc_30(NiControllerManager * this)`
-    pub slot_30: *const c_void,
-    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
-    pub slot_31: *const c_void,
-    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
-    pub slot_32: *const c_void,
-    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
-    pub slot_33: *const c_void,
-    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
-    pub slot_34: *const c_void,
-    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
-    pub slot_35: *const c_void,
-    /// `NiControllerManager::vfunc_36` at 0xf53980 (rtti, high); signature (high): `NiControllerManager * vfunc_36(NiControllerManager * this)`
-    pub slot_36: *const c_void,
-    /// `NiControllerManager::vfunc_37` at 0xf53f30 (rtti, high); signature (low): `undefined vfunc_37(void)`
-    pub slot_37: *const c_void,
-    /// `NiControllerManager::vfunc_38` at 0xf53f50 (rtti, high); signature (low): `undefined vfunc_38(void)`
-    pub slot_38: *const c_void,
-    /// `NiControllerManager::vfunc_39` at 0xf4fe10 (rtti, high); signature (low): `undefined vfunc_39(NiControllerManager * this, float * param_1)`
-    pub slot_39: *const c_void,
-    /// `NiControllerManager::vfunc_40` at 0xf53f20 (rtti, high); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
-    /// `NiTimeController::vfunc_41` at 0x305d80 (rtti, medium); signature (low): `undefined1 vfunc_41(void)`
-    pub slot_41: *const c_void,
-    /// `NiTimeController::vfunc_42` at 0x305d90 (rtti, medium); signature (low): `undefined1 vfunc_42(void)`
-    pub slot_42: *const c_void,
-    /// `NiTimeController::vfunc_43` at 0xef86d0 (rtti, medium); signature (medium): `float vfunc_43(NiTimeController * this, float param_1)`
-    pub slot_43: *const c_void,
-    /// `NiTimeController::vfunc_44` at 0xef88f0 (rtti, medium); signature (low): `undefined vfunc_44(void)`
-    pub slot_44: *const c_void,
-    /// `NiTimeController::vfunc_45` at 0x305d70 (rtti, medium); signature (low): `undefined1 vfunc_45(void)`
-    pub slot_45: *const c_void,
-    /// `NiControllerManager::vfunc_46` at 0xf52b70 (rtti, high); signature (high): `undefined * vfunc_46(NiControllerManager * this)`
-    pub slot_46: *const c_void,
-    /// `NiControllerManager::vfunc_47` at 0xf53f40 (rtti, high); signature (low): `undefined vfunc_47(void)`
-    pub slot_47: *const c_void,
-}
-impl NiControllerManager_vtable {
-    pub const ID: u64 = 237541;
-}
-
-/// `NiControllerSequence::vftable` at 0x1a525c8, id 237554 (rtti, high); 38 slots.
-#[repr(C)]
-pub struct NiControllerSequence_vtable {
-    /// `NiControllerSequence::vdtor` at 0xf5b4e0 (slot_propagation, medium); signature (low): `NiControllerSequence * vdtor(NiControllerSequence * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
-    pub slot_1: *const c_void,
-    /// `NiControllerSequence::vfunc_2` at 0xf5b690 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
-    pub slot_12: *const c_void,
-    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `NiControllerSequence::vfunc_23` at 0xf53f60 (rtti, high); signature (low): `NiControllerSequence * vfunc_23(NiControllerSequence * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_23: *const c_void,
-    /// `NiControllerSequence::vfunc_24` at 0xf544d0 (rtti, medium); signature (low): `undefined vfunc_24(NiControllerSequence * this, longlong param_1)`
-    pub slot_24: *const c_void,
-    /// `NiControllerSequence::vfunc_25` at 0xf549f0 (rtti, medium); signature (low): `undefined vfunc_25(NiControllerSequence * this, longlong param_1)`
-    pub slot_25: *const c_void,
-    /// `NiControllerSequence::vfunc_26` at 0xf54af0 (rtti, medium); signature (low): `undefined1 vfunc_26(NiControllerSequence * this, longlong * param_1)`
-    pub slot_26: *const c_void,
-    /// `NiControllerSequence::vfunc_27` at 0xf54c50 (rtti, medium); signature (low): `undefined vfunc_27(NiControllerSequence * this, longlong * param_1)`
-    pub slot_27: *const c_void,
-    /// `NiControllerSequence::vfunc_28` at 0xf54f40 (rtti, medium); signature (low): `ulonglong vfunc_28(NiControllerSequence * this, longlong * param_1)`
-    pub slot_28: *const c_void,
-    /// `NiControllerSequence::vfunc_29` at 0xf58b80 (rtti, medium); signature (low): `undefined vfunc_29(NiControllerSequence * this, longlong param_1)`
-    pub slot_29: *const c_void,
-    /// `NiControllerSequence::vfunc_30` at 0xf58fb0 (rtti, medium); signature (low): `undefined vfunc_30(NiControllerSequence * this, undefined8 param_1)`
-    pub slot_30: *const c_void,
-    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
-    pub slot_31: *const c_void,
-    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
-    pub slot_32: *const c_void,
-    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
-    pub slot_33: *const c_void,
-    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
-    pub slot_34: *const c_void,
-    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
-    pub slot_35: *const c_void,
-    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
-    pub slot_36: *const c_void,
-    /// `NiControllerSequence::vfunc_37` at 0xf57ed0 (rtti, high); signature (low): `undefined8 vfunc_37(NiControllerSequence * this, float param_1, byte param_2)`
-    pub slot_37: *const c_void,
-}
-impl NiControllerSequence_vtable {
-    pub const ID: u64 = 237554;
 }
 

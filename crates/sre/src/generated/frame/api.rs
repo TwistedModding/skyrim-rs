@@ -188,6 +188,26 @@ impl crate::BSBatchRenderer {
     pub fn buckets_ptr(&self) -> *mut crate::BSTArray { Self::__member_buckets(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_field_100(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSBatchRenderer.field_100", 0x100, u64) } }
+    /// `BSBatchRenderer::field_100`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn field_100(&self) -> u64 { unsafe { Self::__member_field_100(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_100(&mut self, value: u64) { unsafe { Self::__member_field_100(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_100_ptr(&self) -> *mut u64 { Self::__member_field_100(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_F8(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSBatchRenderer.field_F8", 0xF8, u64) } }
+    /// `BSBatchRenderer::field_F8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn field_F8(&self) -> u64 { unsafe { Self::__member_field_F8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_F8(&mut self, value: u64) { unsafe { Self::__member_field_F8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_F8_ptr(&self) -> *mut u64 { Self::__member_field_F8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_firstTechnique(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSBatchRenderer.firstTechnique", 0x50, u32) } }
     /// `BSBatchRenderer::firstTechnique`, at +0x50 on 1.7.104.
     #[inline]
@@ -290,7 +310,7 @@ impl crate::BSFadeNode {
     /// # Safety
     /// The pass rates the signature low.
     #[inline]
-    pub unsafe fn slot62_returns_zero(&self) -> u32 { unsafe { virtual_function!(self, 62, (*const Self) -> u32)(core::ptr::from_ref(self)) } }
+    pub unsafe fn slot62_returns_zero(&self) -> u32 { unsafe { virtual_function!(self, "BSFadeNode", 0x0, 62, (*const Self) -> u32)(core::ptr::from_ref(self)) } }
     /// `BSFadeNode::Slot63ReturnsZero`, vtable slot 63: returns 0
     ///
     /// Semantic, frame pass, low; called through the object's vtable.
@@ -299,7 +319,7 @@ impl crate::BSFadeNode {
     /// # Safety
     /// The pass rates the signature low.
     #[inline]
-    pub unsafe fn slot63_returns_zero(&self) -> u32 { unsafe { virtual_function!(self, 63, (*const Self) -> u32)(core::ptr::from_ref(self)) } }
+    pub unsafe fn slot63_returns_zero(&self) -> u32 { unsafe { virtual_function!(self, "BSFadeNode", 0x0, 63, (*const Self) -> u32)(core::ptr::from_ref(self)) } }
     /// `BSFadeNode::ComputeDistanceFade`: distance from the bound centre to the camera and the fade from fadeStart/fadeEnd
     ///
     /// Semantic, frame pass, medium; ledger semantic evidence, name medium; id 105506, rva 0x14e7120.
@@ -317,6 +337,26 @@ impl crate::BSFadeNode {
     pub fn init_fade_fields(&self) { unsafe { function!(105484, (*const Self))(core::ptr::from_ref(self)) } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_children(this: *const Self) -> *mut [u8; 24] { unsafe { member!(this, "BSFadeNode.children", 0x110, [u8; 24]) } }
+    /// `BSFadeNode::children`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn children_raw(&self) -> [u8; 24] { unsafe { Self::__member_children(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_children(&mut self, value: [u8; 24]) { unsafe { Self::__member_children(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn children_ptr(&self) -> *mut [u8; 24] { Self::__member_children(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_currentFade(this: *const Self) -> *mut f32 { unsafe { member!(this, "BSFadeNode.currentFade", 0x130, f32) } }
+    /// `BSFadeNode::currentFade`, at +0x130 on 1.7.104.
+    #[inline]
+    pub fn currentFade(&self) -> f32 { unsafe { Self::__member_currentFade(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_currentFade(&mut self, value: f32) { unsafe { Self::__member_currentFade(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn currentFade_ptr(&self) -> *mut f32 { Self::__member_currentFade(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_extraDataCapacity(this: *const Self) -> *mut u16 { unsafe { member!(this, "BSFadeNode.extraDataCapacity", 0x2A, u16) } }
     /// `BSFadeNode::extraDataCapacity`, at +0x2A on 1.7.104.
     #[inline]
@@ -327,6 +367,26 @@ impl crate::BSFadeNode {
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "BSFadeNode.fadeAmount", 0x100, f32) } }
+    /// `BSFadeNode::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeEnd(this: *const Self) -> *mut f32 { unsafe { member!(this, "BSFadeNode.fadeEnd", 0x12C, f32) } }
+    /// `BSFadeNode::fadeEnd`, at +0x12C on 1.7.104.
+    #[inline]
+    pub fn fadeEnd(&self) -> f32 { unsafe { Self::__member_fadeEnd(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeEnd(&mut self, value: f32) { unsafe { Self::__member_fadeEnd(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeEnd_ptr(&self) -> *mut f32 { Self::__member_fadeEnd(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_fadeFrame(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSFadeNode.fadeFrame", 0x13C, u32) } }
     /// `BSFadeNode::fadeFrame`, at +0x13C on 1.7.104.
     #[inline]
@@ -335,6 +395,36 @@ impl crate::BSFadeNode {
     pub fn set_fadeFrame(&mut self, value: u32) { unsafe { Self::__member_fadeFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn fadeFrame_ptr(&self) -> *mut u32 { Self::__member_fadeFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeStart(this: *const Self) -> *mut f32 { unsafe { member!(this, "BSFadeNode.fadeStart", 0x128, f32) } }
+    /// `BSFadeNode::fadeStart`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn fadeStart(&self) -> f32 { unsafe { Self::__member_fadeStart(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeStart(&mut self, value: f32) { unsafe { Self::__member_fadeStart(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeStart_ptr(&self) -> *mut f32 { Self::__member_fadeStart(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeType(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSFadeNode.fadeType", 0x153, u8) } }
+    /// `BSFadeNode::fadeType`, at +0x153 on 1.7.104.
+    #[inline]
+    pub fn fadeType(&self) -> u8 { unsafe { Self::__member_fadeType(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeType(&mut self, value: u8) { unsafe { Self::__member_fadeType(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeType_ptr(&self) -> *mut u8 { Self::__member_fadeType(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSFadeNode.flags", 0xF4, u32) } }
+    /// `BSFadeNode::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSFadeNode.flags2", 0x109, u8) } }
@@ -415,6 +505,16 @@ impl crate::BSFadeNode {
     pub fn targetFade_ptr(&self) -> *mut f32 { Self::__member_targetFade(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSFadeNode.unknown108", 0x108, u8) } }
+    /// `BSFadeNode::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_unknown134(this: *const Self) -> *mut f32 { unsafe { member!(this, "BSFadeNode.unknown134", 0x134, f32) } }
     /// `BSFadeNode::unknown134`, at +0x134 on 1.7.104.
     #[inline]
@@ -443,6 +543,16 @@ impl crate::BSFadeNode {
     pub fn set_unknown152(&mut self, value: u8) { unsafe { Self::__member_unknown152(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn unknown152_ptr(&self) -> *mut u8 { Self::__member_unknown152(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSFadeNode.unknownF8", 0xF8, u64) } }
+    /// `BSFadeNode::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
 }
 
 impl crate::BSLightingShader {
@@ -828,6 +938,26 @@ impl crate::DepthStencilProperties {
 impl crate::DepthStencilRecord {
     #[doc(hidden)]
     #[inline]
+    pub fn __member_dsv(this: *const Self) -> *mut [u8; 64] { unsafe { member!(this, "DepthStencilRecord.dsv", 0x8, [u8; 64]) } }
+    /// `DepthStencilRecord::dsv`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn dsv(&self) -> [u8; 64] { unsafe { Self::__member_dsv(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_dsv(&mut self, value: [u8; 64]) { unsafe { Self::__member_dsv(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn dsv_ptr(&self) -> *mut [u8; 64] { Self::__member_dsv(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_readOnlyDsv(this: *const Self) -> *mut [u8; 64] { unsafe { member!(this, "DepthStencilRecord.readOnlyDsv", 0x48, [u8; 64]) } }
+    /// `DepthStencilRecord::readOnlyDsv`, at +0x48 on 1.7.104.
+    #[inline]
+    pub fn readOnlyDsv(&self) -> [u8; 64] { unsafe { Self::__member_readOnlyDsv(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_readOnlyDsv(&mut self, value: [u8; 64]) { unsafe { Self::__member_readOnlyDsv(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn readOnlyDsv_ptr(&self) -> *mut [u8; 64] { Self::__member_readOnlyDsv(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_srv(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "DepthStencilRecord.srv", 0x88, *mut c_void) } }
     /// `DepthStencilRecord::srv`, at +0x88 on 1.7.104.
     #[inline]
@@ -846,6 +976,16 @@ impl crate::DepthStencilRecord {
     pub fn set_stencilSRV(&mut self, value: *mut c_void) { unsafe { Self::__member_stencilSRV(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn stencilSRV_ptr(&self) -> *mut *mut c_void { Self::__member_stencilSRV(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_texture(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "DepthStencilRecord.texture", 0x0, *mut c_void) } }
+    /// `DepthStencilRecord::texture`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn texture(&self) -> *mut c_void { unsafe { Self::__member_texture(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_texture(&mut self, value: *mut c_void) { unsafe { Self::__member_texture(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn texture_ptr(&self) -> *mut *mut c_void { Self::__member_texture(core::ptr::from_ref(self)) }
 }
 
 impl crate::FrameState {
@@ -1086,6 +1226,26 @@ impl crate::FrameState {
     pub fn set_ratioIncreaseCounter(&mut self, value: u32) { unsafe { Self::__member_ratioIncreaseCounter(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn ratioIncreaseCounter_ptr(&self) -> *mut u32 { Self::__member_ratioIncreaseCounter(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_screenHeight(this: *const Self) -> *mut u32 { unsafe { member!(this, "FrameState.screenHeight", 0x28, u32) } }
+    /// `FrameState::screenHeight`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn screenHeight(&self) -> u32 { unsafe { Self::__member_screenHeight(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_screenHeight(&mut self, value: u32) { unsafe { Self::__member_screenHeight(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn screenHeight_ptr(&self) -> *mut u32 { Self::__member_screenHeight(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_screenWidth(this: *const Self) -> *mut u32 { unsafe { member!(this, "FrameState.screenWidth", 0x24, u32) } }
+    /// `FrameState::screenWidth`, at +0x24 on 1.7.104.
+    #[inline]
+    pub fn screenWidth(&self) -> u32 { unsafe { Self::__member_screenWidth(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_screenWidth(&mut self, value: u32) { unsafe { Self::__member_screenWidth(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn screenWidth_ptr(&self) -> *mut u32 { Self::__member_screenWidth(core::ptr::from_ref(self)) }
 }
 
 impl crate::ImageSpaceEffectDepthOfField {
@@ -1378,6 +1538,26 @@ impl crate::NiCamera {
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiCamera.fadeAmount", 0x100, f32) } }
+    /// `NiCamera::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiCamera.flags", 0xF4, u32) } }
+    /// `NiCamera::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiCamera.flags2", 0x109, u8) } }
     /// `NiCamera::flags2`, at +0x109 on 1.7.104.
     #[inline]
@@ -1388,12 +1568,112 @@ impl crate::NiCamera {
     pub fn flags2_ptr(&self) -> *mut u8 { Self::__member_flags2(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_frustumBottom(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiCamera.frustumBottom", 0x15C, f32) } }
+    /// `NiCamera::frustumBottom`, at +0x15C on 1.7.104.
+    #[inline]
+    pub fn frustumBottom(&self) -> f32 { unsafe { Self::__member_frustumBottom(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_frustumBottom(&mut self, value: f32) { unsafe { Self::__member_frustumBottom(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn frustumBottom_ptr(&self) -> *mut f32 { Self::__member_frustumBottom(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_frustumFar(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiCamera.frustumFar", 0x164, f32) } }
+    /// `NiCamera::frustumFar`, at +0x164 on 1.7.104.
+    #[inline]
+    pub fn frustumFar(&self) -> f32 { unsafe { Self::__member_frustumFar(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_frustumFar(&mut self, value: f32) { unsafe { Self::__member_frustumFar(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn frustumFar_ptr(&self) -> *mut f32 { Self::__member_frustumFar(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_frustumLeft(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiCamera.frustumLeft", 0x150, f32) } }
+    /// `NiCamera::frustumLeft`, at +0x150 on 1.7.104.
+    #[inline]
+    pub fn frustumLeft(&self) -> f32 { unsafe { Self::__member_frustumLeft(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_frustumLeft(&mut self, value: f32) { unsafe { Self::__member_frustumLeft(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn frustumLeft_ptr(&self) -> *mut f32 { Self::__member_frustumLeft(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_frustumNear(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiCamera.frustumNear", 0x160, f32) } }
+    /// `NiCamera::frustumNear`, at +0x160 on 1.7.104.
+    #[inline]
+    pub fn frustumNear(&self) -> f32 { unsafe { Self::__member_frustumNear(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_frustumNear(&mut self, value: f32) { unsafe { Self::__member_frustumNear(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn frustumNear_ptr(&self) -> *mut f32 { Self::__member_frustumNear(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_frustumOrtho(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiCamera.frustumOrtho", 0x168, u8) } }
+    /// `NiCamera::frustumOrtho`, at +0x168 on 1.7.104.
+    #[inline]
+    pub fn frustumOrtho(&self) -> u8 { unsafe { Self::__member_frustumOrtho(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_frustumOrtho(&mut self, value: u8) { unsafe { Self::__member_frustumOrtho(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn frustumOrtho_ptr(&self) -> *mut u8 { Self::__member_frustumOrtho(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_frustumRight(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiCamera.frustumRight", 0x154, f32) } }
+    /// `NiCamera::frustumRight`, at +0x154 on 1.7.104.
+    #[inline]
+    pub fn frustumRight(&self) -> f32 { unsafe { Self::__member_frustumRight(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_frustumRight(&mut self, value: f32) { unsafe { Self::__member_frustumRight(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn frustumRight_ptr(&self) -> *mut f32 { Self::__member_frustumRight(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_frustumTop(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiCamera.frustumTop", 0x158, f32) } }
+    /// `NiCamera::frustumTop`, at +0x158 on 1.7.104.
+    #[inline]
+    pub fn frustumTop(&self) -> f32 { unsafe { Self::__member_frustumTop(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_frustumTop(&mut self, value: f32) { unsafe { Self::__member_frustumTop(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn frustumTop_ptr(&self) -> *mut f32 { Self::__member_frustumTop(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_local(this: *const Self) -> *mut crate::NiTransform { unsafe { member!(this, "NiCamera.local", 0x48, crate::NiTransform) } }
     /// `NiCamera::local`, at +0x48 on 1.7.104.
     #[inline]
     pub fn local(&self) -> &crate::NiTransform { unsafe { &*Self::__member_local(core::ptr::from_ref(self)) } }
     #[inline]
     pub fn local_ptr(&self) -> *mut crate::NiTransform { Self::__member_local(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_lodAdjust(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiCamera.lodAdjust", 0x184, f32) } }
+    /// `NiCamera::lodAdjust`, at +0x184 on 1.7.104.
+    #[inline]
+    pub fn lodAdjust(&self) -> f32 { unsafe { Self::__member_lodAdjust(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_lodAdjust(&mut self, value: f32) { unsafe { Self::__member_lodAdjust(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn lodAdjust_ptr(&self) -> *mut f32 { Self::__member_lodAdjust(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_maxFarNearRatio(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiCamera.maxFarNearRatio", 0x170, f32) } }
+    /// `NiCamera::maxFarNearRatio`, at +0x170 on 1.7.104.
+    #[inline]
+    pub fn maxFarNearRatio(&self) -> f32 { unsafe { Self::__member_maxFarNearRatio(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_maxFarNearRatio(&mut self, value: f32) { unsafe { Self::__member_maxFarNearRatio(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn maxFarNearRatio_ptr(&self) -> *mut f32 { Self::__member_maxFarNearRatio(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_minNear(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiCamera.minNear", 0x16C, f32) } }
+    /// `NiCamera::minNear`, at +0x16C on 1.7.104.
+    #[inline]
+    pub fn minNear(&self) -> f32 { unsafe { Self::__member_minNear(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_minNear(&mut self, value: f32) { unsafe { Self::__member_minNear(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn minNear_ptr(&self) -> *mut f32 { Self::__member_minNear(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_padding0C(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiCamera.padding0C", 0xC, u32) } }
@@ -1446,6 +1726,46 @@ impl crate::NiCamera {
     pub fn padding3C_ptr(&self) -> *mut u32 { Self::__member_padding3C(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_portBottom(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiCamera.portBottom", 0x180, f32) } }
+    /// `NiCamera::portBottom`, at +0x180 on 1.7.104.
+    #[inline]
+    pub fn portBottom(&self) -> f32 { unsafe { Self::__member_portBottom(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_portBottom(&mut self, value: f32) { unsafe { Self::__member_portBottom(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn portBottom_ptr(&self) -> *mut f32 { Self::__member_portBottom(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_portLeft(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiCamera.portLeft", 0x174, f32) } }
+    /// `NiCamera::portLeft`, at +0x174 on 1.7.104.
+    #[inline]
+    pub fn portLeft(&self) -> f32 { unsafe { Self::__member_portLeft(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_portLeft(&mut self, value: f32) { unsafe { Self::__member_portLeft(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn portLeft_ptr(&self) -> *mut f32 { Self::__member_portLeft(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_portRight(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiCamera.portRight", 0x178, f32) } }
+    /// `NiCamera::portRight`, at +0x178 on 1.7.104.
+    #[inline]
+    pub fn portRight(&self) -> f32 { unsafe { Self::__member_portRight(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_portRight(&mut self, value: f32) { unsafe { Self::__member_portRight(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn portRight_ptr(&self) -> *mut f32 { Self::__member_portRight(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_portTop(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiCamera.portTop", 0x17C, f32) } }
+    /// `NiCamera::portTop`, at +0x17C on 1.7.104.
+    #[inline]
+    pub fn portTop(&self) -> f32 { unsafe { Self::__member_portTop(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_portTop(&mut self, value: f32) { unsafe { Self::__member_portTop(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn portTop_ptr(&self) -> *mut f32 { Self::__member_portTop(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_previousWorldFrame(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiCamera.previousWorldFrame", 0x104, u32) } }
     /// `NiCamera::previousWorldFrame`, at +0x104 on 1.7.104.
     #[inline]
@@ -1454,6 +1774,26 @@ impl crate::NiCamera {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiCamera.unknown108", 0x108, u8) } }
+    /// `NiCamera::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiCamera.unknownF8", 0xF8, u64) } }
+    /// `NiCamera::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_worldToCam(this: *const Self) -> *mut [u8; 64] { unsafe { member!(this, "NiCamera.worldToCam", 0x110, [u8; 64]) } }
@@ -2029,6 +2369,16 @@ impl crate::RenderStateCache {
     pub fn depthStencilSlice_ptr(&self) -> *mut u32 { Self::__member_depthStencilSlice(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_dirty(this: *const Self) -> *mut u32 { unsafe { member!(this, "RenderStateCache.dirty", 0x0, u32) } }
+    /// `RenderStateCache::dirty`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn dirty(&self) -> u32 { unsafe { Self::__member_dirty(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_dirty(&mut self, value: u32) { unsafe { Self::__member_dirty(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn dirty_ptr(&self) -> *mut u32 { Self::__member_dirty(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_dirtySamplers(this: *const Self) -> *mut u32 { unsafe { member!(this, "RenderStateCache.dirtySamplers", 0x8, u32) } }
     /// `RenderStateCache::dirtySamplers`, at +0x8 on 1.7.104.
     #[inline]
@@ -2128,6 +2478,16 @@ impl crate::RenderTargetManager {
     pub fn set_depthStencilProperties(&mut self, value: [u8; 192]) { unsafe { Self::__member_depthStencilProperties(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn depthStencilProperties_ptr(&self) -> *mut [u8; 192] { Self::__member_depthStencilProperties(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_renderTargetProperties(this: *const Self) -> *mut [u8; 3248] { unsafe { member!(this, "RenderTargetManager.renderTargetProperties", 0x0, [u8; 3248]) } }
+    /// `RenderTargetManager::renderTargetProperties`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn renderTargetProperties(&self) -> [u8; 3248] { unsafe { Self::__member_renderTargetProperties(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_renderTargetProperties(&mut self, value: [u8; 3248]) { unsafe { Self::__member_renderTargetProperties(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn renderTargetProperties_ptr(&self) -> *mut [u8; 3248] { Self::__member_renderTargetProperties(core::ptr::from_ref(self)) }
 }
 
 impl crate::RenderTargetProperties {
@@ -2244,6 +2604,16 @@ impl crate::RenderTargetRecord {
     pub fn set_copyTexture(&mut self, value: *mut c_void) { unsafe { Self::__member_copyTexture(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn copyTexture_ptr(&self) -> *mut *mut c_void { Self::__member_copyTexture(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_rtv(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "RenderTargetRecord.rtv", 0x10, *mut c_void) } }
+    /// `RenderTargetRecord::rtv`, at +0x10 on 1.7.104.
+    #[inline]
+    pub fn rtv(&self) -> *mut c_void { unsafe { Self::__member_rtv(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_rtv(&mut self, value: *mut c_void) { unsafe { Self::__member_rtv(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn rtv_ptr(&self) -> *mut *mut c_void { Self::__member_rtv(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_srv(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "RenderTargetRecord.srv", 0x18, *mut c_void) } }
@@ -2618,6 +2988,16 @@ impl crate::Renderer {
     pub fn refreshRate_ptr(&self) -> *mut u64 { Self::__member_refreshRate(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_renderTargets(this: *const Self) -> *mut [u8; 5568] { unsafe { member!(this, "Renderer.renderTargets", 0xA58, [u8; 5568]) } }
+    /// `Renderer::renderTargets`, at +0xA58 on 1.7.104.
+    #[inline]
+    pub fn renderTargets(&self) -> [u8; 5568] { unsafe { Self::__member_renderTargets(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_renderTargets(&mut self, value: [u8; 5568]) { unsafe { Self::__member_renderTargets(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn renderTargets_ptr(&self) -> *mut [u8; 5568] { Self::__member_renderTargets(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_requestedRefreshRate(this: *const Self) -> *mut u32 { unsafe { member!(this, "Renderer.requestedRefreshRate", 0x14, u32) } }
     /// `Renderer::requestedRefreshRate`, at +0x14 on 1.7.104.
     #[inline]
@@ -2686,6 +3066,16 @@ impl crate::Renderer {
     pub fn set_windowClassName(&mut self, value: u64) { unsafe { Self::__member_windowClassName(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn windowClassName_ptr(&self) -> *mut u64 { Self::__member_windowClassName(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_windows(this: *const Self) -> *mut [u8; 2560] { unsafe { member!(this, "Renderer.windows", 0x58, [u8; 2560]) } }
+    /// `Renderer::windows`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn windows(&self) -> [u8; 2560] { unsafe { Self::__member_windows(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_windows(&mut self, value: [u8; 2560]) { unsafe { Self::__member_windows(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn windows_ptr(&self) -> *mut [u8; 2560] { Self::__member_windows(core::ptr::from_ref(self)) }
 }
 
 impl crate::Sky {

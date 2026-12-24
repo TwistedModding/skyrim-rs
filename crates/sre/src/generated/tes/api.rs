@@ -988,70 +988,120 @@ impl crate::TESActorBase {
 impl crate::TESAmmo {
     /// The `BGSDestructibleObjectForm` base at +0xC0.
     #[inline]
-    pub fn as_bgs_destructible_object_form(&self) -> &crate::BGSDestructibleObjectForm { unsafe { &*core::ptr::from_ref(self).byte_add(0xC0).cast() } }
+    pub fn as_bgs_destructible_object_form(&self) -> &crate::BGSDestructibleObjectForm { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BGSDestructibleObjectForm", 0xC0)).cast() } }
     /// The `BGSKeywordForm` base at +0xF8.
     #[inline]
-    pub fn as_bgs_keyword_form(&self) -> &crate::BGSKeywordForm { unsafe { &*core::ptr::from_ref(self).byte_add(0xF8).cast() } }
+    pub fn as_bgs_keyword_form(&self) -> &crate::BGSKeywordForm { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BGSKeywordForm", 0xF8)).cast() } }
     /// The `BGSMessageIcon` base at +0x88.
     #[inline]
-    pub fn as_bgs_message_icon(&self) -> &crate::BGSMessageIcon { unsafe { &*core::ptr::from_ref(self).byte_add(0x88).cast() } }
+    pub fn as_bgs_message_icon(&self) -> &crate::BGSMessageIcon { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0x88)).cast() } }
     /// The `BGSPickupPutdownSounds` base at +0xD0.
     #[inline]
-    pub fn as_bgs_pickup_putdown_sounds(&self) -> &crate::BGSPickupPutdownSounds { unsafe { &*core::ptr::from_ref(self).byte_add(0xD0).cast() } }
+    pub fn as_bgs_pickup_putdown_sounds(&self) -> &crate::BGSPickupPutdownSounds { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BGSPickupPutdownSounds", 0xD0)).cast() } }
     /// The `BaseFormComponent` base at +0x30.
     #[inline]
-    pub fn as_base_form_component(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0x30).cast() } }
+    pub fn as_base_form_component(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0x30)).cast() } }
     /// The `BaseFormComponent` base at +0x40.
     #[inline]
-    pub fn as_base_form_component_2(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0x40).cast() } }
+    pub fn as_base_form_component_2(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0x40)).cast() } }
     /// The `BaseFormComponent` base at +0x78.
     #[inline]
-    pub fn as_base_form_component_3(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0x78).cast() } }
+    pub fn as_base_form_component_3(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0x78)).cast() } }
     /// The `BaseFormComponent` base at +0x88.
     #[inline]
-    pub fn as_base_form_component_4(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0x88).cast() } }
+    pub fn as_base_form_component_4(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0x88)).cast() } }
     /// The `BaseFormComponent` base at +0xA0.
     #[inline]
-    pub fn as_base_form_component_5(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0xA0).cast() } }
+    pub fn as_base_form_component_5(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0xA0)).cast() } }
     /// The `BaseFormComponent` base at +0xB0.
     #[inline]
-    pub fn as_base_form_component_6(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0xB0).cast() } }
+    pub fn as_base_form_component_6(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:TESWeightForm", 0xB0)).cast() } }
     /// The `BaseFormComponent` base at +0xC0.
     #[inline]
-    pub fn as_base_form_component_7(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0xC0).cast() } }
+    pub fn as_base_form_component_7(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BGSDestructibleObjectForm", 0xC0)).cast() } }
     /// The `BaseFormComponent` base at +0xD0.
     #[inline]
-    pub fn as_base_form_component_8(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0xD0).cast() } }
+    pub fn as_base_form_component_8(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BGSPickupPutdownSounds", 0xD0)).cast() } }
     /// The `BaseFormComponent` base at +0xE8.
     #[inline]
-    pub fn as_base_form_component_9(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0xE8).cast() } }
+    pub fn as_base_form_component_9(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:TESDescription", 0xE8)).cast() } }
     /// The `BaseFormComponent` base at +0xF8.
     #[inline]
-    pub fn as_base_form_component_10(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(0xF8).cast() } }
+    pub fn as_base_form_component_10(&self) -> &crate::BaseFormComponent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BGSKeywordForm", 0xF8)).cast() } }
     /// The `TESDescription` base at +0xE8.
     #[inline]
-    pub fn as_tes_description(&self) -> &crate::TESDescription { unsafe { &*core::ptr::from_ref(self).byte_add(0xE8).cast() } }
+    pub fn as_tes_description(&self) -> &crate::TESDescription { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:TESDescription", 0xE8)).cast() } }
     /// The `TESFullName` base at +0x30.
     #[inline]
-    pub fn as_tes_full_name(&self) -> &crate::TESFullName { unsafe { &*core::ptr::from_ref(self).byte_add(0x30).cast() } }
+    pub fn as_tes_full_name(&self) -> &crate::TESFullName { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0x30)).cast() } }
     /// The `TESIcon` base at +0x78.
     #[inline]
-    pub fn as_tes_icon(&self) -> &crate::TESIcon { unsafe { &*core::ptr::from_ref(self).byte_add(0x78).cast() } }
+    pub fn as_tes_icon(&self) -> &crate::TESIcon { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0x78)).cast() } }
     /// The `TESModel` base at +0x40.
     #[inline]
-    pub fn as_tes_model(&self) -> &crate::TESModel { unsafe { &*core::ptr::from_ref(self).byte_add(0x40).cast() } }
+    pub fn as_tes_model(&self) -> &crate::TESModel { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0x40)).cast() } }
     /// The `TESModelTextureSwap` base at +0x40.
     #[inline]
-    pub fn as_tes_model_texture_swap(&self) -> &crate::TESModelTextureSwap { unsafe { &*core::ptr::from_ref(self).byte_add(0x40).cast() } }
+    pub fn as_tes_model_texture_swap(&self) -> &crate::TESModelTextureSwap { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0x40)).cast() } }
     /// The `TESTexture` base at +0x78.
     #[inline]
-    pub fn as_tes_texture(&self) -> &crate::TESTexture { unsafe { &*core::ptr::from_ref(self).byte_add(0x78).cast() } }
+    pub fn as_tes_texture(&self) -> &crate::TESTexture { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0x78)).cast() } }
     /// The `TESValueForm` base at +0xA0.
     #[inline]
-    pub fn as_tes_value_form(&self) -> &crate::TESValueForm { unsafe { &*core::ptr::from_ref(self).byte_add(0xA0).cast() } }
+    pub fn as_tes_value_form(&self) -> &crate::TESValueForm { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BaseFormComponent", 0xA0)).cast() } }
     /// The `TESWeightForm` base at +0xB0.
     #[inline]
-    pub fn as_tes_weight_form(&self) -> &crate::TESWeightForm { unsafe { &*core::ptr::from_ref(self).byte_add(0xB0).cast() } }
+    pub fn as_tes_weight_form(&self) -> &crate::TESWeightForm { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:TESWeightForm", 0xB0)).cast() } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable_B0(this: *const Self) -> *mut *const crate::raw::vtables::TESAmmo_vtable_B0 { unsafe { member!(this, "TESAmmo.__vftable_B0", 0xB0, *const crate::raw::vtables::TESAmmo_vtable_B0) } }
+    /// `TESAmmo::__vftable_B0`, at +0xB0 on 1.7.104.
+    #[inline]
+    pub fn __vftable_B0(&self) -> *const crate::raw::vtables::TESAmmo_vtable_B0 { unsafe { Self::__member___vftable_B0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable_B0(&mut self, value: *const crate::raw::vtables::TESAmmo_vtable_B0) { unsafe { Self::__member___vftable_B0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_B0_ptr(&self) -> *mut *const crate::raw::vtables::TESAmmo_vtable_B0 { Self::__member___vftable_B0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable_C0(this: *const Self) -> *mut *const crate::raw::vtables::TESAmmo_vtable_C0 { unsafe { member!(this, "TESAmmo.__vftable_C0", 0xC0, *const crate::raw::vtables::TESAmmo_vtable_C0) } }
+    /// `TESAmmo::__vftable_C0`, at +0xC0 on 1.7.104.
+    #[inline]
+    pub fn __vftable_C0(&self) -> *const crate::raw::vtables::TESAmmo_vtable_C0 { unsafe { Self::__member___vftable_C0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable_C0(&mut self, value: *const crate::raw::vtables::TESAmmo_vtable_C0) { unsafe { Self::__member___vftable_C0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_C0_ptr(&self) -> *mut *const crate::raw::vtables::TESAmmo_vtable_C0 { Self::__member___vftable_C0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable_D0(this: *const Self) -> *mut *const crate::raw::vtables::TESAmmo_vtable_D0 { unsafe { member!(this, "TESAmmo.__vftable_D0", 0xD0, *const crate::raw::vtables::TESAmmo_vtable_D0) } }
+    /// `TESAmmo::__vftable_D0`, at +0xD0 on 1.7.104.
+    #[inline]
+    pub fn __vftable_D0(&self) -> *const crate::raw::vtables::TESAmmo_vtable_D0 { unsafe { Self::__member___vftable_D0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable_D0(&mut self, value: *const crate::raw::vtables::TESAmmo_vtable_D0) { unsafe { Self::__member___vftable_D0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_D0_ptr(&self) -> *mut *const crate::raw::vtables::TESAmmo_vtable_D0 { Self::__member___vftable_D0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable_E8(this: *const Self) -> *mut *const crate::raw::vtables::TESAmmo_vtable_E8 { unsafe { member!(this, "TESAmmo.__vftable_E8", 0xE8, *const crate::raw::vtables::TESAmmo_vtable_E8) } }
+    /// `TESAmmo::__vftable_E8`, at +0xE8 on 1.7.104.
+    #[inline]
+    pub fn __vftable_E8(&self) -> *const crate::raw::vtables::TESAmmo_vtable_E8 { unsafe { Self::__member___vftable_E8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable_E8(&mut self, value: *const crate::raw::vtables::TESAmmo_vtable_E8) { unsafe { Self::__member___vftable_E8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_E8_ptr(&self) -> *mut *const crate::raw::vtables::TESAmmo_vtable_E8 { Self::__member___vftable_E8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable_F8(this: *const Self) -> *mut *const crate::raw::vtables::TESAmmo_vtable_F8 { unsafe { member!(this, "TESAmmo.__vftable_F8", 0xF8, *const crate::raw::vtables::TESAmmo_vtable_F8) } }
+    /// `TESAmmo::__vftable_F8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn __vftable_F8(&self) -> *const crate::raw::vtables::TESAmmo_vtable_F8 { unsafe { Self::__member___vftable_F8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable_F8(&mut self, value: *const crate::raw::vtables::TESAmmo_vtable_F8) { unsafe { Self::__member___vftable_F8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_F8_ptr(&self) -> *mut *const crate::raw::vtables::TESAmmo_vtable_F8 { Self::__member___vftable_F8(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_field_28(this: *const Self) -> *mut u16 { unsafe { member!(this, "TESAmmo.field_28", 0x28, u16) } }
@@ -1082,6 +1132,76 @@ impl crate::TESAmmo {
     pub fn set_field_50(&mut self, value: u64) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_50_ptr(&self) -> *mut u64 { Self::__member_field_50(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_B8(this: *const Self) -> *mut u32 { unsafe { member!(this, "TESAmmo.field_B8", 0xB8, u32) } }
+    /// `TESAmmo::field_B8`, at +0xB8 on 1.7.104.
+    #[inline]
+    pub fn field_B8(&self) -> u32 { unsafe { Self::__member_field_B8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_B8(&mut self, value: u32) { unsafe { Self::__member_field_B8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_B8_ptr(&self) -> *mut u32 { Self::__member_field_B8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_C8(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESAmmo.field_C8", 0xC8, u64) } }
+    /// `TESAmmo::field_C8`, at +0xC8 on 1.7.104.
+    #[inline]
+    pub fn field_C8(&self) -> u64 { unsafe { Self::__member_field_C8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_C8(&mut self, value: u64) { unsafe { Self::__member_field_C8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_C8_ptr(&self) -> *mut u64 { Self::__member_field_C8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_D8(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESAmmo.field_D8", 0xD8, u64) } }
+    /// `TESAmmo::field_D8`, at +0xD8 on 1.7.104.
+    #[inline]
+    pub fn field_D8(&self) -> u64 { unsafe { Self::__member_field_D8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_D8(&mut self, value: u64) { unsafe { Self::__member_field_D8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_D8_ptr(&self) -> *mut u64 { Self::__member_field_D8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_E0(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESAmmo.field_E0", 0xE0, u64) } }
+    /// `TESAmmo::field_E0`, at +0xE0 on 1.7.104.
+    #[inline]
+    pub fn field_E0(&self) -> u64 { unsafe { Self::__member_field_E0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_E0(&mut self, value: u64) { unsafe { Self::__member_field_E0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_E0_ptr(&self) -> *mut u64 { Self::__member_field_E0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_F0(this: *const Self) -> *mut u32 { unsafe { member!(this, "TESAmmo.field_F0", 0xF0, u32) } }
+    /// `TESAmmo::field_F0`, at +0xF0 on 1.7.104.
+    #[inline]
+    pub fn field_F0(&self) -> u32 { unsafe { Self::__member_field_F0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_F0(&mut self, value: u32) { unsafe { Self::__member_field_F0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_F0_ptr(&self) -> *mut u32 { Self::__member_field_F0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_keywords(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "TESAmmo.keywords", 0x100, *mut c_void) } }
+    /// `TESAmmo::keywords`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn keywords(&self) -> *mut c_void { unsafe { Self::__member_keywords(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_keywords(&mut self, value: *mut c_void) { unsafe { Self::__member_keywords(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn keywords_ptr(&self) -> *mut *mut c_void { Self::__member_keywords(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_numKeywords(this: *const Self) -> *mut u32 { unsafe { member!(this, "TESAmmo.numKeywords", 0x108, u32) } }
+    /// `TESAmmo::numKeywords`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn numKeywords(&self) -> u32 { unsafe { Self::__member_numKeywords(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_numKeywords(&mut self, value: u32) { unsafe { Self::__member_numKeywords(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn numKeywords_ptr(&self) -> *mut u32 { Self::__member_numKeywords(core::ptr::from_ref(self)) }
 }
 
 impl crate::TESAnimGroup {
@@ -1751,6 +1871,26 @@ impl crate::TESLevSpell {
 impl crate::TESModelDB__TESQueuedHandles {
     #[doc(hidden)]
     #[inline]
+    pub fn __member___vftable_38(this: *const Self) -> *mut *const crate::raw::vtables::TESModelDB__TESQueuedHandles_vtable_38 { unsafe { member!(this, "TESModelDB::TESQueuedHandles.__vftable_38", 0x38, *const crate::raw::vtables::TESModelDB__TESQueuedHandles_vtable_38) } }
+    /// `TESModelDB::TESQueuedHandles::__vftable_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn __vftable_38(&self) -> *const crate::raw::vtables::TESModelDB__TESQueuedHandles_vtable_38 { unsafe { Self::__member___vftable_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable_38(&mut self, value: *const crate::raw::vtables::TESModelDB__TESQueuedHandles_vtable_38) { unsafe { Self::__member___vftable_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_38_ptr(&self) -> *mut *const crate::raw::vtables::TESModelDB__TESQueuedHandles_vtable_38 { Self::__member___vftable_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_18(this: *const Self) -> *mut u32 { unsafe { member!(this, "TESModelDB::TESQueuedHandles.field_18", 0x18, u32) } }
+    /// `TESModelDB::TESQueuedHandles::field_18`, at +0x18 on 1.7.104.
+    #[inline]
+    pub fn field_18(&self) -> u32 { unsafe { Self::__member_field_18(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_18(&mut self, value: u32) { unsafe { Self::__member_field_18(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_18_ptr(&self) -> *mut u32 { Self::__member_field_18(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_field_20(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESModelDB::TESQueuedHandles.field_20", 0x20, u64) } }
     /// `TESModelDB::TESQueuedHandles::field_20`, at +0x20 on 1.7.104.
     #[inline]
@@ -1759,6 +1899,66 @@ impl crate::TESModelDB__TESQueuedHandles {
     pub fn set_field_20(&mut self, value: u64) { unsafe { Self::__member_field_20(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_20_ptr(&self) -> *mut u64 { Self::__member_field_20(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESModelDB::TESQueuedHandles.field_28", 0x28, u64) } }
+    /// `TESModelDB::TESQueuedHandles::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_30(this: *const Self) -> *mut u32 { unsafe { member!(this, "TESModelDB::TESQueuedHandles.field_30", 0x30, u32) } }
+    /// `TESModelDB::TESQueuedHandles::field_30`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn field_30(&self) -> u32 { unsafe { Self::__member_field_30(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_30(&mut self, value: u32) { unsafe { Self::__member_field_30(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_30_ptr(&self) -> *mut u32 { Self::__member_field_30(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_40(this: *const Self) -> *mut u32 { unsafe { member!(this, "TESModelDB::TESQueuedHandles.field_40", 0x40, u32) } }
+    /// `TESModelDB::TESQueuedHandles::field_40`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn field_40(&self) -> u32 { unsafe { Self::__member_field_40(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_40(&mut self, value: u32) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_40_ptr(&self) -> *mut u32 { Self::__member_field_40(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_48(this: *const Self) -> *mut u64 { unsafe { member!(this, "TESModelDB::TESQueuedHandles.field_48", 0x48, u64) } }
+    /// `TESModelDB::TESQueuedHandles::field_48`, at +0x48 on 1.7.104.
+    #[inline]
+    pub fn field_48(&self) -> u64 { unsafe { Self::__member_field_48(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_48(&mut self, value: u64) { unsafe { Self::__member_field_48(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_48_ptr(&self) -> *mut u64 { Self::__member_field_48(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_50(this: *const Self) -> *mut u32 { unsafe { member!(this, "TESModelDB::TESQueuedHandles.field_50", 0x50, u32) } }
+    /// `TESModelDB::TESQueuedHandles::field_50`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn field_50(&self) -> u32 { unsafe { Self::__member_field_50(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_50(&mut self, value: u32) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_50_ptr(&self) -> *mut u32 { Self::__member_field_50(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_54(this: *const Self) -> *mut u16 { unsafe { member!(this, "TESModelDB::TESQueuedHandles.field_54", 0x54, u16) } }
+    /// `TESModelDB::TESQueuedHandles::field_54`, at +0x54 on 1.7.104.
+    #[inline]
+    pub fn field_54(&self) -> u16 { unsafe { Self::__member_field_54(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_54(&mut self, value: u16) { unsafe { Self::__member_field_54(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_54_ptr(&self) -> *mut u16 { Self::__member_field_54(core::ptr::from_ref(self)) }
 }
 
 impl crate::TESModelPSA {

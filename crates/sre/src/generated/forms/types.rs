@@ -289,15 +289,18 @@ pub struct TESDataHandler {
     /// +0xD60 `class:BSSimpleListNode`, semantic; head node of the list of every TESFile found in Data, masters first (high)
     pub files: crate::BSSimpleListNode,
     /// +0xD70 `class:BSTArray`, semantic; BSTArray<TESFile*> of regular files; the index is the file's compile index (high)
-    pub compiledFiles: crate::BSTArray,
+    #[doc(hidden)]
+    pub __compiledFiles: [u8; 24],
     /// +0xD88 `class:BSTArray`, semantic; BSTArray<TESFile*> of light files; the index is the file's light index (high)
-    pub lightFiles: crate::BSTArray,
+    #[doc(hidden)]
+    pub __lightFiles: [u8; 24],
     unknown_DA0: [u8; 8],
     /// +0xDA8 `undefined1`, semantic; when set, new forms get no id and are not registered (medium)
     #[doc(hidden)]
     pub __skipFormRegistration: [u8; 1],
     /// +0xDA9 `undefined1`, semantic; when set, freed form ids are not reused (medium)
-    pub lockNextFormID: u8,
+    #[doc(hidden)]
+    pub __lockNextFormID: [u8; 1],
     unknown_DAA: [u8; 6],
     /// +0xDB0 `ptr:TESRegionDataManager`, semantic; region data manager (high)
     #[doc(hidden)]
@@ -317,10 +320,10 @@ const _: () = assert!(core::mem::offset_of!(TESDataHandler, __addonNodes) == 0xD
 const _: () = assert!(core::mem::offset_of!(TESDataHandler, nextFormID) == 0xD50);
 const _: () = assert!(core::mem::offset_of!(TESDataHandler, activeFile) == 0xD58);
 const _: () = assert!(core::mem::offset_of!(TESDataHandler, files) == 0xD60);
-const _: () = assert!(core::mem::offset_of!(TESDataHandler, compiledFiles) == 0xD70);
-const _: () = assert!(core::mem::offset_of!(TESDataHandler, lightFiles) == 0xD88);
+const _: () = assert!(core::mem::offset_of!(TESDataHandler, __compiledFiles) == 0xD70);
+const _: () = assert!(core::mem::offset_of!(TESDataHandler, __lightFiles) == 0xD88);
 const _: () = assert!(core::mem::offset_of!(TESDataHandler, __skipFormRegistration) == 0xDA8);
-const _: () = assert!(core::mem::offset_of!(TESDataHandler, lockNextFormID) == 0xDA9);
+const _: () = assert!(core::mem::offset_of!(TESDataHandler, __lockNextFormID) == 0xDA9);
 const _: () = assert!(core::mem::offset_of!(TESDataHandler, __regionDataManager) == 0xDB0);
 const _: () = assert!(core::mem::offset_of!(TESDataHandler, __selectedFiles) == 0xDC0);
 
@@ -412,7 +415,8 @@ pub struct TESFile {
     pub compileIndex: u8,
     unknown_479: [u8; 1],
     /// +0x47A `undefined2`, semantic; index among light files, valid when compileIndex is 0xfe (high)
-    pub lightFileIndex: u16,
+    #[doc(hidden)]
+    pub __lightFileIndex: [u8; 2],
     unknown_47C: [u8; 76],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -427,7 +431,7 @@ const _: () = assert!(core::mem::offset_of!(TESFile, masterNames) == 0x440);
 const _: () = assert!(core::mem::offset_of!(TESFile, masterCount) == 0x460);
 const _: () = assert!(core::mem::offset_of!(TESFile, masters) == 0x468);
 const _: () = assert!(core::mem::offset_of!(TESFile, compileIndex) == 0x478);
-const _: () = assert!(core::mem::offset_of!(TESFile, lightFileIndex) == 0x47A);
+const _: () = assert!(core::mem::offset_of!(TESFile, __lightFileIndex) == 0x47A);
 
 /// `TESFileArray`: size 0x10 (exact).
 /// Meaning: the files a form was loaded from, last one wins (high, forms pass).

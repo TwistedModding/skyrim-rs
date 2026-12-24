@@ -4,7 +4,7 @@ Skyrim Runtime Extender is a plugin loader for Skyrim Special Edition. `skyrim_r
 
 ## Requirements
 
-- Skyrim Special Edition from Steam or GOG, one of these versions, with its script extender:
+- Skyrim Special Edition from Steam or GOG, or Skyrim VR, one of these versions, with its script extender:
 
   | Game | SKSE | Address Library file in `Data\SKSE\Plugins` |
   |---|---|---|
@@ -15,9 +15,10 @@ Skyrim Runtime Extender is a plugin loader for Skyrim Special Edition. `skyrim_r
   | 1.6.659 (GOG) | 2.2.3 (GOG) | `versionlib-1-6-659-0.bin` |
   | 1.6.353 | 2.1.5 | `versionlib-1-6-353-0.bin` |
   | 1.5.97 | 2.0.19 | `version-1-5-97-0.bin` |
+  | 1.4.15 (Skyrim VR) | SKSEVR 2.0.12 | `version-1-4-15-0.bin`, in this package |
 
-  On any other version the loader stops with a `game layer:` line in its log. On GOG, the logs and crash files this README places in `Documents\My Games\Skyrim Special Edition\SKSE\` are in `Documents\My Games\Skyrim Special Edition GOG\SKSE\`.
-- Address Library for SKSE Plugins (https://www.nexusmods.com/skyrimspecialedition/mods/32444), the file for your game version from the table above.
+  On any other version the loader stops with a `game layer:` line in its log. On GOG, the logs and crash files this README places in `Documents\My Games\Skyrim Special Edition\SKSE\` are in `Documents\My Games\Skyrim Special Edition GOG\SKSE\`; on Skyrim VR they are in `Documents\My Games\Skyrim VR\SKSE\`, SKSE's own log is `sksevr.log` and the game starts through `sksevr_loader.exe`. Skyrim VR and the GOG versions are checked against their game files only: they have not been run. On Skyrim VR a mod loads only if it was built on this version of the loader or a later one; an older one is refused, with the reason in the log.
+- Address Library for SKSE Plugins (https://www.nexusmods.com/skyrimspecialedition/mods/32444), the file for your game version from the table above. Skyrim VR needs no download: its file comes with this package.
 
 ## Install
 

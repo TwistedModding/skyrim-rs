@@ -1282,7 +1282,7 @@ impl crate::BSSceneGraph {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn get_near_distance(&self) -> f32 { unsafe { virtual_function!(self, 63, (*const Self) -> f32)(core::ptr::from_ref(self)) } }
+    pub unsafe fn get_near_distance(&self) -> f32 { unsafe { virtual_function!(self, "BSSceneGraph", 0x0, 63, (*const Self) -> f32)(core::ptr::from_ref(self)) } }
 }
 
 impl crate::BSShaderResourceManager {

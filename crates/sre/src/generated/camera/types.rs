@@ -23,14 +23,16 @@ pub struct ActorMagicCaster {
     pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined4`, base MagicCaster
-    pub field_20: u32,
+    #[doc(hidden)]
+    pub __field_20: [u8; 4],
     unknown_24: [u8; 4],
     /// +0x28 `undefined8`, base MagicCaster
     pub field_28: u64,
     /// +0x30 `undefined4`, base MagicCaster
     pub field_30: u32,
     /// +0x34 `undefined4`, base MagicCaster
-    pub field_34: u32,
+    #[doc(hidden)]
+    pub __field_34: [u8; 4],
     /// +0x38 `undefined4`, base MagicCaster
     pub field_38: u32,
     /// +0x3C `undefined8`, base MagicCaster
@@ -100,10 +102,10 @@ pub struct ActorMagicCaster {
 const _: () = assert!(size_of::<ActorMagicCaster>() == 0x100);
 const _: () = assert!(core::mem::offset_of!(ActorMagicCaster, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(ActorMagicCaster, __field_18) == 0x18);
-const _: () = assert!(core::mem::offset_of!(ActorMagicCaster, field_20) == 0x20);
+const _: () = assert!(core::mem::offset_of!(ActorMagicCaster, __field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(ActorMagicCaster, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(ActorMagicCaster, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(ActorMagicCaster, field_34) == 0x34);
+const _: () = assert!(core::mem::offset_of!(ActorMagicCaster, __field_34) == 0x34);
 const _: () = assert!(core::mem::offset_of!(ActorMagicCaster, field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(ActorMagicCaster, field_3C) == 0x3C);
 const _: () = assert!(core::mem::offset_of!(ActorMagicCaster, field_44) == 0x44);
@@ -646,27 +648,34 @@ pub struct BSFlattenedBoneTree {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `undefined1`, base NiNode, semantic; NiTObjectArray<NiPointer<NiAVObject>>: vtable +0x110, data +0x118, capacity u16 +0x120, slots in use u16 +0x122, non-null count u16 +0x124, grow step u16 +0x126 (high)
-    pub children: [u8; 24],
+    #[doc(hidden)]
+    pub __children: [u8; 24],
     /// +0x128 `i32`, semantic; number of entries (high)
-    pub boneCount: u32,
+    #[doc(hidden)]
+    pub __boneCount: [u8; 4],
     unknown_12C: [u8; 4],
     /// +0x130 `ptr:FlatBone`, semantic; array of 0x80-byte entries: +0x00 local NiTransform, +0x34 world NiTransform, +0x68 i16 parent index (<0: the tree node), +0x70 NiNode* materialised for the bone or null, +0x78 BSFixedString name (high)
-    pub bones: *mut crate::FlatBone,
+    #[doc(hidden)]
+    pub __bones: [u8; 8],
     /// +0x138 `undefined1`, semantic; hash map name -> entry index (count +0x144, entries +0x160) (medium)
     #[doc(hidden)]
     pub __nameMap: [u8; 48],
@@ -688,15 +697,15 @@ const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, __local) == 0x4
 const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, children) == 0x110);
-const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, boneCount) == 0x128);
-const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, bones) == 0x130);
+const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, __children) == 0x110);
+const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, __boneCount) == 0x128);
+const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, __bones) == 0x130);
 const _: () = assert!(core::mem::offset_of!(BSFlattenedBoneTree, __nameMap) == 0x138);
 
 /// `BSFrustumFOVController`: size 0x50 (exact, high); primary base `NiFloatInterpController`.
@@ -1512,7 +1521,8 @@ pub struct CrosshairPickData {
     /// +0x4 `u32`, semantic; handle of the activation target: the accepted reference of any type within the activate pick length (fFavorRequestPickDistance with a pending favor), or an actor of a race with +0x128 == 3 within fLargeActivatePickLength_G (high)
     pub targetHandle: u32,
     /// +0x8 `u32`, semantic; the actor the pick hit: set to the handle of any ACHR (formType 0x3e) found along the cast; after the target is chosen it is overwritten with targetHandle unless the target's base is CONT, DOOR, TREE, FLOR or FURN (0x1c, 0x1d, 0x26..0x28); cleared when it is the player's mount (high)
-    pub actorHandle: u32,
+    #[doc(hidden)]
+    pub __actorHandle: [u8; 4],
     /// +0xC `u32`, semantic; handle of a target whose 3D has a keyframed or dynamic rigid body (HasBhkRigidBodyWithType4Or5Cached) within the player's +0xae4 reach, or a copy of +4 when the final target has one (medium)
     #[doc(hidden)]
     pub __grabTargetHandle: [u8; 4],
@@ -1538,7 +1548,7 @@ pub struct CrosshairPickData {
 }
 const _: () = assert!(size_of::<CrosshairPickData>() == 0x38);
 const _: () = assert!(core::mem::offset_of!(CrosshairPickData, targetHandle) == 0x4);
-const _: () = assert!(core::mem::offset_of!(CrosshairPickData, actorHandle) == 0x8);
+const _: () = assert!(core::mem::offset_of!(CrosshairPickData, __actorHandle) == 0x8);
 const _: () = assert!(core::mem::offset_of!(CrosshairPickData, __grabTargetHandle) == 0xC);
 const _: () = assert!(core::mem::offset_of!(CrosshairPickData, __hitPoint) == 0x10);
 const _: () = assert!(core::mem::offset_of!(CrosshairPickData, __hitObject) == 0x20);
@@ -2495,16 +2505,16 @@ const _: () = assert!(core::mem::offset_of!(HorseCameraState, __padF1) == 0xF1);
 /// `IMapCameraCallbacks`: size 0x8 (exact, medium).
 /// Meaning: interface the map camera calls into: slot 0 when a World state begins with notifyOnBegin, slot 1 when the Exit state begins (high, camera pass).
 /// Evidence: lower bound vptr at 0x0 meets upper bound next base of _anon_47E0B371::NullMapCameraCallbacks at 0x8.
-#[repr(C)]
+#[repr(C, align(8))]
 pub struct IMapCameraCallbacks {
     /// +0x0 `vtbl:IMapCameraCallbacks:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::IMapCameraCallbacks_vtable,
+    pub ____vftable: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<IMapCameraCallbacks>() == 0x8);
-const _: () = assert!(core::mem::offset_of!(IMapCameraCallbacks, __vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(IMapCameraCallbacks, ____vftable) == 0x0);
 
 /// `IronSightsState`: size 0x28 (exact, medium); primary base `TESCameraState`.
 /// Meaning: camera on a sight node (medium, frame pass).
@@ -2687,34 +2697,46 @@ const _: () = assert!(core::mem::offset_of!(MagicTarget, walkFlags) == 0x10);
 pub struct MapCamera {
     /// +0x0 `vtbl:MapCamera:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::MapCamera_vtable,
+    pub ____vftable: [u8; 8],
     /// +0x8 `class:NiPoint2`, base TESCamera, semantic; NiPoint2 (x, y) rotation input of the frame; reset to the zero constant 0x20ccb20 after every Update (high); retyped undefined1 -> class:NiPoint2: meaning: NiPoint2; reset from the NiPoint2 zero constant 0x20ccb20 in TESCamera::Update 0x558e70
-    pub rotationInput: crate::NiPoint2,
+    #[doc(hidden)]
+    pub __rotationInput: [u8; 8],
     /// +0x10 `class:NiPoint3`, base TESCamera, semantic; NiPoint3 pan input of the frame; reset after every Update (high); retyped undefined1 -> class:NiPoint3: meaning: NiPoint3; reset from the NiPoint3 zero constant 0x20ccc28
-    pub translationInput: crate::NiPoint3,
+    #[doc(hidden)]
+    pub __translationInput: [u8; 12],
     /// +0x1C `float`, base TESCamera, semantic; zoom input of the frame; reset to 0 after every Update (high)
-    pub zoomInput: f32,
+    #[doc(hidden)]
+    pub __zoomInput: [u8; 4],
     /// +0x20 `ptr:NiNode`, base TESCamera, semantic; the camera's scene graph node (high)
-    pub cameraRoot: *mut crate::NiNode,
+    #[doc(hidden)]
+    pub __cameraRoot: [u8; 8],
     /// +0x28 `pointer`, base TESCamera, semantic; the active TESCameraState (for the player camera one of the 13 states at PlayerCamera+0xb8 + 8 * CameraState) (high)
-    pub currentState: *mut c_void,
+    #[doc(hidden)]
+    pub __currentState: [u8; 8],
     /// +0x30 `undefined1`, base TESCamera, semantic; Update runs the state only while this byte is set (high)
-    pub enabled: u8,
+    #[doc(hidden)]
+    pub __enabled: [u8; 1],
     /// +0x31 `undefined1`, semantic; alignment padding to 0x38 (TESCamera size) (high)
     #[doc(hidden)]
     pub __padding31: [u8; 7],
     /// +0x38 `class:NiPoint2`, semantic; NiPoint2 zeroed by both ctors; no reader found (medium); retyped undefined1 -> class:NiPoint2: meaning: NiPoint2 zeroed from 0x20ccb20 by both ctors (no reader)
-    pub field_38: crate::NiPoint2,
+    #[doc(hidden)]
+    pub __field_38: [u8; 8],
     /// +0x40 `class:NiPoint3`, semantic; NiPoint3 map-space point the map opened on; the exit transition returns to it (high); retyped undefined1 -> class:NiPoint3: meaning: NiPoint3; MapCamera slot 3 Enter 0x996740 takes const NiPoint3* position
-    pub entryPosition: crate::NiPoint3,
+    #[doc(hidden)]
+    pub __entryPosition: [u8; 12],
     /// +0x4C `float`, semantic; frame delta stored by 0x9969f0; World::Update clamps it to 0.033 (high)
-    pub frameDelta: f32,
+    #[doc(hidden)]
+    pub __frameDelta: [u8; 4],
     /// +0x50 `ptr:TESWorldSpace`, semantic, runtime; worldspace the map shows (high)
-    pub worldSpace: *mut crate::TESWorldSpace,
+    #[doc(hidden)]
+    pub __worldSpace: [u8; 8],
     /// +0x58 `ptr:IMapCameraCallbacks`, semantic, runtime; MapMenu's IMapCameraCallbacks subobject (MapMenu+0x38) or the null object (high)
-    pub callbacks: *mut crate::IMapCameraCallbacks,
+    #[doc(hidden)]
+    pub __callbacks: [u8; 8],
     /// +0x60 `u32`, semantic, runtime; index (0/1) of the active World state in worldStates (high)
-    pub worldStateIndex: u32,
+    #[doc(hidden)]
+    pub __worldStateIndex: [u8; 4],
     /// +0x64 `undefined4`, semantic; alignment padding before worldStates (high)
     #[doc(hidden)]
     pub __padding64: [u8; 4],
@@ -2722,11 +2744,14 @@ pub struct MapCamera {
     #[doc(hidden)]
     pub __worldStates: [u8; 16],
     /// +0x78 `ptr:MapCameraStates::Exit`, semantic; Exit state (id 1) (high)
-    pub exitState: *mut crate::MapCameraStates__Exit,
+    #[doc(hidden)]
+    pub __exitState: [u8; 8],
     /// +0x80 `ptr:MapCameraStates::Transition`, semantic; Transition state (id 2) (high)
-    pub transitionState: *mut crate::MapCameraStates__Transition,
+    #[doc(hidden)]
+    pub __transitionState: [u8; 8],
     /// +0x88 `u8`, semantic, runtime; bit 0 of the player's first-person 3D flags saved when the map hid it (high)
-    pub savedPlayer3DHidden: u8,
+    #[doc(hidden)]
+    pub __savedPlayer3DHidden: [u8; 1],
     /// +0x89 `undefined1`, semantic; alignment padding to 0x90 (high)
     #[doc(hidden)]
     pub __padding89: [u8; 7],
@@ -2734,25 +2759,25 @@ pub struct MapCamera {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<MapCamera>() == 0x90);
-const _: () = assert!(core::mem::offset_of!(MapCamera, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(MapCamera, rotationInput) == 0x8);
-const _: () = assert!(core::mem::offset_of!(MapCamera, translationInput) == 0x10);
-const _: () = assert!(core::mem::offset_of!(MapCamera, zoomInput) == 0x1C);
-const _: () = assert!(core::mem::offset_of!(MapCamera, cameraRoot) == 0x20);
-const _: () = assert!(core::mem::offset_of!(MapCamera, currentState) == 0x28);
-const _: () = assert!(core::mem::offset_of!(MapCamera, enabled) == 0x30);
+const _: () = assert!(core::mem::offset_of!(MapCamera, ____vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __rotationInput) == 0x8);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __translationInput) == 0x10);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __zoomInput) == 0x1C);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __cameraRoot) == 0x20);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __currentState) == 0x28);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __enabled) == 0x30);
 const _: () = assert!(core::mem::offset_of!(MapCamera, __padding31) == 0x31);
-const _: () = assert!(core::mem::offset_of!(MapCamera, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(MapCamera, entryPosition) == 0x40);
-const _: () = assert!(core::mem::offset_of!(MapCamera, frameDelta) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(MapCamera, worldSpace) == 0x50);
-const _: () = assert!(core::mem::offset_of!(MapCamera, callbacks) == 0x58);
-const _: () = assert!(core::mem::offset_of!(MapCamera, worldStateIndex) == 0x60);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __entryPosition) == 0x40);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __frameDelta) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __worldSpace) == 0x50);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __callbacks) == 0x58);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __worldStateIndex) == 0x60);
 const _: () = assert!(core::mem::offset_of!(MapCamera, __padding64) == 0x64);
 const _: () = assert!(core::mem::offset_of!(MapCamera, __worldStates) == 0x68);
-const _: () = assert!(core::mem::offset_of!(MapCamera, exitState) == 0x78);
-const _: () = assert!(core::mem::offset_of!(MapCamera, transitionState) == 0x80);
-const _: () = assert!(core::mem::offset_of!(MapCamera, savedPlayer3DHidden) == 0x88);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __exitState) == 0x78);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __transitionState) == 0x80);
+const _: () = assert!(core::mem::offset_of!(MapCamera, __savedPlayer3DHidden) == 0x88);
 const _: () = assert!(core::mem::offset_of!(MapCamera, __padding89) == 0x89);
 
 /// `MapCameraStates::Exit`: size 0x20 (exact, medium); primary base `TESCameraState`.
@@ -2763,7 +2788,7 @@ const _: () = assert!(core::mem::offset_of!(MapCamera, __padding89) == 0x89);
 pub struct MapCameraStates__Exit {
     /// +0x0 `vtbl:MapCameraStates::Exit:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::MapCameraStates__Exit_vtable,
+    pub ____vftable: [u8; 8],
     /// +0x8 `u32`, semantic; BSTSmartPointer reference count (high)
     #[doc(hidden)]
     pub __refCount: [u8; 4],
@@ -2771,7 +2796,8 @@ pub struct MapCameraStates__Exit {
     #[doc(hidden)]
     pub __padding0C: [u8; 4],
     /// +0x10 `ptr:TESCamera`, semantic; owning camera (high)
-    pub camera: *mut crate::TESCamera,
+    #[doc(hidden)]
+    pub __camera: [u8; 8],
     /// +0x18 `u32`, semantic; CameraState id (data/camerastates.json) (high)
     #[doc(hidden)]
     pub __id: [u8; 4],
@@ -2782,10 +2808,10 @@ pub struct MapCameraStates__Exit {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<MapCameraStates__Exit>() == 0x20);
-const _: () = assert!(core::mem::offset_of!(MapCameraStates__Exit, __vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(MapCameraStates__Exit, ____vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__Exit, __refCount) == 0x8);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__Exit, __padding0C) == 0xC);
-const _: () = assert!(core::mem::offset_of!(MapCameraStates__Exit, camera) == 0x10);
+const _: () = assert!(core::mem::offset_of!(MapCameraStates__Exit, __camera) == 0x10);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__Exit, __id) == 0x18);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__Exit, __padding1C) == 0x1C);
 
@@ -2797,7 +2823,7 @@ const _: () = assert!(core::mem::offset_of!(MapCameraStates__Exit, __padding1C) 
 pub struct MapCameraStates__Transition {
     /// +0x0 `vtbl:MapCameraStates::Transition:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::MapCameraStates__Transition_vtable,
+    pub ____vftable: [u8; 8],
     /// +0x8 `u32`, semantic; BSTSmartPointer reference count (high)
     #[doc(hidden)]
     pub __refCount: [u8; 4],
@@ -2838,12 +2864,14 @@ pub struct MapCameraStates__Transition {
     #[doc(hidden)]
     pub __progress: [u8; 4],
     /// +0x70 `ptr:TESCameraState`, semantic; BSTSmartPointer to the state the transition ends in (high)
-    pub targetState: *mut crate::TESCameraState,
+    #[doc(hidden)]
+    pub __targetState: [u8; 8],
     /// +0x78 `float`, semantic, runtime; height that switches the sky and depth of field (fMapWorldTransitionHeight:MapMenu, 10000) (high)
     #[doc(hidden)]
     pub __transitionHeight: [u8; 4],
     /// +0x7C `u8`, semantic; set once the height event ran; cleared by Begin (high)
-    pub heightEventFired: u8,
+    #[doc(hidden)]
+    pub __heightEventFired: [u8; 1],
     /// +0x7D `undefined1`, semantic; alignment padding before mode (high)
     #[doc(hidden)]
     pub __padding7D: [u8; 3],
@@ -2857,7 +2885,7 @@ pub struct MapCameraStates__Transition {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<MapCameraStates__Transition>() == 0x88);
-const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, ____vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __refCount) == 0x8);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __padding0C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __camera) == 0x10);
@@ -2871,9 +2899,9 @@ const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __start
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __durationMs) == 0x5C);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __currentPosition) == 0x60);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __progress) == 0x6C);
-const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, targetState) == 0x70);
+const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __targetState) == 0x70);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __transitionHeight) == 0x78);
-const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, heightEventFired) == 0x7C);
+const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __heightEventFired) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __padding7D) == 0x7D);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __mode) == 0x80);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __padding84) == 0x84);
@@ -2886,21 +2914,25 @@ const _: () = assert!(core::mem::offset_of!(MapCameraStates__Transition, __paddi
 pub struct MapCameraStates__World {
     /// +0x0 `vtbl:MapCameraStates::World:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::MapCameraStates__World_vtable,
+    pub ____vftable: [u8; 8],
     /// +0x8 `u32`, semantic; BSTSmartPointer reference count (high)
-    pub refCount: u32,
+    #[doc(hidden)]
+    pub __refCount: [u8; 4],
     /// +0xC `undefined4`, semantic; alignment padding before the camera pointer (high)
     #[doc(hidden)]
     pub __padding0C: [u8; 4],
     /// +0x10 `ptr:TESCamera`, semantic; owning camera (high)
-    pub camera: *mut crate::TESCamera,
+    #[doc(hidden)]
+    pub __camera: [u8; 8],
     /// +0x18 `u32`, semantic; CameraState id (data/camerastates.json) (high)
-    pub id: u32,
+    #[doc(hidden)]
+    pub __id: [u8; 4],
     /// +0x1C `undefined4`, semantic; alignment padding to 0x20 (high)
     #[doc(hidden)]
     pub __padding1C: [u8; 4],
     /// +0x20 `class:NiPoint3`, semantic; NiPoint3 point the map was configured around (entry point or marker) (high)
-    pub basePosition: crate::NiPoint3,
+    #[doc(hidden)]
+    pub __basePosition: [u8; 12],
     /// +0x2C `class:NiPoint3`, semantic; NiPoint3 pan offset (x, y moved by input; z only reset) (high); retyped undefined1 -> class:NiPoint3: meaning: NiPoint3
     #[doc(hidden)]
     pub __panOffset: [u8; 12],
@@ -2911,9 +2943,11 @@ pub struct MapCameraStates__World {
     #[doc(hidden)]
     pub __zoomAxis: [u8; 12],
     /// +0x50 `float`, semantic; heading in radians; the pan input is rotated by it (high)
-    pub yaw: f32,
+    #[doc(hidden)]
+    pub __yaw: [u8; 4],
     /// +0x54 `float`, semantic; pitch in radians, clamped to +-pi/2 (high)
-    pub pitch: f32,
+    #[doc(hidden)]
+    pub __pitch: [u8; 4],
     /// +0x58 `float`, semantic, runtime; 0 (min height) .. 1 (max height); 0.25 after reset (high)
     #[doc(hidden)]
     pub __zoom: [u8; 4],
@@ -2927,9 +2961,11 @@ pub struct MapCameraStates__World {
     #[doc(hidden)]
     pub __padding64: [u8; 4],
     /// +0x68 `pointer`, ctor store, semantic, runtime; 0x38-byte polygon (InitWithEmptyBounds 0x2599b0, AddPolygonPointUpdatingBounds 0x259d60) of the map's cell rectangle; null when the map data has no rectangle (high)
-    pub boundsPolygon: *mut c_void,
+    #[doc(hidden)]
+    pub __boundsPolygon: [u8; 8],
     /// +0x70 `u8`, ctor store, semantic, runtime; Begin calls callbacks slot 0 (OnWorldStateBegin) while set (high)
-    pub notifyOnBegin: u8,
+    #[doc(hidden)]
+    pub __notifyOnBegin: [u8; 1],
     /// +0x71 `undefined1`, semantic; alignment padding to 0x78 (high)
     #[doc(hidden)]
     pub __padding71: [u8; 7],
@@ -2937,24 +2973,24 @@ pub struct MapCameraStates__World {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<MapCameraStates__World>() == 0x78);
-const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, refCount) == 0x8);
+const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, ____vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __refCount) == 0x8);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __padding0C) == 0xC);
-const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, camera) == 0x10);
-const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, id) == 0x18);
+const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __camera) == 0x10);
+const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __id) == 0x18);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __padding1C) == 0x1C);
-const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, basePosition) == 0x20);
+const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __basePosition) == 0x20);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __panOffset) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __heightOffset) == 0x38);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __zoomAxis) == 0x44);
-const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, yaw) == 0x50);
-const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, pitch) == 0x54);
+const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __yaw) == 0x50);
+const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __pitch) == 0x54);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __zoom) == 0x58);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __field_5c) == 0x5C);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __terrainHeight) == 0x60);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __padding64) == 0x64);
-const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, boundsPolygon) == 0x68);
-const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, notifyOnBegin) == 0x70);
+const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __boundsPolygon) == 0x68);
+const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __notifyOnBegin) == 0x70);
 const _: () = assert!(core::mem::offset_of!(MapCameraStates__World, __padding71) == 0x71);
 
 /// `ModelReferenceEffect`: size 0xD8 (exact, high); primary base `ReferenceEffect`.
@@ -3228,30 +3264,39 @@ pub struct NiLight {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `class:NiColor`, semantic; first colour (0 for point lights; the sky's colour for the sun) (medium)
-    pub ambient: crate::NiColor,
+    #[doc(hidden)]
+    pub __ambient: [u8; 12],
     /// +0x11C `class:NiColor`, semantic; light colour (high)
-    pub diffuse: crate::NiColor,
+    #[doc(hidden)]
+    pub __diffuse: [u8; 12],
     /// +0x128 `class:NiPoint3`, semantic; point-light radius in x, y and z (the third colour slot) (high)
-    pub radius: crate::NiPoint3,
+    #[doc(hidden)]
+    pub __radius: [u8; 12],
     /// +0x134 `float`, semantic; dimmer/fade; ShadowSceneNode::UpdateLight drops the light below 0.05 (high)
-    pub fade: f32,
+    #[doc(hidden)]
+    pub __fade: [u8; 4],
     /// +0x138 `undefined8`, semantic; zeroed by the ctor (low)
-    pub field_138: u64,
+    #[doc(hidden)]
+    pub __field_138: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -3270,17 +3315,17 @@ const _: () = assert!(core::mem::offset_of!(NiLight, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(NiLight, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(NiLight, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(NiLight, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(NiLight, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(NiLight, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(NiLight, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(NiLight, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(NiLight, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(NiLight, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(NiLight, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(NiLight, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(NiLight, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(NiLight, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(NiLight, ambient) == 0x110);
-const _: () = assert!(core::mem::offset_of!(NiLight, diffuse) == 0x11C);
-const _: () = assert!(core::mem::offset_of!(NiLight, radius) == 0x128);
-const _: () = assert!(core::mem::offset_of!(NiLight, fade) == 0x134);
-const _: () = assert!(core::mem::offset_of!(NiLight, field_138) == 0x138);
+const _: () = assert!(core::mem::offset_of!(NiLight, __ambient) == 0x110);
+const _: () = assert!(core::mem::offset_of!(NiLight, __diffuse) == 0x11C);
+const _: () = assert!(core::mem::offset_of!(NiLight, __radius) == 0x128);
+const _: () = assert!(core::mem::offset_of!(NiLight, __fade) == 0x134);
+const _: () = assert!(core::mem::offset_of!(NiLight, __field_138) == 0x138);
 
 /// `NiPointLight`: size 0x150 (exact, high); primary base `NiLight`.
 /// Meaning: point light (high, camera pass).
@@ -3323,34 +3368,45 @@ pub struct NiPointLight {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `class:NiColor`, base NiLight, semantic; first colour (0 for point lights; the sky's colour for the sun) (medium)
-    pub ambient: crate::NiColor,
+    #[doc(hidden)]
+    pub __ambient: [u8; 12],
     /// +0x11C `class:NiColor`, base NiLight, semantic; light colour (high)
-    pub diffuse: crate::NiColor,
+    #[doc(hidden)]
+    pub __diffuse: [u8; 12],
     /// +0x128 `class:NiPoint3`, base NiLight, semantic; point-light radius in x, y and z (the third colour slot) (high)
-    pub radius: crate::NiPoint3,
+    #[doc(hidden)]
+    pub __radius: [u8; 12],
     /// +0x134 `float`, base NiLight, semantic; dimmer/fade; ShadowSceneNode::UpdateLight drops the light below 0.05 (high)
-    pub fade: f32,
+    #[doc(hidden)]
+    pub __fade: [u8; 4],
     /// +0x138 `undefined8`, base NiLight, semantic; zeroed by the ctor (low)
-    pub field_138: u64,
+    #[doc(hidden)]
+    pub __field_138: [u8; 8],
     /// +0x140 `float`, semantic; constant term; also flicker phase 0 in UpdateLightFlicker (high)
-    pub constantAttenuation: f32,
+    #[doc(hidden)]
+    pub __constantAttenuation: [u8; 4],
     /// +0x144 `float`, semantic; linear term (ctor 1.0); also flicker phase 1 (high)
-    pub linearAttenuation: f32,
+    #[doc(hidden)]
+    pub __linearAttenuation: [u8; 4],
     /// +0x148 `float`, semantic; quadratic term (ctor 0); also flicker phase 2 (high)
     #[doc(hidden)]
     pub __quadraticAttenuation: [u8; 4],
@@ -3373,19 +3429,19 @@ const _: () = assert!(core::mem::offset_of!(NiPointLight, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(NiPointLight, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(NiPointLight, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(NiPointLight, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(NiPointLight, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(NiPointLight, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(NiPointLight, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(NiPointLight, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(NiPointLight, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(NiPointLight, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(NiPointLight, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(NiPointLight, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(NiPointLight, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(NiPointLight, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(NiPointLight, ambient) == 0x110);
-const _: () = assert!(core::mem::offset_of!(NiPointLight, diffuse) == 0x11C);
-const _: () = assert!(core::mem::offset_of!(NiPointLight, radius) == 0x128);
-const _: () = assert!(core::mem::offset_of!(NiPointLight, fade) == 0x134);
-const _: () = assert!(core::mem::offset_of!(NiPointLight, field_138) == 0x138);
-const _: () = assert!(core::mem::offset_of!(NiPointLight, constantAttenuation) == 0x140);
-const _: () = assert!(core::mem::offset_of!(NiPointLight, linearAttenuation) == 0x144);
+const _: () = assert!(core::mem::offset_of!(NiPointLight, __ambient) == 0x110);
+const _: () = assert!(core::mem::offset_of!(NiPointLight, __diffuse) == 0x11C);
+const _: () = assert!(core::mem::offset_of!(NiPointLight, __radius) == 0x128);
+const _: () = assert!(core::mem::offset_of!(NiPointLight, __fade) == 0x134);
+const _: () = assert!(core::mem::offset_of!(NiPointLight, __field_138) == 0x138);
+const _: () = assert!(core::mem::offset_of!(NiPointLight, __constantAttenuation) == 0x140);
+const _: () = assert!(core::mem::offset_of!(NiPointLight, __linearAttenuation) == 0x144);
 const _: () = assert!(core::mem::offset_of!(NiPointLight, __quadraticAttenuation) == 0x148);
 
 /// `NiUpdateData`: size 0x8 (exact).
@@ -3485,49 +3541,65 @@ pub struct PlayerCamera {
     /// +0x40 `undefined1`, semantic; BSTSmallArray<BSTSmartPointer<TESCameraState>> of pushed states: +0x40 capacity word (bit 31 = inline), +0x48 inline storage or heap pointer (high)
     pub stateStack: [u8; 112],
     /// +0xB0 `undefined4`, ctor store, semantic, runtime; number of pushed states (high)
-    pub stateStackCount: u32,
+    #[doc(hidden)]
+    pub __stateStackCount: [u8; 4],
     /// +0xB4 `undefined1`, semantic; padding after stateStackCount (+0xb0, u32) before the 8-aligned cameraStates (+0xb8) (high)
     #[doc(hidden)]
     pub __pad_b4: [u8; 4],
     /// +0xB8 `undefined1`, semantic; BSTSmartPointer<TESCameraState>[13] indexed by CameraState (0 first person .. 12 dragon) (high)
-    pub cameraStates: [u8; 104],
+    #[doc(hidden)]
+    pub __cameraStates: [u8; 104],
     /// +0x120 `ptr:CameraCasterHolder`, semantic; the camera's collision object: a 0x10-byte holder of two bhkSimpleShapePhantoms sharing one sphere of radius fCameraCasterSize; null = no collision cast (high)
-    pub cameraCaster: *mut crate::CameraCasterHolder,
+    #[doc(hidden)]
+    pub __cameraCaster: [u8; 8],
     /// +0x128 `pointer`, semantic; the camera's own collision body: a bhkRigidBody over a bhkSphereShape with filter 0x30024 (layer 0x24), created by PlayerCamera::CreateCameraBody 0x8fad00 from PlayerCharacter::SetParentCell, moved to the target by MoveBodyToTarget 0x8fb0c0 on teleport and to the root each frame (PlayerCamera::Update); it is the third-person acoustic-space listener (BGSAcousticSpaceListener slots 2/7/8) and supplies the filter of the water plane test 0x52cbc0 and of PlayerCharacter slot 156 (layer 0x24 contacts) (high)
-    pub rigidBody: *mut c_void,
+    #[doc(hidden)]
+    pub __rigidBody: [u8; 8],
     /// +0x130 `undefined4`, semantic; handle of the actor the camera is currently fading because it is between the camera and the target (or is the target itself when the camera sphere overlaps it); correction of pass 6's furnitureHandle (high)
-    pub fadedActorHandle: u32,
+    #[doc(hidden)]
+    pub __fadedActorHandle: [u8; 4],
     /// +0x134 `class:BSSpinLock`, semantic; spin lock (owner thread id, count) guarding the cached position (high)
     #[doc(hidden)]
     pub __positionLock: [u8; 8],
     /// +0x13C `float`, ctor store, semantic, runtime; current third-person/world field of view in degrees (high)
-    pub worldFOV: f32,
+    #[doc(hidden)]
+    pub __worldFOV: [u8; 4],
     /// +0x140 `float`, ctor store, semantic, runtime; first-person (hands) FOV, copied every frame into 0x34362cc by SetupWorldRenderContext (high)
-    pub firstPersonFOV: f32,
+    #[doc(hidden)]
+    pub __firstPersonFOV: [u8; 4],
     /// +0x144 `class:NiPoint3`, ctor store, semantic, runtime; NiPoint3 camera position cached once per frame (cameraRoot world translation, or the first-person camera node / reference position) (high); retyped undefined1 -> class:NiPoint3: meaning: NiPoint3; GetPosition 0x8f89b0 fills it
-    pub cachedPosition: crate::NiPoint3,
+    #[doc(hidden)]
+    pub __cachedPosition: [u8; 12],
     /// +0x150 `float`, semantic; seconds without input, compared with fAutoVanityModeDelay (high)
-    pub idleTimer: f32,
+    #[doc(hidden)]
+    pub __idleTimer: [u8; 4],
     /// +0x154 `float`, ctor store, semantic, runtime; camera yaw: target heading (actor slot 164) plus FirstPersonState+0x68 or ThirdPersonState+0xd4 (high)
-    pub yaw: f32,
+    #[doc(hidden)]
+    pub __yaw: [u8; 4],
     /// +0x158 `float`, semantic; time into the pitch-to-zero blend (high)
-    pub pitchZeroTimer: f32,
+    #[doc(hidden)]
+    pub __pitchZeroTimer: [u8; 4],
     /// +0x15C `float`, semantic; pitch the blend starts from (high)
     #[doc(hidden)]
     pub __pitchZeroStart: [u8; 4],
     /// +0x160 `undefined1`, semantic; auto vanity may start (high)
-    pub autoVanityAllowed: u8,
+    #[doc(hidden)]
+    pub __autoVanityAllowed: [u8; 1],
     /// +0x161 `undefined1`, semantic; bow zoom is active (a perk entry point gave a zoom) (high)
-    pub bowZoomActive: u8,
+    #[doc(hidden)]
+    pub __bowZoomActive: [u8; 1],
     /// +0x162 `undefined1`, semantic; third-person states may free-rotate (weapon sheathed) (high)
     #[doc(hidden)]
     pub __allowFreeRotation: [u8; 1],
     /// +0x163 `undefined1`, semantic; cachedPosition is valid for this frame (high)
-    pub cachedPositionValid: u8,
+    #[doc(hidden)]
+    pub __cachedPositionValid: [u8; 1],
     /// +0x164 `undefined1`, semantic; the pitch-to-zero blend runs (high)
-    pub pitchZeroActive: u8,
+    #[doc(hidden)]
+    pub __pitchZeroActive: [u8; 1],
     /// +0x165 `undefined1`, semantic; pop the stack when the player stops being AI driven (high)
-    pub popOnAIDrivenEnd: u8,
+    #[doc(hidden)]
+    pub __popOnAIDrivenEnd: [u8; 1],
     /// +0x166 `undefined1`, semantic; tail padding to the 8-aligned size 0x168 (high)
     #[doc(hidden)]
     pub __pad_166: [u8; 2],
@@ -3547,26 +3619,26 @@ const _: () = assert!(core::mem::offset_of!(PlayerCamera, __singletonBase) == 0x
 const _: () = assert!(core::mem::offset_of!(PlayerCamera, __pad_39) == 0x39);
 const _: () = assert!(core::mem::offset_of!(PlayerCamera, targetHandle) == 0x3C);
 const _: () = assert!(core::mem::offset_of!(PlayerCamera, stateStack) == 0x40);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, stateStackCount) == 0xB0);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __stateStackCount) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(PlayerCamera, __pad_b4) == 0xB4);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, cameraStates) == 0xB8);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, cameraCaster) == 0x120);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, rigidBody) == 0x128);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, fadedActorHandle) == 0x130);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __cameraStates) == 0xB8);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __cameraCaster) == 0x120);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __rigidBody) == 0x128);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __fadedActorHandle) == 0x130);
 const _: () = assert!(core::mem::offset_of!(PlayerCamera, __positionLock) == 0x134);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, worldFOV) == 0x13C);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, firstPersonFOV) == 0x140);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, cachedPosition) == 0x144);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, idleTimer) == 0x150);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, yaw) == 0x154);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, pitchZeroTimer) == 0x158);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __worldFOV) == 0x13C);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __firstPersonFOV) == 0x140);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __cachedPosition) == 0x144);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __idleTimer) == 0x150);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __yaw) == 0x154);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __pitchZeroTimer) == 0x158);
 const _: () = assert!(core::mem::offset_of!(PlayerCamera, __pitchZeroStart) == 0x15C);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, autoVanityAllowed) == 0x160);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, bowZoomActive) == 0x161);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __autoVanityAllowed) == 0x160);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __bowZoomActive) == 0x161);
 const _: () = assert!(core::mem::offset_of!(PlayerCamera, __allowFreeRotation) == 0x162);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, cachedPositionValid) == 0x163);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, pitchZeroActive) == 0x164);
-const _: () = assert!(core::mem::offset_of!(PlayerCamera, popOnAIDrivenEnd) == 0x165);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __cachedPositionValid) == 0x163);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __pitchZeroActive) == 0x164);
+const _: () = assert!(core::mem::offset_of!(PlayerCamera, __popOnAIDrivenEnd) == 0x165);
 const _: () = assert!(core::mem::offset_of!(PlayerCamera, __pad_166) == 0x166);
 
 /// `PlayerCameraTransitionState`: size 0x40 (exact, medium); primary base `TESCameraState`.
@@ -3759,19 +3831,25 @@ const _: () = assert!(core::mem::offset_of!(Projectile__LaunchData, field_A2) ==
 pub struct RaceSexCamera {
     /// +0x0 `vtbl:RaceSexCamera:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::RaceSexCamera_vtable,
+    pub ____vftable: [u8; 8],
     /// +0x8 `class:NiPoint2`, base TESCamera, semantic; NiPoint2 (x, y) rotation input of the frame; reset to the zero constant 0x20ccb20 after every Update (high); retyped undefined1 -> class:NiPoint2: meaning: NiPoint2; reset from the NiPoint2 zero constant 0x20ccb20 in TESCamera::Update 0x558e70
-    pub rotationInput: crate::NiPoint2,
+    #[doc(hidden)]
+    pub __rotationInput: [u8; 8],
     /// +0x10 `class:NiPoint3`, base TESCamera, semantic; NiPoint3 pan input of the frame; reset after every Update (high); retyped undefined1 -> class:NiPoint3: meaning: NiPoint3; reset from the NiPoint3 zero constant 0x20ccc28
-    pub translationInput: crate::NiPoint3,
+    #[doc(hidden)]
+    pub __translationInput: [u8; 12],
     /// +0x1C `float`, base TESCamera, semantic; zoom input of the frame; reset to 0 after every Update (high)
-    pub zoomInput: f32,
+    #[doc(hidden)]
+    pub __zoomInput: [u8; 4],
     /// +0x20 `ptr:NiNode`, base TESCamera, semantic, runtime; the camera's scene graph node (high)
-    pub cameraRoot: *mut crate::NiNode,
+    #[doc(hidden)]
+    pub __cameraRoot: [u8; 8],
     /// +0x28 `pointer`, base TESCamera, semantic; the active TESCameraState (for the player camera one of the 13 states at PlayerCamera+0xb8 + 8 * CameraState) (high)
-    pub currentState: *mut c_void,
+    #[doc(hidden)]
+    pub __currentState: [u8; 8],
     /// +0x30 `undefined1`, base TESCamera, semantic; Update runs the state only while this byte is set (high)
-    pub enabled: u8,
+    #[doc(hidden)]
+    pub __enabled: [u8; 1],
     /// +0x31 `undefined1`, semantic; alignment padding to 0x38 (TESCamera size) (high)
     #[doc(hidden)]
     pub __padding31: [u8; 7],
@@ -3788,13 +3866,13 @@ pub struct RaceSexCamera {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<RaceSexCamera>() == 0x58);
-const _: () = assert!(core::mem::offset_of!(RaceSexCamera, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(RaceSexCamera, rotationInput) == 0x8);
-const _: () = assert!(core::mem::offset_of!(RaceSexCamera, translationInput) == 0x10);
-const _: () = assert!(core::mem::offset_of!(RaceSexCamera, zoomInput) == 0x1C);
-const _: () = assert!(core::mem::offset_of!(RaceSexCamera, cameraRoot) == 0x20);
-const _: () = assert!(core::mem::offset_of!(RaceSexCamera, currentState) == 0x28);
-const _: () = assert!(core::mem::offset_of!(RaceSexCamera, enabled) == 0x30);
+const _: () = assert!(core::mem::offset_of!(RaceSexCamera, ____vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(RaceSexCamera, __rotationInput) == 0x8);
+const _: () = assert!(core::mem::offset_of!(RaceSexCamera, __translationInput) == 0x10);
+const _: () = assert!(core::mem::offset_of!(RaceSexCamera, __zoomInput) == 0x1C);
+const _: () = assert!(core::mem::offset_of!(RaceSexCamera, __cameraRoot) == 0x20);
+const _: () = assert!(core::mem::offset_of!(RaceSexCamera, __currentState) == 0x28);
+const _: () = assert!(core::mem::offset_of!(RaceSexCamera, __enabled) == 0x30);
 const _: () = assert!(core::mem::offset_of!(RaceSexCamera, __padding31) == 0x31);
 const _: () = assert!(core::mem::offset_of!(RaceSexCamera, __initialPosition) == 0x38);
 const _: () = assert!(core::mem::offset_of!(RaceSexCamera, __initialRotation) == 0x44);
@@ -3838,7 +3916,7 @@ pub struct RaceSexMenu {
     pub field_2C: u32,
     /// +0x30 `vtbl:RaceSexMenu:30`, rtti
     #[doc(hidden)]
-    pub __vftable_30: *const crate::raw::vtables::RaceSexMenu_vtable_30,
+    pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
     pub field_38: u8,
     unknown_39: [u8; 3],
@@ -3926,7 +4004,8 @@ pub struct RaceSexMenu {
     pub __field_BC: [u8; 4],
     unknown_C0: [u8; 40],
     /// +0xE8 `undefined8`, member ctor RaceSexCamera
-    pub m_RaceSexCamera_E8: u64,
+    #[doc(hidden)]
+    pub __m_RaceSexCamera_E8: [u8; 8],
     unknown_F0: [u8; 48],
     /// +0x120 `undefined8`, ctor store
     #[doc(hidden)]
@@ -3936,27 +4015,37 @@ pub struct RaceSexMenu {
     pub __field_128: [u8; 4],
     unknown_12C: [u8; 84],
     /// +0x180 `undefined4`, ctor store
-    pub field_180: u32,
+    #[doc(hidden)]
+    pub __field_180: [u8; 4],
     unknown_184: [u8; 4],
     /// +0x188 `undefined8`, ctor store
-    pub field_188: u64,
+    #[doc(hidden)]
+    pub __field_188: [u8; 8],
     /// +0x190 `float`, semantic; the graph's LookAtOnGain before the menu (restored by the vdtor 0x972f8f) (medium)
-    pub savedLookAtOnGain: f32,
+    #[doc(hidden)]
+    pub __savedLookAtOnGain: [u8; 4],
     /// +0x194 `float`, semantic; (float)g_ScreenWidth (0x33363c4) at construction; the cursor test's divisor (high)
-    pub screenWidth: f32,
+    #[doc(hidden)]
+    pub __screenWidth: [u8; 4],
     /// +0x198 `undefined4`, ctor store
-    pub field_198: u32,
+    #[doc(hidden)]
+    pub __field_198: [u8; 4],
     /// +0x19C `undefined2`, ctor store
-    pub field_19C: u16,
+    #[doc(hidden)]
+    pub __field_19C: [u8; 2],
     /// +0x19E `undefined1`, ctor store
-    pub field_19E: u8,
+    #[doc(hidden)]
+    pub __field_19E: [u8; 1],
     unknown_19F: [u8; 1],
     /// +0x1A0 `undefined1`, ctor store
-    pub field_1A0: u8,
+    #[doc(hidden)]
+    pub __field_1A0: [u8; 1],
     /// +0x1A1 `undefined1`, ctor store
-    pub field_1A1: u8,
+    #[doc(hidden)]
+    pub __field_1A1: [u8; 1],
     /// +0x1A2 `u8`, semantic; the head look is being driven by the stick or the mouse (medium)
-    pub lookInputActive: u8,
+    #[doc(hidden)]
+    pub __lookInputActive: [u8; 1],
     unknown_1A3: [u8; 2],
     /// +0x1A5 `u8`, semantic; left button pressed with the cursor right of 45 % of the screen width; mouse moves then steer the head (high)
     #[doc(hidden)]
@@ -3978,7 +4067,7 @@ const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_2C) == 0x2C);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __vftable_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, ____vftable_30) == 0x30);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_3C) == 0x3C);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_40) == 0x40);
@@ -4014,19 +4103,19 @@ const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_B0) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_B4) == 0xB4);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_B8) == 0xB8);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __field_BC) == 0xBC);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, m_RaceSexCamera_E8) == 0xE8);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __m_RaceSexCamera_E8) == 0xE8);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __field_120) == 0x120);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __field_128) == 0x128);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_180) == 0x180);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_188) == 0x188);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, savedLookAtOnGain) == 0x190);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, screenWidth) == 0x194);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_198) == 0x198);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_19C) == 0x19C);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_19E) == 0x19E);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_1A0) == 0x1A0);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_1A1) == 0x1A1);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, lookInputActive) == 0x1A2);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __field_180) == 0x180);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __field_188) == 0x188);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __savedLookAtOnGain) == 0x190);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __screenWidth) == 0x194);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __field_198) == 0x198);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __field_19C) == 0x19C);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __field_19E) == 0x19E);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __field_1A0) == 0x1A0);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __field_1A1) == 0x1A1);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __lookInputActive) == 0x1A2);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __mouseLookDrag) == 0x1A5);
 
 /// `ReferenceEffect`: size 0x48 (exact, medium); primary base `BSTempEffect`.
@@ -4233,7 +4322,7 @@ pub struct StatsMenu {
     pub field_2C: u32,
     /// +0x30 `vtbl:StatsMenu:30`, rtti
     #[doc(hidden)]
-    pub __vftable_30: *const crate::raw::vtables::StatsMenu_vtable_30,
+    pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
     pub field_38: u8,
     unknown_39: [u8; 3],
@@ -4410,41 +4499,55 @@ pub struct StatsMenu {
     #[doc(hidden)]
     pub __field_1B0: [u8; 8],
     /// +0x1B8 `u32`, semantic; 2 intro playing (ctor), 0 open, 3 outro / closing (medium)
-    pub sequenceState: u32,
+    #[doc(hidden)]
+    pub __sequenceState: [u8; 4],
     /// +0x1BC `undefined1`, ctor store
-    pub field_1BC: u8,
+    #[doc(hidden)]
+    pub __field_1BC: [u8; 1],
     unknown_1BD: [u8; 3],
     /// +0x1C0 `undefined4`, ctor store
-    pub field_1C0: u32,
+    #[doc(hidden)]
+    pub __field_1C0: [u8; 4],
     unknown_1C4: [u8; 4],
     /// +0x1C8 `undefined8`, ctor store
     #[doc(hidden)]
     pub __field_1C8: [u8; 8],
     /// +0x1D0 `undefined4`, ctor store
-    pub field_1D0: u32,
+    #[doc(hidden)]
+    pub __field_1D0: [u8; 4],
     /// +0x1D4 `float`, ctor store
-    pub field_1D4: f32,
+    #[doc(hidden)]
+    pub __field_1D4: [u8; 4],
     /// +0x1D8 `float`, ctor store
-    pub field_1D8: f32,
+    #[doc(hidden)]
+    pub __field_1D8: [u8; 4],
     /// +0x1DC `float`, ctor store
-    pub field_1DC: f32,
+    #[doc(hidden)]
+    pub __field_1DC: [u8; 4],
     /// +0x1E0 `undefined8`, ctor store
     #[doc(hidden)]
     pub __field_1E0: [u8; 8],
     /// +0x1E8 `undefined4`, ctor store (widths [4, 8])
-    pub field_1E8: u32,
+    #[doc(hidden)]
+    pub __field_1E8: [u8; 4],
     /// +0x1EC `float`, ctor store
-    pub field_1EC: f32,
+    #[doc(hidden)]
+    pub __field_1EC: [u8; 4],
     /// +0x1F0 `float`, ctor store (widths [4, 8])
-    pub field_1F0: f32,
+    #[doc(hidden)]
+    pub __field_1F0: [u8; 4],
     /// +0x1F4 `float`, ctor store
-    pub field_1F4: f32,
+    #[doc(hidden)]
+    pub __field_1F4: [u8; 4],
     /// +0x1F8 `float`, ctor store (widths [4, 8])
-    pub field_1F8: f32,
+    #[doc(hidden)]
+    pub __field_1F8: [u8; 4],
     /// +0x1FC `float`, ctor store
-    pub field_1FC: f32,
+    #[doc(hidden)]
+    pub __field_1FC: [u8; 4],
     /// +0x200 `float`, ctor store (widths [4, 8])
-    pub field_200: f32,
+    #[doc(hidden)]
+    pub __field_200: [u8; 4],
     /// +0x204 `float`, ctor store
     #[doc(hidden)]
     pub __field_204: [u8; 4],
@@ -4491,38 +4594,53 @@ pub struct StatsMenu {
     pub __field_27C: [u8; 8],
     unknown_284: [u8; 4],
     /// +0x288 `undefined8`, ctor store
-    pub field_288: u64,
+    #[doc(hidden)]
+    pub __field_288: [u8; 8],
     /// +0x290 `undefined8`, ctor store
-    pub field_290: u64,
+    #[doc(hidden)]
+    pub __field_290: [u8; 8],
     /// +0x298 `undefined8`, ctor store
-    pub field_298: u64,
+    #[doc(hidden)]
+    pub __field_298: [u8; 8],
     /// +0x2A0 `undefined8`, ctor store
-    pub field_2A0: u64,
+    #[doc(hidden)]
+    pub __field_2A0: [u8; 8],
     /// +0x2A8 `undefined8`, ctor store
-    pub field_2A8: u64,
+    #[doc(hidden)]
+    pub __field_2A8: [u8; 8],
     /// +0x2B0 `undefined8`, ctor store
-    pub field_2B0: u64,
+    #[doc(hidden)]
+    pub __field_2B0: [u8; 8],
     /// +0x2B8 `undefined8`, ctor store
-    pub field_2B8: u64,
+    #[doc(hidden)]
+    pub __field_2B8: [u8; 8],
     unknown_2C0: [u8; 16],
     /// +0x2D0 `undefined4`, ctor store
-    pub field_2D0: u32,
+    #[doc(hidden)]
+    pub __field_2D0: [u8; 4],
     unknown_2D4: [u8; 28],
     /// +0x2F0 `undefined8`, ctor store
-    pub field_2F0: u64,
+    #[doc(hidden)]
+    pub __field_2F0: [u8; 8],
     /// +0x2F8 `undefined8`, ctor store
-    pub field_2F8: u64,
+    #[doc(hidden)]
+    pub __field_2F8: [u8; 8],
     /// +0x300 `undefined4`, ctor store
-    pub field_300: u32,
+    #[doc(hidden)]
+    pub __field_300: [u8; 4],
     unknown_304: [u8; 12],
     /// +0x310 `undefined4`, ctor store
-    pub field_310: u32,
+    #[doc(hidden)]
+    pub __field_310: [u8; 4],
     /// +0x314 `float`, ctor store
-    pub field_314: f32,
+    #[doc(hidden)]
+    pub __field_314: [u8; 4],
     /// +0x318 `float`, ctor store
-    pub field_318: f32,
+    #[doc(hidden)]
+    pub __field_318: [u8; 4],
     /// +0x31C `undefined8`, ctor store
-    pub field_31C: u64,
+    #[doc(hidden)]
+    pub __field_31C: [u8; 8],
     /// +0x324 `undefined2`, ctor store
     #[doc(hidden)]
     pub __field_324: [u8; 2],
@@ -4543,7 +4661,7 @@ const _: () = assert!(core::mem::offset_of!(StatsMenu, field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, field_2C) == 0x2C);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, __vftable_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, ____vftable_30) == 0x30);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, field_3C) == 0x3C);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, camera) == 0x40);
@@ -4609,22 +4727,22 @@ const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_198) == 0x198);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1A0) == 0x1A0);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1A8) == 0x1A8);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1B0) == 0x1B0);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, sequenceState) == 0x1B8);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_1BC) == 0x1BC);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_1C0) == 0x1C0);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __sequenceState) == 0x1B8);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1BC) == 0x1BC);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1C0) == 0x1C0);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1C8) == 0x1C8);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_1D0) == 0x1D0);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_1D4) == 0x1D4);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_1D8) == 0x1D8);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_1DC) == 0x1DC);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1D0) == 0x1D0);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1D4) == 0x1D4);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1D8) == 0x1D8);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1DC) == 0x1DC);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1E0) == 0x1E0);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_1E8) == 0x1E8);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_1EC) == 0x1EC);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_1F0) == 0x1F0);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_1F4) == 0x1F4);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_1F8) == 0x1F8);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_1FC) == 0x1FC);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_200) == 0x200);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1E8) == 0x1E8);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1EC) == 0x1EC);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1F0) == 0x1F0);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1F4) == 0x1F4);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1F8) == 0x1F8);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_1FC) == 0x1FC);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_200) == 0x200);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_204) == 0x204);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_208) == 0x208);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_20C) == 0x20C);
@@ -4639,21 +4757,21 @@ const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_258) == 0x258);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_26C) == 0x26C);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_274) == 0x274);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_27C) == 0x27C);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_288) == 0x288);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_290) == 0x290);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_298) == 0x298);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_2A0) == 0x2A0);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_2A8) == 0x2A8);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_2B0) == 0x2B0);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_2B8) == 0x2B8);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_2D0) == 0x2D0);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_2F0) == 0x2F0);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_2F8) == 0x2F8);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_300) == 0x300);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_310) == 0x310);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_314) == 0x314);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_318) == 0x318);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_31C) == 0x31C);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_288) == 0x288);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_290) == 0x290);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_298) == 0x298);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_2A0) == 0x2A0);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_2A8) == 0x2A8);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_2B0) == 0x2B0);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_2B8) == 0x2B8);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_2D0) == 0x2D0);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_2F0) == 0x2F0);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_2F8) == 0x2F8);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_300) == 0x300);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_310) == 0x310);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_314) == 0x314);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_318) == 0x318);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_31C) == 0x31C);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_324) == 0x324);
 
 /// `StealthMeter`: size 0x98 (exact, medium); primary base `HUDObject`.
@@ -6016,7 +6134,7 @@ const _: () = assert!(core::mem::offset_of!(ThirdPersonState, __padE3) == 0xE3);
 pub struct TransitionState {
     /// +0x0 `vtbl:TransitionState:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::TransitionState_vtable,
+    pub ____vftable: [u8; 8],
     /// +0x8 `u32`, semantic; BSTSmartPointer reference count (high)
     #[doc(hidden)]
     pub __refCount: [u8; 4],
@@ -6024,7 +6142,8 @@ pub struct TransitionState {
     #[doc(hidden)]
     pub __padding0C: [u8; 4],
     /// +0x10 `ptr:TESCamera`, semantic; owning camera (high)
-    pub camera: *mut crate::TESCamera,
+    #[doc(hidden)]
+    pub __camera: [u8; 8],
     /// +0x18 `u32`, semantic; CameraState id (data/camerastates.json) (high)
     #[doc(hidden)]
     pub __id: [u8; 4],
@@ -6035,7 +6154,8 @@ pub struct TransitionState {
     #[doc(hidden)]
     pub __fromRotation: [u8; 16],
     /// +0x30 `class:NiQuaternion`, semantic; NiQuaternion of the target state (high); retyped undefined1 -> class:NiQuaternion: meaning: NiQuaternion
-    pub toRotation: crate::NiQuaternion,
+    #[doc(hidden)]
+    pub __toRotation: [u8; 16],
     /// +0x40 `class:NiPoint3`, semantic; NiPoint3 root world translation at Begin (high); retyped undefined1 -> class:NiPoint3: meaning: NiPoint3
     #[doc(hidden)]
     pub __fromPosition: [u8; 12],
@@ -6046,33 +6166,36 @@ pub struct TransitionState {
     #[doc(hidden)]
     pub __startTimeMs: [u8; 4],
     /// +0x5C `float`, semantic; transition length in milliseconds; 0 makes the first Update finish (high)
-    pub durationMs: f32,
+    #[doc(hidden)]
+    pub __durationMs: [u8; 4],
     /// +0x60 `class:NiPoint3`, semantic; NiPoint3 interpolated translation written each Update (high); retyped undefined1 -> class:NiPoint3: meaning: NiPoint3; GetTranslation 0x9973f0
-    pub currentPosition: crate::NiPoint3,
+    #[doc(hidden)]
+    pub __currentPosition: [u8; 12],
     /// +0x6C `float`, semantic; 0..1 fraction of the transition (high)
     #[doc(hidden)]
     pub __progress: [u8; 4],
     /// +0x70 `ptr:TESCameraState`, semantic; BSTSmartPointer to the state the transition ends in (high)
-    pub targetState: *mut crate::TESCameraState,
+    #[doc(hidden)]
+    pub __targetState: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<TransitionState>() == 0x78);
-const _: () = assert!(core::mem::offset_of!(TransitionState, __vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(TransitionState, ____vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(TransitionState, __refCount) == 0x8);
 const _: () = assert!(core::mem::offset_of!(TransitionState, __padding0C) == 0xC);
-const _: () = assert!(core::mem::offset_of!(TransitionState, camera) == 0x10);
+const _: () = assert!(core::mem::offset_of!(TransitionState, __camera) == 0x10);
 const _: () = assert!(core::mem::offset_of!(TransitionState, __id) == 0x18);
 const _: () = assert!(core::mem::offset_of!(TransitionState, __padding1C) == 0x1C);
 const _: () = assert!(core::mem::offset_of!(TransitionState, __fromRotation) == 0x20);
-const _: () = assert!(core::mem::offset_of!(TransitionState, toRotation) == 0x30);
+const _: () = assert!(core::mem::offset_of!(TransitionState, __toRotation) == 0x30);
 const _: () = assert!(core::mem::offset_of!(TransitionState, __fromPosition) == 0x40);
 const _: () = assert!(core::mem::offset_of!(TransitionState, __toPosition) == 0x4C);
 const _: () = assert!(core::mem::offset_of!(TransitionState, __startTimeMs) == 0x58);
-const _: () = assert!(core::mem::offset_of!(TransitionState, durationMs) == 0x5C);
-const _: () = assert!(core::mem::offset_of!(TransitionState, currentPosition) == 0x60);
+const _: () = assert!(core::mem::offset_of!(TransitionState, __durationMs) == 0x5C);
+const _: () = assert!(core::mem::offset_of!(TransitionState, __currentPosition) == 0x60);
 const _: () = assert!(core::mem::offset_of!(TransitionState, __progress) == 0x6C);
-const _: () = assert!(core::mem::offset_of!(TransitionState, targetState) == 0x70);
+const _: () = assert!(core::mem::offset_of!(TransitionState, __targetState) == 0x70);
 
 /// `TweenMenuCameraState`: size 0x50 (exact, medium); primary base `TESCameraState`.
 /// Meaning: tween (character) menu camera: rotation and FOV zoom (medium, frame pass).
@@ -6139,27 +6262,31 @@ const _: () = assert!(core::mem::offset_of!(TweenMenuCameraState, __pad4D) == 0x
 pub struct UICursor {
     unknown_0: [u8; 4],
     /// +0x4 `float`, semantic; cursor x in pixels (client area) (high)
-    pub x: f32,
+    #[doc(hidden)]
+    pub __x: [u8; 4],
     /// +0x8 `float`, semantic; cursor y in pixels (high)
-    pub y: f32,
+    #[doc(hidden)]
+    pub __y: [u8; 4],
     /// +0xC `float[4]`, semantic; min x +0xc, min y +0x10, max x +0x14, max y +0x18 (the clamp) (high)
     #[doc(hidden)]
     pub __bounds: [u8; 16],
     /// +0x1C `float`, semantic; multiplies the cursor speed settings (medium)
-    pub speedScale: f32,
+    #[doc(hidden)]
+    pub __speedScale: [u8; 4],
     unknown_20: [u8; 8],
     /// +0x28 `float`, semantic; second speed factor (low)
-    pub speedScale2: f32,
+    #[doc(hidden)]
+    pub __speedScale2: [u8; 4],
     unknown_2C: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<UICursor>() == 0x30);
-const _: () = assert!(core::mem::offset_of!(UICursor, x) == 0x4);
-const _: () = assert!(core::mem::offset_of!(UICursor, y) == 0x8);
+const _: () = assert!(core::mem::offset_of!(UICursor, __x) == 0x4);
+const _: () = assert!(core::mem::offset_of!(UICursor, __y) == 0x8);
 const _: () = assert!(core::mem::offset_of!(UICursor, __bounds) == 0xC);
-const _: () = assert!(core::mem::offset_of!(UICursor, speedScale) == 0x1C);
-const _: () = assert!(core::mem::offset_of!(UICursor, speedScale2) == 0x28);
+const _: () = assert!(core::mem::offset_of!(UICursor, __speedScale) == 0x1C);
+const _: () = assert!(core::mem::offset_of!(UICursor, __speedScale2) == 0x28);
 
 /// `VATSCameraState`: size 0x38 (exact, medium); primary base `TESCameraState`.
 /// Meaning: kill camera / VATS playback camera (medium, frame pass).

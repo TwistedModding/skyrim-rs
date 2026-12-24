@@ -7,6 +7,76 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `AutoRegisterCreator<CombatMagicCasterRestore,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_>::vftable` at 0x1949820, id 210751 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct AutoRegisterCreator_CombatMagicCasterRestore_BSTCreateFactoryManager_unsigned_int_CombatObject_256___vtable {
+    /// `AutoRegisterCreator<CombatMagicCasterRestore,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_>::vdtor` at 0x83b3f0 (layout_inference, medium); signature (low): `AutoRegisterCreator<CombatMagicCasterRestore,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_> * vdtor(AutoRegisterCreator<CombatMagicCasterRestore,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `BSTDerivedCreator<CombatMagicCasterRestore,CombatObject>::vfunc_1` at 0x83b2f0 (rtti, medium); signature (low): `undefined vfunc_1(BSTDerivedCreator<CombatMagicCasterRestore,CombatObject> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_1: *const c_void,
+    /// `BSTDerivedCreator<CombatMagicCasterRestore,CombatObject>::vfunc_2` at 0x83b370 (rtti, medium); signature (low): `undefined vfunc_2(BSTDerivedCreator<CombatMagicCasterRestore,CombatObject> * this, undefined8 * param_1)`
+    pub slot_2: *const c_void,
+}
+impl AutoRegisterCreator_CombatMagicCasterRestore_BSTCreateFactoryManager_unsigned_int_CombatObject_256___vtable {
+    pub const ID: u64 = 210751;
+}
+
+/// `AutoRegisterCreator<CombatMagicCasterScript,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_>::vftable` at 0x1948d60, id 210505 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct AutoRegisterCreator_CombatMagicCasterScript_BSTCreateFactoryManager_unsigned_int_CombatObject_256___vtable {
+    /// `AutoRegisterCreator<CombatMagicCasterScript,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_>::vdtor` at 0x831820 (layout_inference, medium); signature (low): `AutoRegisterCreator<CombatMagicCasterScript,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_> * vdtor(AutoRegisterCreator<CombatMagicCasterScript,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `BSTDerivedCreator<CombatMagicCasterScript,CombatObject>::vfunc_1` at 0x831610 (rtti, medium); signature (low): `undefined vfunc_1(BSTDerivedCreator<CombatMagicCasterScript,CombatObject> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_1: *const c_void,
+    /// `BSTDerivedCreator<CombatMagicCasterScript,CombatObject>::vfunc_2` at 0x831690 (rtti, medium); signature (low): `undefined vfunc_2(BSTDerivedCreator<CombatMagicCasterScript,CombatObject> * this, undefined8 * param_1)`
+    pub slot_2: *const c_void,
+}
+impl AutoRegisterCreator_CombatMagicCasterScript_BSTCreateFactoryManager_unsigned_int_CombatObject_256___vtable {
+    pub const ID: u64 = 210505;
+}
+
+/// `AutoRegisterCreator<CombatMagicCasterStagger,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_>::vftable` at 0x194a680, id 211038 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct AutoRegisterCreator_CombatMagicCasterStagger_BSTCreateFactoryManager_unsigned_int_CombatObject_256___vtable {
+    /// `AutoRegisterCreator<CombatMagicCasterStagger,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_>::vdtor` at 0x83ce70 (layout_inference, medium); signature (low): `AutoRegisterCreator<CombatMagicCasterStagger,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_> * vdtor(AutoRegisterCreator<CombatMagicCasterStagger,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `BSTDerivedCreator<CombatMagicCasterStagger,CombatObject>::vfunc_1` at 0x83cb00 (rtti, medium); signature (low): `undefined vfunc_1(BSTDerivedCreator<CombatMagicCasterStagger,CombatObject> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_1: *const c_void,
+    /// `BSTDerivedCreator<CombatMagicCasterStagger,CombatObject>::vfunc_2` at 0x83cbd0 (rtti, medium); signature (low): `undefined vfunc_2(BSTDerivedCreator<CombatMagicCasterStagger,CombatObject> * this, undefined8 * param_1)`
+    pub slot_2: *const c_void,
+}
+impl AutoRegisterCreator_CombatMagicCasterStagger_BSTCreateFactoryManager_unsigned_int_CombatObject_256___vtable {
+    pub const ID: u64 = 211038;
+}
+
+/// `AutoRegisterCreator<CombatMagicCasterSummon,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_>::vftable` at 0x1949f40, id 210892 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct AutoRegisterCreator_CombatMagicCasterSummon_BSTCreateFactoryManager_unsigned_int_CombatObject_256___vtable {
+    /// `AutoRegisterCreator<CombatMagicCasterSummon,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_>::vdtor` at 0x83bdd0 (layout_inference, medium); signature (low): `AutoRegisterCreator<CombatMagicCasterSummon,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_> * vdtor(AutoRegisterCreator<CombatMagicCasterSummon,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `BSTDerivedCreator<CombatMagicCasterSummon,CombatObject>::vfunc_1` at 0x83bc90 (rtti, medium); signature (low): `undefined vfunc_1(BSTDerivedCreator<CombatMagicCasterSummon,CombatObject> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_1: *const c_void,
+    /// `BSTDerivedCreator<CombatMagicCasterSummon,CombatObject>::vfunc_2` at 0x83bd10 (rtti, medium); signature (low): `undefined vfunc_2(BSTDerivedCreator<CombatMagicCasterSummon,CombatObject> * this, undefined8 * param_1)`
+    pub slot_2: *const c_void,
+}
+impl AutoRegisterCreator_CombatMagicCasterSummon_BSTCreateFactoryManager_unsigned_int_CombatObject_256___vtable {
+    pub const ID: u64 = 210892;
+}
+
+/// `AutoRegisterCreator<CombatMagicCasterTargetEffect,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_>::vftable` at 0x194fdd8, id 211813 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct AutoRegisterCreator_CombatMagicCasterTargetEffect_BSTCreateFactoryManager_unsigned_int_CombatObject_256___vtable {
+    /// `AutoRegisterCreator<CombatMagicCasterTargetEffect,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_>::vdtor` at 0x84a230 (layout_inference, medium); signature (low): `AutoRegisterCreator<CombatMagicCasterTargetEffect,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_> * vdtor(AutoRegisterCreator<CombatMagicCasterTargetEffect,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `BSTDerivedCreator<CombatMagicCasterTargetEffect,CombatObject>::vfunc_1` at 0x84a0f0 (rtti, medium); signature (low): `undefined vfunc_1(BSTDerivedCreator<CombatMagicCasterTargetEffect,CombatObject> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_1: *const c_void,
+    /// `BSTDerivedCreator<CombatMagicCasterTargetEffect,CombatObject>::vfunc_2` at 0x84a170 (rtti, medium); signature (low): `undefined vfunc_2(BSTDerivedCreator<CombatMagicCasterTargetEffect,CombatObject> * this, undefined8 * param_1)`
+    pub slot_2: *const c_void,
+}
+impl AutoRegisterCreator_CombatMagicCasterTargetEffect_BSTCreateFactoryManager_unsigned_int_CombatObject_256___vtable {
+    pub const ID: u64 = 211813;
+}
+
 /// `AutoRegisterCreator<CombatMagicCasterWard,BSTCreateFactoryManager<unsigned_int,CombatObject,256>_>::vftable` at 0x1949460, id 210665 (rtti, high); 3 slots.
 #[repr(C)]
 pub struct AutoRegisterCreator_CombatMagicCasterWard_BSTCreateFactoryManager_unsigned_int_CombatObject_256___vtable {
@@ -7708,75 +7778,5 @@ pub struct AutoRegisterFactory_BSTDerivedCreator_MovementHandlerAgentSprintActio
 }
 impl AutoRegisterFactory_BSTDerivedCreator_MovementHandlerAgentSprintActionTrigger_MovementAgent_BSTC_e299425071ab_vtable {
     pub const ID: u64 = 208412;
-}
-
-/// `AutoRegisterFactory<BSTDerivedCreator<MovementHandlerAgentStairsHelper,MovementAgent>,BSTCreateFactoryManager<BSFixedString,MovementAgent,32>_>::vftable` at 0x1930c58, id 208434 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct AutoRegisterFactory_BSTDerivedCreator_MovementHandlerAgentStairsHelper_MovementAgent_BSTCreateFa_237eb6edfbfa_vtable {
-    /// `AutoRegisterFactory<BSTDerivedCreator<MovementHandlerAgentStairsHelper,MovementAgent>,BSTCreateFactoryManager<BSFixedString,MovementAgent,32>_>::vdtor` at 0x7a6580 (layout_inference, medium); signature (low): `AutoRegisterFactory<BSTDerivedCreator<MovementHandlerAgentStairsHelper,MovementAgent>,BSTCreateFactoryManager<BSFixedString,MovementAgent,32>_> * vdtor(AutoRegisterFactory<BSTDerivedCreator<MovementHandlerAgentStairsHelper,MovementAgent>,BSTCreateFactoryManager<BSFixedString,MovementAgent,32>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `BSTDerivedCreator<MovementHandlerAgentStairsHelper,MovementAgent>::vfunc_1` at 0x7a64a0 (rtti, medium); signature (low): `MovementHandlerAgent * vfunc_1(BSTDerivedCreator<MovementHandlerAgentStairsHelper,MovementAgent> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `BSTDerivedCreator<MovementHandlerAgentStairsHelper,MovementAgent>::vfunc_2` at 0x7a6530 (rtti, medium); signature (low): `undefined vfunc_2(BSTDerivedCreator<MovementHandlerAgentStairsHelper,MovementAgent> * this, undefined8 * param_1)`
-    pub slot_2: *const c_void,
-}
-impl AutoRegisterFactory_BSTDerivedCreator_MovementHandlerAgentStairsHelper_MovementAgent_BSTCreateFa_237eb6edfbfa_vtable {
-    pub const ID: u64 = 208434;
-}
-
-/// `AutoRegisterFactory<BSTDerivedCreator<MovementHandlerAgentStrafing,MovementAgent>,BSTCreateFactoryManager<BSFixedString,MovementAgent,32>_>::vftable` at 0x1ac8910, id 246629 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct AutoRegisterFactory_BSTDerivedCreator_MovementHandlerAgentStrafing_MovementAgent_BSTCreateFactor_5fed31531283_vtable {
-    /// `AutoRegisterFactory<BSTDerivedCreator<MovementHandlerAgentStrafing,MovementAgent>,BSTCreateFactoryManager<BSFixedString,MovementAgent,32>_>::vdtor` at 0x122c9e0 (layout_inference, medium); signature (low): `AutoRegisterFactory<BSTDerivedCreator<MovementHandlerAgentStrafing,MovementAgent>,BSTCreateFactoryManager<BSFixedString,MovementAgent,32>_> * vdtor(AutoRegisterFactory<BSTDerivedCreator<MovementHandlerAgentStrafing,MovementAgent>,BSTCreateFactoryManager<BSFixedString,MovementAgent,32>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `BSTDerivedCreator<MovementHandlerAgentStrafing,MovementAgent>::vfunc_1` at 0x122c910 (rtti, medium); signature (low): `MovementHandlerAgent * vfunc_1(BSTDerivedCreator<MovementHandlerAgentStrafing,MovementAgent> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `BSTDerivedCreator<MovementHandlerAgentStrafing,MovementAgent>::vfunc_2` at 0x122c990 (rtti, medium); signature (low): `undefined vfunc_2(BSTDerivedCreator<MovementHandlerAgentStrafing,MovementAgent> * this, undefined8 * param_1)`
-    pub slot_2: *const c_void,
-}
-impl AutoRegisterFactory_BSTDerivedCreator_MovementHandlerAgentStrafing_MovementAgent_BSTCreateFactor_5fed31531283_vtable {
-    pub const ID: u64 = 246629;
-}
-
-/// `AutoRegisterFactory<BSTDerivedCreator<MovementHandlerAgentTranslationController,MovementAgent>,BSTCreateFactoryManager<BSFixedString,MovementAgent,32>_>::vftable` at 0x1ac6388, id 246351 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct AutoRegisterFactory_BSTDerivedCreator_MovementHandlerAgentTranslationController_MovementAgent_BS_e03c7e64920b_vtable {
-    /// `AutoRegisterFactory<BSTDerivedCreator<MovementHandlerAgentTranslationController,MovementAgent>,BSTCreateFactoryManager<BSFixedString,MovementAgent,32>_>::vdtor` at 0x12210e0 (layout_inference, medium); signature (low): `AutoRegisterFactory<BSTDerivedCreator<MovementHandlerAgentTranslationController,MovementAgent>,BSTCreateFactoryManager<BSFixedString,MovementAgent,32>_> * vdtor(AutoRegisterFactory<BSTDerivedCreator<MovementHandlerAgentTranslationController,MovementAgent>,BSTCreateFactoryManager<BSFixedString,MovementAgent,32>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `BSTDerivedCreator<MovementHandlerAgentTranslationController,MovementAgent>::vfunc_1` at 0x1220ff0 (rtti, medium); signature (low): `MovementHandlerAgent * vfunc_1(BSTDerivedCreator<MovementHandlerAgentTranslationController,MovementAgent> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `BSTDerivedCreator<MovementHandlerAgentTranslationController,MovementAgent>::vfunc_2` at 0x1221090 (rtti, medium); signature (low): `undefined vfunc_2(BSTDerivedCreator<MovementHandlerAgentTranslationController,MovementAgent> * this, undefined8 * param_1)`
-    pub slot_2: *const c_void,
-}
-impl AutoRegisterFactory_BSTDerivedCreator_MovementHandlerAgentTranslationController_MovementAgent_BS_e03c7e64920b_vtable {
-    pub const ID: u64 = 246351;
-}
-
-/// `AutoRegisterFactory<BSTDerivedCreator<MovementHandlerArbiter,MovementArbiter>,BSTCreateFactoryManager<BSFixedString,MovementArbiter,32>_>::vftable` at 0x1ac6910, id 246398 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct AutoRegisterFactory_BSTDerivedCreator_MovementHandlerArbiter_MovementArbiter_BSTCreateFactoryMan_7eeb61bb8b50_vtable {
-    /// `AutoRegisterFactory<BSTDerivedCreator<MovementHandlerArbiter,MovementArbiter>,BSTCreateFactoryManager<BSFixedString,MovementArbiter,32>_>::vdtor` at 0x12235a0 (layout_inference, medium); signature (low): `AutoRegisterFactory<BSTDerivedCreator<MovementHandlerArbiter,MovementArbiter>,BSTCreateFactoryManager<BSFixedString,MovementArbiter,32>_> * vdtor(AutoRegisterFactory<BSTDerivedCreator<MovementHandlerArbiter,MovementArbiter>,BSTCreateFactoryManager<BSFixedString,MovementArbiter,32>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `BSTDerivedCreator<MovementHandlerArbiter,MovementArbiter>::vfunc_1` at 0x12233b0 (rtti, medium); signature (low): `MovementArbiter * vfunc_1(BSTDerivedCreator<MovementHandlerArbiter,MovementArbiter> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `BSTDerivedCreator<MovementHandlerArbiter,MovementArbiter>::vfunc_2` at 0x1223550 (rtti, medium); signature (low): `undefined vfunc_2(BSTDerivedCreator<MovementHandlerArbiter,MovementArbiter> * this, undefined8 * param_1)`
-    pub slot_2: *const c_void,
-}
-impl AutoRegisterFactory_BSTDerivedCreator_MovementHandlerArbiter_MovementArbiter_BSTCreateFactoryMan_7eeb61bb8b50_vtable {
-    pub const ID: u64 = 246398;
-}
-
-/// `AutoRegisterFactory<BSTDerivedCreator<MovementMessageActivateDoor,MovementMessage>,BSTSmartPointerPathingFactoryManager<MovementMessage,64>_>::vftable` at 0x1ac4418, id 246126 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct AutoRegisterFactory_BSTDerivedCreator_MovementMessageActivateDoor_MovementMessage_BSTSmartPointe_9ac5f45d5dc8_vtable {
-    /// `AutoRegisterFactory<BSTDerivedCreator<MovementMessageActivateDoor,MovementMessage>,BSTSmartPointerPathingFactoryManager<MovementMessage,64>_>::vdtor` at 0x12170e0 (layout_inference, medium); signature (low): `AutoRegisterFactory<BSTDerivedCreator<MovementMessageActivateDoor,MovementMessage>,BSTSmartPointerPathingFactoryManager<MovementMessage,64>_> * vdtor(AutoRegisterFactory<BSTDerivedCreator<MovementMessageActivateDoor,MovementMessage>,BSTSmartPointerPathingFactoryManager<MovementMessage,64>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `BSTDerivedCreator<MovementMessageActivateDoor,MovementMessage>::vfunc_1` at 0x1217020 (rtti, medium); signature (low): `undefined vfunc_1(BSTDerivedCreator<MovementMessageActivateDoor,MovementMessage> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `BSTDerivedCreator<MovementMessageActivateDoor,MovementMessage>::vfunc_2` at 0x1217090 (rtti, medium); signature (low): `undefined vfunc_2(BSTDerivedCreator<MovementMessageActivateDoor,MovementMessage> * this, undefined8 * param_1)`
-    pub slot_2: *const c_void,
-}
-impl AutoRegisterFactory_BSTDerivedCreator_MovementMessageActivateDoor_MovementMessage_BSTSmartPointe_9ac5f45d5dc8_vtable {
-    pub const ID: u64 = 246126;
 }
 

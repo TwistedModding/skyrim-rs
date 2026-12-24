@@ -490,7 +490,7 @@ impl crate::RaceSexMenu {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vdtor(&self) -> u64 { unsafe { function!(52444, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x30)) } }
+    pub unsafe fn menu_event_handler_vdtor(&self) -> u64 { unsafe { function!(52444, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("RaceSexMenu:MenuEventHandler", 0x30))) } }
     /// `RaceSexMenu::ctor` (decompiler signature, tier high; ledger layout_inference evidence, name high; id 52342, rva 0x967950).
     /// `RaceSexMenu * ctor(RaceSexMenu * this)`
     ///

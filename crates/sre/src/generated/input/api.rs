@@ -248,7 +248,7 @@ impl crate::ActivateHandler {
     /// `bool (ActivateHandler* this, InputEvent* event)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
+    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, "ActivateHandler", 0x0, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
     /// `ActivateHandler::TryActivateCurrentFurniture`: activate key with no target: unless a menu pauses the game, the controls disallow it, the camera is in cameraStates[6] (transition) or +0xbe9 bit 5 is set, activates the reference in the player's process furniture handle (ActivateReference(ref, player, 0, 0, 1, 0)); on failure plays the no-activation feedback
     ///
     /// Semantic, camera pass, high; ledger runtime evidence, name high; id 40749, rva 0x760600.
@@ -297,7 +297,7 @@ impl crate::AutoMoveHandler {
     /// `bool (AutoMoveHandler* this, InputEvent* event)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
+    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, "AutoMoveHandler", 0x0, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
 }
 
 impl crate::BSGamepadDevice {
@@ -328,12 +328,112 @@ impl crate::BSGamepadDevice {
     pub fn connected_ptr(&self) -> *mut u8 { Self::__member_connected(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_field_1C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSGamepadDevice.field_1C", 0x1C, u64) } }
+    /// `BSGamepadDevice::field_1C`, at +0x1C on 1.7.104.
+    #[inline]
+    pub fn field_1C(&self) -> u64 { unsafe { Self::__member_field_1C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1C(&mut self, value: u64) { unsafe { Self::__member_field_1C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1C_ptr(&self) -> *mut u64 { Self::__member_field_1C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_24(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSGamepadDevice.field_24", 0x24, u32) } }
+    /// `BSGamepadDevice::field_24`, at +0x24 on 1.7.104.
+    #[inline]
+    pub fn field_24(&self) -> u32 { unsafe { Self::__member_field_24(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_24(&mut self, value: u32) { unsafe { Self::__member_field_24(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_24_ptr(&self) -> *mut u32 { Self::__member_field_24(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSGamepadDevice.field_28", 0x28, u64) } }
+    /// `BSGamepadDevice::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSGamepadDevice.field_38", 0x38, u64) } }
+    /// `BSGamepadDevice::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_4C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSGamepadDevice.field_4C", 0x4C, u64) } }
+    /// `BSGamepadDevice::field_4C`, at +0x4C on 1.7.104.
+    #[inline]
+    pub fn field_4C(&self) -> u64 { unsafe { Self::__member_field_4C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_4C(&mut self, value: u64) { unsafe { Self::__member_field_4C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_4C_ptr(&self) -> *mut u64 { Self::__member_field_4C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_54(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSGamepadDevice.field_54", 0x54, u32) } }
+    /// `BSGamepadDevice::field_54`, at +0x54 on 1.7.104.
+    #[inline]
+    pub fn field_54(&self) -> u32 { unsafe { Self::__member_field_54(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_54(&mut self, value: u32) { unsafe { Self::__member_field_54(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_54_ptr(&self) -> *mut u32 { Self::__member_field_54(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSGamepadDevice.field_58", 0x58, u64) } }
+    /// `BSGamepadDevice::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSGamepadDevice.field_68", 0x68, u64) } }
+    /// `BSGamepadDevice::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u64 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u64) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u64 { Self::__member_field_68(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_8(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSGamepadDevice.field_8", 0x8, u32) } }
+    /// `BSGamepadDevice::field_8`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn field_8(&self) -> u32 { unsafe { Self::__member_field_8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_8(&mut self, value: u32) { unsafe { Self::__member_field_8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_8_ptr(&self) -> *mut u32 { Self::__member_field_8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_source_BSGamepadEvent(this: *const Self) -> *mut crate::BSTEventSource { unsafe { member!(this, "BSGamepadDevice.source_BSGamepadEvent", 0x70, crate::BSTEventSource) } }
     /// `BSGamepadDevice::source_BSGamepadEvent`, at +0x70 on 1.7.104.
     #[inline]
     pub fn source_BSGamepadEvent(&self) -> &crate::BSTEventSource { unsafe { &*Self::__member_source_BSGamepadEvent(core::ptr::from_ref(self)) } }
     #[inline]
     pub fn source_BSGamepadEvent_ptr(&self) -> *mut crate::BSTEventSource { Self::__member_source_BSGamepadEvent(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_userIndex(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSGamepadDevice.userIndex", 0xC8, u32) } }
+    /// `BSGamepadDevice::userIndex`, at +0xC8 on 1.7.104.
+    #[inline]
+    pub fn userIndex(&self) -> u32 { unsafe { Self::__member_userIndex(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_userIndex(&mut self, value: u32) { unsafe { Self::__member_userIndex(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn userIndex_ptr(&self) -> *mut u32 { Self::__member_userIndex(core::ptr::from_ref(self)) }
 }
 
 impl crate::BSInputDevice {
@@ -400,6 +500,16 @@ impl crate::BSInputDevice {
     pub unsafe fn parse_definition_line(&self, line: *mut c_char) { unsafe { function!(68746, (*const Self, *mut c_char))(core::ptr::from_ref(self), line) } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_deviceType(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSInputDevice.deviceType", 0x8, u32) } }
+    /// `BSInputDevice::deviceType`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn deviceType(&self) -> u32 { unsafe { Self::__member_deviceType(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_deviceType(&mut self, value: u32) { unsafe { Self::__member_deviceType(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn deviceType_ptr(&self) -> *mut u32 { Self::__member_deviceType(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_idToKey(this: *const Self) -> *mut [u8; 48] { unsafe { member!(this, "BSInputDevice.idToKey", 0x18, [u8; 48]) } }
     /// `BSInputDevice::idToKey`, at +0x18 on 1.7.104.
     #[inline]
@@ -420,6 +530,99 @@ impl crate::BSInputDevice {
     pub fn nameToId_ptr(&self) -> *mut [u8; 40] { Self::__member_nameToId(core::ptr::from_ref(self)) }
 }
 
+impl crate::BSKeyboardDevice {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSKeyboardDevice.field_1C", 0x1C, u64) } }
+    /// `BSKeyboardDevice::field_1C`, at +0x1C on 1.7.104.
+    #[inline]
+    pub fn field_1C(&self) -> u64 { unsafe { Self::__member_field_1C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1C(&mut self, value: u64) { unsafe { Self::__member_field_1C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1C_ptr(&self) -> *mut u64 { Self::__member_field_1C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_24(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSKeyboardDevice.field_24", 0x24, u32) } }
+    /// `BSKeyboardDevice::field_24`, at +0x24 on 1.7.104.
+    #[inline]
+    pub fn field_24(&self) -> u32 { unsafe { Self::__member_field_24(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_24(&mut self, value: u32) { unsafe { Self::__member_field_24(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_24_ptr(&self) -> *mut u32 { Self::__member_field_24(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSKeyboardDevice.field_28", 0x28, u64) } }
+    /// `BSKeyboardDevice::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSKeyboardDevice.field_38", 0x38, u64) } }
+    /// `BSKeyboardDevice::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_4C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSKeyboardDevice.field_4C", 0x4C, u64) } }
+    /// `BSKeyboardDevice::field_4C`, at +0x4C on 1.7.104.
+    #[inline]
+    pub fn field_4C(&self) -> u64 { unsafe { Self::__member_field_4C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_4C(&mut self, value: u64) { unsafe { Self::__member_field_4C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_4C_ptr(&self) -> *mut u64 { Self::__member_field_4C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_54(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSKeyboardDevice.field_54", 0x54, u32) } }
+    /// `BSKeyboardDevice::field_54`, at +0x54 on 1.7.104.
+    #[inline]
+    pub fn field_54(&self) -> u32 { unsafe { Self::__member_field_54(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_54(&mut self, value: u32) { unsafe { Self::__member_field_54(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_54_ptr(&self) -> *mut u32 { Self::__member_field_54(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSKeyboardDevice.field_58", 0x58, u64) } }
+    /// `BSKeyboardDevice::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSKeyboardDevice.field_68", 0x68, u64) } }
+    /// `BSKeyboardDevice::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u64 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u64) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u64 { Self::__member_field_68(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_8(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSKeyboardDevice.field_8", 0x8, u32) } }
+    /// `BSKeyboardDevice::field_8`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn field_8(&self) -> u32 { unsafe { Self::__member_field_8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_8(&mut self, value: u32) { unsafe { Self::__member_field_8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_8_ptr(&self) -> *mut u32 { Self::__member_field_8(core::ptr::from_ref(self)) }
+}
+
 impl crate::BSMouseDevice {
     /// `BSMouseDevice::Reinitialize`, vtable slot 9: empty in the base
     ///
@@ -430,6 +633,96 @@ impl crate::BSMouseDevice {
     /// The pass rates the signature medium.
     #[inline]
     pub unsafe fn reinitialize(&self, background: bool) { unsafe { virtual_function!(self, 9, (*const Self, bool))(core::ptr::from_ref(self), background) } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSMouseDevice.field_1C", 0x1C, u64) } }
+    /// `BSMouseDevice::field_1C`, at +0x1C on 1.7.104.
+    #[inline]
+    pub fn field_1C(&self) -> u64 { unsafe { Self::__member_field_1C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1C(&mut self, value: u64) { unsafe { Self::__member_field_1C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1C_ptr(&self) -> *mut u64 { Self::__member_field_1C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_24(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSMouseDevice.field_24", 0x24, u32) } }
+    /// `BSMouseDevice::field_24`, at +0x24 on 1.7.104.
+    #[inline]
+    pub fn field_24(&self) -> u32 { unsafe { Self::__member_field_24(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_24(&mut self, value: u32) { unsafe { Self::__member_field_24(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_24_ptr(&self) -> *mut u32 { Self::__member_field_24(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSMouseDevice.field_28", 0x28, u64) } }
+    /// `BSMouseDevice::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSMouseDevice.field_38", 0x38, u64) } }
+    /// `BSMouseDevice::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_4C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSMouseDevice.field_4C", 0x4C, u64) } }
+    /// `BSMouseDevice::field_4C`, at +0x4C on 1.7.104.
+    #[inline]
+    pub fn field_4C(&self) -> u64 { unsafe { Self::__member_field_4C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_4C(&mut self, value: u64) { unsafe { Self::__member_field_4C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_4C_ptr(&self) -> *mut u64 { Self::__member_field_4C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_54(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSMouseDevice.field_54", 0x54, u32) } }
+    /// `BSMouseDevice::field_54`, at +0x54 on 1.7.104.
+    #[inline]
+    pub fn field_54(&self) -> u32 { unsafe { Self::__member_field_54(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_54(&mut self, value: u32) { unsafe { Self::__member_field_54(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_54_ptr(&self) -> *mut u32 { Self::__member_field_54(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSMouseDevice.field_58", 0x58, u64) } }
+    /// `BSMouseDevice::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSMouseDevice.field_68", 0x68, u64) } }
+    /// `BSMouseDevice::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u64 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u64) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u64 { Self::__member_field_68(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_8(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSMouseDevice.field_8", 0x8, u32) } }
+    /// `BSMouseDevice::field_8`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn field_8(&self) -> u32 { unsafe { Self::__member_field_8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_8(&mut self, value: u32) { unsafe { Self::__member_field_8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_8_ptr(&self) -> *mut u32 { Self::__member_field_8(core::ptr::from_ref(self)) }
 }
 
 impl crate::BSPCGamepadDeviceHandler {
@@ -461,7 +754,17 @@ impl crate::BSPCGamepadDeviceHandler {
     ///
     /// Semantic field, input pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn device(&self) -> Option<&crate::BSGamepadDevice> { unsafe { { self.device }.as_ref() } }
+    pub fn device(&self) -> Option<&crate::BSGamepadDevice> { unsafe { Self::__member_device(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_device(this: *const Self) -> *mut *mut crate::BSGamepadDevice { unsafe { member!(this, "BSPCGamepadDeviceHandler.device", 0x8, *mut crate::BSGamepadDevice) } }
+    /// `BSPCGamepadDeviceHandler::device`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn device_field(&self) -> *mut crate::BSGamepadDevice { unsafe { Self::__member_device(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_device(&mut self, value: *mut crate::BSGamepadDevice) { unsafe { Self::__member_device(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn device_ptr(&self) -> *mut *mut crate::BSGamepadDevice { Self::__member_device(core::ptr::from_ref(self)) }
 }
 
 impl crate::BSPCOrbisGamepadDevice {
@@ -486,12 +789,112 @@ impl crate::BSPCOrbisGamepadDevice {
     pub fn connected_ptr(&self) -> *mut u8 { Self::__member_connected(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_field_1C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSPCOrbisGamepadDevice.field_1C", 0x1C, u64) } }
+    /// `BSPCOrbisGamepadDevice::field_1C`, at +0x1C on 1.7.104.
+    #[inline]
+    pub fn field_1C(&self) -> u64 { unsafe { Self::__member_field_1C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1C(&mut self, value: u64) { unsafe { Self::__member_field_1C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1C_ptr(&self) -> *mut u64 { Self::__member_field_1C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_24(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSPCOrbisGamepadDevice.field_24", 0x24, u32) } }
+    /// `BSPCOrbisGamepadDevice::field_24`, at +0x24 on 1.7.104.
+    #[inline]
+    pub fn field_24(&self) -> u32 { unsafe { Self::__member_field_24(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_24(&mut self, value: u32) { unsafe { Self::__member_field_24(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_24_ptr(&self) -> *mut u32 { Self::__member_field_24(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSPCOrbisGamepadDevice.field_28", 0x28, u64) } }
+    /// `BSPCOrbisGamepadDevice::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSPCOrbisGamepadDevice.field_38", 0x38, u64) } }
+    /// `BSPCOrbisGamepadDevice::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_4C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSPCOrbisGamepadDevice.field_4C", 0x4C, u64) } }
+    /// `BSPCOrbisGamepadDevice::field_4C`, at +0x4C on 1.7.104.
+    #[inline]
+    pub fn field_4C(&self) -> u64 { unsafe { Self::__member_field_4C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_4C(&mut self, value: u64) { unsafe { Self::__member_field_4C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_4C_ptr(&self) -> *mut u64 { Self::__member_field_4C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_54(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSPCOrbisGamepadDevice.field_54", 0x54, u32) } }
+    /// `BSPCOrbisGamepadDevice::field_54`, at +0x54 on 1.7.104.
+    #[inline]
+    pub fn field_54(&self) -> u32 { unsafe { Self::__member_field_54(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_54(&mut self, value: u32) { unsafe { Self::__member_field_54(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_54_ptr(&self) -> *mut u32 { Self::__member_field_54(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSPCOrbisGamepadDevice.field_58", 0x58, u64) } }
+    /// `BSPCOrbisGamepadDevice::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSPCOrbisGamepadDevice.field_68", 0x68, u64) } }
+    /// `BSPCOrbisGamepadDevice::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u64 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u64) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u64 { Self::__member_field_68(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_8(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSPCOrbisGamepadDevice.field_8", 0x8, u32) } }
+    /// `BSPCOrbisGamepadDevice::field_8`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn field_8(&self) -> u32 { unsafe { Self::__member_field_8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_8(&mut self, value: u32) { unsafe { Self::__member_field_8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_8_ptr(&self) -> *mut u32 { Self::__member_field_8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_source_BSGamepadEvent(this: *const Self) -> *mut crate::BSTEventSource { unsafe { member!(this, "BSPCOrbisGamepadDevice.source_BSGamepadEvent", 0x70, crate::BSTEventSource) } }
     /// `BSPCOrbisGamepadDevice::source_BSGamepadEvent`, at +0x70 on 1.7.104.
     #[inline]
     pub fn source_BSGamepadEvent(&self) -> &crate::BSTEventSource { unsafe { &*Self::__member_source_BSGamepadEvent(core::ptr::from_ref(self)) } }
     #[inline]
     pub fn source_BSGamepadEvent_ptr(&self) -> *mut crate::BSTEventSource { Self::__member_source_BSGamepadEvent(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_userIndex(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSPCOrbisGamepadDevice.userIndex", 0xC8, u32) } }
+    /// `BSPCOrbisGamepadDevice::userIndex`, at +0xC8 on 1.7.104.
+    #[inline]
+    pub fn userIndex(&self) -> u32 { unsafe { Self::__member_userIndex(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_userIndex(&mut self, value: u32) { unsafe { Self::__member_userIndex(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn userIndex_ptr(&self) -> *mut u32 { Self::__member_userIndex(core::ptr::from_ref(self)) }
 }
 
 impl crate::BSWin32GamepadDevice {
@@ -526,6 +929,96 @@ impl crate::BSWin32GamepadDevice {
     pub fn set_connected(&mut self, value: u8) { unsafe { Self::__member_connected(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn connected_ptr(&self) -> *mut u8 { Self::__member_connected(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32GamepadDevice.field_1C", 0x1C, u64) } }
+    /// `BSWin32GamepadDevice::field_1C`, at +0x1C on 1.7.104.
+    #[inline]
+    pub fn field_1C(&self) -> u64 { unsafe { Self::__member_field_1C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1C(&mut self, value: u64) { unsafe { Self::__member_field_1C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1C_ptr(&self) -> *mut u64 { Self::__member_field_1C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_24(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSWin32GamepadDevice.field_24", 0x24, u32) } }
+    /// `BSWin32GamepadDevice::field_24`, at +0x24 on 1.7.104.
+    #[inline]
+    pub fn field_24(&self) -> u32 { unsafe { Self::__member_field_24(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_24(&mut self, value: u32) { unsafe { Self::__member_field_24(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_24_ptr(&self) -> *mut u32 { Self::__member_field_24(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32GamepadDevice.field_28", 0x28, u64) } }
+    /// `BSWin32GamepadDevice::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32GamepadDevice.field_38", 0x38, u64) } }
+    /// `BSWin32GamepadDevice::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_4C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32GamepadDevice.field_4C", 0x4C, u64) } }
+    /// `BSWin32GamepadDevice::field_4C`, at +0x4C on 1.7.104.
+    #[inline]
+    pub fn field_4C(&self) -> u64 { unsafe { Self::__member_field_4C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_4C(&mut self, value: u64) { unsafe { Self::__member_field_4C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_4C_ptr(&self) -> *mut u64 { Self::__member_field_4C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_54(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSWin32GamepadDevice.field_54", 0x54, u32) } }
+    /// `BSWin32GamepadDevice::field_54`, at +0x54 on 1.7.104.
+    #[inline]
+    pub fn field_54(&self) -> u32 { unsafe { Self::__member_field_54(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_54(&mut self, value: u32) { unsafe { Self::__member_field_54(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_54_ptr(&self) -> *mut u32 { Self::__member_field_54(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32GamepadDevice.field_58", 0x58, u64) } }
+    /// `BSWin32GamepadDevice::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32GamepadDevice.field_68", 0x68, u64) } }
+    /// `BSWin32GamepadDevice::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u64 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u64) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u64 { Self::__member_field_68(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_8(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSWin32GamepadDevice.field_8", 0x8, u32) } }
+    /// `BSWin32GamepadDevice::field_8`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn field_8(&self) -> u32 { unsafe { Self::__member_field_8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_8(&mut self, value: u32) { unsafe { Self::__member_field_8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_8_ptr(&self) -> *mut u32 { Self::__member_field_8(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_leftStick(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32GamepadDevice.leftStick", 0x118, u64) } }
@@ -584,6 +1077,16 @@ impl crate::BSWin32GamepadDevice {
     pub fn source_BSGamepadEvent(&self) -> &crate::BSTEventSource { unsafe { &*Self::__member_source_BSGamepadEvent(core::ptr::from_ref(self)) } }
     #[inline]
     pub fn source_BSGamepadEvent_ptr(&self) -> *mut crate::BSTEventSource { Self::__member_source_BSGamepadEvent(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_userIndex(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSWin32GamepadDevice.userIndex", 0xC8, u32) } }
+    /// `BSWin32GamepadDevice::userIndex`, at +0xC8 on 1.7.104.
+    #[inline]
+    pub fn userIndex(&self) -> u32 { unsafe { Self::__member_userIndex(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_userIndex(&mut self, value: u32) { unsafe { Self::__member_userIndex(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn userIndex_ptr(&self) -> *mut u32 { Self::__member_userIndex(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_xinputState(this: *const Self) -> *mut [u8; 16] { unsafe { member!(this, "BSWin32GamepadDevice.xinputState", 0x100, [u8; 16]) } }
@@ -645,6 +1148,126 @@ impl crate::BSWin32KeyboardDevice {
     pub fn bufferedData_ptr(&self) -> *mut [u8; 240] { Self::__member_bufferedData(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_capsLockOn(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSWin32KeyboardDevice.capsLockOn", 0x368, u8) } }
+    /// `BSWin32KeyboardDevice::capsLockOn`, at +0x368 on 1.7.104.
+    #[inline]
+    pub fn capsLockOn(&self) -> u8 { unsafe { Self::__member_capsLockOn(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_capsLockOn(&mut self, value: u8) { unsafe { Self::__member_capsLockOn(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn capsLockOn_ptr(&self) -> *mut u8 { Self::__member_capsLockOn(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_diDevice(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32KeyboardDevice.diDevice", 0x70, u64) } }
+    /// `BSWin32KeyboardDevice::diDevice`, at +0x70 on 1.7.104.
+    #[inline]
+    pub fn diDevice(&self) -> u64 { unsafe { Self::__member_diDevice(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_diDevice(&mut self, value: u64) { unsafe { Self::__member_diDevice(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn diDevice_ptr(&self) -> *mut u64 { Self::__member_diDevice(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32KeyboardDevice.field_1C", 0x1C, u64) } }
+    /// `BSWin32KeyboardDevice::field_1C`, at +0x1C on 1.7.104.
+    #[inline]
+    pub fn field_1C(&self) -> u64 { unsafe { Self::__member_field_1C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1C(&mut self, value: u64) { unsafe { Self::__member_field_1C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1C_ptr(&self) -> *mut u64 { Self::__member_field_1C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_24(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSWin32KeyboardDevice.field_24", 0x24, u32) } }
+    /// `BSWin32KeyboardDevice::field_24`, at +0x24 on 1.7.104.
+    #[inline]
+    pub fn field_24(&self) -> u32 { unsafe { Self::__member_field_24(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_24(&mut self, value: u32) { unsafe { Self::__member_field_24(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_24_ptr(&self) -> *mut u32 { Self::__member_field_24(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32KeyboardDevice.field_28", 0x28, u64) } }
+    /// `BSWin32KeyboardDevice::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32KeyboardDevice.field_38", 0x38, u64) } }
+    /// `BSWin32KeyboardDevice::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_4C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32KeyboardDevice.field_4C", 0x4C, u64) } }
+    /// `BSWin32KeyboardDevice::field_4C`, at +0x4C on 1.7.104.
+    #[inline]
+    pub fn field_4C(&self) -> u64 { unsafe { Self::__member_field_4C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_4C(&mut self, value: u64) { unsafe { Self::__member_field_4C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_4C_ptr(&self) -> *mut u64 { Self::__member_field_4C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_54(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSWin32KeyboardDevice.field_54", 0x54, u32) } }
+    /// `BSWin32KeyboardDevice::field_54`, at +0x54 on 1.7.104.
+    #[inline]
+    pub fn field_54(&self) -> u32 { unsafe { Self::__member_field_54(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_54(&mut self, value: u32) { unsafe { Self::__member_field_54(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_54_ptr(&self) -> *mut u32 { Self::__member_field_54(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32KeyboardDevice.field_58", 0x58, u64) } }
+    /// `BSWin32KeyboardDevice::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32KeyboardDevice.field_68", 0x68, u64) } }
+    /// `BSWin32KeyboardDevice::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u64 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u64) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u64 { Self::__member_field_68(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_8(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSWin32KeyboardDevice.field_8", 0x8, u32) } }
+    /// `BSWin32KeyboardDevice::field_8`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn field_8(&self) -> u32 { unsafe { Self::__member_field_8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_8(&mut self, value: u32) { unsafe { Self::__member_field_8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_8_ptr(&self) -> *mut u32 { Self::__member_field_8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_keyState(this: *const Self) -> *mut [u8; 256] { unsafe { member!(this, "BSWin32KeyboardDevice.keyState", 0x268, [u8; 256]) } }
+    /// `BSWin32KeyboardDevice::keyState`, at +0x268 on 1.7.104.
+    #[inline]
+    pub fn keyState(&self) -> [u8; 256] { unsafe { Self::__member_keyState(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_keyState(&mut self, value: [u8; 256]) { unsafe { Self::__member_keyState(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn keyState_ptr(&self) -> *mut [u8; 256] { Self::__member_keyState(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_prevKeyState(this: *const Self) -> *mut [u8; 256] { unsafe { member!(this, "BSWin32KeyboardDevice.prevKeyState", 0x168, [u8; 256]) } }
     /// `BSWin32KeyboardDevice::prevKeyState`, at +0x168 on 1.7.104.
     #[inline]
@@ -682,12 +1305,132 @@ impl crate::BSWin32MouseDevice {
     pub fn reset(&self) { unsafe { virtual_function!(self, 8, (*const Self))(core::ptr::from_ref(self)) } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_backgroundMouse(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSWin32MouseDevice.backgroundMouse", 0x70, u8) } }
+    /// `BSWin32MouseDevice::backgroundMouse`, at +0x70 on 1.7.104.
+    #[inline]
+    pub fn backgroundMouse(&self) -> u8 { unsafe { Self::__member_backgroundMouse(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_backgroundMouse(&mut self, value: u8) { unsafe { Self::__member_backgroundMouse(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn backgroundMouse_ptr(&self) -> *mut u8 { Self::__member_backgroundMouse(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_diDevice(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32MouseDevice.diDevice", 0x78, u64) } }
+    /// `BSWin32MouseDevice::diDevice`, at +0x78 on 1.7.104.
+    #[inline]
+    pub fn diDevice(&self) -> u64 { unsafe { Self::__member_diDevice(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_diDevice(&mut self, value: u64) { unsafe { Self::__member_diDevice(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn diDevice_ptr(&self) -> *mut u64 { Self::__member_diDevice(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32MouseDevice.field_1C", 0x1C, u64) } }
+    /// `BSWin32MouseDevice::field_1C`, at +0x1C on 1.7.104.
+    #[inline]
+    pub fn field_1C(&self) -> u64 { unsafe { Self::__member_field_1C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1C(&mut self, value: u64) { unsafe { Self::__member_field_1C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1C_ptr(&self) -> *mut u64 { Self::__member_field_1C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_24(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSWin32MouseDevice.field_24", 0x24, u32) } }
+    /// `BSWin32MouseDevice::field_24`, at +0x24 on 1.7.104.
+    #[inline]
+    pub fn field_24(&self) -> u32 { unsafe { Self::__member_field_24(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_24(&mut self, value: u32) { unsafe { Self::__member_field_24(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_24_ptr(&self) -> *mut u32 { Self::__member_field_24(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32MouseDevice.field_28", 0x28, u64) } }
+    /// `BSWin32MouseDevice::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32MouseDevice.field_38", 0x38, u64) } }
+    /// `BSWin32MouseDevice::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_4C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32MouseDevice.field_4C", 0x4C, u64) } }
+    /// `BSWin32MouseDevice::field_4C`, at +0x4C on 1.7.104.
+    #[inline]
+    pub fn field_4C(&self) -> u64 { unsafe { Self::__member_field_4C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_4C(&mut self, value: u64) { unsafe { Self::__member_field_4C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_4C_ptr(&self) -> *mut u64 { Self::__member_field_4C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_54(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSWin32MouseDevice.field_54", 0x54, u32) } }
+    /// `BSWin32MouseDevice::field_54`, at +0x54 on 1.7.104.
+    #[inline]
+    pub fn field_54(&self) -> u32 { unsafe { Self::__member_field_54(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_54(&mut self, value: u32) { unsafe { Self::__member_field_54(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_54_ptr(&self) -> *mut u32 { Self::__member_field_54(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32MouseDevice.field_58", 0x58, u64) } }
+    /// `BSWin32MouseDevice::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32MouseDevice.field_68", 0x68, u64) } }
+    /// `BSWin32MouseDevice::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u64 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u64) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u64 { Self::__member_field_68(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_8(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSWin32MouseDevice.field_8", 0x8, u32) } }
+    /// `BSWin32MouseDevice::field_8`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn field_8(&self) -> u32 { unsafe { Self::__member_field_8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_8(&mut self, value: u32) { unsafe { Self::__member_field_8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_8_ptr(&self) -> *mut u32 { Self::__member_field_8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_lock(this: *const Self) -> *mut crate::BSSpinLock { unsafe { member!(this, "BSWin32MouseDevice.lock", 0xAC, crate::BSSpinLock) } }
     /// `BSWin32MouseDevice::lock`, at +0xAC on 1.7.104.
     #[inline]
     pub fn lock(&self) -> &crate::BSSpinLock { unsafe { &*Self::__member_lock(core::ptr::from_ref(self)) } }
     #[inline]
     pub fn lock_ptr(&self) -> *mut crate::BSSpinLock { Self::__member_lock(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_prevState(this: *const Self) -> *mut [u8; 20] { unsafe { member!(this, "BSWin32MouseDevice.prevState", 0x80, [u8; 20]) } }
+    /// `BSWin32MouseDevice::prevState`, at +0x80 on 1.7.104.
+    #[inline]
+    pub fn prevState(&self) -> [u8; 20] { unsafe { Self::__member_prevState(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_prevState(&mut self, value: [u8; 20]) { unsafe { Self::__member_prevState(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn prevState_ptr(&self) -> *mut [u8; 20] { Self::__member_prevState(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_reinitializing(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSWin32MouseDevice.reinitializing", 0xA8, u8) } }
@@ -720,6 +1463,96 @@ impl crate::BSWin32VirtualKeyboardDevice {
     /// `params` must point to what the engine expects.
     #[inline]
     pub unsafe fn start(&self, params: *mut c_void) { unsafe { virtual_function!(self, 11, (*const Self, *mut c_void))(core::ptr::from_ref(self), params) } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32VirtualKeyboardDevice.field_1C", 0x1C, u64) } }
+    /// `BSWin32VirtualKeyboardDevice::field_1C`, at +0x1C on 1.7.104.
+    #[inline]
+    pub fn field_1C(&self) -> u64 { unsafe { Self::__member_field_1C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1C(&mut self, value: u64) { unsafe { Self::__member_field_1C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1C_ptr(&self) -> *mut u64 { Self::__member_field_1C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_24(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSWin32VirtualKeyboardDevice.field_24", 0x24, u32) } }
+    /// `BSWin32VirtualKeyboardDevice::field_24`, at +0x24 on 1.7.104.
+    #[inline]
+    pub fn field_24(&self) -> u32 { unsafe { Self::__member_field_24(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_24(&mut self, value: u32) { unsafe { Self::__member_field_24(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_24_ptr(&self) -> *mut u32 { Self::__member_field_24(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32VirtualKeyboardDevice.field_28", 0x28, u64) } }
+    /// `BSWin32VirtualKeyboardDevice::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32VirtualKeyboardDevice.field_38", 0x38, u64) } }
+    /// `BSWin32VirtualKeyboardDevice::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_4C(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32VirtualKeyboardDevice.field_4C", 0x4C, u64) } }
+    /// `BSWin32VirtualKeyboardDevice::field_4C`, at +0x4C on 1.7.104.
+    #[inline]
+    pub fn field_4C(&self) -> u64 { unsafe { Self::__member_field_4C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_4C(&mut self, value: u64) { unsafe { Self::__member_field_4C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_4C_ptr(&self) -> *mut u64 { Self::__member_field_4C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_54(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSWin32VirtualKeyboardDevice.field_54", 0x54, u32) } }
+    /// `BSWin32VirtualKeyboardDevice::field_54`, at +0x54 on 1.7.104.
+    #[inline]
+    pub fn field_54(&self) -> u32 { unsafe { Self::__member_field_54(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_54(&mut self, value: u32) { unsafe { Self::__member_field_54(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_54_ptr(&self) -> *mut u32 { Self::__member_field_54(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32VirtualKeyboardDevice.field_58", 0x58, u64) } }
+    /// `BSWin32VirtualKeyboardDevice::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSWin32VirtualKeyboardDevice.field_68", 0x68, u64) } }
+    /// `BSWin32VirtualKeyboardDevice::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u64 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u64) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u64 { Self::__member_field_68(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_8(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSWin32VirtualKeyboardDevice.field_8", 0x8, u32) } }
+    /// `BSWin32VirtualKeyboardDevice::field_8`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn field_8(&self) -> u32 { unsafe { Self::__member_field_8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_8(&mut self, value: u32) { unsafe { Self::__member_field_8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_8_ptr(&self) -> *mut u32 { Self::__member_field_8(core::ptr::from_ref(self)) }
 }
 
 impl crate::ClickHandler {
@@ -857,7 +1690,7 @@ impl crate::DirectionHandler {
     /// `bool (DirectionHandler* this, InputEvent* event)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
+    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, "DirectionHandler", 0x0, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
 }
 
 impl crate::EventSourceHolder_User {
@@ -959,7 +1792,7 @@ impl crate::FavoritesHandler {
     /// `bool (FavoritesHandler* this, InputEvent* event)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
+    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, "FavoritesHandler", 0x0, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
 }
 
 impl crate::HeldStateHandler {
@@ -1294,7 +2127,7 @@ impl crate::JumpHandler {
     /// `bool (JumpHandler* this, InputEvent* event)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
+    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, "JumpHandler", 0x0, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
 }
 
 impl crate::KinectEvent {
@@ -1374,7 +2207,7 @@ impl crate::LookHandler {
     /// `bool (LookHandler* this, InputEvent* event)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
+    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, "LookHandler", 0x0, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
     /// `LookHandler::ProcessMotion`, vtable slot 3: motion-controller aiming: only with bEnableSixaxisBowAiming and a bow/crossbow drawn (weapon types 7 / 12) or bEnableSixaxisMagicAiming with a usable hand caster; otherwise resets the embedded event. When look input is zero: the relative rotation between the new orientation and the stored one gives pitch/heading deltas, smoothed by alpha in [fSixaxisAlphaMin, 1] (scaled by fSixaxisAlphaMaxThreshold), scaled during bow zoom (PlayerCamera+0x161) by the FOV ratio (bSixaxisAimingRespectsFOV) and the time multiplier (bSixaxisAimingRespectsTimeMultiplier); applies ApplyClampedPitchDelta (not mounted) and the heading delta to the player, sets data+0x26, stores the event and the deltas
     ///
     /// Semantic, input pass, high; called through the object's vtable.
@@ -1571,6 +2404,26 @@ impl crate::MotionGestureEvent {
 impl crate::MouseMoveEvent {
     #[doc(hidden)]
     #[inline]
+    pub fn __member_dx(this: *const Self) -> *mut u32 { unsafe { member!(this, "MouseMoveEvent.dx", 0x28, u32) } }
+    /// `MouseMoveEvent::dx`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn dx(&self) -> u32 { unsafe { Self::__member_dx(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_dx(&mut self, value: u32) { unsafe { Self::__member_dx(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn dx_ptr(&self) -> *mut u32 { Self::__member_dx(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_dy(this: *const Self) -> *mut u32 { unsafe { member!(this, "MouseMoveEvent.dy", 0x2C, u32) } }
+    /// `MouseMoveEvent::dy`, at +0x2C on 1.7.104.
+    #[inline]
+    pub fn dy(&self) -> u32 { unsafe { Self::__member_dy(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_dy(&mut self, value: u32) { unsafe { Self::__member_dy(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn dy_ptr(&self) -> *mut u32 { Self::__member_dy(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_idCode(this: *const Self) -> *mut u32 { unsafe { member!(this, "MouseMoveEvent.idCode", 0x20, u32) } }
     /// `MouseMoveEvent::idCode`, at +0x20 on 1.7.104.
     #[inline]
@@ -1588,7 +2441,7 @@ impl crate::MovementHandler {
     /// `bool (MovementHandler* this, InputEvent* event)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
+    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, "MovementHandler", 0x0, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
 }
 
 impl crate::PlayerControls {
@@ -1836,6 +2689,26 @@ impl crate::PlayerControls {
     pub fn toggle_run_handler(&self) -> Option<&crate::ToggleRunHandler> { unsafe { { self.toggleRunHandler }.as_ref() } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_dialogueCursorLook(this: *const Self) -> *mut u8 { unsafe { member!(this, "PlayerControls.dialogueCursorLook", 0x1D8, u8) } }
+    /// `PlayerControls::dialogueCursorLook`, at +0x1D8 on 1.7.104.
+    #[inline]
+    pub fn dialogueCursorLook(&self) -> u8 { unsafe { Self::__member_dialogueCursorLook(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_dialogueCursorLook(&mut self, value: u8) { unsafe { Self::__member_dialogueCursorLook(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn dialogueCursorLook_ptr(&self) -> *mut u8 { Self::__member_dialogueCursorLook(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1DC(this: *const Self) -> *mut u32 { unsafe { member!(this, "PlayerControls.field_1DC", 0x1DC, u32) } }
+    /// `PlayerControls::field_1DC`, at +0x1DC on 1.7.104.
+    #[inline]
+    pub fn field_1DC(&self) -> u32 { unsafe { Self::__member_field_1DC(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1DC(&mut self, value: u32) { unsafe { Self::__member_field_1DC(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1DC_ptr(&self) -> *mut u32 { Self::__member_field_1DC(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_field_4B(this: *const Self) -> *mut u8 { unsafe { member!(this, "PlayerControls.field_4B", 0x4B, u8) } }
     /// `PlayerControls::field_4B`, at +0x4B on 1.7.104.
     #[inline]
@@ -1919,7 +2792,7 @@ impl crate::QuickSaveLoadHandler {
     /// `bool (QuickSaveLoadHandler* this, InputEvent* event)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
+    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, "QuickSaveLoadHandler", 0x0, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
 }
 
 impl crate::ReadyWeaponHandler {
@@ -1929,7 +2802,7 @@ impl crate::ReadyWeaponHandler {
     /// `bool (ReadyWeaponHandler* this, InputEvent* event)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
+    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, "ReadyWeaponHandler", 0x0, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
 }
 
 impl crate::RunHandler {
@@ -2436,7 +3309,7 @@ impl crate::SneakHandler {
     /// `bool (SneakHandler* this, InputEvent* event)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
+    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, "SneakHandler", 0x0, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
 }
 
 impl crate::SprintHandler {
@@ -2446,7 +3319,40 @@ impl crate::SprintHandler {
     /// `bool (SprintHandler* this, InputEvent* event)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
+    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, "SprintHandler", 0x0, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
+}
+
+impl crate::ThumbstickEvent {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_idCode(this: *const Self) -> *mut u32 { unsafe { member!(this, "ThumbstickEvent.idCode", 0x20, u32) } }
+    /// `ThumbstickEvent::idCode`, at +0x20 on 1.7.104.
+    #[inline]
+    pub fn idCode(&self) -> u32 { unsafe { Self::__member_idCode(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_idCode(&mut self, value: u32) { unsafe { Self::__member_idCode(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn idCode_ptr(&self) -> *mut u32 { Self::__member_idCode(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_x(this: *const Self) -> *mut f32 { unsafe { member!(this, "ThumbstickEvent.x", 0x28, f32) } }
+    /// `ThumbstickEvent::x`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn x(&self) -> f32 { unsafe { Self::__member_x(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_x(&mut self, value: f32) { unsafe { Self::__member_x(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn x_ptr(&self) -> *mut f32 { Self::__member_x(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_y(this: *const Self) -> *mut f32 { unsafe { member!(this, "ThumbstickEvent.y", 0x2C, f32) } }
+    /// `ThumbstickEvent::y`, at +0x2C on 1.7.104.
+    #[inline]
+    pub fn y(&self) -> f32 { unsafe { Self::__member_y(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_y(&mut self, value: f32) { unsafe { Self::__member_y(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn y_ptr(&self) -> *mut f32 { Self::__member_y(core::ptr::from_ref(self)) }
 }
 
 impl crate::TogglePOVHandler {
@@ -2456,7 +3362,7 @@ impl crate::TogglePOVHandler {
     /// `bool (TogglePOVHandler* this, InputEvent* event)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
+    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, "TogglePOVHandler", 0x0, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
     #[doc(hidden)]
     #[inline]
     pub fn __member_enabled(this: *const Self) -> *mut u8 { unsafe { member!(this, "TogglePOVHandler.enabled", 0x8, u8) } }
@@ -2507,6 +3413,16 @@ impl crate::TogglePOVHandler {
     pub fn set_pad_9(&mut self, value: [u8; 7]) { unsafe { Self::__member_pad_9(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn pad_9_ptr(&self) -> *mut [u8; 7] { Self::__member_pad_9(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_pressed(this: *const Self) -> *mut u8 { unsafe { member!(this, "TogglePOVHandler.pressed", 0x18, u8) } }
+    /// `TogglePOVHandler::pressed`, at +0x18 on 1.7.104.
+    #[inline]
+    pub fn pressed(&self) -> u8 { unsafe { Self::__member_pressed(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_pressed(&mut self, value: u8) { unsafe { Self::__member_pressed(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn pressed_ptr(&self) -> *mut u8 { Self::__member_pressed(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_releasePending(this: *const Self) -> *mut u8 { unsafe { member!(this, "TogglePOVHandler.releasePending", 0x11, u8) } }
@@ -2595,6 +3511,16 @@ impl crate::UserEventNames {
     /// It constructs or destroys an object in place.
     #[inline]
     pub unsafe fn ctor(&self) -> *mut Self { unsafe { function!(68736, (*const Self) -> *mut Self)(core::ptr::from_ref(self)) } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_names(this: *const Self) -> *mut [u8; 816] { unsafe { member!(this, "UserEventNames.names", 0x8, [u8; 816]) } }
+    /// `UserEventNames::names`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn names(&self) -> [u8; 816] { unsafe { Self::__member_names(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_names(&mut self, value: [u8; 816]) { unsafe { Self::__member_names(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn names_ptr(&self) -> *mut [u8; 816] { Self::__member_names(core::ptr::from_ref(self)) }
 }
 
 /// `BSTEventSource<UserEventEnabledEvent>::Notify`: template Notify instance (stops at the first non-zero result)

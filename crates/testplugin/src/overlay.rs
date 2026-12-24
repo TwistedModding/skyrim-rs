@@ -161,9 +161,9 @@ fn type_keys() {
     }
 }
 
-unsafe extern "C" fn probe() {
+unsafe extern "C" fn probe(renderer: usize, skip: usize) {
     if DRAW_THREAD.load(Ordering::Relaxed) != unsafe { GetCurrentThreadId() } {
-        return unsafe { PROBE.get().expect("stored before enabling").original()() };
+        return unsafe { PROBE.get().expect("stored before enabling").original()(renderer, skip) };
     }
     let open = overlay::is_open();
     let was_open = WAS_OPEN.swap(open, Ordering::Relaxed);
@@ -176,7 +176,7 @@ unsafe extern "C" fn probe() {
     if was_open && !open {
         *CLOSED_PIXEL.lock().unwrap() = read_back(false).ok().flatten();
     }
-    unsafe { PROBE.get().expect("stored before enabling").original()() }
+    unsafe { PROBE.get().expect("stored before enabling").original()(renderer, skip) }
 }
 
 /// The pixel at the square's centre in the back buffer, writing the whole frame as a bitmap when `save` is set.

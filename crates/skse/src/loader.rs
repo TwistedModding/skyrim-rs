@@ -36,7 +36,8 @@ const V2_1: u32 = pack(2, 1, 0, 0);
 const V2_2: u32 = pack(2, 2, 0, 0);
 const V2_3: u32 = pack(2, 3, 0, 0);
 
-pub const LOADERS: [Loader; 7] = [
+pub const LOADERS: [Loader; 8] = [
+    Loader { runtime: pack(1, 4, 15, 1), version: pack(2, 0, 12, 0), release_index: 60 },
     Loader { runtime: pack(1, 5, 97, 0), version: pack(2, 0, 19, 0), release_index: 65 },
     Loader { runtime: pack(1, 6, 353, 0), version: pack(2, 1, 5, 0), release_index: 66 },
     Loader { runtime: pack(1, 6, 640, 0), version: pack(2, 2, 3, 0), release_index: 69 },
@@ -120,7 +121,7 @@ impl Loader {
         Ok(())
     }
 
-    /// 2.0.19's check on what `SKSEPlugin_Query` filled in, after it returned true.
+    /// The check of 2.0.19 and SKSEVR 2.0.12 on what `SKSEPlugin_Query` filled in, after it returned true.
     pub fn accepts_queried(info: &PluginInfo) -> Result<(), &'static str> {
         if info.name.is_null() {
             return Err(NO_NAME);
@@ -166,8 +167,8 @@ mod tests {
 
     #[test]
     fn versions_match_the_interface_constants_in_the_dlls() {
-        assert_eq!(LOADERS.map(|l| l.version), [0x0200_0130, 0x0201_0050, 0x0202_0030, 0x0202_0030, 0x0202_0060, 0x0202_0060, 0x0203_0010]);
-        assert_eq!(LOADERS.map(|l| l.runtime), [0x0105_0610, 0x0106_1610, 0x0106_2800, 0x0106_2931, 0x0106_4920, 0x0106_49B1, 0x0107_0680]);
+        assert_eq!(LOADERS.map(|l| l.version), [0x0200_00C0, 0x0200_0130, 0x0201_0050, 0x0202_0030, 0x0202_0030, 0x0202_0060, 0x0202_0060, 0x0203_0010]);
+        assert_eq!(LOADERS.map(|l| l.runtime), [0x0104_00F1, 0x0105_0610, 0x0106_1610, 0x0106_2800, 0x0106_2931, 0x0106_4920, 0x0106_49B1, 0x0107_0680]);
     }
 
     #[test]
@@ -263,7 +264,7 @@ mod tests {
     #[test]
     fn the_compatible_list_is_zero_terminated_and_names_every_runtime() {
         let list = compatible_runtimes();
-        assert_eq!(list[..7], LOADERS.map(|l| l.runtime));
-        assert!(list[7..].iter().all(|&v| v == 0));
+        assert_eq!(list[..8], LOADERS.map(|l| l.runtime));
+        assert!(list[8..].iter().all(|&v| v == 0));
     }
 }

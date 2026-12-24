@@ -44,7 +44,7 @@ pub struct JournalMenu {
     pub field_2C: u32,
     /// +0x30 `vtbl:JournalMenu:30`, rtti
     #[doc(hidden)]
-    pub __vftable_30: *const crate::raw::vtables::JournalMenu_vtable_30,
+    pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
     pub field_38: u8,
     unknown_39: [u8; 3],
@@ -52,7 +52,7 @@ pub struct JournalMenu {
     pub field_3C: u32,
     /// +0x40 `vtbl:JournalMenu:40`, rtti
     #[doc(hidden)]
-    pub __vftable_40: *const crate::raw::vtables::JournalMenu_vtable_40,
+    pub ____vftable_40: [u8; 8],
     /// +0x48 `undefined1`, base GRefCountImplCore
     pub field_48: u8,
     unknown_49: [u8; 3],
@@ -130,11 +130,14 @@ pub struct JournalMenu {
     pub __field_BC: [u8; 4],
     unknown_C0: [u8; 16],
     /// +0xD0 `undefined8`, ctor store
-    pub field_D0: u64,
+    #[doc(hidden)]
+    pub __field_D0: [u8; 8],
     /// +0xD8 `undefined8`, ctor store
-    pub field_D8: u64,
+    #[doc(hidden)]
+    pub __field_D8: [u8; 8],
     /// +0xE0 `undefined2`, ctor store
-    pub field_E0: u16,
+    #[doc(hidden)]
+    pub __field_E0: [u8; 2],
     unknown_E2: [u8; 6],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -152,10 +155,10 @@ const _: () = assert!(core::mem::offset_of!(JournalMenu, field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_2C) == 0x2C);
-const _: () = assert!(core::mem::offset_of!(JournalMenu, __vftable_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(JournalMenu, ____vftable_30) == 0x30);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_3C) == 0x3C);
-const _: () = assert!(core::mem::offset_of!(JournalMenu, __vftable_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(JournalMenu, ____vftable_40) == 0x40);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_48) == 0x48);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_4C) == 0x4C);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_50) == 0x50);
@@ -187,9 +190,9 @@ const _: () = assert!(core::mem::offset_of!(JournalMenu, field_B0) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_B4) == 0xB4);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_B8) == 0xB8);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, __field_BC) == 0xBC);
-const _: () = assert!(core::mem::offset_of!(JournalMenu, field_D0) == 0xD0);
-const _: () = assert!(core::mem::offset_of!(JournalMenu, field_D8) == 0xD8);
-const _: () = assert!(core::mem::offset_of!(JournalMenu, field_E0) == 0xE0);
+const _: () = assert!(core::mem::offset_of!(JournalMenu, __field_D0) == 0xD0);
+const _: () = assert!(core::mem::offset_of!(JournalMenu, __field_D8) == 0xD8);
+const _: () = assert!(core::mem::offset_of!(JournalMenu, __field_E0) == 0xE0);
 
 /// `JournalTab`: size >= 0xC0 (lower bound, upper bound 0x18); partial, the struct stops at the lower bound; primary base `FxDelegateHandler`.
 /// Evidence: lower field field_BC; upper next base of Journal_SystemTab at 0x18.
@@ -1397,7 +1400,7 @@ pub struct KinectMenu {
     pub field_2C: u32,
     /// +0x30 `vtbl:KinectMenu:30`, rtti
     #[doc(hidden)]
-    pub __vftable_30: *const crate::raw::vtables::KinectMenu_vtable_30,
+    pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
     pub field_38: u8,
     unknown_39: [u8; 3],
@@ -1498,7 +1501,7 @@ const _: () = assert!(core::mem::offset_of!(KinectMenu, field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(KinectMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(KinectMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(KinectMenu, field_2C) == 0x2C);
-const _: () = assert!(core::mem::offset_of!(KinectMenu, __vftable_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(KinectMenu, ____vftable_30) == 0x30);
 const _: () = assert!(core::mem::offset_of!(KinectMenu, field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(KinectMenu, field_3C) == 0x3C);
 const _: () = assert!(core::mem::offset_of!(KinectMenu, field_40) == 0x40);
@@ -2870,13 +2873,13 @@ pub struct LoadWaitSpinner {
     pub field_2C: u32,
     /// +0x30 `vtbl:LoadWaitSpinner:30`, rtti
     #[doc(hidden)]
-    pub __vftable_30: *const crate::raw::vtables::LoadWaitSpinner_vtable_30,
+    pub ____vftable_30: [u8; 8],
     /// +0x38 `vtbl:LoadWaitSpinner:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::LoadWaitSpinner_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `vtbl:LoadWaitSpinner:40`, rtti
     #[doc(hidden)]
-    pub __vftable_40: *const crate::raw::vtables::LoadWaitSpinner_vtable_40,
+    pub ____vftable_40: [u8; 8],
     /// +0x48 `undefined1`, base GRefCountImplCore
     pub field_48: u8,
     unknown_49: [u8; 3],
@@ -2967,9 +2970,9 @@ const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, field_2C) == 0x2C);
-const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, __vftable_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, __vftable_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, ____vftable_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, ____vftable_40) == 0x40);
 const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, field_48) == 0x48);
 const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, field_4C) == 0x4C);
 const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, field_50) == 0x50);
@@ -3226,7 +3229,7 @@ pub struct LockpickingMenu {
     pub field_2C: u32,
     /// +0x30 `vtbl:LockpickingMenu:30`, rtti
     #[doc(hidden)]
-    pub __vftable_30: *const crate::raw::vtables::LockpickingMenu_vtable_30,
+    pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
     pub field_38: u8,
     unknown_39: [u8; 3],
@@ -3234,7 +3237,7 @@ pub struct LockpickingMenu {
     pub field_3C: u32,
     /// +0x40 `vtbl:LockpickingMenu:40`, rtti
     #[doc(hidden)]
-    pub __vftable_40: *const crate::raw::vtables::LockpickingMenu_vtable_40,
+    pub ____vftable_40: [u8; 8],
     /// +0x48 `undefined1`, base GRefCountImplCore
     pub field_48: u8,
     unknown_49: [u8; 3],
@@ -3311,18 +3314,24 @@ pub struct LockpickingMenu {
     #[doc(hidden)]
     pub __field_BC: [u8; 4],
     /// +0xC0 `undefined8`, ctor store
-    pub field_C0: u64,
+    #[doc(hidden)]
+    pub __field_C0: [u8; 8],
     /// +0xC8 `undefined4`, ctor store
-    pub field_C8: u32,
+    #[doc(hidden)]
+    pub __field_C8: [u8; 4],
     unknown_CC: [u8; 4],
     /// +0xD0 `undefined8`, ctor store
-    pub field_D0: u64,
+    #[doc(hidden)]
+    pub __field_D0: [u8; 8],
     /// +0xD8 `undefined8`, ctor store
-    pub field_D8: u64,
+    #[doc(hidden)]
+    pub __field_D8: [u8; 8],
     /// +0xE0 `undefined4`, ctor store
-    pub field_E0: u32,
+    #[doc(hidden)]
+    pub __field_E0: [u8; 4],
     /// +0xE4 `float`, ctor store
-    pub field_E4: f32,
+    #[doc(hidden)]
+    pub __field_E4: [u8; 4],
     /// +0xE8 `undefined8`, ctor store
     #[doc(hidden)]
     pub __field_E8: [u8; 8],
@@ -3381,10 +3390,10 @@ const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_2C) == 0x2C);
-const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __vftable_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(LockpickingMenu, ____vftable_30) == 0x30);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_3C) == 0x3C);
-const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __vftable_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(LockpickingMenu, ____vftable_40) == 0x40);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_48) == 0x48);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_4C) == 0x4C);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_50) == 0x50);
@@ -3416,12 +3425,12 @@ const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_B0) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_B4) == 0xB4);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_B8) == 0xB8);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_BC) == 0xBC);
-const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_C0) == 0xC0);
-const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_C8) == 0xC8);
-const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_D0) == 0xD0);
-const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_D8) == 0xD8);
-const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_E0) == 0xE0);
-const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_E4) == 0xE4);
+const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_C0) == 0xC0);
+const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_C8) == 0xC8);
+const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_D0) == 0xD0);
+const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_D8) == 0xD8);
+const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_E0) == 0xE0);
+const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_E4) == 0xE4);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_E8) == 0xE8);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_F0) == 0xF0);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_F4) == 0xF4);
@@ -3776,14 +3785,16 @@ pub struct MagicCaster {
     pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined4`, ctor store
-    pub field_20: u32,
+    #[doc(hidden)]
+    pub __field_20: [u8; 4],
     unknown_24: [u8; 4],
     /// +0x28 `undefined8`, ctor store
     pub field_28: u64,
     /// +0x30 `undefined4`, ctor store
     pub field_30: u32,
     /// +0x34 `undefined4`, ctor store
-    pub field_34: u32,
+    #[doc(hidden)]
+    pub __field_34: [u8; 4],
     /// +0x38 `undefined4`, ctor store
     pub field_38: u32,
     /// +0x3C `undefined8`, ctor store
@@ -3796,10 +3807,10 @@ pub struct MagicCaster {
 const _: () = assert!(size_of::<MagicCaster>() == 0x48);
 const _: () = assert!(core::mem::offset_of!(MagicCaster, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(MagicCaster, __field_18) == 0x18);
-const _: () = assert!(core::mem::offset_of!(MagicCaster, field_20) == 0x20);
+const _: () = assert!(core::mem::offset_of!(MagicCaster, __field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(MagicCaster, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(MagicCaster, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(MagicCaster, field_34) == 0x34);
+const _: () = assert!(core::mem::offset_of!(MagicCaster, __field_34) == 0x34);
 const _: () = assert!(core::mem::offset_of!(MagicCaster, field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(MagicCaster, field_3C) == 0x3C);
 const _: () = assert!(core::mem::offset_of!(MagicCaster, field_44) == 0x44);
@@ -4085,68 +4096,92 @@ pub struct Main {
     pub __vftable: *const crate::raw::vtables::Main_vtable,
     /// +0x8 `vtbl:Main:8`, rtti
     #[doc(hidden)]
-    pub __vftable_8: *const crate::raw::vtables::Main_vtable_8,
+    pub ____vftable_8: [u8; 8],
     /// +0x10 `undefined4`, ctor store
-    pub field_10: u32,
+    #[doc(hidden)]
+    pub __field_10: [u8; 4],
     /// +0x14 `undefined2`, ctor store
-    pub field_14: u16,
+    #[doc(hidden)]
+    pub __field_14: [u8; 2],
     /// +0x16 `undefined1`, ctor store
-    pub field_16: u8,
+    #[doc(hidden)]
+    pub __field_16: [u8; 1],
     unknown_17: [u8; 33],
     /// +0x38 `undefined8`, member ctor ScrapHeap
-    pub m_ScrapHeap_38: u64,
+    #[doc(hidden)]
+    pub __m_ScrapHeap_38: [u8; 8],
     unknown_40: [u8; 136],
     /// +0xC8 `undefined8`, member ctor BSTCommonScrapHeapMessageQueue<BSPackedTask>
     #[doc(hidden)]
     pub __m_BSTCommonScrapHeapMessageQueue_C8: [u8; 8],
     /// +0xD0 `undefined4`, ctor store
-    pub field_D0: u32,
+    #[doc(hidden)]
+    pub __field_D0: [u8; 4],
     unknown_D4: [u8; 4],
     /// +0xD8 `undefined8`, ctor store
-    pub field_D8: u64,
+    #[doc(hidden)]
+    pub __field_D8: [u8; 8],
     /// +0xE0 `undefined8`, ctor store
-    pub field_E0: u64,
+    #[doc(hidden)]
+    pub __field_E0: [u8; 8],
     /// +0xE8 `undefined8`, ctor store
-    pub field_E8: u64,
+    #[doc(hidden)]
+    pub __field_E8: [u8; 8],
     /// +0xF0 `undefined8`, ctor store
     #[doc(hidden)]
     pub __field_F0: [u8; 8],
     /// +0xF8 `undefined4`, ctor store
-    pub field_F8: u32,
+    #[doc(hidden)]
+    pub __field_F8: [u8; 4],
     /// +0xFC `undefined4`, ctor store
-    pub field_FC: u32,
+    #[doc(hidden)]
+    pub __field_FC: [u8; 4],
     /// +0x100 `undefined8`, ctor store
-    pub field_100: u64,
+    #[doc(hidden)]
+    pub __field_100: [u8; 8],
     /// +0x108 `undefined8`, member ctor ScrapHeap
-    pub m_ScrapHeap_108: u64,
+    #[doc(hidden)]
+    pub __m_ScrapHeap_108: [u8; 8],
     unknown_110: [u8; 136],
     /// +0x198 `undefined8`, ctor store
-    pub field_198: u64,
+    #[doc(hidden)]
+    pub __field_198: [u8; 8],
     /// +0x1A0 `undefined4`, ctor store
-    pub field_1A0: u32,
+    #[doc(hidden)]
+    pub __field_1A0: [u8; 4],
     unknown_1A4: [u8; 4],
     /// +0x1A8 `undefined8`, ctor store
-    pub field_1A8: u64,
+    #[doc(hidden)]
+    pub __field_1A8: [u8; 8],
     /// +0x1B0 `undefined8`, ctor store
-    pub field_1B0: u64,
+    #[doc(hidden)]
+    pub __field_1B0: [u8; 8],
     /// +0x1B8 `undefined8`, ctor store
-    pub field_1B8: u64,
+    #[doc(hidden)]
+    pub __field_1B8: [u8; 8],
     /// +0x1C0 `undefined8`, ctor store
-    pub field_1C0: u64,
+    #[doc(hidden)]
+    pub __field_1C0: [u8; 8],
     /// +0x1C8 `undefined4`, ctor store
-    pub field_1C8: u32,
+    #[doc(hidden)]
+    pub __field_1C8: [u8; 4],
     /// +0x1CC `undefined4`, ctor store
-    pub field_1CC: u32,
+    #[doc(hidden)]
+    pub __field_1CC: [u8; 4],
     /// +0x1D0 `undefined8`, ctor store
-    pub field_1D0: u64,
+    #[doc(hidden)]
+    pub __field_1D0: [u8; 8],
     unknown_1D8: [u8; 8],
     /// +0x1E0 `undefined8`, ctor store
-    pub field_1E0: u64,
+    #[doc(hidden)]
+    pub __field_1E0: [u8; 8],
     /// +0x1E8 `undefined4`, ctor store
-    pub field_1E8: u32,
+    #[doc(hidden)]
+    pub __field_1E8: [u8; 4],
     unknown_1EC: [u8; 4],
     /// +0x1F0 `undefined8`, ctor store
-    pub field_1F0: u64,
+    #[doc(hidden)]
+    pub __field_1F0: [u8; 8],
     /// +0x1F8 `undefined8`, ctor store
     #[doc(hidden)]
     pub __field_1F8: [u8; 8],
@@ -4202,33 +4237,33 @@ pub struct Main {
 }
 const _: () = assert!(size_of::<Main>() == 0x270);
 const _: () = assert!(core::mem::offset_of!(Main, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(Main, __vftable_8) == 0x8);
-const _: () = assert!(core::mem::offset_of!(Main, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(Main, field_14) == 0x14);
-const _: () = assert!(core::mem::offset_of!(Main, field_16) == 0x16);
-const _: () = assert!(core::mem::offset_of!(Main, m_ScrapHeap_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(Main, ____vftable_8) == 0x8);
+const _: () = assert!(core::mem::offset_of!(Main, __field_10) == 0x10);
+const _: () = assert!(core::mem::offset_of!(Main, __field_14) == 0x14);
+const _: () = assert!(core::mem::offset_of!(Main, __field_16) == 0x16);
+const _: () = assert!(core::mem::offset_of!(Main, __m_ScrapHeap_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(Main, __m_BSTCommonScrapHeapMessageQueue_C8) == 0xC8);
-const _: () = assert!(core::mem::offset_of!(Main, field_D0) == 0xD0);
-const _: () = assert!(core::mem::offset_of!(Main, field_D8) == 0xD8);
-const _: () = assert!(core::mem::offset_of!(Main, field_E0) == 0xE0);
-const _: () = assert!(core::mem::offset_of!(Main, field_E8) == 0xE8);
+const _: () = assert!(core::mem::offset_of!(Main, __field_D0) == 0xD0);
+const _: () = assert!(core::mem::offset_of!(Main, __field_D8) == 0xD8);
+const _: () = assert!(core::mem::offset_of!(Main, __field_E0) == 0xE0);
+const _: () = assert!(core::mem::offset_of!(Main, __field_E8) == 0xE8);
 const _: () = assert!(core::mem::offset_of!(Main, __field_F0) == 0xF0);
-const _: () = assert!(core::mem::offset_of!(Main, field_F8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(Main, field_FC) == 0xFC);
-const _: () = assert!(core::mem::offset_of!(Main, field_100) == 0x100);
-const _: () = assert!(core::mem::offset_of!(Main, m_ScrapHeap_108) == 0x108);
-const _: () = assert!(core::mem::offset_of!(Main, field_198) == 0x198);
-const _: () = assert!(core::mem::offset_of!(Main, field_1A0) == 0x1A0);
-const _: () = assert!(core::mem::offset_of!(Main, field_1A8) == 0x1A8);
-const _: () = assert!(core::mem::offset_of!(Main, field_1B0) == 0x1B0);
-const _: () = assert!(core::mem::offset_of!(Main, field_1B8) == 0x1B8);
-const _: () = assert!(core::mem::offset_of!(Main, field_1C0) == 0x1C0);
-const _: () = assert!(core::mem::offset_of!(Main, field_1C8) == 0x1C8);
-const _: () = assert!(core::mem::offset_of!(Main, field_1CC) == 0x1CC);
-const _: () = assert!(core::mem::offset_of!(Main, field_1D0) == 0x1D0);
-const _: () = assert!(core::mem::offset_of!(Main, field_1E0) == 0x1E0);
-const _: () = assert!(core::mem::offset_of!(Main, field_1E8) == 0x1E8);
-const _: () = assert!(core::mem::offset_of!(Main, field_1F0) == 0x1F0);
+const _: () = assert!(core::mem::offset_of!(Main, __field_F8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(Main, __field_FC) == 0xFC);
+const _: () = assert!(core::mem::offset_of!(Main, __field_100) == 0x100);
+const _: () = assert!(core::mem::offset_of!(Main, __m_ScrapHeap_108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(Main, __field_198) == 0x198);
+const _: () = assert!(core::mem::offset_of!(Main, __field_1A0) == 0x1A0);
+const _: () = assert!(core::mem::offset_of!(Main, __field_1A8) == 0x1A8);
+const _: () = assert!(core::mem::offset_of!(Main, __field_1B0) == 0x1B0);
+const _: () = assert!(core::mem::offset_of!(Main, __field_1B8) == 0x1B8);
+const _: () = assert!(core::mem::offset_of!(Main, __field_1C0) == 0x1C0);
+const _: () = assert!(core::mem::offset_of!(Main, __field_1C8) == 0x1C8);
+const _: () = assert!(core::mem::offset_of!(Main, __field_1CC) == 0x1CC);
+const _: () = assert!(core::mem::offset_of!(Main, __field_1D0) == 0x1D0);
+const _: () = assert!(core::mem::offset_of!(Main, __field_1E0) == 0x1E0);
+const _: () = assert!(core::mem::offset_of!(Main, __field_1E8) == 0x1E8);
+const _: () = assert!(core::mem::offset_of!(Main, __field_1F0) == 0x1F0);
 const _: () = assert!(core::mem::offset_of!(Main, __field_1F8) == 0x1F8);
 const _: () = assert!(core::mem::offset_of!(Main, __field_200) == 0x200);
 const _: () = assert!(core::mem::offset_of!(Main, __field_208) == 0x208);
@@ -4313,10 +4348,10 @@ pub struct MapMenu {
     pub field_2C: u32,
     /// +0x30 `vtbl:MapMenu:30`, rtti
     #[doc(hidden)]
-    pub __vftable_30: *const crate::raw::vtables::MapMenu_vtable_30,
+    pub ____vftable_30: [u8; 8],
     /// +0x38 `vtbl:MapMenu:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::MapMenu_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined1`, base GRefCountImplCore
     pub field_40: u8,
     unknown_41: [u8; 3],
@@ -4399,55 +4434,77 @@ pub struct MapMenu {
     pub __field_BC: [u8; 4],
     unknown_C0: [u8; 197536],
     /// +0x30460 `undefined4`, ctor store
-    pub field_30460: u32,
+    #[doc(hidden)]
+    pub __field_30460: [u8; 4],
     /// +0x30464 `float`, ctor store
-    pub field_30464: f32,
+    #[doc(hidden)]
+    pub __field_30464: [u8; 4],
     /// +0x30468 `float`, ctor store
-    pub field_30468: f32,
+    #[doc(hidden)]
+    pub __field_30468: [u8; 4],
     /// +0x3046C `float`, ctor store
-    pub field_3046C: f32,
+    #[doc(hidden)]
+    pub __field_3046C: [u8; 4],
     unknown_30470: [u8; 48],
     /// +0x304A0 `undefined8`, member ctor MapCamera
-    pub m_MapCamera_304A0: u64,
+    #[doc(hidden)]
+    pub __m_MapCamera_304A0: [u8; 8],
     unknown_304A8: [u8; 72],
     /// +0x304F0 `undefined8`, ctor store
-    pub field_304F0: u64,
+    #[doc(hidden)]
+    pub __field_304F0: [u8; 8],
     unknown_304F8: [u8; 64],
     /// +0x30538 `undefined8`, ctor store
-    pub field_30538: u64,
+    #[doc(hidden)]
+    pub __field_30538: [u8; 8],
     /// +0x30540 `undefined8`, ctor store
-    pub field_30540: u64,
+    #[doc(hidden)]
+    pub __field_30540: [u8; 8],
     /// +0x30548 `undefined4`, ctor store
-    pub field_30548: u32,
+    #[doc(hidden)]
+    pub __field_30548: [u8; 4],
     unknown_3054C: [u8; 12],
     /// +0x30558 `undefined4`, ctor store
-    pub field_30558: u32,
+    #[doc(hidden)]
+    pub __field_30558: [u8; 4],
     /// +0x3055C `float`, ctor store
-    pub field_3055C: f32,
+    #[doc(hidden)]
+    pub __field_3055C: [u8; 4],
     /// +0x30560 `float`, ctor store
-    pub field_30560: f32,
+    #[doc(hidden)]
+    pub __field_30560: [u8; 4],
     /// +0x30564 `float`, ctor store
-    pub field_30564: f32,
+    #[doc(hidden)]
+    pub __field_30564: [u8; 4],
     /// +0x30568 `float`, ctor store
-    pub field_30568: f32,
+    #[doc(hidden)]
+    pub __field_30568: [u8; 4],
     /// +0x3056C `float`, ctor store
-    pub field_3056C: f32,
+    #[doc(hidden)]
+    pub __field_3056C: [u8; 4],
     /// +0x30570 `float`, ctor store
-    pub field_30570: f32,
+    #[doc(hidden)]
+    pub __field_30570: [u8; 4],
     /// +0x30574 `undefined4`, ctor store
-    pub field_30574: u32,
+    #[doc(hidden)]
+    pub __field_30574: [u8; 4],
     /// +0x30578 `undefined1`, ctor store
-    pub field_30578: u8,
+    #[doc(hidden)]
+    pub __field_30578: [u8; 1],
     unknown_30579: [u8; 3],
     /// +0x3057C `undefined8`, ctor store
-    pub field_3057C: u64,
+    #[doc(hidden)]
+    pub __field_3057C: [u8; 8],
     /// +0x30584 `undefined4`, ctor store
-    pub field_30584: u32,
+    #[doc(hidden)]
+    pub __field_30584: [u8; 4],
     unknown_30588: [u8; 1],
     /// +0x30589 `undefined4`, ctor store
-    pub field_30589: u32,
+    #[doc(hidden)]
+    pub __field_30589: [u8; 4],
     /// +0x3058D `undefined4`, ctor store
-    pub field_3058D: u32,
+    #[doc(hidden)]
+    pub __field_3058D: [u8; 4],
     unknown_30591: [u8; 7],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -4465,8 +4522,8 @@ const _: () = assert!(core::mem::offset_of!(MapMenu, field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(MapMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(MapMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(MapMenu, field_2C) == 0x2C);
-const _: () = assert!(core::mem::offset_of!(MapMenu, __vftable_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(MapMenu, __vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(MapMenu, ____vftable_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(MapMenu, ____vftable_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(MapMenu, field_40) == 0x40);
 const _: () = assert!(core::mem::offset_of!(MapMenu, field_44) == 0x44);
 const _: () = assert!(core::mem::offset_of!(MapMenu, field_48) == 0x48);
@@ -4500,28 +4557,28 @@ const _: () = assert!(core::mem::offset_of!(MapMenu, field_B0) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(MapMenu, field_B4) == 0xB4);
 const _: () = assert!(core::mem::offset_of!(MapMenu, field_B8) == 0xB8);
 const _: () = assert!(core::mem::offset_of!(MapMenu, __field_BC) == 0xBC);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30460) == 0x30460);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30464) == 0x30464);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30468) == 0x30468);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_3046C) == 0x3046C);
-const _: () = assert!(core::mem::offset_of!(MapMenu, m_MapCamera_304A0) == 0x304A0);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_304F0) == 0x304F0);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30538) == 0x30538);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30540) == 0x30540);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30548) == 0x30548);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30558) == 0x30558);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_3055C) == 0x3055C);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30560) == 0x30560);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30564) == 0x30564);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30568) == 0x30568);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_3056C) == 0x3056C);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30570) == 0x30570);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30574) == 0x30574);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30578) == 0x30578);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_3057C) == 0x3057C);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30584) == 0x30584);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_30589) == 0x30589);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_3058D) == 0x3058D);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30460) == 0x30460);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30464) == 0x30464);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30468) == 0x30468);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_3046C) == 0x3046C);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __m_MapCamera_304A0) == 0x304A0);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_304F0) == 0x304F0);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30538) == 0x30538);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30540) == 0x30540);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30548) == 0x30548);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30558) == 0x30558);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_3055C) == 0x3055C);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30560) == 0x30560);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30564) == 0x30564);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30568) == 0x30568);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_3056C) == 0x3056C);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30570) == 0x30570);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30574) == 0x30574);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30578) == 0x30578);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_3057C) == 0x3057C);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30584) == 0x30584);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_30589) == 0x30589);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_3058D) == 0x3058D);
 
 /// `MapMoveHandler`: size 0x20 (exact, medium); primary base `MapInputHandler`.
 /// Evidence: runtime: 0x20 at 1 allocation sites.
@@ -5866,7 +5923,7 @@ pub struct MistMenu {
     pub field_2C: u32,
     /// +0x30 `vtbl:MistMenu:30`, rtti
     #[doc(hidden)]
-    pub __vftable_30: *const crate::raw::vtables::MistMenu_vtable_30,
+    pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
     pub field_38: u8,
     unknown_39: [u8; 3],
@@ -5879,7 +5936,7 @@ pub struct MistMenu {
     pub field_44: u32,
     /// +0x48 `vtbl:MistMenu:48`, rtti
     #[doc(hidden)]
-    pub __vftable_48: *const crate::raw::vtables::MistMenu_vtable_48,
+    pub ____vftable_48: [u8; 8],
     /// +0x50 `undefined2`, base GRefCountImplCore
     pub field_50: u16,
     unknown_52: [u8; 2],
@@ -5951,38 +6008,54 @@ pub struct MistMenu {
     #[doc(hidden)]
     pub __field_BC: [u8; 4],
     /// +0xC0 `undefined8`, ctor store
-    pub field_C0: u64,
+    #[doc(hidden)]
+    pub __field_C0: [u8; 8],
     /// +0xC8 `undefined8`, ctor store
-    pub field_C8: u64,
+    #[doc(hidden)]
+    pub __field_C8: [u8; 8],
     /// +0xD0 `undefined8`, ctor store
-    pub field_D0: u64,
+    #[doc(hidden)]
+    pub __field_D0: [u8; 8],
     /// +0xD8 `undefined8`, ctor store
-    pub field_D8: u64,
+    #[doc(hidden)]
+    pub __field_D8: [u8; 8],
     /// +0xE0 `undefined8`, ctor store
-    pub field_E0: u64,
+    #[doc(hidden)]
+    pub __field_E0: [u8; 8],
     /// +0xE8 `undefined8`, ctor store
-    pub field_E8: u64,
+    #[doc(hidden)]
+    pub __field_E8: [u8; 8],
     /// +0xF0 `undefined8`, ctor store
-    pub field_F0: u64,
+    #[doc(hidden)]
+    pub __field_F0: [u8; 8],
     /// +0xF8 `undefined8`, ctor store
-    pub field_F8: u64,
+    #[doc(hidden)]
+    pub __field_F8: [u8; 8],
     unknown_100: [u8; 4],
     /// +0x104 `undefined4`, ctor store
-    pub field_104: u32,
+    #[doc(hidden)]
+    pub __field_104: [u8; 4],
     /// +0x108 `undefined4`, ctor store
-    pub field_108: u32,
+    #[doc(hidden)]
+    pub __field_108: [u8; 4],
     /// +0x10C `undefined4`, ctor store
-    pub field_10C: u32,
+    #[doc(hidden)]
+    pub __field_10C: [u8; 4],
     /// +0x110 `undefined1[16]`, ctor store
-    pub field_110: [u8; 16],
+    #[doc(hidden)]
+    pub __field_110: [u8; 16],
     /// +0x120 `undefined1[16]`, ctor store
-    pub field_120: [u8; 16],
+    #[doc(hidden)]
+    pub __field_120: [u8; 16],
     /// +0x130 `undefined4`, ctor store
-    pub field_130: u32,
+    #[doc(hidden)]
+    pub __field_130: [u8; 4],
     /// +0x134 `undefined4`, ctor store
-    pub field_134: u32,
+    #[doc(hidden)]
+    pub __field_134: [u8; 4],
     /// +0x138 `undefined4`, ctor store
-    pub field_138: u32,
+    #[doc(hidden)]
+    pub __field_138: [u8; 4],
     unknown_13C: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -6000,12 +6073,12 @@ const _: () = assert!(core::mem::offset_of!(MistMenu, field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_2C) == 0x2C);
-const _: () = assert!(core::mem::offset_of!(MistMenu, __vftable_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(MistMenu, ____vftable_30) == 0x30);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_3C) == 0x3C);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_40) == 0x40);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_44) == 0x44);
-const _: () = assert!(core::mem::offset_of!(MistMenu, __vftable_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(MistMenu, ____vftable_48) == 0x48);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_50) == 0x50);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_54) == 0x54);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_58) == 0x58);
@@ -6035,22 +6108,22 @@ const _: () = assert!(core::mem::offset_of!(MistMenu, field_B0) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_B4) == 0xB4);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_B8) == 0xB8);
 const _: () = assert!(core::mem::offset_of!(MistMenu, __field_BC) == 0xBC);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_C0) == 0xC0);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_C8) == 0xC8);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_D0) == 0xD0);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_D8) == 0xD8);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_E0) == 0xE0);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_E8) == 0xE8);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_F0) == 0xF0);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_F8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_104) == 0x104);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_108) == 0x108);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_10C) == 0x10C);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_110) == 0x110);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_120) == 0x120);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_130) == 0x130);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_134) == 0x134);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_138) == 0x138);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_C0) == 0xC0);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_C8) == 0xC8);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_D0) == 0xD0);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_D8) == 0xD8);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_E0) == 0xE0);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_E8) == 0xE8);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_F0) == 0xF0);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_F8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_104) == 0x104);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_10C) == 0x10C);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_110) == 0x110);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_120) == 0x120);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_130) == 0x130);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_134) == 0x134);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_138) == 0x138);
 
 /// `MobIterOperator`: size 0x8 (exact, low).
 /// Evidence: lower bound vptr at 0x0 meets upper bound first own field of HighActorCuller at 0x8 (soft).
@@ -6206,7 +6279,7 @@ pub struct ModManagerMenu {
     pub field_2C: u32,
     /// +0x30 `vtbl:ModManagerMenu:30`, rtti
     #[doc(hidden)]
-    pub __vftable_30: *const crate::raw::vtables::ModManagerMenu_vtable_30,
+    pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
     pub field_38: u8,
     unknown_39: [u8; 3],
@@ -6214,122 +6287,167 @@ pub struct ModManagerMenu {
     pub field_3C: u32,
     /// +0x40 `vtbl:ModManagerMenu:40`, rtti
     #[doc(hidden)]
-    pub __vftable_40: *const crate::raw::vtables::ModManagerMenu_vtable_40,
+    pub ____vftable_40: [u8; 8],
     /// +0x48 `undefined1`, base GRefCountImplCore
-    pub field_48: u8,
+    #[doc(hidden)]
+    pub __field_48: [u8; 1],
     unknown_49: [u8; 3],
     /// +0x4C `undefined4`, base GRefCountImplCore
     #[doc(hidden)]
     pub __field_4C: [u8; 4],
     /// +0x50 `undefined2`, base GRefCountImplCore
-    pub field_50: u16,
+    #[doc(hidden)]
+    pub __field_50: [u8; 2],
     /// +0x52 `undefined2`, base GRefCountBaseStatImpl<GRefCountImpl,2>
     #[doc(hidden)]
     pub __field_52: [u8; 2],
     /// +0x54 `undefined4`, base GRefCountImplCore
-    pub field_54: u32,
+    #[doc(hidden)]
+    pub __field_54: [u8; 4],
     /// +0x58 `float`, base GRefCountImplCore
-    pub field_58: f32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     /// +0x5C `float`, base GRefCountImplCore
-    pub field_5C: f32,
+    #[doc(hidden)]
+    pub __field_5C: [u8; 4],
     /// +0x60 `undefined1`, base GRefCountImplCore
-    pub field_60: u8,
+    #[doc(hidden)]
+    pub __field_60: [u8; 1],
     unknown_61: [u8; 3],
     /// +0x64 `undefined1`, base GRefCountImplCore
-    pub field_64: u8,
+    #[doc(hidden)]
+    pub __field_64: [u8; 1],
     unknown_65: [u8; 3],
     /// +0x68 `undefined4`, base GRefCountImplCore
-    pub field_68: u32,
+    #[doc(hidden)]
+    pub __field_68: [u8; 4],
     /// +0x6C `undefined4`, base GRefCountImplCore
-    pub field_6C: u32,
+    #[doc(hidden)]
+    pub __field_6C: [u8; 4],
     /// +0x70 `undefined1`, base GRefCountImplCore
-    pub field_70: u8,
+    #[doc(hidden)]
+    pub __field_70: [u8; 1],
     unknown_71: [u8; 3],
     /// +0x74 `undefined4`, base GRefCountImplCore
-    pub field_74: u32,
+    #[doc(hidden)]
+    pub __field_74: [u8; 4],
     /// +0x78 `undefined1`, base GRefCountImplCore
-    pub field_78: u8,
+    #[doc(hidden)]
+    pub __field_78: [u8; 1],
     unknown_79: [u8; 1],
     /// +0x7A `undefined2`, base GRefCountImplCore
     #[doc(hidden)]
     pub __field_7A: [u8; 2],
     /// +0x7C `undefined4`, base GRefCountImplCore
-    pub field_7C: u32,
+    #[doc(hidden)]
+    pub __field_7C: [u8; 4],
     /// +0x80 `undefined1`, base GRefCountImplCore
-    pub field_80: u8,
+    #[doc(hidden)]
+    pub __field_80: [u8; 1],
     unknown_81: [u8; 3],
     /// +0x84 `undefined4`, base GRefCountImplCore
-    pub field_84: u32,
+    #[doc(hidden)]
+    pub __field_84: [u8; 4],
     /// +0x88 `undefined1`, base GRefCountImplCore
-    pub field_88: u8,
+    #[doc(hidden)]
+    pub __field_88: [u8; 1],
     unknown_89: [u8; 3],
     /// +0x8C `undefined4`, base GRefCountImplCore
-    pub field_8C: u32,
+    #[doc(hidden)]
+    pub __field_8C: [u8; 4],
     /// +0x90 `undefined2`, base GRefCountImplCore
-    pub field_90: u16,
+    #[doc(hidden)]
+    pub __field_90: [u8; 2],
     unknown_92: [u8; 2],
     /// +0x94 `undefined4`, base GRefCountImplCore
-    pub field_94: u32,
+    #[doc(hidden)]
+    pub __field_94: [u8; 4],
     /// +0x98 `undefined1`, base GRefCountImplCore
-    pub field_98: u8,
+    #[doc(hidden)]
+    pub __field_98: [u8; 1],
     unknown_99: [u8; 3],
     /// +0x9C `undefined4`, base GRefCountImplCore
-    pub field_9C: u32,
+    #[doc(hidden)]
+    pub __field_9C: [u8; 4],
     /// +0xA0 `undefined4`, base GRefCountImplCore
-    pub field_A0: u32,
+    #[doc(hidden)]
+    pub __field_A0: [u8; 4],
     /// +0xA4 `undefined4`, base GRefCountImplCore
-    pub field_A4: u32,
+    #[doc(hidden)]
+    pub __field_A4: [u8; 4],
     /// +0xA8 `undefined1`, base GRefCountImplCore
-    pub field_A8: u8,
+    #[doc(hidden)]
+    pub __field_A8: [u8; 1],
     unknown_A9: [u8; 3],
     /// +0xAC `undefined4`, base GRefCountImplCore
-    pub field_AC: u32,
+    #[doc(hidden)]
+    pub __field_AC: [u8; 4],
     /// +0xB0 `undefined4`, base GRefCountImplCore
-    pub field_B0: u32,
+    #[doc(hidden)]
+    pub __field_B0: [u8; 4],
     /// +0xB4 `undefined4`, base GRefCountImplCore
-    pub field_B4: u32,
+    #[doc(hidden)]
+    pub __field_B4: [u8; 4],
     /// +0xB8 `undefined1`, base GRefCountImplCore
-    pub field_B8: u8,
+    #[doc(hidden)]
+    pub __field_B8: [u8; 1],
     unknown_B9: [u8; 1],
     /// +0xBA `undefined2`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_BA: u16,
+    #[doc(hidden)]
+    pub __field_BA: [u8; 2],
     /// +0xBC `undefined4`, base GRefCountImplCore
-    pub field_BC: u32,
+    #[doc(hidden)]
+    pub __field_BC: [u8; 4],
     /// +0xC0 `undefined1`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_C0: u8,
+    #[doc(hidden)]
+    pub __field_C0: [u8; 1],
     unknown_C1: [u8; 3],
     /// +0xC4 `undefined4`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_C4: u32,
+    #[doc(hidden)]
+    pub __field_C4: [u8; 4],
     /// +0xC8 `undefined1`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_C8: u8,
+    #[doc(hidden)]
+    pub __field_C8: [u8; 1],
     unknown_C9: [u8; 3],
     /// +0xCC `undefined4`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_CC: u32,
+    #[doc(hidden)]
+    pub __field_CC: [u8; 4],
     /// +0xD0 `undefined2`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_D0: u16,
+    #[doc(hidden)]
+    pub __field_D0: [u8; 2],
     unknown_D2: [u8; 2],
     /// +0xD4 `undefined4`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_D4: u32,
+    #[doc(hidden)]
+    pub __field_D4: [u8; 4],
     /// +0xD8 `undefined1`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_D8: u8,
+    #[doc(hidden)]
+    pub __field_D8: [u8; 1],
     unknown_D9: [u8; 3],
     /// +0xDC `undefined4`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_DC: u32,
+    #[doc(hidden)]
+    pub __field_DC: [u8; 4],
     /// +0xE0 `undefined4`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_E0: u32,
+    #[doc(hidden)]
+    pub __field_E0: [u8; 4],
     /// +0xE4 `undefined4`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_E4: u32,
+    #[doc(hidden)]
+    pub __field_E4: [u8; 4],
     /// +0xE8 `undefined1`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_E8: u8,
+    #[doc(hidden)]
+    pub __field_E8: [u8; 1],
     unknown_E9: [u8; 3],
     /// +0xEC `undefined4`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_EC: u32,
+    #[doc(hidden)]
+    pub __field_EC: [u8; 4],
     /// +0xF0 `undefined4`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_F0: u32,
+    #[doc(hidden)]
+    pub __field_F0: [u8; 4],
     /// +0xF4 `undefined4`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_F4: u32,
+    #[doc(hidden)]
+    pub __field_F4: [u8; 4],
     /// +0xF8 `undefined1`, base GRefCountBaseStatImpl<GRefCountImpl,2>
-    pub field_F8: u8,
+    #[doc(hidden)]
+    pub __field_F8: [u8; 1],
     unknown_F9: [u8; 3],
     /// +0xFC `undefined4`, base GRefCountBaseStatImpl<GRefCountImpl,2>
     #[doc(hidden)]
@@ -6349,58 +6467,58 @@ const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_2C) == 0x2C);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __vftable_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, ____vftable_30) == 0x30);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_3C) == 0x3C);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __vftable_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, ____vftable_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_48) == 0x48);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_50) == 0x50);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_52) == 0x52);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_5C) == 0x5C);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_60) == 0x60);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_64) == 0x64);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_68) == 0x68);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_6C) == 0x6C);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_70) == 0x70);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_74) == 0x74);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_78) == 0x78);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_5C) == 0x5C);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_60) == 0x60);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_64) == 0x64);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_68) == 0x68);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_6C) == 0x6C);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_70) == 0x70);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_74) == 0x74);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_78) == 0x78);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_7A) == 0x7A);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_7C) == 0x7C);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_80) == 0x80);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_84) == 0x84);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_88) == 0x88);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_8C) == 0x8C);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_90) == 0x90);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_94) == 0x94);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_98) == 0x98);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_9C) == 0x9C);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_A0) == 0xA0);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_A4) == 0xA4);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_A8) == 0xA8);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_AC) == 0xAC);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_B0) == 0xB0);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_B4) == 0xB4);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_B8) == 0xB8);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_BA) == 0xBA);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_BC) == 0xBC);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_C0) == 0xC0);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_C4) == 0xC4);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_C8) == 0xC8);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_CC) == 0xCC);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_D0) == 0xD0);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_D4) == 0xD4);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_D8) == 0xD8);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_DC) == 0xDC);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_E0) == 0xE0);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_E4) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_E8) == 0xE8);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_EC) == 0xEC);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_F0) == 0xF0);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_F4) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_F8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_7C) == 0x7C);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_80) == 0x80);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_84) == 0x84);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_88) == 0x88);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_8C) == 0x8C);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_90) == 0x90);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_94) == 0x94);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_98) == 0x98);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_9C) == 0x9C);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_A0) == 0xA0);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_A4) == 0xA4);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_A8) == 0xA8);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_AC) == 0xAC);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_B0) == 0xB0);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_B4) == 0xB4);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_B8) == 0xB8);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_BA) == 0xBA);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_BC) == 0xBC);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_C0) == 0xC0);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_C4) == 0xC4);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_C8) == 0xC8);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_CC) == 0xCC);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_D0) == 0xD0);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_D4) == 0xD4);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_D8) == 0xD8);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_DC) == 0xDC);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_E0) == 0xE0);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_E4) == 0xE4);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_E8) == 0xE8);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_EC) == 0xEC);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_F0) == 0xF0);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_F4) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_F8) == 0xF8);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_FC) == 0xFC);
 
 /// `Moon`: size 0xD8 (exact, high); primary base `SkyObject`.
@@ -7788,28 +7906,35 @@ pub struct NewInventoryMenuItemLoadTask {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `vtbl:NewInventoryMenuItemLoadTask:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::NewInventoryMenuItemLoadTask_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined4`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_40: u32,
+    #[doc(hidden)]
+    pub __field_40: [u8; 4],
     unknown_44: [u8; 4],
     /// +0x48 `undefined8`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, base BSQueuedResourceCollectionBase
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined2`, base BSQueuedResourceCollectionBase
-    pub field_54: u16,
+    #[doc(hidden)]
+    pub __field_54: [u8; 2],
     unknown_56: [u8; 58],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -7819,15 +7944,15 @@ const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, __vfta
 const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(NewInventoryMenuItemLoadTask, __field_54) == 0x54);
 
 /// `NightEyeEffect`: size 0x98 (exact, medium); primary base `ValueModifierEffect`.
 /// Evidence: allocation sites (medium): {'152': 1}.
@@ -7953,14 +8078,16 @@ pub struct NonActorMagicCaster {
     pub __field_28: [u8; 4],
     unknown_2C: [u8; 4],
     /// +0x30 `undefined4`, base MagicCaster
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `undefined8`, base MagicCaster
     pub field_38: u64,
     /// +0x40 `undefined4`, base MagicCaster
     pub field_40: u32,
     /// +0x44 `undefined4`, base MagicCaster
-    pub field_44: u32,
+    #[doc(hidden)]
+    pub __field_44: [u8; 4],
     /// +0x48 `undefined4`, base MagicCaster
     pub field_48: u32,
     /// +0x4C `undefined8`, base MagicCaster
@@ -7980,10 +8107,10 @@ const _: () = assert!(core::mem::offset_of!(NonActorMagicCaster, __vftable) == 0
 const _: () = assert!(core::mem::offset_of!(NonActorMagicCaster, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(NonActorMagicCaster, __vftable_10) == 0x10);
 const _: () = assert!(core::mem::offset_of!(NonActorMagicCaster, __field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(NonActorMagicCaster, field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(NonActorMagicCaster, __field_30) == 0x30);
 const _: () = assert!(core::mem::offset_of!(NonActorMagicCaster, field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(NonActorMagicCaster, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(NonActorMagicCaster, field_44) == 0x44);
+const _: () = assert!(core::mem::offset_of!(NonActorMagicCaster, __field_44) == 0x44);
 const _: () = assert!(core::mem::offset_of!(NonActorMagicCaster, field_48) == 0x48);
 const _: () = assert!(core::mem::offset_of!(NonActorMagicCaster, field_4C) == 0x4C);
 const _: () = assert!(core::mem::offset_of!(NonActorMagicCaster, field_54) == 0x54);
@@ -9353,44 +9480,57 @@ pub struct QueuedActor {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `vtbl:QueuedActor:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::QueuedActor_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined4`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_40: u32,
+    #[doc(hidden)]
+    pub __field_40: [u8; 4],
     unknown_44: [u8; 4],
     /// +0x48 `undefined8`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, base BSQueuedResourceCollectionBase
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined2`, base BSQueuedResourceCollectionBase
-    pub field_54: u16,
+    #[doc(hidden)]
+    pub __field_54: [u8; 2],
     unknown_56: [u8; 2],
     /// +0x58 `undefined4`, base QueuedModel
-    pub field_58: u32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     unknown_5C: [u8; 44],
     /// +0x88 `undefined4`, base QueuedModel
-    pub field_88: u32,
+    #[doc(hidden)]
+    pub __field_88: [u8; 4],
     unknown_8C: [u8; 564],
     /// +0x2C0 `undefined4`, base QueuedReference
-    pub field_2C0: u32,
+    #[doc(hidden)]
+    pub __field_2C0: [u8; 4],
     unknown_2C4: [u8; 4],
     /// +0x2C8 `undefined8`, base QueuedReference
-    pub field_2C8: u64,
+    #[doc(hidden)]
+    pub __field_2C8: [u8; 8],
     /// +0x2D0 `undefined8`, base QueuedReference
-    pub field_2D0: u64,
+    #[doc(hidden)]
+    pub __field_2D0: [u8; 8],
     /// +0x2D8 `undefined1`, base QueuedReference
-    pub field_2D8: u8,
+    #[doc(hidden)]
+    pub __field_2D8: [u8; 1],
     unknown_2D9: [u8; 7],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -9400,21 +9540,21 @@ const _: () = assert!(core::mem::offset_of!(QueuedActor, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(QueuedActor, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(QueuedActor, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(QueuedActor, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(QueuedActor, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(QueuedActor, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(QueuedActor, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(QueuedActor, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(QueuedActor, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(QueuedActor, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(QueuedActor, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(QueuedActor, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(QueuedActor, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(QueuedActor, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(QueuedActor, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(QueuedActor, field_88) == 0x88);
-const _: () = assert!(core::mem::offset_of!(QueuedActor, field_2C0) == 0x2C0);
-const _: () = assert!(core::mem::offset_of!(QueuedActor, field_2C8) == 0x2C8);
-const _: () = assert!(core::mem::offset_of!(QueuedActor, field_2D0) == 0x2D0);
-const _: () = assert!(core::mem::offset_of!(QueuedActor, field_2D8) == 0x2D8);
+const _: () = assert!(core::mem::offset_of!(QueuedActor, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(QueuedActor, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(QueuedActor, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(QueuedActor, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(QueuedActor, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(QueuedActor, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(QueuedActor, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(QueuedActor, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(QueuedActor, __field_88) == 0x88);
+const _: () = assert!(core::mem::offset_of!(QueuedActor, __field_2C0) == 0x2C0);
+const _: () = assert!(core::mem::offset_of!(QueuedActor, __field_2C8) == 0x2C8);
+const _: () = assert!(core::mem::offset_of!(QueuedActor, __field_2D0) == 0x2D0);
+const _: () = assert!(core::mem::offset_of!(QueuedActor, __field_2D8) == 0x2D8);
 
 /// `QueuedAnimationObject`: size 0x98 (exact, medium); primary base `QueuedModel`.
 /// Evidence: runtime: 0x98 at 1 allocation sites; agrees with the static allocation sites.
@@ -9431,37 +9571,47 @@ pub struct QueuedAnimationObject {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `vtbl:QueuedAnimationObject:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::QueuedAnimationObject_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined4`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_40: u32,
+    #[doc(hidden)]
+    pub __field_40: [u8; 4],
     unknown_44: [u8; 4],
     /// +0x48 `undefined8`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, base BSQueuedResourceCollectionBase
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined2`, base BSQueuedResourceCollectionBase
-    pub field_54: u16,
+    #[doc(hidden)]
+    pub __field_54: [u8; 2],
     unknown_56: [u8; 2],
     /// +0x58 `undefined4`, base QueuedModel
-    pub field_58: u32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     unknown_5C: [u8; 44],
     /// +0x88 `undefined4`, base QueuedModel
-    pub field_88: u32,
+    #[doc(hidden)]
+    pub __field_88: [u8; 4],
     unknown_8C: [u8; 4],
     /// +0x90 `undefined8`, ctor store
-    pub field_90: u64,
+    #[doc(hidden)]
+    pub __field_90: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -9470,18 +9620,18 @@ const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, __vftable) ==
 const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, field_88) == 0x88);
-const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, field_90) == 0x90);
+const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, __field_88) == 0x88);
+const _: () = assert!(core::mem::offset_of!(QueuedAnimationObject, __field_90) == 0x90);
 
 /// `QueuedCharacter`: size 0x2F0 (exact, medium); primary base `QueuedActor`.
 /// Evidence: runtime: 0x2F0 at 1 allocation sites; agrees with the static allocation sites.
@@ -9498,49 +9648,64 @@ pub struct QueuedCharacter {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `vtbl:QueuedCharacter:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::QueuedCharacter_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined4`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_40: u32,
+    #[doc(hidden)]
+    pub __field_40: [u8; 4],
     unknown_44: [u8; 4],
     /// +0x48 `undefined8`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, base BSQueuedResourceCollectionBase
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined2`, base BSQueuedResourceCollectionBase
-    pub field_54: u16,
+    #[doc(hidden)]
+    pub __field_54: [u8; 2],
     unknown_56: [u8; 2],
     /// +0x58 `undefined4`, base QueuedModel
-    pub field_58: u32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     unknown_5C: [u8; 44],
     /// +0x88 `undefined4`, base QueuedModel
-    pub field_88: u32,
+    #[doc(hidden)]
+    pub __field_88: [u8; 4],
     unknown_8C: [u8; 564],
     /// +0x2C0 `undefined4`, base QueuedReference
-    pub field_2C0: u32,
+    #[doc(hidden)]
+    pub __field_2C0: [u8; 4],
     unknown_2C4: [u8; 4],
     /// +0x2C8 `undefined8`, base QueuedReference
-    pub field_2C8: u64,
+    #[doc(hidden)]
+    pub __field_2C8: [u8; 8],
     /// +0x2D0 `undefined8`, base QueuedReference
-    pub field_2D0: u64,
+    #[doc(hidden)]
+    pub __field_2D0: [u8; 8],
     /// +0x2D8 `undefined1`, base QueuedReference
-    pub field_2D8: u8,
+    #[doc(hidden)]
+    pub __field_2D8: [u8; 1],
     unknown_2D9: [u8; 7],
     /// +0x2E0 `undefined8`, ctor store
-    pub field_2E0: u64,
+    #[doc(hidden)]
+    pub __field_2E0: [u8; 8],
     /// +0x2E8 `undefined8`, ctor store
-    pub field_2E8: u64,
+    #[doc(hidden)]
+    pub __field_2E8: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -9549,23 +9714,23 @@ const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_88) == 0x88);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_2C0) == 0x2C0);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_2C8) == 0x2C8);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_2D0) == 0x2D0);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_2D8) == 0x2D8);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_2E0) == 0x2E0);
-const _: () = assert!(core::mem::offset_of!(QueuedCharacter, field_2E8) == 0x2E8);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_88) == 0x88);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_2C0) == 0x2C0);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_2C8) == 0x2C8);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_2D0) == 0x2D0);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_2D8) == 0x2D8);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_2E0) == 0x2E0);
+const _: () = assert!(core::mem::offset_of!(QueuedCharacter, __field_2E8) == 0x2E8);
 
 /// `QueuedFile`: size 0x38 (exact, low); primary base `IOTask`.
 /// Evidence: runtime: 0x38 at 7 allocation sites; agrees with the static allocation sites.
@@ -9582,15 +9747,18 @@ pub struct QueuedFile {
     /// +0x10 `undefined8`, ctor store
     pub field_10: u64,
     /// +0x18 `undefined4`, ctor store
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, ctor store
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, ctor store
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, ctor store
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -9600,10 +9768,10 @@ const _: () = assert!(core::mem::offset_of!(QueuedFile, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(QueuedFile, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(QueuedFile, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(QueuedFile, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(QueuedFile, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(QueuedFile, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(QueuedFile, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(QueuedFile, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(QueuedFile, field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(QueuedFile, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(QueuedFile, __field_30) == 0x30);
 
 /// `QueuedHead`: size 0x50 (exact, medium); primary base `QueuedFile`.
 /// Evidence: runtime: 0x50 at 1 allocation sites.
@@ -9620,23 +9788,29 @@ pub struct QueuedHead {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `undefined4`, ctor store
-    pub field_38: u32,
+    #[doc(hidden)]
+    pub __field_38: [u8; 4],
     unknown_3C: [u8; 4],
     /// +0x40 `undefined8`, ctor store
-    pub field_40: u64,
+    #[doc(hidden)]
+    pub __field_40: [u8; 8],
     /// +0x48 `undefined8`, ctor store
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -9645,13 +9819,13 @@ const _: () = assert!(core::mem::offset_of!(QueuedHead, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(QueuedHead, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(QueuedHead, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(QueuedHead, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(QueuedHead, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(QueuedHead, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(QueuedHead, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(QueuedHead, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(QueuedHead, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(QueuedHead, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(QueuedHead, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(QueuedHead, field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(QueuedHead, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(QueuedHead, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(QueuedHead, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(QueuedHead, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(QueuedHead, __field_48) == 0x48);
 
 /// `QueuedHelmet`: size >= 0x5B8 (lower bound); partial, the struct stops at the lower bound; primary base `BSQueuedResourceCollection<BSResource::EntryDB<BSModelDB::DBTraits>,42>`.
 /// Evidence: field field_5B0.
@@ -9668,37 +9842,47 @@ pub struct QueuedHelmet {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `vtbl:QueuedHelmet:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::QueuedHelmet_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined4`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_40: u32,
+    #[doc(hidden)]
+    pub __field_40: [u8; 4],
     unknown_44: [u8; 4],
     /// +0x48 `undefined8`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, base BSQueuedResourceCollectionBase
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined2`, base BSQueuedResourceCollectionBase
-    pub field_54: u16,
+    #[doc(hidden)]
+    pub __field_54: [u8; 2],
     unknown_56: [u8; 2],
     /// +0x58 `undefined4`, ctor store
-    pub field_58: u32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     unknown_5C: [u8; 684],
     /// +0x308 `undefined8`, ctor store
-    pub field_308: u64,
+    #[doc(hidden)]
+    pub __field_308: [u8; 8],
     unknown_310: [u8; 672],
     /// +0x5B0 `undefined4`, ctor store
-    pub field_5B0: u32,
+    #[doc(hidden)]
+    pub __field_5B0: [u8; 4],
     unknown_5B4: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -9707,18 +9891,18 @@ const _: () = assert!(core::mem::offset_of!(QueuedHelmet, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(QueuedHelmet, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(QueuedHelmet, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(QueuedHelmet, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(QueuedHelmet, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(QueuedHelmet, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(QueuedHelmet, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(QueuedHelmet, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(QueuedHelmet, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(QueuedHelmet, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(QueuedHelmet, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(QueuedHelmet, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(QueuedHelmet, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(QueuedHelmet, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(QueuedHelmet, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(QueuedHelmet, field_308) == 0x308);
-const _: () = assert!(core::mem::offset_of!(QueuedHelmet, field_5B0) == 0x5B0);
+const _: () = assert!(core::mem::offset_of!(QueuedHelmet, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(QueuedHelmet, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(QueuedHelmet, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(QueuedHelmet, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(QueuedHelmet, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(QueuedHelmet, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(QueuedHelmet, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(QueuedHelmet, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(QueuedHelmet, __field_308) == 0x308);
+const _: () = assert!(core::mem::offset_of!(QueuedHelmet, __field_5B0) == 0x5B0);
 
 /// `QueuedModel`: size 0x90 (exact, low); primary base `TESModelDB::TESQueuedHandles`.
 /// Evidence: lower bound field field_88 meets upper bound first own field of QueuedAnimationObject at 0x90 (soft).
@@ -9735,34 +9919,43 @@ pub struct QueuedModel {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `vtbl:QueuedModel:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::QueuedModel_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined4`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_40: u32,
+    #[doc(hidden)]
+    pub __field_40: [u8; 4],
     unknown_44: [u8; 4],
     /// +0x48 `undefined8`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, base BSQueuedResourceCollectionBase
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined2`, base BSQueuedResourceCollectionBase
-    pub field_54: u16,
+    #[doc(hidden)]
+    pub __field_54: [u8; 2],
     unknown_56: [u8; 2],
     /// +0x58 `undefined4`, ctor store
-    pub field_58: u32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     unknown_5C: [u8; 44],
     /// +0x88 `undefined4`, ctor store
-    pub field_88: u32,
+    #[doc(hidden)]
+    pub __field_88: [u8; 4],
     unknown_8C: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -9772,17 +9965,17 @@ const _: () = assert!(core::mem::offset_of!(QueuedModel, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(QueuedModel, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(QueuedModel, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(QueuedModel, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(QueuedModel, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(QueuedModel, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(QueuedModel, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(QueuedModel, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(QueuedModel, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(QueuedModel, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(QueuedModel, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(QueuedModel, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(QueuedModel, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(QueuedModel, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(QueuedModel, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(QueuedModel, field_88) == 0x88);
+const _: () = assert!(core::mem::offset_of!(QueuedModel, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(QueuedModel, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(QueuedModel, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(QueuedModel, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(QueuedModel, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(QueuedModel, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(QueuedModel, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(QueuedModel, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(QueuedModel, __field_88) == 0x88);
 
 /// `QueuedNamedFile`: size >= 0x38 (lower bound); partial, the struct stops at the lower bound; primary base `QueuedFile`.
 /// Evidence: base QueuedFile at 0x0.
@@ -9799,15 +9992,18 @@ pub struct QueuedNamedFile {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -9816,10 +10012,10 @@ const _: () = assert!(core::mem::offset_of!(QueuedNamedFile, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(QueuedNamedFile, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(QueuedNamedFile, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(QueuedNamedFile, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(QueuedNamedFile, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(QueuedNamedFile, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(QueuedNamedFile, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(QueuedNamedFile, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(QueuedNamedFile, field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(QueuedNamedFile, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(QueuedNamedFile, __field_30) == 0x30);
 
 /// `QueuedPlayer`: size 0x2F0 (exact, medium); primary base `QueuedCharacter`.
 /// Evidence: runtime: 0x2F0 at 1 allocation sites; agrees with the static allocation sites.
@@ -9836,49 +10032,64 @@ pub struct QueuedPlayer {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `vtbl:QueuedPlayer:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::QueuedPlayer_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined4`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_40: u32,
+    #[doc(hidden)]
+    pub __field_40: [u8; 4],
     unknown_44: [u8; 4],
     /// +0x48 `undefined8`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, base BSQueuedResourceCollectionBase
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined2`, base BSQueuedResourceCollectionBase
-    pub field_54: u16,
+    #[doc(hidden)]
+    pub __field_54: [u8; 2],
     unknown_56: [u8; 2],
     /// +0x58 `undefined4`, base QueuedModel
-    pub field_58: u32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     unknown_5C: [u8; 44],
     /// +0x88 `undefined4`, base QueuedModel
-    pub field_88: u32,
+    #[doc(hidden)]
+    pub __field_88: [u8; 4],
     unknown_8C: [u8; 564],
     /// +0x2C0 `undefined4`, base QueuedReference
-    pub field_2C0: u32,
+    #[doc(hidden)]
+    pub __field_2C0: [u8; 4],
     unknown_2C4: [u8; 4],
     /// +0x2C8 `undefined8`, base QueuedReference
-    pub field_2C8: u64,
+    #[doc(hidden)]
+    pub __field_2C8: [u8; 8],
     /// +0x2D0 `undefined8`, base QueuedReference
-    pub field_2D0: u64,
+    #[doc(hidden)]
+    pub __field_2D0: [u8; 8],
     /// +0x2D8 `undefined1`, base QueuedReference
-    pub field_2D8: u8,
+    #[doc(hidden)]
+    pub __field_2D8: [u8; 1],
     unknown_2D9: [u8; 7],
     /// +0x2E0 `undefined8`, base QueuedCharacter
-    pub field_2E0: u64,
+    #[doc(hidden)]
+    pub __field_2E0: [u8; 8],
     /// +0x2E8 `undefined8`, base QueuedCharacter
-    pub field_2E8: u64,
+    #[doc(hidden)]
+    pub __field_2E8: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -9887,23 +10098,23 @@ const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_88) == 0x88);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_2C0) == 0x2C0);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_2C8) == 0x2C8);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_2D0) == 0x2D0);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_2D8) == 0x2D8);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_2E0) == 0x2E0);
-const _: () = assert!(core::mem::offset_of!(QueuedPlayer, field_2E8) == 0x2E8);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_88) == 0x88);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_2C0) == 0x2C0);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_2C8) == 0x2C8);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_2D0) == 0x2D0);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_2D8) == 0x2D8);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_2E0) == 0x2E0);
+const _: () = assert!(core::mem::offset_of!(QueuedPlayer, __field_2E8) == 0x2E8);
 
 /// `QueuedPromoteLargeReferencesTask`: size 0x58 (exact, medium); primary base `QueuedPromoteReferencesTask`.
 /// Evidence: runtime: 0x58 at 1 allocation sites; agrees with the static allocation sites.
@@ -9924,7 +10135,8 @@ pub struct QueuedPromoteLargeReferencesTask {
     pub __field_10: [u8; 8],
     unknown_18: [u8; 48],
     /// +0x48 `undefined8`, ctor store
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, ctor store
     #[doc(hidden)]
     pub __field_50: [u8; 4],
@@ -9937,7 +10149,7 @@ const _: () = assert!(core::mem::offset_of!(QueuedPromoteLargeReferencesTask, __
 const _: () = assert!(core::mem::offset_of!(QueuedPromoteLargeReferencesTask, __field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(QueuedPromoteLargeReferencesTask, __field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(QueuedPromoteLargeReferencesTask, __field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(QueuedPromoteLargeReferencesTask, field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(QueuedPromoteLargeReferencesTask, __field_48) == 0x48);
 const _: () = assert!(core::mem::offset_of!(QueuedPromoteLargeReferencesTask, __field_50) == 0x50);
 
 /// `QueuedPromoteLocationReferencesTask`: size 0x58 (exact, medium); primary base `QueuedPromoteReferencesTask`.
@@ -9999,44 +10211,57 @@ pub struct QueuedReference {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `vtbl:QueuedReference:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::QueuedReference_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined4`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_40: u32,
+    #[doc(hidden)]
+    pub __field_40: [u8; 4],
     unknown_44: [u8; 4],
     /// +0x48 `undefined8`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, base BSQueuedResourceCollectionBase
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined2`, base BSQueuedResourceCollectionBase
-    pub field_54: u16,
+    #[doc(hidden)]
+    pub __field_54: [u8; 2],
     unknown_56: [u8; 2],
     /// +0x58 `undefined4`, base QueuedModel
-    pub field_58: u32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     unknown_5C: [u8; 44],
     /// +0x88 `undefined4`, base QueuedModel
-    pub field_88: u32,
+    #[doc(hidden)]
+    pub __field_88: [u8; 4],
     unknown_8C: [u8; 564],
     /// +0x2C0 `undefined4`, ctor store
-    pub field_2C0: u32,
+    #[doc(hidden)]
+    pub __field_2C0: [u8; 4],
     unknown_2C4: [u8; 4],
     /// +0x2C8 `undefined8`, ctor store
-    pub field_2C8: u64,
+    #[doc(hidden)]
+    pub __field_2C8: [u8; 8],
     /// +0x2D0 `undefined8`, ctor store
-    pub field_2D0: u64,
+    #[doc(hidden)]
+    pub __field_2D0: [u8; 8],
     /// +0x2D8 `undefined1`, ctor store
-    pub field_2D8: u8,
+    #[doc(hidden)]
+    pub __field_2D8: [u8; 1],
     unknown_2D9: [u8; 7],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -10046,26 +10271,26 @@ const _: () = assert!(core::mem::offset_of!(QueuedReference, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(QueuedReference, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(QueuedReference, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(QueuedReference, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(QueuedReference, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(QueuedReference, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(QueuedReference, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(QueuedReference, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(QueuedReference, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(QueuedReference, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(QueuedReference, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(QueuedReference, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(QueuedReference, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(QueuedReference, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(QueuedReference, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(QueuedReference, field_88) == 0x88);
-const _: () = assert!(core::mem::offset_of!(QueuedReference, field_2C0) == 0x2C0);
-const _: () = assert!(core::mem::offset_of!(QueuedReference, field_2C8) == 0x2C8);
-const _: () = assert!(core::mem::offset_of!(QueuedReference, field_2D0) == 0x2D0);
-const _: () = assert!(core::mem::offset_of!(QueuedReference, field_2D8) == 0x2D8);
+const _: () = assert!(core::mem::offset_of!(QueuedReference, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(QueuedReference, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(QueuedReference, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(QueuedReference, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(QueuedReference, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(QueuedReference, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(QueuedReference, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(QueuedReference, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(QueuedReference, __field_88) == 0x88);
+const _: () = assert!(core::mem::offset_of!(QueuedReference, __field_2C0) == 0x2C0);
+const _: () = assert!(core::mem::offset_of!(QueuedReference, __field_2C8) == 0x2C8);
+const _: () = assert!(core::mem::offset_of!(QueuedReference, __field_2D0) == 0x2D0);
+const _: () = assert!(core::mem::offset_of!(QueuedReference, __field_2D8) == 0x2D8);
 
 /// `QueuedTempEffect`: size 0x20 (exact, medium); primary base `IOTask`.
 /// Evidence: allocation sites (medium): {'32': 1}.
 /// Bases: `IOTask`@0x0, `BSTask`@0x0.
-#[repr(C)]
+#[repr(C, align(8))]
 pub struct QueuedTempEffect {
     /// +0x0 `vtbl:QueuedTempEffect:0`, rtti
     #[doc(hidden)]
@@ -10077,7 +10302,8 @@ pub struct QueuedTempEffect {
     /// +0x10 `undefined8`, ctor store
     pub field_10: u64,
     /// +0x18 `undefined8`, ctor store
-    pub field_18: u64,
+    #[doc(hidden)]
+    pub __field_18: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -10086,7 +10312,7 @@ const _: () = assert!(core::mem::offset_of!(QueuedTempEffect, __vftable) == 0x0)
 const _: () = assert!(core::mem::offset_of!(QueuedTempEffect, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(QueuedTempEffect, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(QueuedTempEffect, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(QueuedTempEffect, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(QueuedTempEffect, __field_18) == 0x18);
 
 /// `QueuedTree`: size 0x2E0 (exact, medium); primary base `QueuedReference`.
 /// Evidence: runtime: 0x2E0 at 1 allocation sites; agrees with the static allocation sites.
@@ -10103,44 +10329,57 @@ pub struct QueuedTree {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `vtbl:QueuedTree:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::QueuedTree_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined4`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_40: u32,
+    #[doc(hidden)]
+    pub __field_40: [u8; 4],
     unknown_44: [u8; 4],
     /// +0x48 `undefined8`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, base BSQueuedResourceCollectionBase
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined2`, base BSQueuedResourceCollectionBase
-    pub field_54: u16,
+    #[doc(hidden)]
+    pub __field_54: [u8; 2],
     unknown_56: [u8; 2],
     /// +0x58 `undefined4`, base QueuedModel
-    pub field_58: u32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     unknown_5C: [u8; 44],
     /// +0x88 `undefined4`, base QueuedModel
-    pub field_88: u32,
+    #[doc(hidden)]
+    pub __field_88: [u8; 4],
     unknown_8C: [u8; 564],
     /// +0x2C0 `undefined4`, base QueuedReference
-    pub field_2C0: u32,
+    #[doc(hidden)]
+    pub __field_2C0: [u8; 4],
     unknown_2C4: [u8; 4],
     /// +0x2C8 `undefined8`, base QueuedReference
-    pub field_2C8: u64,
+    #[doc(hidden)]
+    pub __field_2C8: [u8; 8],
     /// +0x2D0 `undefined8`, base QueuedReference
-    pub field_2D0: u64,
+    #[doc(hidden)]
+    pub __field_2D0: [u8; 8],
     /// +0x2D8 `undefined1`, base QueuedReference
-    pub field_2D8: u8,
+    #[doc(hidden)]
+    pub __field_2D8: [u8; 1],
     unknown_2D9: [u8; 7],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -10150,21 +10389,21 @@ const _: () = assert!(core::mem::offset_of!(QueuedTree, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(QueuedTree, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(QueuedTree, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(QueuedTree, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(QueuedTree, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(QueuedTree, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(QueuedTree, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(QueuedTree, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(QueuedTree, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(QueuedTree, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(QueuedTree, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(QueuedTree, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(QueuedTree, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(QueuedTree, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(QueuedTree, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(QueuedTree, field_88) == 0x88);
-const _: () = assert!(core::mem::offset_of!(QueuedTree, field_2C0) == 0x2C0);
-const _: () = assert!(core::mem::offset_of!(QueuedTree, field_2C8) == 0x2C8);
-const _: () = assert!(core::mem::offset_of!(QueuedTree, field_2D0) == 0x2D0);
-const _: () = assert!(core::mem::offset_of!(QueuedTree, field_2D8) == 0x2D8);
+const _: () = assert!(core::mem::offset_of!(QueuedTree, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(QueuedTree, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(QueuedTree, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(QueuedTree, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(QueuedTree, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(QueuedTree, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(QueuedTree, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(QueuedTree, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(QueuedTree, __field_88) == 0x88);
+const _: () = assert!(core::mem::offset_of!(QueuedTree, __field_2C0) == 0x2C0);
+const _: () = assert!(core::mem::offset_of!(QueuedTree, __field_2C8) == 0x2C8);
+const _: () = assert!(core::mem::offset_of!(QueuedTree, __field_2D0) == 0x2D0);
+const _: () = assert!(core::mem::offset_of!(QueuedTree, __field_2D8) == 0x2D8);
 
 /// `REFREventCallbacks::ConcreteEventCallbackFactory<_anon_01A9FA1F::SceneResultsCallBack>`: size >= 0x8 (lower bound); partial, the struct stops at the lower bound; primary base `REFREventCallbacks::IEventCallbackFactory`.
 /// Evidence: vptr at 0x0.
@@ -11117,34 +11356,43 @@ pub struct SceneGraph {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `undefined1`, base NiNode, semantic; NiTObjectArray<NiPointer<NiAVObject>>: vtable +0x110, data +0x118, capacity u16 +0x120, slots in use u16 +0x122, non-null count u16 +0x124, grow step u16 +0x126 (high)
-    pub children: [u8; 24],
+    #[doc(hidden)]
+    pub __children: [u8; 24],
     /// +0x128 `undefined8`, base BSSceneGraph
-    pub field_128: u64,
+    #[doc(hidden)]
+    pub __field_128: [u8; 8],
     /// +0x130 `undefined8`, base BSSceneGraph
     #[doc(hidden)]
     pub __field_130: [u8; 8],
     /// +0x138 `undefined1`, base BSSceneGraph
-    pub field_138: u8,
+    #[doc(hidden)]
+    pub __field_138: [u8; 1],
     unknown_139: [u8; 7],
     /// +0x140 `undefined8`, ctor store
-    pub field_140: u64,
+    #[doc(hidden)]
+    pub __field_140: [u8; 8],
     /// +0x148 `undefined2`, ctor store
-    pub field_148: u16,
+    #[doc(hidden)]
+    pub __field_148: [u8; 2],
     unknown_14A: [u8; 6],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -11164,18 +11412,18 @@ const _: () = assert!(core::mem::offset_of!(SceneGraph, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(SceneGraph, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(SceneGraph, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(SceneGraph, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(SceneGraph, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(SceneGraph, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(SceneGraph, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(SceneGraph, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(SceneGraph, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(SceneGraph, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(SceneGraph, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(SceneGraph, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(SceneGraph, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(SceneGraph, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(SceneGraph, children) == 0x110);
-const _: () = assert!(core::mem::offset_of!(SceneGraph, field_128) == 0x128);
+const _: () = assert!(core::mem::offset_of!(SceneGraph, __children) == 0x110);
+const _: () = assert!(core::mem::offset_of!(SceneGraph, __field_128) == 0x128);
 const _: () = assert!(core::mem::offset_of!(SceneGraph, __field_130) == 0x130);
-const _: () = assert!(core::mem::offset_of!(SceneGraph, field_138) == 0x138);
-const _: () = assert!(core::mem::offset_of!(SceneGraph, field_140) == 0x140);
-const _: () = assert!(core::mem::offset_of!(SceneGraph, field_148) == 0x148);
+const _: () = assert!(core::mem::offset_of!(SceneGraph, __field_138) == 0x138);
+const _: () = assert!(core::mem::offset_of!(SceneGraph, __field_140) == 0x140);
+const _: () = assert!(core::mem::offset_of!(SceneGraph, __field_148) == 0x148);
 
 /// `ScrapHeap`: size >= 0x90 (lower bound); partial, the struct stops at the lower bound; primary base `IMemoryStore`.
 /// Evidence: field field_88.
@@ -12024,39 +12272,50 @@ pub struct SimpleAnimationGraphManagerLoadingTask {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `vtbl:SimpleAnimationGraphManagerLoadingTask:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::SimpleAnimationGraphManagerLoadingTask_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined4`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_40: u32,
+    #[doc(hidden)]
+    pub __field_40: [u8; 4],
     unknown_44: [u8; 4],
     /// +0x48 `undefined8`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, base BSQueuedResourceCollectionBase
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined2`, base BSQueuedResourceCollectionBase
-    pub field_54: u16,
+    #[doc(hidden)]
+    pub __field_54: [u8; 2],
     unknown_56: [u8; 2],
     /// +0x58 `undefined4`, base BShkbHkxDB::QueuedHandles
-    pub field_58: u32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     unknown_5C: [u8; 44],
     /// +0x88 `undefined8`, base BShkbHkxDB::QueuedHandles
-    pub field_88: u64,
+    #[doc(hidden)]
+    pub __field_88: [u8; 8],
     /// +0x90 `undefined8`, base BShkbHkxDB::QueuedHandles
-    pub field_90: u64,
+    #[doc(hidden)]
+    pub __field_90: [u8; 8],
     unknown_98: [u8; 560],
     /// +0x2C8 `undefined4`, base IAnimationGraphManagerLoadingTask
-    pub field_2C8: u32,
+    #[doc(hidden)]
+    pub __field_2C8: [u8; 4],
     unknown_2CC: [u8; 12],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -12066,19 +12325,19 @@ const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTa
 const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, field_88) == 0x88);
-const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, field_90) == 0x90);
-const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, field_2C8) == 0x2C8);
+const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, __field_88) == 0x88);
+const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, __field_90) == 0x90);
+const _: () = assert!(core::mem::offset_of!(SimpleAnimationGraphManagerLoadingTask, __field_2C8) == 0x2C8);
 
 /// `Sizing::mpBoxSizer`: size 0x80 (exact, high); primary base `Sizing::mpSizer`.
 /// Evidence: allocation sites (high): {'128': 4}.
@@ -14582,7 +14841,7 @@ pub struct TrainingMenu {
     pub field_2C: u32,
     /// +0x30 `vtbl:TrainingMenu:30`, rtti
     #[doc(hidden)]
-    pub __vftable_30: *const crate::raw::vtables::TrainingMenu_vtable_30,
+    pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
     pub field_38: u8,
     unknown_39: [u8; 3],
@@ -14669,14 +14928,18 @@ pub struct TrainingMenu {
     #[doc(hidden)]
     pub __field_BC: [u8; 4],
     /// +0xC0 `undefined8`, ctor store
-    pub field_C0: u64,
+    #[doc(hidden)]
+    pub __field_C0: [u8; 8],
     /// +0xC8 `undefined4`, ctor store
-    pub field_C8: u32,
+    #[doc(hidden)]
+    pub __field_C8: [u8; 4],
     unknown_CC: [u8; 12],
     /// +0xD8 `undefined8`, ctor store
-    pub field_D8: u64,
+    #[doc(hidden)]
+    pub __field_D8: [u8; 8],
     /// +0xE0 `undefined4`, ctor store
-    pub field_E0: u32,
+    #[doc(hidden)]
+    pub __field_E0: [u8; 4],
     unknown_E4: [u8; 12],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -14694,7 +14957,7 @@ const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_2C) == 0x2C);
-const _: () = assert!(core::mem::offset_of!(TrainingMenu, __vftable_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(TrainingMenu, ____vftable_30) == 0x30);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_3C) == 0x3C);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_40) == 0x40);
@@ -14730,10 +14993,10 @@ const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_B0) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_B4) == 0xB4);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_B8) == 0xB8);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, __field_BC) == 0xBC);
-const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_C0) == 0xC0);
-const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_C8) == 0xC8);
-const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_D8) == 0xD8);
-const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_E0) == 0xE0);
+const _: () = assert!(core::mem::offset_of!(TrainingMenu, __field_C0) == 0xC0);
+const _: () = assert!(core::mem::offset_of!(TrainingMenu, __field_C8) == 0xC8);
+const _: () = assert!(core::mem::offset_of!(TrainingMenu, __field_D8) == 0xD8);
+const _: () = assert!(core::mem::offset_of!(TrainingMenu, __field_E0) == 0xE0);
 
 /// `TrapEntry`: size >= 0x30 (lower bound); partial, the struct stops at the lower bound; primary base `ZoneEntry`.
 /// Evidence: field field_28.
@@ -20318,28 +20581,28 @@ const _: () = assert!(core::mem::offset_of!(_anon_025735F6__SingleRefAliasFuncti
 /// `_anon_025735F6::SingleSimpleArgument<bool>`: size >= 0x8 (lower bound); partial, the struct stops at the lower bound; primary base `BSScript::IFunctionArguments`.
 /// Evidence: vptr at 0x0.
 /// Bases: `BSScript::IFunctionArguments`@0x0.
-#[repr(C)]
+#[repr(C, align(8))]
 pub struct _anon_025735F6__SingleSimpleArgument_bool {
     /// +0x0 `vtbl:_anon_025735F6::SingleSimpleArgument<bool>:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::_anon_025735F6__SingleSimpleArgument_bool_vtable,
+    pub ____vftable: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
-const _: () = assert!(core::mem::offset_of!(_anon_025735F6__SingleSimpleArgument_bool, __vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(_anon_025735F6__SingleSimpleArgument_bool, ____vftable) == 0x0);
 
 /// `_anon_025735F6::SingleSimpleArgument<float>`: size >= 0x8 (lower bound); partial, the struct stops at the lower bound; primary base `BSScript::IFunctionArguments`.
 /// Evidence: vptr at 0x0.
 /// Bases: `BSScript::IFunctionArguments`@0x0.
-#[repr(C)]
+#[repr(C, align(8))]
 pub struct _anon_025735F6__SingleSimpleArgument_float {
     /// +0x0 `vtbl:_anon_025735F6::SingleSimpleArgument<float>:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::_anon_025735F6__SingleSimpleArgument_float_vtable,
+    pub ____vftable: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
-const _: () = assert!(core::mem::offset_of!(_anon_025735F6__SingleSimpleArgument_float, __vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(_anon_025735F6__SingleSimpleArgument_float, ____vftable) == 0x0);
 
 /// `_anon_025735F6::SpellCastArguments`: size >= 0x8 (lower bound); partial, the struct stops at the lower bound; primary base `BSScript::IFunctionArguments`.
 /// Evidence: vptr at 0x0.
@@ -20460,15 +20723,18 @@ pub struct _anon_207FFA87__AudioLoadTask {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 12],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -20478,10 +20744,10 @@ const _: () = assert!(core::mem::offset_of!(_anon_207FFA87__AudioLoadTask, __vft
 const _: () = assert!(core::mem::offset_of!(_anon_207FFA87__AudioLoadTask, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(_anon_207FFA87__AudioLoadTask, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(_anon_207FFA87__AudioLoadTask, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(_anon_207FFA87__AudioLoadTask, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(_anon_207FFA87__AudioLoadTask, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(_anon_207FFA87__AudioLoadTask, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(_anon_207FFA87__AudioLoadTask, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(_anon_207FFA87__AudioLoadTask, field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(_anon_207FFA87__AudioLoadTask, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(_anon_207FFA87__AudioLoadTask, __field_30) == 0x30);
 
 /// `_anon_228DD50F::AutoDoorFadeCallback`: size >= 0x8 (lower bound); partial, the struct stops at the lower bound; primary base `IFadeDoneCallback`.
 /// Evidence: vptr at 0x0.
@@ -20566,15 +20832,15 @@ const _: () = assert!(core::mem::offset_of!(_anon_2CC1437D__ActorTargetCheck, __
 /// `_anon_2DBBCB74::WarmthCalcFunc`: size >= 0x8 (lower bound); partial, the struct stops at the lower bound; primary base `InventoryChanges::IItemChangeVisitor`.
 /// Evidence: vptr at 0x0.
 /// Bases: `InventoryChanges::IItemChangeVisitor`@0x0.
-#[repr(C)]
+#[repr(C, align(8))]
 pub struct _anon_2DBBCB74__WarmthCalcFunc {
     /// +0x0 `vtbl:_anon_2DBBCB74::WarmthCalcFunc:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::_anon_2DBBCB74__WarmthCalcFunc_vtable,
+    pub ____vftable: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
-const _: () = assert!(core::mem::offset_of!(_anon_2DBBCB74__WarmthCalcFunc, __vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(_anon_2DBBCB74__WarmthCalcFunc, ____vftable) == 0x0);
 
 /// `_anon_2E811767::ActivateChoiceMenuCallbackFunctor`: size >= 0x8 (lower bound); partial, the struct stops at the lower bound; primary base `IMessageBoxCallback`.
 /// Evidence: vptr at 0x0.
@@ -20653,240 +20919,4 @@ pub struct _anon_3A66EA0E__iStateTaggingFunctor {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(core::mem::offset_of!(_anon_3A66EA0E__iStateTaggingFunctor, __vftable) == 0x0);
-
-/// `_anon_3B91968A::DejaGFxLogger`: size >= 0xC0 (lower bound); partial, the struct stops at the lower bound; primary base `GFxLog`.
-/// Evidence: field field_BC.
-/// Bases: `GFxLog`@0x0, `GFxState`@0x0, `GRefCountBase<GFxState,2>`@0x0, `GRefCountBaseStatImpl<GRefCountImpl,2>`@0x0, `GRefCountImpl`@0x0, `GRefCountImplCore`@0x0, `GFxLogBase<GFxLog>`@0x18, `GFxLogConstants`@0x20.
-#[repr(C, align(8))]
-pub struct _anon_3B91968A__DejaGFxLogger {
-    /// +0x0 `vtbl:_anon_3B91968A::DejaGFxLogger:0`, rtti
-    #[doc(hidden)]
-    pub ____vftable: [u8; 8],
-    /// +0x8 `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_8: [u8; 4],
-    unknown_C: [u8; 4],
-    /// +0x10 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_10: [u8; 1],
-    /// +0x11 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_11: [u8; 1],
-    /// +0x12 `undefined2`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_12: [u8; 2],
-    /// +0x14 `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_14: [u8; 4],
-    /// +0x18 `vtbl:_anon_3B91968A::DejaGFxLogger:18`, rtti
-    #[doc(hidden)]
-    pub ____vftable_18: [u8; 8],
-    /// +0x20 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_20: [u8; 1],
-    unknown_21: [u8; 3],
-    /// +0x24 `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_24: [u8; 4],
-    /// +0x28 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_28: [u8; 1],
-    unknown_29: [u8; 3],
-    /// +0x2C `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_2C: [u8; 4],
-    /// +0x30 `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_30: [u8; 4],
-    /// +0x34 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_34: [u8; 1],
-    /// +0x35 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_35: [u8; 1],
-    unknown_36: [u8; 2],
-    /// +0x38 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_38: [u8; 1],
-    unknown_39: [u8; 3],
-    /// +0x3C `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_3C: [u8; 4],
-    /// +0x40 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_40: [u8; 1],
-    unknown_41: [u8; 3],
-    /// +0x44 `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_44: [u8; 4],
-    /// +0x48 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_48: [u8; 1],
-    unknown_49: [u8; 3],
-    /// +0x4C `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_4C: [u8; 4],
-    /// +0x50 `undefined2`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_50: [u8; 2],
-    unknown_52: [u8; 2],
-    /// +0x54 `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_54: [u8; 4],
-    /// +0x58 `float`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_58: [u8; 4],
-    /// +0x5C `float`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_5C: [u8; 4],
-    /// +0x60 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_60: [u8; 1],
-    unknown_61: [u8; 3],
-    /// +0x64 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_64: [u8; 1],
-    unknown_65: [u8; 3],
-    /// +0x68 `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_68: [u8; 4],
-    /// +0x6C `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_6C: [u8; 4],
-    /// +0x70 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_70: [u8; 1],
-    unknown_71: [u8; 3],
-    /// +0x74 `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_74: [u8; 4],
-    /// +0x78 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_78: [u8; 1],
-    unknown_79: [u8; 1],
-    /// +0x7A `undefined2`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_7A: [u8; 2],
-    /// +0x7C `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_7C: [u8; 4],
-    /// +0x80 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_80: [u8; 1],
-    unknown_81: [u8; 3],
-    /// +0x84 `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_84: [u8; 4],
-    /// +0x88 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_88: [u8; 1],
-    unknown_89: [u8; 3],
-    /// +0x8C `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_8C: [u8; 4],
-    /// +0x90 `undefined2`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_90: [u8; 2],
-    unknown_92: [u8; 2],
-    /// +0x94 `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_94: [u8; 4],
-    /// +0x98 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_98: [u8; 1],
-    unknown_99: [u8; 3],
-    /// +0x9C `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_9C: [u8; 4],
-    /// +0xA0 `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_A0: [u8; 4],
-    /// +0xA4 `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_A4: [u8; 4],
-    /// +0xA8 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_A8: [u8; 1],
-    unknown_A9: [u8; 3],
-    /// +0xAC `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_AC: [u8; 4],
-    /// +0xB0 `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_B0: [u8; 4],
-    /// +0xB4 `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_B4: [u8; 4],
-    /// +0xB8 `undefined1`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_B8: [u8; 1],
-    unknown_B9: [u8; 3],
-    /// +0xBC `undefined4`, base GRefCountImplCore
-    #[doc(hidden)]
-    pub __field_BC: [u8; 4],
-    #[doc(hidden)]
-    pub __engine: crate::Engine,
-}
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, ____vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_8) == 0x8);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_11) == 0x11);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_12) == 0x12);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_14) == 0x14);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, ____vftable_18) == 0x18);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_24) == 0x24);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_2C) == 0x2C);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_34) == 0x34);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_35) == 0x35);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_3C) == 0x3C);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_44) == 0x44);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_5C) == 0x5C);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_60) == 0x60);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_64) == 0x64);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_68) == 0x68);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_6C) == 0x6C);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_70) == 0x70);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_74) == 0x74);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_78) == 0x78);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_7A) == 0x7A);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_7C) == 0x7C);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_80) == 0x80);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_84) == 0x84);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_88) == 0x88);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_8C) == 0x8C);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_90) == 0x90);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_94) == 0x94);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_98) == 0x98);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_9C) == 0x9C);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_A0) == 0xA0);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_A4) == 0xA4);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_A8) == 0xA8);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_AC) == 0xAC);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_B0) == 0xB0);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_B4) == 0xB4);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_B8) == 0xB8);
-const _: () = assert!(core::mem::offset_of!(_anon_3B91968A__DejaGFxLogger, __field_BC) == 0xBC);
-
-/// `_anon_3C34B62B::DispelAppropriateEffectsVisitor`: size >= 0x8 (lower bound); partial, the struct stops at the lower bound; primary base `MagicTarget::ForEachActiveEffectVisitor`.
-/// Evidence: vptr at 0x0.
-/// Bases: `MagicTarget::ForEachActiveEffectVisitor`@0x0.
-#[repr(C)]
-pub struct _anon_3C34B62B__DispelAppropriateEffectsVisitor {
-    /// +0x0 `vtbl:_anon_3C34B62B::DispelAppropriateEffectsVisitor:0`, rtti
-    #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::_anon_3C34B62B__DispelAppropriateEffectsVisitor_vtable,
-    #[doc(hidden)]
-    pub __engine: crate::Engine,
-}
-const _: () = assert!(core::mem::offset_of!(_anon_3C34B62B__DispelAppropriateEffectsVisitor, __vftable) == 0x0);
 

@@ -439,7 +439,7 @@ impl crate::Actor {
     /// Semantic, actors pass, high; called through the object's vtable.
     /// `void (Actor* this)`
     #[inline]
-    pub fn ensure_movement_controller(&self) { unsafe { virtual_function!(self, 265, (*const Self))(core::ptr::from_ref(self)) } }
+    pub fn ensure_movement_controller(&self) { unsafe { virtual_function!(self, "Actor", 0x0, 265, (*const Self))(core::ptr::from_ref(self)) } }
     /// `Actor::GetAlphaMultiplier`, vtable slot 226: process value (vfunc_226_sub0) when the process level byte is 0, else 1.0
     ///
     /// Semantic, actors pass, medium; called through the object's vtable.
@@ -448,7 +448,7 @@ impl crate::Actor {
     /// # Safety
     /// The pass rates the signature medium.
     #[inline]
-    pub unsafe fn get_alpha_multiplier(&self) -> f32 { unsafe { virtual_function!(self, 226, (*const Self) -> f32)(core::ptr::from_ref(self)) } }
+    pub unsafe fn get_alpha_multiplier(&self) -> f32 { unsafe { virtual_function!(self, "Actor", 0x0, 226, (*const Self) -> f32)(core::ptr::from_ref(self)) } }
     /// `Actor::GetMagicCaster`, vtable slot 92: returns or creates the caster at +0x1a8[source]
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
@@ -466,32 +466,32 @@ impl crate::Actor {
     /// Semantic, actors pass, high; called through the object's vtable.
     /// `bool IsDead(const Actor* this, bool ignoreBleedout)`
     #[inline]
-    pub fn is_dead(&self, ignoreBleedout: bool) -> bool { unsafe { virtual_function!(self, 153, (*const Self, bool) -> bool)(core::ptr::from_ref(self), ignoreBleedout) } }
+    pub fn is_dead(&self, ignoreBleedout: bool) -> bool { unsafe { virtual_function!(self, "Actor", 0x0, 153, (*const Self, bool) -> bool)(core::ptr::from_ref(self), ignoreBleedout) } }
     /// `Actor::IsInCombat`, vtable slot 227: whether the actor has a combat controller
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
     /// `bool IsInCombat(const Actor* this)`
     #[inline]
-    pub fn is_in_combat(&self) -> bool { unsafe { virtual_function!(self, 227, (*const Self) -> bool)(core::ptr::from_ref(self)) } }
+    pub fn is_in_combat(&self) -> bool { unsafe { virtual_function!(self, "Actor", 0x0, 227, (*const Self) -> bool)(core::ptr::from_ref(self)) } }
     /// `Actor::Kill`, vtable slot 270: kills the actor: stops sounds and casts, clears combat, applies the death state and action, sends the kill events; for the player closes menus and pushes the bleedout camera
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
     /// `void (Actor* this, Actor* killer, float deathEventValue, bool sendStoryEvent, bool skipDeathAction)`
     /// May be null: `killer`.
     #[inline]
-    pub fn kill(&self, killer: Option<&Self>, deathEventValue: f32, sendStoryEvent: bool, skipDeathAction: bool) { unsafe { virtual_function!(self, 270, (*const Self, *const Self, f32, bool, bool))(core::ptr::from_ref(self), killer.map_or(core::ptr::null(), core::ptr::from_ref), deathEventValue, sendStoryEvent, skipDeathAction) } }
+    pub fn kill(&self, killer: Option<&Self>, deathEventValue: f32, sendStoryEvent: bool, skipDeathAction: bool) { unsafe { virtual_function!(self, "Actor", 0x0, 270, (*const Self, *const Self, f32, bool, bool))(core::ptr::from_ref(self), killer.map_or(core::ptr::null(), core::ptr::from_ref), deathEventValue, sendStoryEvent, skipDeathAction) } }
     /// `Actor::RequestWeaponDrawn`, vtable slot 166: draw/sheathe request through the Draw/Sheath actions (weapon states 1, 2, 4, 5)
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
     /// `void (Actor* this, bool draw)`
     #[inline]
-    pub fn request_weapon_drawn(&self, draw: bool) { unsafe { virtual_function!(self, 166, (*const Self, bool))(core::ptr::from_ref(self), draw) } }
+    pub fn request_weapon_drawn(&self, draw: bool) { unsafe { virtual_function!(self, "Actor", 0x0, 166, (*const Self, bool))(core::ptr::from_ref(self), draw) } }
     /// `Actor::SetAlpha`, vtable slot 225: stores the alpha in the process and in NiAVObject.fadeAmount (+0x100) of the 3D; for the player (this == ID_401069) on both roots
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
     /// `void (Actor* this, float alpha)`
     #[inline]
-    pub fn set_alpha(&self, alpha: f32) { unsafe { virtual_function!(self, 225, (*const Self, f32))(core::ptr::from_ref(self), alpha) } }
+    pub fn set_alpha(&self, alpha: f32) { unsafe { virtual_function!(self, "Actor", 0x0, 225, (*const Self, f32))(core::ptr::from_ref(self), alpha) } }
     /// `Actor::SetMiddleHighProcessField150`, vtable slot 140: stores value in currentProcess->middleHigh (+8) +0x150 when both exist
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
@@ -500,13 +500,13 @@ impl crate::Actor {
     /// # Safety
     /// `value` must point to what the engine expects.
     #[inline]
-    pub unsafe fn set_middle_high_process_field150(&self, value: *mut c_void) { unsafe { virtual_function!(self, 140, (*const Self, *mut c_void))(core::ptr::from_ref(self), value) } }
+    pub unsafe fn set_middle_high_process_field150(&self, value: *mut c_void) { unsafe { virtual_function!(self, "Actor", 0x0, 140, (*const Self, *mut c_void))(core::ptr::from_ref(self), value) } }
     /// `Actor::Update`, vtable slot 173: the actor's per-frame update (movement, water, process, animation); PlayerCharacter::Update chains to it
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
     /// `void (Actor* this, float delta)`
     #[inline]
-    pub fn update(&self, delta: f32) { unsafe { virtual_function!(self, 173, (*const Self, f32))(core::ptr::from_ref(self), delta) } }
+    pub fn update(&self, delta: f32) { unsafe { virtual_function!(self, "Actor", 0x0, 173, (*const Self, f32))(core::ptr::from_ref(self), delta) } }
     /// `Actor::UpdateAlpha`, vtable slot 224: alpha = process fade * (1 - invisibility(av 0x36) * k) * distance factor, or the value of extra type 0x47; applied through slot 225
     ///
     /// Semantic, actors pass, medium; called through the object's vtable.
@@ -515,19 +515,19 @@ impl crate::Actor {
     /// # Safety
     /// The pass rates the signature medium.
     #[inline]
-    pub unsafe fn update_alpha(&self) { unsafe { virtual_function!(self, 224, (*const Self))(core::ptr::from_ref(self)) } }
+    pub unsafe fn update_alpha(&self) { unsafe { virtual_function!(self, "Actor", 0x0, 224, (*const Self))(core::ptr::from_ref(self)) } }
     /// `Actor::UpdateEquippedWeaponAnimations`, vtable slot 178: re-reads the equipped hand types into the graph variables iLeftHandType/iRightHandType (g_AnimationVariableNames +0x388/+0x390), handles the mounted (war horse) case and the camera's combat offsets, and when the flag is set runs default object 0x51 'Action Force Equip'
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
     /// `void (Actor* this, bool sendForceEquipAction)`
     #[inline]
-    pub fn update_equipped_weapon_animations(&self, sendForceEquipAction: bool) { unsafe { virtual_function!(self, 178, (*const Self, bool))(core::ptr::from_ref(self), sendForceEquipAction) } }
+    pub fn update_equipped_weapon_animations(&self, sendForceEquipAction: bool) { unsafe { virtual_function!(self, "Actor", 0x0, 178, (*const Self, bool))(core::ptr::from_ref(self), sendForceEquipAction) } }
     /// `Actor::UpdateHeadTracking`, vtable slot 290: head tracking target choice and update
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
     /// `void (Actor* this, float delta)`
     #[inline]
-    pub fn update_head_tracking(&self, delta: f32) { unsafe { virtual_function!(self, 290, (*const Self, f32))(core::ptr::from_ref(self), delta) } }
+    pub fn update_head_tracking(&self, delta: f32) { unsafe { virtual_function!(self, "Actor", 0x0, 290, (*const Self, f32))(core::ptr::from_ref(self), delta) } }
     /// `Actor::ActorState_GetCharacterState`: Actor's ActorState slot 17: the character controller state (charController+0x200), 0 without a process or controller
     ///
     /// Semantic, camera pass, high; ledger semantic evidence, name high; id 38038, rva 0x6b5bf0.
@@ -2702,7 +2702,7 @@ impl crate::PlayerCharacter {
     /// # Safety
     /// The pass rates the signature medium.
     #[inline]
-    pub unsafe fn check_water_contact(&self, collidable: *const c_void, waterHeight: f32, waterParam: f32) -> bool { unsafe { virtual_function!(self, 156, (*const Self, *const c_void, f32, f32) -> bool)(core::ptr::from_ref(self), collidable, waterHeight, waterParam) } }
+    pub unsafe fn check_water_contact(&self, collidable: *const c_void, waterHeight: f32, waterParam: f32) -> bool { unsafe { virtual_function!(self, "PlayerCharacter", 0x0, 156, (*const Self, *const c_void, f32, f32) -> bool)(core::ptr::from_ref(self), collidable, waterHeight, waterParam) } }
     /// `PlayerCharacter::FinishLoad`, vtable slot 17: post-load fix-up of the player: scale from the record (savedFlags bit 4), grab reference, flying mount, health heartbeat, camera and first-person state
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
@@ -2716,7 +2716,7 @@ impl crate::PlayerCharacter {
     /// `void (PlayerCharacter* this, NiPoint3* point)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn fix_unplaced_first_person_point(&self, point: &mut crate::NiPoint3) { unsafe { virtual_function!(self, 279, (*const Self, *mut crate::NiPoint3))(core::ptr::from_ref(self), core::ptr::from_mut(point)) } }
+    pub fn fix_unplaced_first_person_point(&self, point: &mut crate::NiPoint3) { unsafe { virtual_function!(self, "PlayerCharacter", 0x0, 279, (*const Self, *mut crate::NiPoint3))(core::ptr::from_ref(self), core::ptr::from_mut(point)) } }
     /// `PlayerCharacter::Get3DFor`, vtable slot 111: the first-person root (+0x900) for true, the third-person root (loadedData->node3D) for false
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
@@ -2747,7 +2747,7 @@ impl crate::PlayerCharacter {
     /// Semantic, actors pass, high; called through the object's vtable.
     /// `NiAVObject* (PlayerCharacter* this)`
     #[inline]
-    pub fn get_current3_d_no_fallback(&self) -> Option<&'static crate::NiAVObject> { unsafe { virtual_function!(self, 141, (*const Self) -> Option<&'static crate::NiAVObject>)(core::ptr::from_ref(self)) } }
+    pub fn get_current3_d_no_fallback(&self) -> Option<&'static crate::NiAVObject> { unsafe { virtual_function!(self, "PlayerCharacter", 0x0, 141, (*const Self) -> Option<&'static crate::NiAVObject>)(core::ptr::from_ref(self)) } }
     /// `PlayerCharacter::GetCurrentBiped`, vtable slot 127: first-person biped while IsThirdPerson is false and it exists, else the third-person one
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
@@ -2765,7 +2765,7 @@ impl crate::PlayerCharacter {
     /// # Safety
     /// The pass rates the signature medium.
     #[inline]
-    pub unsafe fn get_heading(&self, unused: bool) -> f32 { unsafe { virtual_function!(self, 164, (*const Self, bool) -> f32)(core::ptr::from_ref(self), unused) } }
+    pub unsafe fn get_heading(&self, unused: bool) -> f32 { unsafe { virtual_function!(self, "PlayerCharacter", 0x0, 164, (*const Self, bool) -> f32)(core::ptr::from_ref(self), unused) } }
     /// `PlayerCharacter::GetProjectileLaunchAngles`, vtable slot 160: launch angles for the player's projectile: first person (camera in cameraStates[0]) = heading from slot 164 and pitch = rotX - f1PArrowTiltUpAngle (f1PBoltTiltUpAngle for bolts), then slot 279 with launchPos; otherwise the node's world-rotation Euler angles with pitch - f3PArrowTiltUpAngle
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
@@ -2775,7 +2775,7 @@ impl crate::PlayerCharacter {
     /// # Safety
     /// `outPitch`, `outHeading` must point to what the engine expects.
     #[inline]
-    pub unsafe fn get_projectile_launch_angles(&self, launchNode: *mut crate::NiAVObject, outPitch: *mut f32, outHeading: *mut f32, launchPos: *mut crate::NiPoint3) { unsafe { virtual_function!(self, 160, (*const Self, *mut crate::NiAVObject, *mut f32, *mut f32, *mut crate::NiPoint3))(core::ptr::from_ref(self), launchNode, outPitch, outHeading, launchPos) } }
+    pub unsafe fn get_projectile_launch_angles(&self, launchNode: *mut crate::NiAVObject, outPitch: *mut f32, outHeading: *mut f32, launchPos: *mut crate::NiPoint3) { unsafe { virtual_function!(self, "PlayerCharacter", 0x0, 160, (*const Self, *mut crate::NiAVObject, *mut f32, *mut f32, *mut crate::NiPoint3))(core::ptr::from_ref(self), launchNode, outPitch, outHeading, launchPos) } }
     /// `PlayerCharacter::GetViewBipedHolder`, vtable slot 128: the biped holder of the current view without slot 127's fallback: &firstPersonBiped whenever IsThirdPerson is false, the third-person holder (Character+0x268) otherwise; FireWeapon finds the player's projectile launch node under it
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
@@ -2802,7 +2802,7 @@ impl crate::PlayerCharacter {
     /// Semantic, actors pass, high; called through the object's vtable.
     /// `void (PlayerCharacter* this, bool resetState, bool has3D)`
     #[inline]
-    pub fn resurrect(&self, resetState: bool, has3D: bool) { unsafe { virtual_function!(self, 171, (*const Self, bool, bool))(core::ptr::from_ref(self), resetState, has3D) } }
+    pub fn resurrect(&self, resetState: bool, has3D: bool) { unsafe { virtual_function!(self, "PlayerCharacter", 0x0, 171, (*const Self, bool, bool))(core::ptr::from_ref(self), resetState, has3D) } }
     /// `PlayerCharacter::Revert`, vtable slot 18: reverts the player before a load: tick counters, view flags (keeps bit 6 when buffer+0x48 bit 2), scale (buffer+0x44 bit 4), camera and process state
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
@@ -2826,20 +2826,20 @@ impl crate::PlayerCharacter {
     /// `void (PlayerCharacter* this, TESObjectCELL* cell)`
     /// May be null: `cell`.
     #[inline]
-    pub fn set_parent_cell(&self, cell: Option<&crate::TESObjectCELL>) { unsafe { virtual_function!(self, 152, (*const Self, *const crate::TESObjectCELL))(core::ptr::from_ref(self), cell.map_or(core::ptr::null(), core::ptr::from_ref)) } }
+    pub fn set_parent_cell(&self, cell: Option<&crate::TESObjectCELL>) { unsafe { virtual_function!(self, "PlayerCharacter", 0x0, 152, (*const Self, *const crate::TESObjectCELL))(core::ptr::from_ref(self), cell.map_or(core::ptr::null(), core::ptr::from_ref)) } }
     /// `PlayerCharacter::StartVampireFeed`, vtable slot 192: starts the player's AI-driven vampire feed: builds package type 0x25 at the player, stores the target's furniture handle in the process (+0x208), copies the target's process feed data, runs a type 0x1b package on the target (slot 0x6f8) and pushes the camera to third person (PlayerCamera::PushThirdPersonForAIDriven)
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
     /// `void (PlayerCharacter* this, Actor* target, TESObjectREFR* targetFurniture)`
     /// May be null: `target`, `targetFurniture`.
     #[inline]
-    pub fn start_vampire_feed(&self, target: Option<&crate::Actor>, targetFurniture: Option<&crate::TESObjectREFR>) { unsafe { virtual_function!(self, 192, (*const Self, *const crate::Actor, *const crate::TESObjectREFR))(core::ptr::from_ref(self), target.map_or(core::ptr::null(), core::ptr::from_ref), targetFurniture.map_or(core::ptr::null(), core::ptr::from_ref)) } }
+    pub fn start_vampire_feed(&self, target: Option<&crate::Actor>, targetFurniture: Option<&crate::TESObjectREFR>) { unsafe { virtual_function!(self, "PlayerCharacter", 0x0, 192, (*const Self, *const crate::Actor, *const crate::TESObjectREFR))(core::ptr::from_ref(self), target.map_or(core::ptr::null(), core::ptr::from_ref), targetFurniture.map_or(core::ptr::null(), core::ptr::from_ref)) } }
     /// `PlayerCharacter::SyncRootTransforms`, vtable slot 287: writes both roots' local transforms from the reference: translation = position (+0x54..+0x5c), rotation = z rotation by the heading; the third-person root also gets the char controller's pitch (+0x24c) and roll (+0x250) when non-zero (the mount's controller when mounted)
     ///
     /// Semantic, actors pass, high; called through the object's vtable.
     /// `void (PlayerCharacter* this)`
     #[inline]
-    pub fn sync_root_transforms(&self) { unsafe { virtual_function!(self, 287, (*const Self))(core::ptr::from_ref(self)) } }
+    pub fn sync_root_transforms(&self) { unsafe { virtual_function!(self, "PlayerCharacter", 0x0, 287, (*const Self))(core::ptr::from_ref(self)) } }
     /// `PlayerCharacter::EnsureMovementController`: PlayerCharacter slot 265: Actor::EnsureMovementController 0x6a51c0 (creates the MovementControllerNPC at +0x150 when null), then on the controller: +0x128 sub-object slot 1, controller slot 13, controller slot 3 with "Set Player Controls" (0x324fd88) and, when that returns a handler, its slot 1 with fPlayerThirdPersonDampenTime:Controls
     ///
     /// Semantic, camera pass, high; ledger semantic evidence, name high; id 40734, rva 0x75e410.

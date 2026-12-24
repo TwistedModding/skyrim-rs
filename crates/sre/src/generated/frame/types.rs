@@ -42,9 +42,11 @@ pub struct BSBatchRenderer {
     #[doc(hidden)]
     pub __alphaGroup: [u8; 8],
     /// +0xF8 `undefined8`, ctor store
-    pub field_F8: u64,
+    #[doc(hidden)]
+    pub __field_F8: [u8; 8],
     /// +0x100 `undefined8`, ctor store
-    pub field_100: u64,
+    #[doc(hidden)]
+    pub __field_100: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -59,8 +61,8 @@ const _: () = assert!(core::mem::offset_of!(BSBatchRenderer, depthGroupDepth) ==
 const _: () = assert!(core::mem::offset_of!(BSBatchRenderer, clearAfterRender) == 0x6C);
 const _: () = assert!(core::mem::offset_of!(BSBatchRenderer, __groups) == 0x70);
 const _: () = assert!(core::mem::offset_of!(BSBatchRenderer, __alphaGroup) == 0xF0);
-const _: () = assert!(core::mem::offset_of!(BSBatchRenderer, field_F8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(BSBatchRenderer, field_100) == 0x100);
+const _: () = assert!(core::mem::offset_of!(BSBatchRenderer, __field_F8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BSBatchRenderer, __field_100) == 0x100);
 
 /// `BSEffectShaderMaterial`: size 0x88 (exact, medium); primary base `BSShaderMaterial`.
 /// Meaning: effect (unlit) material (high, frame pass).
@@ -246,28 +248,36 @@ pub struct BSFadeNode {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `undefined1`, base NiNode, semantic; NiTObjectArray<NiPointer<NiAVObject>>: vtable +0x110, data +0x118, capacity u16 +0x120, slots in use u16 +0x122, non-null count u16 +0x124, grow step u16 +0x126 (high)
-    pub children: [u8; 24],
+    #[doc(hidden)]
+    pub __children: [u8; 24],
     /// +0x128 `float`, semantic; distance (times a global scale) where fading starts (medium)
-    pub fadeStart: f32,
+    #[doc(hidden)]
+    pub __fadeStart: [u8; 4],
     /// +0x12C `float`, semantic; distance where the fade reaches 0 (medium)
-    pub fadeEnd: f32,
+    #[doc(hidden)]
+    pub __fadeEnd: [u8; 4],
     /// +0x130 `float`, semantic; current alpha; OnVisible skips the subtree when <= 0 (high)
-    pub currentFade: f32,
+    #[doc(hidden)]
+    pub __currentFade: [u8; 4],
     /// +0x134 `float`, semantic; compared with a global threshold in UpdateFadeAlpha (low)
     #[doc(hidden)]
     pub __unknown134: [u8; 4],
@@ -294,7 +304,8 @@ pub struct BSFadeNode {
     #[doc(hidden)]
     pub __unknown152: [u8; 1],
     /// +0x153 `undefined1`, semantic; low nibble indexes a per-type fade distance table (ID_390867); types 6 and 8 take special paths; bit 5 set at init (medium)
-    pub fadeType: u8,
+    #[doc(hidden)]
+    pub __fadeType: [u8; 1],
     /// +0x154 `u8`, semantic; the depth pre-pass (mode 0xc) may draw this subtree while it is fading (bEnableStippleFade) (medium)
     #[doc(hidden)]
     pub __stippleFade: [u8; 1],
@@ -317,16 +328,16 @@ const _: () = assert!(core::mem::offset_of!(BSFadeNode, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BSFadeNode, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(BSFadeNode, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(BSFadeNode, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(BSFadeNode, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(BSFadeNode, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(BSFadeNode, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(BSFadeNode, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(BSFadeNode, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BSFadeNode, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(BSFadeNode, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(BSFadeNode, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(BSFadeNode, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(BSFadeNode, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(BSFadeNode, children) == 0x110);
-const _: () = assert!(core::mem::offset_of!(BSFadeNode, fadeStart) == 0x128);
-const _: () = assert!(core::mem::offset_of!(BSFadeNode, fadeEnd) == 0x12C);
-const _: () = assert!(core::mem::offset_of!(BSFadeNode, currentFade) == 0x130);
+const _: () = assert!(core::mem::offset_of!(BSFadeNode, __children) == 0x110);
+const _: () = assert!(core::mem::offset_of!(BSFadeNode, __fadeStart) == 0x128);
+const _: () = assert!(core::mem::offset_of!(BSFadeNode, __fadeEnd) == 0x12C);
+const _: () = assert!(core::mem::offset_of!(BSFadeNode, __currentFade) == 0x130);
 const _: () = assert!(core::mem::offset_of!(BSFadeNode, __unknown134) == 0x134);
 const _: () = assert!(core::mem::offset_of!(BSFadeNode, __lastUpdateTime) == 0x138);
 const _: () = assert!(core::mem::offset_of!(BSFadeNode, __fadeFrame) == 0x13C);
@@ -335,7 +346,7 @@ const _: () = assert!(core::mem::offset_of!(BSFadeNode, __lodDistance) == 0x144)
 const _: () = assert!(core::mem::offset_of!(BSFadeNode, __previousLodDistance) == 0x148);
 const _: () = assert!(core::mem::offset_of!(BSFadeNode, __unknown14c) == 0x14C);
 const _: () = assert!(core::mem::offset_of!(BSFadeNode, __unknown152) == 0x152);
-const _: () = assert!(core::mem::offset_of!(BSFadeNode, fadeType) == 0x153);
+const _: () = assert!(core::mem::offset_of!(BSFadeNode, __fadeType) == 0x153);
 const _: () = assert!(core::mem::offset_of!(BSFadeNode, __stippleFade) == 0x154);
 
 /// `BSLightingShader`: size 0xF8 (exact, medium); primary base `BSShader`.
@@ -733,11 +744,14 @@ const _: () = assert!(core::mem::offset_of!(DepthStencilProperties, __use16BitDe
 #[repr(C, align(8))]
 pub struct DepthStencilRecord {
     /// +0x0 `pointer`, semantic; depth texture (array of properties.slices) (high)
-    pub texture: *mut c_void,
+    #[doc(hidden)]
+    pub __texture: [u8; 8],
     /// +0x8 `pointer`, semantic; 8 writable DSVs, one per slice (high)
-    pub dsv: [u8; 64],
+    #[doc(hidden)]
+    pub __dsv: [u8; 64],
     /// +0x48 `pointer`, semantic; 8 read-only DSVs (high)
-    pub readOnlyDsv: [u8; 64],
+    #[doc(hidden)]
+    pub __readOnlyDsv: [u8; 64],
     /// +0x88 `pointer`, semantic; depth SRV (Texture2D or Texture2DArray) (high)
     #[doc(hidden)]
     pub __srv: [u8; 8],
@@ -748,9 +762,9 @@ pub struct DepthStencilRecord {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<DepthStencilRecord>() == 0x98);
-const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, texture) == 0x0);
-const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, dsv) == 0x8);
-const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, readOnlyDsv) == 0x48);
+const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, __texture) == 0x0);
+const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, __dsv) == 0x8);
+const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, __readOnlyDsv) == 0x48);
 const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, __srv) == 0x88);
 const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, __stencilSRV) == 0x90);
 
@@ -761,9 +775,11 @@ const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, __stencilSRV) ==
 pub struct FrameState {
     unknown_0: [u8; 36],
     /// +0x24 `undefined4`, semantic; render width: the back buffer width of windows 0/1, the max over further windows; the size of every full-screen target (high)
-    pub screenWidth: u32,
+    #[doc(hidden)]
+    pub __screenWidth: [u8; 4],
     /// +0x28 `undefined4`, semantic; render height (high)
-    pub screenHeight: u32,
+    #[doc(hidden)]
+    pub __screenHeight: [u8; 4],
     /// +0x2C `undefined4`, semantic; swap chain width (iSize W:Display at init, the buffer desc afterwards) (high)
     #[doc(hidden)]
     pub __backBufferWidth: [u8; 4],
@@ -822,8 +838,8 @@ pub struct FrameState {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<FrameState>() == 0x130);
-const _: () = assert!(core::mem::offset_of!(FrameState, screenWidth) == 0x24);
-const _: () = assert!(core::mem::offset_of!(FrameState, screenHeight) == 0x28);
+const _: () = assert!(core::mem::offset_of!(FrameState, __screenWidth) == 0x24);
+const _: () = assert!(core::mem::offset_of!(FrameState, __screenHeight) == 0x28);
 const _: () = assert!(core::mem::offset_of!(FrameState, __backBufferWidth) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(FrameState, __backBufferHeight) == 0x30);
 const _: () = assert!(core::mem::offset_of!(FrameState, __jitter) == 0x44);
@@ -1175,16 +1191,20 @@ pub struct NiCamera {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
@@ -1195,36 +1215,50 @@ pub struct NiCamera {
     #[doc(hidden)]
     pub __worldToCam: [u8; 64],
     /// +0x150 `float`, semantic (high)
-    pub frustumLeft: f32,
+    #[doc(hidden)]
+    pub __frustumLeft: [u8; 4],
     /// +0x154 `float`, ctor store, semantic, runtime (high)
-    pub frustumRight: f32,
+    #[doc(hidden)]
+    pub __frustumRight: [u8; 4],
     /// +0x158 `float`, ctor store, semantic, runtime (high)
-    pub frustumTop: f32,
+    #[doc(hidden)]
+    pub __frustumTop: [u8; 4],
     /// +0x15C `float`, semantic (high)
-    pub frustumBottom: f32,
+    #[doc(hidden)]
+    pub __frustumBottom: [u8; 4],
     /// +0x160 `float`, ctor store, semantic, runtime; clamped up to far / maxFarNearRatio and to minNear (high)
-    pub frustumNear: f32,
+    #[doc(hidden)]
+    pub __frustumNear: [u8; 4],
     /// +0x164 `float`, ctor store, semantic, runtime (high)
-    pub frustumFar: f32,
+    #[doc(hidden)]
+    pub __frustumFar: [u8; 4],
     /// +0x168 `undefined1`, semantic; true for an orthographic frustum (high)
-    pub frustumOrtho: u8,
+    #[doc(hidden)]
+    pub __frustumOrtho: [u8; 1],
     /// +0x169 `undefined1`, semantic; alignment padding after frustumOrtho (high)
     #[doc(hidden)]
     pub __padding169: [u8; 3],
     /// +0x16C `float`, semantic; lower clamp for near (high)
-    pub minNear: f32,
+    #[doc(hidden)]
+    pub __minNear: [u8; 4],
     /// +0x170 `float`, ctor store, semantic, runtime; far/near cap: near >= far / this (high)
-    pub maxFarNearRatio: f32,
+    #[doc(hidden)]
+    pub __maxFarNearRatio: [u8; 4],
     /// +0x174 `float`, semantic, runtime; viewport left (high)
-    pub portLeft: f32,
+    #[doc(hidden)]
+    pub __portLeft: [u8; 4],
     /// +0x178 `float`, semantic; viewport right (high)
-    pub portRight: f32,
+    #[doc(hidden)]
+    pub __portRight: [u8; 4],
     /// +0x17C `float`, semantic; viewport top (high)
-    pub portTop: f32,
+    #[doc(hidden)]
+    pub __portTop: [u8; 4],
     /// +0x180 `float`, semantic; viewport bottom (high)
-    pub portBottom: f32,
+    #[doc(hidden)]
+    pub __portBottom: [u8; 4],
     /// +0x184 `float`, semantic; fov / reference FOV, written only when the 'set LOD adjust' flag is passed (world camera: fDefaultFOV:Display 80) (high)
-    pub lodAdjust: f32,
+    #[doc(hidden)]
+    pub __lodAdjust: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -1246,29 +1280,29 @@ const _: () = assert!(core::mem::offset_of!(NiCamera, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(NiCamera, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(NiCamera, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(NiCamera, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(NiCamera, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(NiCamera, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(NiCamera, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(NiCamera, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(NiCamera, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(NiCamera, __flags2) == 0x109);
 const _: () = assert!(core::mem::offset_of!(NiCamera, __padding10A) == 0x10A);
 const _: () = assert!(core::mem::offset_of!(NiCamera, __worldToCam) == 0x110);
-const _: () = assert!(core::mem::offset_of!(NiCamera, frustumLeft) == 0x150);
-const _: () = assert!(core::mem::offset_of!(NiCamera, frustumRight) == 0x154);
-const _: () = assert!(core::mem::offset_of!(NiCamera, frustumTop) == 0x158);
-const _: () = assert!(core::mem::offset_of!(NiCamera, frustumBottom) == 0x15C);
-const _: () = assert!(core::mem::offset_of!(NiCamera, frustumNear) == 0x160);
-const _: () = assert!(core::mem::offset_of!(NiCamera, frustumFar) == 0x164);
-const _: () = assert!(core::mem::offset_of!(NiCamera, frustumOrtho) == 0x168);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __frustumLeft) == 0x150);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __frustumRight) == 0x154);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __frustumTop) == 0x158);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __frustumBottom) == 0x15C);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __frustumNear) == 0x160);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __frustumFar) == 0x164);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __frustumOrtho) == 0x168);
 const _: () = assert!(core::mem::offset_of!(NiCamera, __padding169) == 0x169);
-const _: () = assert!(core::mem::offset_of!(NiCamera, minNear) == 0x16C);
-const _: () = assert!(core::mem::offset_of!(NiCamera, maxFarNearRatio) == 0x170);
-const _: () = assert!(core::mem::offset_of!(NiCamera, portLeft) == 0x174);
-const _: () = assert!(core::mem::offset_of!(NiCamera, portRight) == 0x178);
-const _: () = assert!(core::mem::offset_of!(NiCamera, portTop) == 0x17C);
-const _: () = assert!(core::mem::offset_of!(NiCamera, portBottom) == 0x180);
-const _: () = assert!(core::mem::offset_of!(NiCamera, lodAdjust) == 0x184);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __minNear) == 0x16C);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __maxFarNearRatio) == 0x170);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __portLeft) == 0x174);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __portRight) == 0x178);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __portTop) == 0x17C);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __portBottom) == 0x180);
+const _: () = assert!(core::mem::offset_of!(NiCamera, __lodAdjust) == 0x184);
 
 /// `NiExtraData`: size 0x18 (exact, low); primary base `NiObject`.
 /// Meaning: named data block attached to an NiObjectNET (high, frame pass).
@@ -1484,7 +1518,8 @@ const _: () = assert!(core::mem::offset_of!(RenderPass, __poolIndex) == 0x40);
 #[repr(C, align(4))]
 pub struct RenderStateCache {
     /// +0x0 `undefined4`, semantic; dirty bits, applied by the next flush; see the flag rows (high)
-    pub dirty: u32,
+    #[doc(hidden)]
+    pub __dirty: [u8; 4],
     /// +0x4 `undefined4`, semantic; 16-bit per-slot dirty mask (medium)
     #[doc(hidden)]
     pub __dirtyShaderResources: [u8; 4],
@@ -1524,7 +1559,7 @@ pub struct RenderStateCache {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<RenderStateCache>() == 0x340);
-const _: () = assert!(core::mem::offset_of!(RenderStateCache, dirty) == 0x0);
+const _: () = assert!(core::mem::offset_of!(RenderStateCache, __dirty) == 0x0);
 const _: () = assert!(core::mem::offset_of!(RenderStateCache, __dirtyShaderResources) == 0x4);
 const _: () = assert!(core::mem::offset_of!(RenderStateCache, __dirtySamplers) == 0x8);
 const _: () = assert!(core::mem::offset_of!(RenderStateCache, __renderTargets) == 0x18);
@@ -1543,7 +1578,8 @@ const _: () = assert!(core::mem::offset_of!(RenderStateCache, __viewport) == 0x7
 #[repr(C)]
 pub struct RenderTargetManager {
     /// +0x0 `class:RenderTargetProperties`, semantic; 0x74 colour target properties of 0x1c (high)
-    pub renderTargetProperties: [u8; 3248],
+    #[doc(hidden)]
+    pub __renderTargetProperties: [u8; 3248],
     /// +0xCB0 `class:DepthStencilProperties`, semantic; 12 depth-stencil properties of 0x10 (pass 5's {width,height} at 0x33362b0+id*0x10) (high)
     #[doc(hidden)]
     pub __depthStencilProperties: [u8; 192],
@@ -1555,7 +1591,7 @@ pub struct RenderTargetManager {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<RenderTargetManager>() == 0xDA0);
-const _: () = assert!(core::mem::offset_of!(RenderTargetManager, renderTargetProperties) == 0x0);
+const _: () = assert!(core::mem::offset_of!(RenderTargetManager, __renderTargetProperties) == 0x0);
 const _: () = assert!(core::mem::offset_of!(RenderTargetManager, __depthStencilProperties) == 0xCB0);
 const _: () = assert!(core::mem::offset_of!(RenderTargetManager, __cubeMapProperties) == 0xD70);
 
@@ -1619,7 +1655,8 @@ pub struct RenderTargetRecord {
     #[doc(hidden)]
     pub __copyTexture: [u8; 8],
     /// +0x10 `pointer`, semantic; RTV bound by FlushDirtyRenderState (high)
-    pub rtv: *mut c_void,
+    #[doc(hidden)]
+    pub __rtv: [u8; 8],
     /// +0x18 `pointer`, semantic; SRV (high)
     #[doc(hidden)]
     pub __srv: [u8; 8],
@@ -1635,7 +1672,7 @@ pub struct RenderTargetRecord {
 const _: () = assert!(size_of::<RenderTargetRecord>() == 0x30);
 const _: () = assert!(core::mem::offset_of!(RenderTargetRecord, __texture) == 0x0);
 const _: () = assert!(core::mem::offset_of!(RenderTargetRecord, __copyTexture) == 0x8);
-const _: () = assert!(core::mem::offset_of!(RenderTargetRecord, rtv) == 0x10);
+const _: () = assert!(core::mem::offset_of!(RenderTargetRecord, __rtv) == 0x10);
 const _: () = assert!(core::mem::offset_of!(RenderTargetRecord, __srv) == 0x18);
 const _: () = assert!(core::mem::offset_of!(RenderTargetRecord, __copySRV) == 0x20);
 const _: () = assert!(core::mem::offset_of!(RenderTargetRecord, __uav) == 0x28);
@@ -1750,9 +1787,11 @@ pub struct Renderer {
     #[doc(hidden)]
     pub __immediateContext: [u8; 8],
     /// +0x58 `class:RenderWindow`, semantic; 32 RenderWindow records of 0x50; record 0 is the game window: hwnd R+0x58, swap chain R+0x70, back buffer RTV R+0x88, SRV R+0x90 (high)
-    pub windows: [u8; 2560],
+    #[doc(hidden)]
+    pub __windows: [u8; 2560],
     /// +0xA58 `class:RenderTargetRecord`, semantic; 0x74 colour target records of 0x30 indexed by RenderTargetId; id 0 is the back buffer, its RTV/SRV copied from the current window record every frame (high)
-    pub renderTargets: [u8; 5568],
+    #[doc(hidden)]
+    pub __renderTargets: [u8; 5568],
     /// +0x2018 `class:DepthStencilRecord`, semantic; 12 depth-stencil records of 0x98 (high)
     #[doc(hidden)]
     pub __depthStencilTargets: [u8; 1824],
@@ -1795,8 +1834,8 @@ const _: () = assert!(core::mem::offset_of!(Renderer, __pendingHeight) == 0x3C);
 const _: () = assert!(core::mem::offset_of!(Renderer, presentInterval) == 0x40);
 const _: () = assert!(core::mem::offset_of!(Renderer, __device) == 0x48);
 const _: () = assert!(core::mem::offset_of!(Renderer, __immediateContext) == 0x50);
-const _: () = assert!(core::mem::offset_of!(Renderer, windows) == 0x58);
-const _: () = assert!(core::mem::offset_of!(Renderer, renderTargets) == 0xA58);
+const _: () = assert!(core::mem::offset_of!(Renderer, __windows) == 0x58);
+const _: () = assert!(core::mem::offset_of!(Renderer, __renderTargets) == 0xA58);
 const _: () = assert!(core::mem::offset_of!(Renderer, __depthStencilTargets) == 0x2018);
 const _: () = assert!(core::mem::offset_of!(Renderer, __cubeMapTargets) == 0x2738);
 const _: () = assert!(core::mem::offset_of!(Renderer, __clearColor) == 0x27D8);

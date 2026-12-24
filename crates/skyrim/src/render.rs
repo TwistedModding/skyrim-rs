@@ -27,7 +27,9 @@ use crate::ptr_slice;
 
 pub use fns::BSShaderAccumulator__RegisterDepthGeometry_fn as RegisterDepthGeometryFn;
 pub use fns::PlayerCharacter__SetFirstPerson_fn as SetFirstPersonFn;
-pub use fns::PresentFrame_fn as PresentFn;
+/// `PresentFrame`. Skyrim VR's takes a renderer and whether to skip the present; the others take nothing,
+/// and a detour passes both on.
+pub type PresentFn = unsafe extern "C" fn(usize, usize);
 pub use fns::ProcessCullObjectList_fn as ProcessCullObjectListFn;
 pub use fns::RenderWorld_fn as RenderWorldFn;
 
@@ -54,7 +56,7 @@ pub fn frame_counter() -> u32 {
 #[must_use]
 #[allow(clippy::cast_ptr_alignment)]
 pub fn game_window() -> &'static sre::RenderWindow {
-    unsafe { &*sre::g_renderer().windows.as_ptr().cast::<sre::RenderWindow>() }
+    unsafe { &*sre::g_renderer().windows_ptr().cast::<sre::RenderWindow>() }
 }
 
 /// Creates, disabled, a detour on `NiAVObject::Cull` (id 70267), the per-node gate of every
@@ -92,7 +94,7 @@ pub unsafe fn hook_render_world(detour: RenderWorldFn) -> Result<hook::Hook<Rend
 /// # Safety
 /// Same as [`hook::Hook::create`].
 pub unsafe fn hook_present(detour: PresentFn) -> Result<hook::Hook<PresentFn>, hook::Error> {
-    create(sre::id!(fns::PresentFrame), detour)
+    unsafe { hook::Hook::create(crate::reloc().location(sre::address_id!(fns::PresentFrame))?, detour) }
 }
 
 /// Creates, disabled, a detour on `PlayerCharacter::SetFirstPerson` (id 40476), called on the
@@ -162,7 +164,7 @@ pub fn depth_shift_far() -> f32 {
 /// frame's first depth shift.
 pub fn set_near_plane(near: f32) {
     set_near_distance(near);
-    let fov = sre::PlayerCamera::singleton().map_or(0.0, |c| c.worldFOV) + crate::camera::fov_offset();
+    let fov = sre::PlayerCamera::singleton().map_or(0.0, sre::PlayerCamera::worldFOV) + crate::camera::fov_offset();
     if let Some(graph) = sre::g_scene_graph() {
         graph.set_field_of_view(fov, true, None, true);
     }
@@ -596,7 +598,7 @@ impl NiAVObjectExt for NiAVObject {
     }
 
     fn set_hidden(&self, hidden: bool) {
-        let flags = unsafe { AtomicU32::from_ptr((&raw const self.flags).cast_mut()) };
+        let flags = unsafe { AtomicU32::from_ptr(self.flags_ptr()) };
         if hidden {
             flags.fetch_or(HIDDEN, Ordering::Relaxed);
         } else {
@@ -605,7 +607,7 @@ impl NiAVObjectExt for NiAVObject {
     }
 
     fn is_hidden(&self) -> bool {
-        unsafe { AtomicU32::from_ptr((&raw const self.flags).cast_mut()) }.load(Ordering::Relaxed) & HIDDEN != 0
+        unsafe { AtomicU32::from_ptr(self.flags_ptr()) }.load(Ordering::Relaxed) & HIDDEN != 0
     }
 
     fn local_transform(&self) -> Transform {
@@ -662,7 +664,7 @@ impl NiAVObjectExt for NiAVObject {
         let data = core::ptr::from_ref(data).cast::<c_void>();
         let mut found = false;
         self.for_each(&mut |object| {
-            found |= object.cast::<BSGeometry>().and_then(|g| unsafe { g.shaderProperty.as_ref() }).is_some_and(|p| core::ptr::eq(p.effectOverlay.cast_const(), data));
+            found |= object.cast::<BSGeometry>().and_then(|g| unsafe { g.shaderProperty().as_ref() }).is_some_and(|p| core::ptr::eq(p.effectOverlay.cast_const(), data));
         });
         found
     }
@@ -682,13 +684,13 @@ pub fn remove_effect_shader_data(shader: &TESEffectShader, root: &NiAVObject, da
 }
 
 pub trait NiNodeExt {
-    /// The children, null entries included; data at +0x118 and the u16 slots-in-use count at +0x122.
+    /// The children, null entries included.
     fn children(&self) -> &[Option<&NiAVObject>];
 }
 
 impl NiNodeExt for NiNode {
     fn children(&self) -> &[Option<&NiAVObject>] {
-        let b = &self.children;
+        let b = self.children_raw();
         let data = usize::from_le_bytes(b[8..16].try_into().unwrap()) as *const c_void;
         let size = u16::from_le_bytes([b[18], b[19]]);
         unsafe { ptr_slice(data, u32::from(size)) }
@@ -706,6 +708,9 @@ pub trait NiSkinInstanceExt {
     fn bones(&self) -> &[Option<&NiAVObject>];
 }
 
+/// Skyrim VR guards the palette with a `BSSpinLock`, the others with a critical section.
+const VR_PALETTE_LOCK: usize = 0x60;
+
 impl NiSkinInstanceExt for NiSkinInstance {
     fn bones(&self) -> &[Option<&NiAVObject>] {
         let count = unsafe { self.skinData.as_ref() }.map_or(0, |data| data.boneCount);
@@ -715,8 +720,11 @@ impl NiSkinInstanceExt for NiSkinInstance {
     fn rewind_palette(&self, frame: u32) -> bool {
         use windows_sys::Win32::System::Threading::{CRITICAL_SECTION, EnterCriticalSection, LeaveCriticalSection};
         const { assert!(size_of::<CRITICAL_SECTION>() == 40) };
-        let lock = (&raw const self.paletteLock).cast::<CRITICAL_SECTION>().cast_mut();
-        unsafe { EnterCriticalSection(lock) };
+        let lock = sre::optional_member_offset!("NiSkinInstance.paletteLock").map(|at| unsafe { core::ptr::from_ref(self).byte_add(at) }.cast::<CRITICAL_SECTION>().cast_mut());
+        let _vr = lock.is_none().then(|| crate::spin::SpinGuard::lock(unsafe { &*core::ptr::from_ref(self).byte_add(VR_PALETTE_LOCK).cast() }));
+        if let Some(lock) = lock {
+            unsafe { EnterCriticalSection(lock) };
+        }
         let built = unsafe { (&raw const self.paletteFrame).read_volatile() } == frame;
         if built {
             crate::store(&self.paletteFrame, frame.wrapping_sub(1));
@@ -724,7 +732,9 @@ impl NiSkinInstanceExt for NiSkinInstance {
             crate::store(&self.palette, previous);
             crate::store(&self.previousPalette, current);
         }
-        unsafe { LeaveCriticalSection(lock) };
+        if let Some(lock) = lock {
+            unsafe { LeaveCriticalSection(lock) };
+        }
         built
     }
 }
@@ -741,11 +751,12 @@ pub trait BSFlattenedBoneTreeExt {
 
 impl BSFlattenedBoneTreeExt for BSFlattenedBoneTree {
     fn bones(&self) -> &[FlatBone] {
-        if self.bones.is_null() {
+        let bones = self.bones_raw();
+        if bones.is_null() {
             return &[];
         }
         sre::fixed_size!("FlatBone", FlatBone);
-        unsafe { core::slice::from_raw_parts(self.bones.cast::<FlatBone>(), self.boneCount as usize) }
+        unsafe { core::slice::from_raw_parts(bones.cast::<FlatBone>(), self.boneCount() as usize) }
     }
 
     #[allow(clippy::cast_ptr_alignment)]
@@ -807,13 +818,13 @@ impl BSCullingProcessExt for BSCullingProcess {
     fn is_shadow_pass(&self) -> bool {
         let Some(scene) = shadow_scene_node(0) else { return false };
         let camera = self.camera.cast_const();
-        scene.sun_shadow_light().is_some_and(|sun| core::ptr::eq(sun.lightCamera, camera) || sun.owns_camera(camera))
+        scene.sun_shadow_light().is_some_and(|sun| core::ptr::eq(sun.lightCamera(), camera) || sun.owns_camera(camera))
             || scene.shadow_lights().iter().flatten().any(|l| l.owns_camera(camera))
     }
 
     fn is_sun_list_walk(&self) -> bool {
         crate::class_of(self).is_some_and(|c| c.id == sre::id!(vtables::BSGeometryListCullingProcess_vtable::ID))
-            && shadow_scene_node(0).and_then(ShadowSceneNode::sun_shadow_light).is_some_and(|sun| core::ptr::eq(sun.lightCamera, self.camera))
+            && shadow_scene_node(0).and_then(ShadowSceneNode::sun_shadow_light).is_some_and(|sun| core::ptr::eq(sun.lightCamera(), self.camera))
     }
 }
 
@@ -826,11 +837,13 @@ pub trait ShadowSceneNodeExt {
 
 impl ShadowSceneNodeExt for ShadowSceneNode {
     fn lights(&self) -> &[Option<&BSLight>] {
-        unsafe { ptr_slice(self.lights.data, self.lights.size) }
+        let lights = self.lights_raw();
+        unsafe { ptr_slice(lights.data, lights.size) }
     }
 
     fn shadow_lights(&self) -> &[Option<&BSShadowLight>] {
-        unsafe { ptr_slice(self.shadowLights.data, self.shadowLights.size) }
+        let lights = self.shadowLights();
+        unsafe { ptr_slice(lights.data, lights.size) }
     }
 }
 
@@ -963,14 +976,16 @@ pub trait NiPointLightExt {
 
 impl NiPointLightExt for NiPointLight {
     fn values(&self) -> LightValues {
-        LightValues { color: [self.diffuse.r, self.diffuse.g, self.diffuse.b], fade: self.fade, radius: self.radius.x }
+        let (diffuse, radius) = (self.diffuse(), self.radius());
+        LightValues { color: [diffuse.r, diffuse.g, diffuse.b], fade: self.fade(), radius: radius.x }
     }
 
     #[allow(clippy::cast_possible_truncation, clippy::cast_sign_loss)]
     fn set_values(&self, values: LightValues) {
-        let [r, g, b] = values.color;
-        for (field, value) in [(core::ptr::from_ref(&self.diffuse.r).cast_mut(), r), (core::ptr::from_ref(&self.diffuse.g).cast_mut(), g), (core::ptr::from_ref(&self.diffuse.b).cast_mut(), b), (core::ptr::from_ref(&self.radius.x).cast_mut(), values.radius), (core::ptr::from_ref(&self.radius.y).cast_mut(), values.radius), (core::ptr::from_ref(&self.radius.z).cast_mut(), values.radius), (core::ptr::from_ref(&self.fade).cast_mut(), values.fade)] {
-            unsafe { field.write_volatile(value) };
+        unsafe {
+            self.diffuse_ptr().cast::<[f32; 3]>().write_volatile(values.color);
+            self.radius_ptr().cast::<[f32; 3]>().write_volatile([values.radius; 3]);
+            self.fade_ptr().write_volatile(values.fade);
         }
         sre::apply_light_attenuation_settings(self, values.radius.max(0.0) as u32);
     }

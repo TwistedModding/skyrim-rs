@@ -199,7 +199,7 @@ impl crate::BGSArtObjectCloneTask {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(16890, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x38)) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(16890, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BGSArtObjectCloneTask:BSResource::IEntryDB::PostFlushNotify", 0x38))) } }
     /// `BGSArtObjectCloneTask::dtor` (decompiler signature, tier high; ledger layout_inference evidence, name high; id 16878, rva 0x25d170).
     /// `undefined dtor(BGSArtObjectCloneTask * this)`
     ///
@@ -1461,7 +1461,7 @@ impl crate::BGSQueuedGrassModelHandles {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(15406, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x38)) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(15406, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BGSQueuedGrassModelHandles:BSResource::IEntryDB::PostFlushNotify", 0x38))) } }
     /// `BGSQueuedGrassModelHandles::ctor` (decompiler signature, tier high; ledger layout_inference evidence, name high; id 15368, rva 0x206560).
     /// `BGSQueuedGrassModelHandles * ctor(BGSQueuedGrassModelHandles * this)`
     ///

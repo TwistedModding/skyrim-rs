@@ -46,7 +46,7 @@ fn slot(geometry: usize) -> usize {
 /// The cascade of a sun map accumulator, `None` for every other accumulator.
 fn cascade(accumulator: *mut BSShaderAccumulator) -> Option<u32> {
     let a = unsafe { accumulator.as_ref()? };
-    (a.renderMode == CASCADE_MODE && a.isCascadeAccumulator != 0).then_some(a.cascadeIndex)
+    (a.renderMode() == CASCADE_MODE && a.isCascadeAccumulator() != 0).then_some(a.cascadeIndex())
 }
 
 /// Remembers that `accumulator`'s slot 43 call for `geometry` returned no pass; only the first

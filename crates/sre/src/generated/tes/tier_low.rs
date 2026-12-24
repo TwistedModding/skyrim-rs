@@ -197,7 +197,7 @@ impl crate::TESAmmo {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bgs_keyword_form_vfunc_5(&self, param_1: u64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(17237, (*const Self, u64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(0xF8), param_1, param_2, param_3) } }
+    pub unsafe fn bgs_keyword_form_vfunc_5(&self, param_1: u64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(17237, (*const Self, u64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("TESAmmo:BGSKeywordForm", 0xF8)), param_1, param_2, param_3) } }
     /// `TESAmmo::LoadGame` (decompiler signature, tier low; ledger slot_propagation evidence, name medium; id 17239, rva 0x269300).
     /// `undefined LoadGame(TESAmmo * this, longlong param_1)`
     ///

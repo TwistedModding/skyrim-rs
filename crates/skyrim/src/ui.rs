@@ -52,19 +52,23 @@ type MovieHitTest = unsafe extern "C" fn(this: *mut GFxMovieView, x: f32, y: f32
 /// carries it as a global and the generator emits no vtable for it.
 const MOVIE_VIEW_VTABLE: u64 = 242_614;
 
-/// The engine's own `IMenu` vtable, whose slots a mod's menu forwards to.
-struct MenuVtable([*const c_void; 9]);
+/// `IMenu`'s slots with the two Skyrim VR adds: one stores a number in the menu, one resets its movie when it is shown.
+const MENU_SLOTS: usize = 11;
+
+/// The engine's own `IMenu` vtable, whose slots a mod's menu forwards to. VR's two are null elsewhere.
+struct MenuVtable([*const c_void; MENU_SLOTS]);
 
 unsafe impl Send for MenuVtable {}
 unsafe impl Sync for MenuVtable {}
 
-fn engine_menu_vtable() -> &'static [*const c_void; 9] {
+fn engine_menu_vtable() -> &'static [*const c_void; MENU_SLOTS] {
     static VTABLE: OnceLock<MenuVtable> = OnceLock::new();
     &VTABLE
         .get_or_init(|| {
             sre::fixed_slots!("IMenu", 0x0, 0, 1, 2, 3, 4, 5, 6, 7, 8);
-            let base = crate::reloc().address(sre::id!(vtables::IMenu_vtable::ID)).expect("IMenu vtable id") as *const [*const c_void; 9];
-            MenuVtable(unsafe { *base })
+            let base = crate::reloc().address(sre::id!(vtables::IMenu_vtable::ID)).expect("IMenu vtable id") as *const *const c_void;
+            let slots = if crate::is_vr() { MENU_SLOTS } else { 9 };
+            MenuVtable(core::array::from_fn(|i| if i < slots { unsafe { *base.add(i) } } else { core::ptr::null() }))
         })
         .0
 }
@@ -240,14 +244,14 @@ impl MenuManagerExt for EventSourceHolder_MenuOpenClose {
 
 /// What the generated race menu leaves raw: its camera.
 pub trait RaceSexMenuExt {
-    /// The menu's camera, embedded at +0xe8 (RE `camera.md`, `RaceSexCamera`); its root is the
-    /// node the menu eases between the body and face shots.
-    fn camera(&self) -> &RaceSexCamera;
+    /// The menu's camera, embedded in it (RE `camera.md`, `RaceSexCamera`); its root is the node the
+    /// menu eases between the body and face shots. `None` on Skyrim VR, whose menu has none.
+    fn camera(&self) -> Option<&RaceSexCamera>;
 }
 
 impl RaceSexMenuExt for RaceSexMenu {
-    fn camera(&self) -> &RaceSexCamera {
-        unsafe { &*(&raw const self.m_RaceSexCamera_E8).cast::<RaceSexCamera>() }
+    fn camera(&self) -> Option<&RaceSexCamera> {
+        sre::optional_member_offset!("RaceSexMenu.m_RaceSexCamera_E8").map(|at| unsafe { &*core::ptr::from_ref(self).byte_add(at).cast() })
     }
 }
 
@@ -287,7 +291,7 @@ impl MenuBase {
         self.0.flags = flags.0;
     }
 
-    /// The input context pushed while the menu is open; 0x13 is none.
+    /// The input context pushed while the menu is open, none by default (`InputContextEnum::to_engine`).
     pub fn set_input_context(&mut self, context: u32) {
         self.0.inputContext = context;
     }
@@ -354,10 +358,19 @@ pub trait Menu: Sized + 'static {
     }
 }
 
+/// `IMenu`'s members past +0x30, which only Skyrim VR's has.
+#[repr(C)]
+struct VrMenu {
+    number: i32,
+    flag: bool,
+    name: sre::BSFixedString,
+}
+
 #[repr(C)]
 struct MenuObject<M: Menu> {
     base: IMenu,
-    vtable: [*const c_void; 9],
+    vr: MaybeUninit<VrMenu>,
+    vtable: [*const c_void; MENU_SLOTS],
     menu: MaybeUninit<M>,
 }
 
@@ -379,11 +392,13 @@ unsafe extern "C" fn create_menu<M: Menu>() -> *mut IMenu {
             depth: 3,
             unknown_19: [0; 3],
             flags: 0,
-            inputContext: 0x13,
+            inputContext: sre::InputContextEnum::none.to_engine().expect("every runtime has the value for no context"),
             field_24: 0,
             fxDelegate: core::ptr::null_mut(),
             __engine: sre::Engine::new(),
         },
+        // As VR's own constructor leaves them; its destructor releases the name.
+        vr: if crate::is_vr() { MaybeUninit::new(VrMenu { number: -1, flag: true, name: BSFixedString::new("N/A").into_raw() }) } else { MaybeUninit::uninit() },
         vtable: [
             menu_dtor::<M> as IMenu_vtable_vdtor as *const c_void,
             engine[vtables::IMenu_vtable::SLOT_Accept],
@@ -394,6 +409,8 @@ unsafe extern "C" fn create_menu<M: Menu>() -> *mut IMenu {
             menu_display::<M> as IMenu_vtable_PostDisplay as *const c_void,
             engine[vtables::IMenu_vtable::SLOT_PreDisplay],
             menu_refresh_platform as IMenu_vtable_RefreshPlatform as *const c_void,
+            engine[9],
+            engine[10],
         ],
         menu: MaybeUninit::uninit(),
     });

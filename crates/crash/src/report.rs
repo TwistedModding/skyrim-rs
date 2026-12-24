@@ -72,7 +72,7 @@ fn header(w: &mut dyn Write, ctx: &Context<'_>, paths: Option<(&[u16], &[u16])>)
     let [major, minor, build, store] = skse::runtime::unpack(rec.runtime);
     writeln!(w, "Skyrim Runtime Extender crash report")?;
     writeln!(w, "time {year:04}-{month:02}-{day:02} {hour:02}:{minute:02}:{second:02} local, uptime {}", Uptime(rec.uptime_ms))?;
-    writeln!(w, "game {major}.{minor}.{build}.{store}, SkyrimSE.exe at {:#x}", rec.exe_base)?;
+    writeln!(w, "game {major}.{minor}.{build}.{store}, {} at {:#x}", skse::runtime::exe_name(rec.runtime), rec.exe_base)?;
     writeln!(w, "reported by {}: {}", rec.installer(), rec.build())?;
     match Mode::from_u8(rec.symbols) {
         Mode::None => writeln!(w, "game symbols: none, the runtime is not 1.7.104 and its profile or Address Library is unusable")?,

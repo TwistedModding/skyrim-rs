@@ -897,7 +897,7 @@ impl crate::BSFaceGenDB__TRI__QueuedHandles {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self, param_1: u64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(26857, (*const Self, u64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(0x38), param_1, param_2, param_3) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self, param_1: u64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(26857, (*const Self, u64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BSFaceGenDB::TRI::QueuedHandles:BSResource::IEntryDB::PostFlushNotify", 0x38)), param_1, param_2, param_3) } }
     /// `BSFaceGenDB::TRI::QueuedHandles::dtor` (decompiler signature, tier low; ledger layout_inference evidence, name high; id 26851, rva 0x434760).
     /// `undefined dtor(QueuedHandles * this, undefined8 param_1, undefined8 param_2, longlong param_3)`
     ///
@@ -2048,7 +2048,7 @@ impl crate::BSImagespaceShaderISSAOCameraZ {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn get_shader_macros(&self, param_1: *mut u64) -> *mut u64 { unsafe { virtual_function!(self, 13, (*const Self, *mut u64) -> *mut u64)(core::ptr::from_ref(self), param_1) } }
+    pub unsafe fn get_shader_macros(&self, param_1: *mut u64) -> *mut u64 { unsafe { virtual_function!(self, "BSImagespaceShaderISSAOCameraZ", 0x0, 13, (*const Self, *mut u64) -> *mut u64)(core::ptr::from_ref(self), param_1) } }
 }
 
 impl crate::BSImagespaceShaderISSAOCameraZAndMipsCS {
@@ -2058,7 +2058,7 @@ impl crate::BSImagespaceShaderISSAOCameraZAndMipsCS {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn get_shader_macros(&self, param_1: *mut u64) -> *mut u64 { unsafe { virtual_function!(self, 13, (*const Self, *mut u64) -> *mut u64)(core::ptr::from_ref(self), param_1) } }
+    pub unsafe fn get_shader_macros(&self, param_1: *mut u64) -> *mut u64 { unsafe { virtual_function!(self, "BSImagespaceShaderISSAOCameraZAndMipsCS", 0x0, 13, (*const Self, *mut u64) -> *mut u64)(core::ptr::from_ref(self), param_1) } }
 }
 
 impl crate::BSImagespaceShaderISSAOCompositeFog {

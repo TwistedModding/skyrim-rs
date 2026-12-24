@@ -154,7 +154,7 @@ fn near3(a: [f32; 3], b: [f32; 3], tol: f32) -> bool {
 }
 
 fn is_hidden(node: &NiAVObject) -> bool {
-    node.flags & HIDDEN != 0
+    node.flags() & HIDDEN != 0
 }
 
 fn first_person(camera: &PlayerCamera) -> bool {
@@ -163,7 +163,7 @@ fn first_person(camera: &PlayerCamera) -> bool {
 
 /// The near plane a GPU camera snapshot was built with, from its unjittered projection.
 fn snapshot_near(entry: &sre::CameraMatrixEntry) -> f32 {
-    let p = floats::<16>(&entry.projectionUnjittered);
+    let p = floats::<16>(&entry.projectionUnjittered());
     -p[14] / p[10]
 }
 
@@ -186,7 +186,7 @@ unsafe extern "C" fn state_step(camera: *mut sre::TESCamera) {
     THIRD_ROOT.store(third.map_or(core::ptr::null_mut(), |r| core::ptr::from_ref::<NiAVObject>(r).cast_mut()), Ordering::Release);
     let fov = WORLD_FOV_TARGET.load(Ordering::Relaxed);
     if fov != 0 {
-        skyrim::store(&pc.worldFOV, f32::from_bits(fov));
+        unsafe { pc.worldFOV_ptr().write_volatile(f32::from_bits(fov)) };
     }
     let near = NEAR_PENDING.swap(0, Ordering::Relaxed);
     if near != 0 {
@@ -233,7 +233,7 @@ unsafe extern "C" fn cull(node: *mut sre::NiAVObject, culler: *mut sre::NiCullin
                     ADMITTED_SUN_WALK.fetch_add(1, Ordering::Relaxed);
                 }
                 if let Some(sun) = shadow_scene_node(0).and_then(sre::ShadowSceneNode::sun_shadow_light) {
-                    if core::ptr::eq(sun.lightCamera, c.camera) {
+                    if core::ptr::eq(sun.lightCamera(), c.camera) {
                         ADMITTED_LIGHT_CAMERA.fetch_add(1, Ordering::Relaxed);
                     } else if sun.owns_camera(c.camera) {
                         ADMITTED_CASCADE_CAMERA.fetch_add(1, Ordering::Relaxed);
@@ -255,8 +255,8 @@ unsafe extern "C" fn register_depth_geometry(accumulator: *mut sre::BSShaderAccu
         && let (Some(a), Some(g), Some(root)) = (unsafe { accumulator.as_ref() }, unsafe { geometry.cast::<NiAVObject>().as_ref() }, unsafe { THIRD_ROOT.load(Ordering::Acquire).as_ref() })
         && g.is_under(root, 24)
     {
-        match a.renderMode {
-            0xe if a.isCascadeAccumulator != 0 => CASCADE_REGISTRATIONS[usize::from(a.cascadeIndex != 0)].fetch_add(1, Ordering::Relaxed),
+        match a.renderMode() {
+            0xe if a.isCascadeAccumulator() != 0 => CASCADE_REGISTRATIONS[usize::from(a.cascadeIndex() != 0)].fetch_add(1, Ordering::Relaxed),
             0xe => FOCUS_REGISTRATIONS.fetch_add(1, Ordering::Relaxed),
             0xd | 0xf => LOCAL_REGISTRATIONS.fetch_add(1, Ordering::Relaxed),
             _ => PREPASS_REGISTRATIONS.fetch_add(1, Ordering::Relaxed),
@@ -270,7 +270,7 @@ unsafe extern "C" fn replay(culler: *mut sre::BSCullingProcess, objects: *mut sr
     if skip_hidden
         && SHADOW.load(Ordering::Relaxed)
         && FIRST_PERSON.load(Ordering::Relaxed)
-        && shadow_scene_node(0).and_then(sre::ShadowSceneNode::sun_shadow_light).is_some_and(|sun| core::ptr::eq(sun.lightCamera, camera) || sun.owns_camera(camera))
+        && shadow_scene_node(0).and_then(sre::ShadowSceneNode::sun_shadow_light).is_some_and(|sun| core::ptr::eq(sun.lightCamera(), camera) || sun.owns_camera(camera))
     {
         REPLAYS.fetch_add(1, Ordering::Relaxed);
         if REPLAY_EXCEPTION.load(Ordering::Relaxed) {
@@ -319,7 +319,7 @@ type Check = (&'static str, Result<String, String>);
 
 /// `[left, right, top, bottom, near, far]`; right is tan(fov / 2), top right times the aspect.
 fn frustum(camera: &NiCamera) -> [f32; 6] {
-    [camera.frustumLeft, camera.frustumRight, camera.frustumTop, camera.frustumBottom, camera.frustumNear, camera.frustumFar]
+    [camera.frustumLeft(), camera.frustumRight(), camera.frustumTop(), camera.frustumBottom(), camera.frustumNear(), camera.frustumFar()]
 }
 
 fn check(ok: bool, detail: String) -> Result<String, String> {
@@ -330,7 +330,7 @@ fn placement_checks(expected: [f32; 3]) -> Vec<Check> {
     let written = load3(&WRITTEN_POS);
     let root = PlayerCamera::singleton().and_then(|c| c.camera_root()).map(|r| r.world_transform().translation);
     let frame = sre::get_main_camera().map(|c| c.world_transform().translation);
-    let cached = PlayerCamera::singleton().map(|c| floats::<3>(&c.cachedPosition));
+    let cached = PlayerCamera::singleton().map(|c| floats::<3>(&c.cachedPosition()));
     vec![
         ("steps", check(STEPS.load(Ordering::Relaxed) > 0, format!("{} state steps", STEPS.load(Ordering::Relaxed)))),
         ("written", check(near3(written, expected, 0.5), format!("written {written:?} expected {expected:?}"))),
@@ -363,8 +363,8 @@ fn report(label: &str) {
         }
         "fov" => {
             let pc = PlayerCamera::singleton();
-            let world = pc.map_or(0.0, |c| c.worldFOV);
-            let frame = sre::get_main_camera().map(|c| (frustum(c), c.lodAdjust));
+            let world = pc.map_or(0.0, PlayerCamera::worldFOV);
+            let frame = sre::get_main_camera().map(|c| (frustum(c), c.lodAdjust()));
             let hands = sre::g_first_person_camera().map(frustum);
             let offset = skyrim::camera::fov_offset();
             let expected_world = ((WORLD_FOV + offset).to_radians() / 2.0).tan();
@@ -377,17 +377,17 @@ fn report(label: &str) {
             checks.push(("first_person", check(pc.is_some_and(first_person), format!("state {:?}", pc.and_then(PlayerCamera::state)))));
             checks.push(("hands_sites", check(HANDS_CALLS.load(Ordering::Relaxed) >= 2, format!("{} projection calls, fov argument {seen}, hands copy {copy}", HANDS_CALLS.load(Ordering::Relaxed)))));
             checks.push(("hands_frustum", check(hands.is_some_and(|f| (f[1] - expected_hands).abs() < 0.001 && (f[4] - 5.0).abs() < 0.01), format!("hands frustum {hands:?} expected right {expected_hands:.4}"))));
-            checks.push(("hands_copy", check((copy - seen).abs() < 0.01 && (copy - pc.map_or(0.0, |c| c.firstPersonFOV)).abs() < 0.01, format!("firstPersonFOV {:?} copy {copy} seen at the sites {seen}", pc.map(|c| c.firstPersonFOV)))));
+            checks.push(("hands_copy", check((copy - seen).abs() < 0.01 && (copy - pc.map_or(0.0, PlayerCamera::firstPersonFOV)).abs() < 0.01, format!("firstPersonFOV {:?} copy {copy} seen at the sites {seen}", pc.map(PlayerCamera::firstPersonFOV)))));
             format!("camera-demo fov: world {world} frame right {:.4} hands right {:.4}", frame.map_or(0.0, |f| f.0[1]), hands.map_or(0.0, |f| f[1]))
         }
         "near5" | "near15" => {
             let expected = if label == "near5" { 5.0 } else { 15.0 };
             let setting = skyrim::render::near_distance();
-            let frame = sre::get_main_camera().map(|c| (frustum(c), c.maxFarNearRatio));
+            let frame = sre::get_main_camera().map(|c| (frustum(c), c.maxFarNearRatio()));
             let shift = skyrim::render::depth_shift_near();
             let graph = sre::g_scene_graph().map_or(0.0, sre::SceneGraph::get_near_distance);
             let gpu: Vec<f32> = skyrim::render::camera_entries().iter().filter(|e| sre::get_main_camera().is_some_and(|c| core::ptr::eq(c, e.camera))).map(snapshot_near).collect();
-            let cascades = shadow_scene_node(0).and_then(sre::ShadowSceneNode::sun_shadow_light).map(|s| (floats::<3>(&s.cascadeNear), floats::<3>(&s.cascadeFar)));
+            let cascades = shadow_scene_node(0).and_then(sre::ShadowSceneNode::sun_shadow_light).map(|s| (floats::<3>(&s.cascadeNear()), floats::<3>(&s.cascadeFar())));
             let far = frame.map_or(0.0, |f| f.0[5]);
             checks.push(("setting", check((setting - expected).abs() < 0.01, format!("fNearDistance {setting}"))));
             checks.push(("frame_near", check(frame.is_some_and(|(f, r)| (f[4] - expected).abs() < 0.01 && (r - f[5] / expected).abs() < 1.0), format!("frame frustum {:?} far/near {:?}", frame.map(|f| f.0), frame.map(|f| f.1)))));
@@ -401,11 +401,11 @@ fn report(label: &str) {
             let root = unsafe { THIRD_ROOT.load(Ordering::Acquire).as_ref() };
             let skins: Vec<(u32, Option<u32>)> = root
                 .and_then(NiAVObjectExt::cast::<NiNode>)
-                .map(|n| n.children().iter().flatten().filter_map(|c| c.cast::<BSGeometry>()).filter_map(|g| unsafe { g.shaderProperty.as_ref() }).map(|p| (p.lastRenderPassState, p.receiver_mask())).collect())
+                .map(|n| n.children().iter().flatten().filter_map(|c| c.cast::<BSGeometry>()).filter_map(|g| unsafe { g.shaderProperty().as_ref() }).map(|p| (p.lastRenderPassState, p.receiver_mask())).collect())
                 .unwrap_or_default();
             let cascades = [CASCADE_REGISTRATIONS[0].load(Ordering::Relaxed), CASCADE_REGISTRATIONS[1].load(Ordering::Relaxed)];
             checks.push(("first_person", check(pc.is_some_and(first_person), format!("state {:?}", pc.and_then(PlayerCamera::state)))));
-            checks.push(("root_hidden", check(root.is_some_and(is_hidden), format!("third-person root {:?} flags {:#x?}", root.map(core::ptr::from_ref), root.map(|r| r.flags)))));
+            checks.push(("root_hidden", check(root.is_some_and(is_hidden), format!("third-person root {:?} flags {:#x?}", root.map(core::ptr::from_ref), root.map(sre::NiAVObject::flags)))));
             checks.push(("admitted", check(ADMITTED.load(Ordering::Relaxed) > 0, format!("hidden root admitted {} times to shadow cullers: {} by the sun's list walk, {} with the sun's light camera, {} with a cascade camera", ADMITTED.load(Ordering::Relaxed), ADMITTED_SUN_WALK.load(Ordering::Relaxed), ADMITTED_LIGHT_CAMERA.load(Ordering::Relaxed), ADMITTED_CASCADE_CAMERA.load(Ordering::Relaxed)))));
             checks.push(("main_view", check(BODY_SHOWN_TO_CAMERA.load(Ordering::Relaxed) == 0 && PREPASS_REGISTRATIONS.load(Ordering::Relaxed) == 0, format!("root shown to other cameras {} times, body skins in the depth pre-pass {}", BODY_SHOWN_TO_CAMERA.load(Ordering::Relaxed), PREPASS_REGISTRATIONS.load(Ordering::Relaxed)))));
             checks.push(("cascades", check(cascades[0] > 0 && cascades[1] > 0, format!("body skins registered into cascade 0 {} and cascade 1 {} times, focus {}, local {}; replays {} ({} with the skip lifted, exception {})", cascades[0], cascades[1], FOCUS_REGISTRATIONS.load(Ordering::Relaxed), LOCAL_REGISTRATIONS.load(Ordering::Relaxed), REPLAYS.load(Ordering::Relaxed), REPLAYS_UNSKIPPED.load(Ordering::Relaxed), REPLAY_EXCEPTION.load(Ordering::Relaxed)))));

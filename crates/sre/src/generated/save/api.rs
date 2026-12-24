@@ -343,6 +343,22 @@ impl crate::BGSSaveLoadGame {
     pub fn previousChangeFlags_ptr(&self) -> *mut [u8; 8] { Self::__member_previousChangeFlags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_savedFiles(this: *const Self) -> *mut crate::BSTArray { unsafe { member!(this, "BGSSaveLoadGame.savedFiles", 0x0, crate::BSTArray) } }
+    /// `BGSSaveLoadGame::savedFiles`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn savedFiles(&self) -> &crate::BSTArray { unsafe { &*Self::__member_savedFiles(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn savedFiles_ptr(&self) -> *mut crate::BSTArray { Self::__member_savedFiles(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_savedLightFiles(this: *const Self) -> *mut crate::BSTArray { unsafe { member!(this, "BGSSaveLoadGame.savedLightFiles", 0x18, crate::BSTArray) } }
+    /// `BGSSaveLoadGame::savedLightFiles`, at +0x18 on 1.7.104.
+    #[inline]
+    pub fn savedLightFiles(&self) -> &crate::BSTArray { unsafe { &*Self::__member_savedLightFiles(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn savedLightFiles_ptr(&self) -> *mut crate::BSTArray { Self::__member_savedLightFiles(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_stateFlags(this: *const Self) -> *mut u32 { unsafe { member!(this, "BGSSaveLoadGame.stateFlags", 0x340, u32) } }
     /// `BGSSaveLoadGame::stateFlags`, at +0x340 on 1.7.104.
     #[inline]
@@ -681,6 +697,26 @@ impl crate::BGSSaveLoadManager__Thread {
     pub fn set_busy(&mut self, value: u8) { unsafe { Self::__member_busy(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn busy_ptr(&self) -> *mut u8 { Self::__member_busy(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_event(this: *const Self) -> *mut [u8; 8] { unsafe { member!(this, "BGSSaveLoadManager::Thread.event", 0x58, [u8; 8]) } }
+    /// `BGSSaveLoadManager::Thread::event`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn event(&self) -> [u8; 8] { unsafe { Self::__member_event(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_event(&mut self, value: [u8; 8]) { unsafe { Self::__member_event(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn event_ptr(&self) -> *mut [u8; 8] { Self::__member_event(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_48(this: *const Self) -> *mut u8 { unsafe { member!(this, "BGSSaveLoadManager::Thread.field_48", 0x48, u8) } }
+    /// `BGSSaveLoadManager::Thread::field_48`, at +0x48 on 1.7.104.
+    #[inline]
+    pub fn field_48(&self) -> u8 { unsafe { Self::__member_field_48(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_48(&mut self, value: u8) { unsafe { Self::__member_field_48(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_48_ptr(&self) -> *mut u8 { Self::__member_field_48(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_paused(this: *const Self) -> *mut u32 { unsafe { member!(this, "BGSSaveLoadManager::Thread.paused", 0x54, u32) } }

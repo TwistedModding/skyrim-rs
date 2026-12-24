@@ -13,6 +13,7 @@
 use core::ffi::CStr;
 use std::ffi::CString;
 
+use sre::raw::fns;
 use sre::{Actor, BGSArtObject, BGSKeyword, BGSListForm, BGSLocation, BGSSoundCategory, Character, EffectSetting, FormType, PlayerCharacter, TESClass, TESDataHandler, TESEffectShader, TESFile, TESForm, TESFurniture, TESGlobal, TESNPC, TESObjectCELL, TESObjectLIGH, TESObjectREFR, TESObjectWEAP, TESQuest, TESRace, TESWeather, TESWorldSpace, VMTypeID};
 
 use crate::ptr_slice;
@@ -149,10 +150,18 @@ pub trait TESDataHandlerExt {
     fn files(&self) -> impl Iterator<Item = &TESFile>;
     /// The regular loaded files; the index is each file's compile index.
     fn compiled_files(&self) -> &[Option<&TESFile>];
-    /// The loaded light files; the index is each file's light index.
+    /// The loaded light files; the index is each file's light index. None on Skyrim VR, which predates them.
     fn light_files(&self) -> &[Option<&TESFile>];
     /// A file by name through `TESDataHandler::GetFile` (id 13731), case-insensitive.
     fn file(&self, name: &str) -> Option<&TESFile>;
+}
+
+/// Skyrim VR counts the loaded files here and holds them in the handler itself, 255 of them, from [`VR_FILES`] on.
+const VR_FILE_COUNT: usize = 0xD70;
+const VR_FILES: usize = 0xD78;
+
+fn file_array(handler: &TESDataHandler, offset: Option<usize>) -> Option<&sre::BSTArray> {
+    offset.map(|at| unsafe { &*core::ptr::from_ref(handler).byte_add(at).cast() })
 }
 
 impl TESDataHandlerExt for TESDataHandler {
@@ -173,12 +182,15 @@ impl TESDataHandlerExt for TESDataHandler {
     }
 
     fn compiled_files(&self) -> &[Option<&TESFile>] {
-        let files = &self.compiledFiles;
-        unsafe { ptr_slice(files.data, files.size) }
+        let (files, count) = match file_array(self, sre::optional_member_offset!("TESDataHandler.compiledFiles")) {
+            Some(files) => (files.data.cast_const(), files.size),
+            None => unsafe { (core::ptr::from_ref(self).byte_add(VR_FILES).cast(), core::ptr::from_ref(self).byte_add(VR_FILE_COUNT).cast::<u32>().read()) },
+        };
+        unsafe { ptr_slice(files, count) }
     }
 
     fn light_files(&self) -> &[Option<&TESFile>] {
-        unsafe { ptr_slice(self.lightFiles.data, self.lightFiles.size) }
+        file_array(self, sre::optional_member_offset!("TESDataHandler.lightFiles")).map_or(&[], |files| unsafe { ptr_slice(files.data, files.size) })
     }
 
     fn file(&self, name: &str) -> Option<&TESFile> {
@@ -214,8 +226,11 @@ impl TESFileExt for TESFile {
         if self.compileIndex == 0xFF {
             return None;
         }
+        let Some(resolve) = (unsafe { crate::engine_fn_but_vr::<fns::TESFile__ResolveFormID_fn>(fns::TESFile__ResolveFormID) }) else {
+            return Some(u32::from(self.compileIndex) << 24 | local_form_id(local));
+        };
         let mut id = local;
-        unsafe { self.resolve_form_id(&raw mut id) };
+        unsafe { resolve(self, &raw mut id) };
         Some(id)
     }
 }

@@ -2930,16 +2930,21 @@ pub struct Pathing {
     pub __field_68: [u8; 8],
     unknown_70: [u8; 12],
     /// +0x7C `undefined4`, ctor store
-    pub field_7C: u32,
+    #[doc(hidden)]
+    pub __field_7C: [u8; 4],
     /// +0x80 `undefined4`, ctor store
-    pub field_80: u32,
+    #[doc(hidden)]
+    pub __field_80: [u8; 4],
     /// +0x84 `undefined4`, ctor store
-    pub field_84: u32,
+    #[doc(hidden)]
+    pub __field_84: [u8; 4],
     /// +0x88 `undefined8`, ctor store
-    pub field_88: u64,
+    #[doc(hidden)]
+    pub __field_88: [u8; 8],
     unknown_90: [u8; 8],
     /// +0x98 `undefined8`, ctor store
-    pub field_98: u64,
+    #[doc(hidden)]
+    pub __field_98: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -2950,11 +2955,11 @@ const _: () = assert!(core::mem::offset_of!(Pathing, field_14) == 0x14);
 const _: () = assert!(core::mem::offset_of!(Pathing, __vftable_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(Pathing, __vftable_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(Pathing, __field_68) == 0x68);
-const _: () = assert!(core::mem::offset_of!(Pathing, field_7C) == 0x7C);
-const _: () = assert!(core::mem::offset_of!(Pathing, field_80) == 0x80);
-const _: () = assert!(core::mem::offset_of!(Pathing, field_84) == 0x84);
-const _: () = assert!(core::mem::offset_of!(Pathing, field_88) == 0x88);
-const _: () = assert!(core::mem::offset_of!(Pathing, field_98) == 0x98);
+const _: () = assert!(core::mem::offset_of!(Pathing, __field_7C) == 0x7C);
+const _: () = assert!(core::mem::offset_of!(Pathing, __field_80) == 0x80);
+const _: () = assert!(core::mem::offset_of!(Pathing, __field_84) == 0x84);
+const _: () = assert!(core::mem::offset_of!(Pathing, __field_88) == 0x88);
+const _: () = assert!(core::mem::offset_of!(Pathing, __field_98) == 0x98);
 
 /// `PathingCell`: size 0x18 (exact, low); primary base `BSPathingCell`.
 /// Evidence: runtime: 0x18 at 5 allocation sites; agrees with the static allocation sites.

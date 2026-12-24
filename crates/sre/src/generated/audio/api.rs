@@ -651,7 +651,17 @@ impl crate::BSAudioManager {
     ///
     /// Semantic field, audio pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn thread(&self) -> Option<&crate::BSAudioManagerThread> { unsafe { { self.thread }.as_ref() } }
+    pub fn thread(&self) -> Option<&crate::BSAudioManagerThread> { unsafe { Self::__member_thread(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_asyncReadThreshold(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSAudioManager.asyncReadThreshold", 0x174, u32) } }
+    /// `BSAudioManager::asyncReadThreshold`, at +0x174 on 1.7.104.
+    #[inline]
+    pub fn asyncReadThreshold(&self) -> u32 { unsafe { Self::__member_asyncReadThreshold(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_asyncReadThreshold(&mut self, value: u32) { unsafe { Self::__member_asyncReadThreshold(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn asyncReadThreshold_ptr(&self) -> *mut u32 { Self::__member_asyncReadThreshold(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_cacheCount(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSAudioManager.cacheCount", 0xF0, u32) } }
@@ -744,6 +754,16 @@ impl crate::BSAudioManager {
     pub fn settings_ptr(&self) -> *mut [u8; 88] { Self::__member_settings(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_thread(this: *const Self) -> *mut *mut crate::BSAudioManagerThread { unsafe { member!(this, "BSAudioManager.thread", 0xF8, *mut crate::BSAudioManagerThread) } }
+    /// `BSAudioManager::thread`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn thread_field(&self) -> *mut crate::BSAudioManagerThread { unsafe { Self::__member_thread(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_thread(&mut self, value: *mut crate::BSAudioManagerThread) { unsafe { Self::__member_thread(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn thread_ptr(&self) -> *mut *mut crate::BSAudioManagerThread { Self::__member_thread(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_threadId(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSAudioManager.threadId", 0xF4, u32) } }
     /// `BSAudioManager::threadId`, at +0xF4 on 1.7.104.
     #[inline]
@@ -763,6 +783,26 @@ impl crate::BSAudioManagerThread {
     pub fn run(&self) -> u32 { unsafe { virtual_function!(self, 1, (*const Self) -> u32)(core::ptr::from_ref(self)) } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_ackSemaphore(this: *const Self) -> *mut [u8; 8] { unsafe { member!(this, "BSAudioManagerThread.ackSemaphore", 0x58, [u8; 8]) } }
+    /// `BSAudioManagerThread::ackSemaphore`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn ackSemaphore(&self) -> [u8; 8] { unsafe { Self::__member_ackSemaphore(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_ackSemaphore(&mut self, value: [u8; 8]) { unsafe { Self::__member_ackSemaphore(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn ackSemaphore_ptr(&self) -> *mut [u8; 8] { Self::__member_ackSemaphore(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_48(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSAudioManagerThread.field_48", 0x48, u8) } }
+    /// `BSAudioManagerThread::field_48`, at +0x48 on 1.7.104.
+    #[inline]
+    pub fn field_48(&self) -> u8 { unsafe { Self::__member_field_48(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_48(&mut self, value: u8) { unsafe { Self::__member_field_48(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_48_ptr(&self) -> *mut u8 { Self::__member_field_48(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_parked(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSAudioManagerThread.parked", 0x61, u8) } }
     /// `BSAudioManagerThread::parked`, at +0x61 on 1.7.104.
     #[inline]
@@ -773,6 +813,16 @@ impl crate::BSAudioManagerThread {
     pub fn parked_ptr(&self) -> *mut u8 { Self::__member_parked(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_resumeSemaphore(this: *const Self) -> *mut [u8; 8] { unsafe { member!(this, "BSAudioManagerThread.resumeSemaphore", 0x50, [u8; 8]) } }
+    /// `BSAudioManagerThread::resumeSemaphore`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn resumeSemaphore(&self) -> [u8; 8] { unsafe { Self::__member_resumeSemaphore(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_resumeSemaphore(&mut self, value: [u8; 8]) { unsafe { Self::__member_resumeSemaphore(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn resumeSemaphore_ptr(&self) -> *mut [u8; 8] { Self::__member_resumeSemaphore(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_sleepMs(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSAudioManagerThread.sleepMs", 0x64, u32) } }
     /// `BSAudioManagerThread::sleepMs`, at +0x64 on 1.7.104.
     #[inline]
@@ -781,6 +831,16 @@ impl crate::BSAudioManagerThread {
     pub fn set_sleepMs(&mut self, value: u32) { unsafe { Self::__member_sleepMs(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn sleepMs_ptr(&self) -> *mut u32 { Self::__member_sleepMs(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_stopRequested(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSAudioManagerThread.stopRequested", 0x60, u8) } }
+    /// `BSAudioManagerThread::stopRequested`, at +0x60 on 1.7.104.
+    #[inline]
+    pub fn stopRequested(&self) -> u8 { unsafe { Self::__member_stopRequested(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_stopRequested(&mut self, value: u8) { unsafe { Self::__member_stopRequested(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn stopRequested_ptr(&self) -> *mut u8 { Self::__member_stopRequested(core::ptr::from_ref(self)) }
 }
 
 impl crate::BSIMusicTrack {

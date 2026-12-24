@@ -111,19 +111,26 @@ impl Event for SaveLoadEvent {
 
 pub trait BGSSaveLoadGameExt {
     /// The regular plugins of the save last read, by their saved index; `None` for one this
-    /// session does not have.
+    /// session does not have. Empty on Skyrim VR, which keeps the indices only.
     fn saved_files(&self) -> &[Option<&TESFile>];
-    /// The light plugins of the save last read, by their saved light index.
+    /// The light plugins of the save last read, by their saved light index. Empty on Skyrim VR.
     fn saved_light_files(&self) -> &[Option<&TESFile>];
+}
+
+fn files_at(game: &BGSSaveLoadGame, offset: Option<usize>) -> &[Option<&TESFile>] {
+    offset.map_or(&[], |at| unsafe {
+        let files = &*core::ptr::from_ref(game).byte_add(at).cast::<sre::BSTArray>();
+        ptr_slice(files.data, files.size)
+    })
 }
 
 impl BGSSaveLoadGameExt for BGSSaveLoadGame {
     fn saved_files(&self) -> &[Option<&TESFile>] {
-        unsafe { ptr_slice(self.savedFiles.data, self.savedFiles.size) }
+        files_at(self, sre::optional_member_offset!("BGSSaveLoadGame.savedFiles"))
     }
 
     fn saved_light_files(&self) -> &[Option<&TESFile>] {
-        unsafe { ptr_slice(self.savedLightFiles.data, self.savedLightFiles.size) }
+        files_at(self, sre::optional_member_offset!("BGSSaveLoadGame.savedLightFiles"))
     }
 }
 
@@ -135,7 +142,13 @@ pub fn remap_form_id(saved: u32) -> Option<u32> {
     if saved >> 24 == 0xFF {
         return Some(saved);
     }
-    let current = unsafe { BGSSaveLoadGame::singleton()?.remap_saved_form_id(saved) };
+    let game = BGSSaveLoadGame::singleton()?;
+    let Some(remap) = (unsafe { crate::engine_fn_but_vr::<unsafe extern "C" fn(*const BGSSaveLoadGame, u32) -> u32>(fns::BGSSaveLoadGame__RemapSavedFormID) }) else {
+        // VR's record opens with a map of 255 bytes from a saved load index to this session's, 0xFF for none.
+        let current = unsafe { *core::ptr::from_ref(game).cast::<u8>().add((saved >> 24) as usize) };
+        return (current != 0xFF).then_some(u32::from(current) << 24 | saved & 0x00FF_FFFF);
+    };
+    let current = unsafe { remap(game, saved) };
     (current != 0).then_some(current)
 }
 

@@ -30,9 +30,15 @@ fn documents() -> io::Result<PathBuf> {
 }
 
 /// `<Documents>\My Games\Skyrim Special Edition\SKSE`, where the Steam SE and AE loaders write
-/// their logs, or `Skyrim Special Edition GOG` on GOG, where its loader writes them.
+/// their logs, or `Skyrim Special Edition GOG` on GOG and `Skyrim VR` on Skyrim VR, where theirs write them.
 pub fn dir(packed_runtime: u32) -> io::Result<PathBuf> {
-    let game = if crate::runtime::is_gog(packed_runtime) { "Skyrim Special Edition GOG" } else { "Skyrim Special Edition" };
+    let game = if crate::runtime::is_vr(packed_runtime) {
+        "Skyrim VR"
+    } else if crate::runtime::is_gog(packed_runtime) {
+        "Skyrim Special Edition GOG"
+    } else {
+        "Skyrim Special Edition"
+    };
     Ok(documents()?.join("My Games").join(game).join("SKSE"))
 }
 
@@ -86,6 +92,13 @@ mod tests {
         let bytes = unsafe { core::slice::from_raw_parts(at as *const u8, len) };
         *RAISED.lock().unwrap() = String::from_utf8_lossy(bytes).into_owned();
         EXCEPTION_CONTINUE_EXECUTION
+    }
+
+    #[test]
+    fn each_release_logs_in_its_own_user_folder() {
+        for (runtime, game) in [(0x0104_00F1, "Skyrim VR"), (0x0105_0610, "Skyrim Special Edition"), (0x0106_49B1, "Skyrim Special Edition GOG")] {
+            assert!(dir(runtime).unwrap().ends_with(format!("My Games\\{game}\\SKSE")));
+        }
     }
 
     #[test]

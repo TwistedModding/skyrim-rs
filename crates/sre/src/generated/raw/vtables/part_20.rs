@@ -7,6 +7,582 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vftable` at 0x1af0208, id 468077 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_dfdf237e9238_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vfunc_0` at 0x1337d80 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vfunc_1` at 0x133a270 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_dfdf237e9238_vtable {
+    pub const ID: u64 = 468077;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_>::vftable` at 0x1ae03e0, id 466994 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_e3273b6e2824_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_>::vfunc_0` at 0x12c97b0 (rtti, high); signature (low): `CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_> * vfunc_0(CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_49fbb219d9af7b4f36dd014c32901436>_>::vfunc_1` at 0x12cadf0 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_49fbb219d9af7b4f36dd014c32901436>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_>::vfunc_2` at 0x12ca0e0 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_>::vfunc_3` at 0x12cb7e0 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_49fbb219d9af7b4f36dd014c32901436>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_e3273b6e2824_vtable {
+    pub const ID: u64 = 466994;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_>::vftable` at 0x1ae0340, id 466980 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_dc813e3f4055_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_>::vfunc_0` at 0x12c97e0 (rtti, high); signature (low): `CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_> * vfunc_0(CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_5e73326145ba244a2320511712107396>_>::vfunc_1` at 0x12caf20 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_5e73326145ba244a2320511712107396>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_>::vfunc_2` at 0x12ca140 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_>::vfunc_3` at 0x12cb840 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_5e73326145ba244a2320511712107396>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_dc813e3f4055_vtable {
+    pub const ID: u64 = 466980;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vftable` at 0x1af0230, id 468082 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_e86d7d6680da_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vfunc_0` at 0x1338910 (rtti, high); signature (low): `CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * vfunc_0(CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vfunc_1` at 0x133a270 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vfunc_2` at 0x1339a50 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_>::vfunc_3` at 0x133b2c0 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_9a315ca27cd8bf429b1feb16fd219afa>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_e86d7d6680da_vtable {
+    pub const ID: u64 = 468082;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vftable` at 0x1adfd48, id 466872 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_942d5e3ca1c2_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vfunc_0` at 0x12c9990 (rtti, high); signature (low): `ICallableBase * vfunc_0(ICallableBase * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_942d5e3ca1c2_vtable {
+    pub const ID: u64 = 466872;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vftable` at 0x1adfd60, id 537011 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_48509bf8b2fe_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Collection>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vfunc_0` at 0x12c99f0 (rtti, high); signature (low): `ICopyableCallable * vfunc_0(ICopyableCallable * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_48509bf8b2fe_vtable {
+    pub const ID: u64 = 537011;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vftable` at 0x1ae02c8, id 466968 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_bb2f0e3efa95_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vfunc_0` at 0x12c93a0 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vfunc_1` at 0x12cb050 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_bb2f0e3efa95_vtable {
+    pub const ID: u64 = 466968;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vftable` at 0x1ae0368, id 466982 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_fe5f094cf305_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vfunc_0` at 0x12c93d0 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vfunc_1` at 0x12cb1a0 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_fe5f094cf305_vtable {
+    pub const ID: u64 = 466982;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vftable` at 0x1af0028, id 468058 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_abe103ec2179_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vfunc_0` at 0x1337db0 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vfunc_1` at 0x133a390 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_abe103ec2179_vtable {
+    pub const ID: u64 = 468058;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vftable` at 0x1ae02f0, id 466973 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_f1e8dffda57b_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vfunc_0` at 0x12c96f0 (rtti, high); signature (low): `CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * vfunc_0(CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vfunc_1` at 0x12cb050 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vfunc_2` at 0x12c9f60 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_>::vfunc_3` at 0x12cb660 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_19844420caa9a8145aec57e4c89aa2b4>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_f1e8dffda57b_vtable {
+    pub const ID: u64 = 466973;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vftable` at 0x1ae0390, id 466987 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_69ffae7780b6_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vfunc_0` at 0x12c9750 (rtti, high); signature (low): `CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * vfunc_0(CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vfunc_1` at 0x12cb1a0 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vfunc_2` at 0x12ca020 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_>::vfunc_3` at 0x12cb720 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_3cb0228eaac2ad1f4e92a8e48c5a3976>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_69ffae7780b6_vtable {
+    pub const ID: u64 = 466987;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vftable` at 0x1af0050, id 468063 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_17e0cd64dcb5_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vfunc_0` at 0x13389e0 (rtti, high); signature (low): `CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * vfunc_0(CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vfunc_1` at 0x133a390 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vfunc_2` at 0x1339c30 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_>::vfunc_3` at 0x133b440 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_ba75da216330e677d7d9aaf12f4e48d7>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_17e0cd64dcb5_vtable {
+    pub const ID: u64 = 468063;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vftable` at 0x1adfc78, id 466857 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_139c8240148b_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vfunc_0` at 0x12c99c0 (rtti, high); signature (low): `ICallableBase * vfunc_0(ICallableBase * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_139c8240148b_vtable {
+    pub const ID: u64 = 466857;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vftable` at 0x1adfc90, id 466860 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_00e76eb446aa_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::Content>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vfunc_0` at 0x12c9a20 (rtti, high); signature (low): `ICopyableCallable * vfunc_0(ICopyableCallable * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_00e76eb446aa_vtable {
+    pub const ID: u64 = 466860;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vftable` at 0x1ad1cb0, id 507107 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_89b64a249bf4_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vfunc_0` at 0x1282a60 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vfunc_1` at 0x1284290 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_89b64a249bf4_vtable {
+    pub const ID: u64 = 507107;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vftable` at 0x1ad1cd8, id 536863 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_2ebb09fce599_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vfunc_0` at 0x1283160 (rtti, high); signature (low): `CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * vfunc_0(CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vfunc_1` at 0x1284290 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vfunc_2` at 0x1284040 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_>::vfunc_3` at 0x1284cb0 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_e4df452180a1b9a2d1083726a24b9a50>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_2ebb09fce599_vtable {
+    pub const ID: u64 = 536863;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vftable` at 0x1ad1960, id 536846 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_8e4b2c5c105b_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vfunc_0` at 0x1283280 (rtti, high); signature (low): `ICallableBase * vfunc_0(ICallableBase * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_8e4b2c5c105b_vtable {
+    pub const ID: u64 = 536846;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vftable` at 0x1ad1978, id 536849 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_9859d23f29a1_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetContentIdFromLegacyIdResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vfunc_0` at 0x1283370 (rtti, high); signature (low): `ICopyableCallable * vfunc_0(ICopyableCallable * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_9859d23f29a1_vtable {
+    pub const ID: u64 = 536849;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vftable` at 0x1ad5860, id 466487 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_c2e4323105ab_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vfunc_0` at 0x129e420 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vfunc_1` at 0x129ed60 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_c2e4323105ab_vtable {
+    pub const ID: u64 = 466487;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vftable` at 0x1ad5810, id 466483 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_7f512006e124_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vfunc_0` at 0x129e450 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vfunc_1` at 0x129ee90 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_7f512006e124_vtable {
+    pub const ID: u64 = 466483;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vftable` at 0x1ad5888, id 466492 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_53a9513412a1_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vfunc_0` at 0x129e6e0 (rtti, high); signature (low): `CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * vfunc_0(CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vfunc_1` at 0x129ed60 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vfunc_2` at 0x129ec80 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_>::vfunc_3` at 0x129f190 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_7b2ae8c3b996c550abe404ad0e5b1e47>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_53a9513412a1_vtable {
+    pub const ID: u64 = 466492;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vftable` at 0x1ad5838, id 466485 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_30e622abe0b9_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vfunc_0` at 0x129e710 (rtti, high); signature (low): `CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_> * vfunc_0(CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vfunc_1` at 0x129ee90 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f441b7a089aaaea6276058c22baa6c41>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vfunc_2` at 0x129ece0 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_>::vfunc_3` at 0x129f1f0 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_f441b7a089aaaea6276058c22baa6c41>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_30e622abe0b9_vtable {
+    pub const ID: u64 = 466485;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vftable` at 0x1ad56f8, id 466464 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_5912d381f85a_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICallableBase::vfunc_0` at 0x129e740 (rtti, high); signature (low): `ICallableBase * vfunc_0(ICallableBase * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_5912d381f85a_vtable {
+    pub const ID: u64 = 466464;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vftable` at 0x1ad5710, id 466467 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_1f07fb75429c_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::GetCuratedListResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable::vfunc_0` at 0x129e7a0 (rtti, high); signature (low): `ICopyableCallable * vfunc_0(ICopyableCallable * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_1f07fb75429c_vtable {
+    pub const ID: u64 = 466467;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_>::vftable` at 0x1aefee8, id 537473 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_a586519434b0_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_>::vfunc_0` at 0x1337e10 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_>::vfunc_1` at 0x133a500 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_a586519434b0_vtable {
+    pub const ID: u64 = 537473;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vftable` at 0x1aefe48, id 537468 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_37a46b686ea9_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vfunc_0` at 0x1337e50 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vfunc_1` at 0x133a5c0 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_37a46b686ea9_vtable {
+    pub const ID: u64 = 537468;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_eb78b71c8d6cc9908f9dee665c73db75>_>::vftable` at 0x1aefda8, id 537460 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_268a060425ab_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_eb78b71c8d6cc9908f9dee665c73db75>_>::vfunc_0` at 0x1337ed0 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_eb78b71c8d6cc9908f9dee665c73db75>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_eb78b71c8d6cc9908f9dee665c73db75>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_eb78b71c8d6cc9908f9dee665c73db75>_>::vfunc_1` at 0x133a5f0 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_eb78b71c8d6cc9908f9dee665c73db75>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_268a060425ab_vtable {
+    pub const ID: u64 = 537460;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f5038a3a46b07fd433adb1813db79985>_>::vftable` at 0x1af00c8, id 537482 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_d91aefc204e7_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f5038a3a46b07fd433adb1813db79985>_>::vfunc_0` at 0x1337f00 (rtti, high); signature (low): `CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f5038a3a46b07fd433adb1813db79985>_> * vfunc_0(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f5038a3a46b07fd433adb1813db79985>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f5038a3a46b07fd433adb1813db79985>_>::vfunc_1` at 0x133a660 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_f5038a3a46b07fd433adb1813db79985>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_d91aefc204e7_vtable {
+    pub const ID: u64 = 537482;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_>::vftable` at 0x1aeff10, id 537475 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_b598d94cad70_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_>::vfunc_0` at 0x1338680 (rtti, high); signature (low): `CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_> * vfunc_0(CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_>::vfunc_1` at 0x133a500 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_0a19a9583547489a643c1d25b09011dc>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_>::vfunc_2` at 0x1339560 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_>::vfunc_3` at 0x133afc0 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_0a19a9583547489a643c1d25b09011dc>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_b598d94cad70_vtable {
+    pub const ID: u64 = 537475;
+}
+
+/// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vftable` at 0x1aefe70, id 537470 (rtti, high); 4 slots.
+#[repr(C)]
+pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_9cb166b5828e_vtable {
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vfunc_0` at 0x13387e0 (rtti, high); signature (low): `CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * vfunc_0(CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vfunc_1` at 0x133a5c0 (rtti, medium); signature (low): `undefined vfunc_1(CallableBase<bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::ICopyableCallable,<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vfunc_2` at 0x1339850 (rtti, high); signature (low): `undefined8 * vfunc_2(CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_>::vfunc_3` at 0x133b1a0 (rtti, high); signature (low): `undefined8 * vfunc_3(CopyableCallable<<lambda_47af9f2ced50f6065f1eccf21d3e4629>_> * this, undefined8 * param_1, undefined8 * param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+}
+impl bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_9cb166b5828e_vtable {
+    pub const ID: u64 = 537470;
+}
+
 /// `bnet_std::detail::FunctionImpl<bnet_std::detail::attrib::Copyable,void___cdecl(bnet::CallbackParams<bnet::UniquePtr<bnet::Mods::ListBundlesResponse>,bnet::HttpResponseInfo>&&___ptr64)>::CopyableCallable<<lambda_eb78b71c8d6cc9908f9dee665c73db75>_>::vftable` at 0x1aefdd0, id 537465 (rtti, high); 4 slots.
 #[repr(C)]
 pub struct bnet_std__detail__FunctionImpl_bnet_std__detail__attrib__Copyable_void___cdecl_bnet__CallbackPar_c0d1583ce9ce_vtable {
@@ -10300,1034 +10876,4 @@ impl hkbDetectCloseToGroundModifierInternalState_vtable {
 }
 /// `hkbDetectCloseToGroundModifierInternalState::vdtor`, slot 0: scalar deleting destructor; frees through the Havok memory router with the object size (high).
 pub type hkbDetectCloseToGroundModifierInternalState_vtable_vdtor = unsafe extern "C" fn(this: *mut crate::hkbDetectCloseToGroundModifierInternalState, flags: u32) -> *mut crate::hkbDetectCloseToGroundModifierInternalState;
-
-/// `hkbEvaluateExpressionModifier::vftable` at 0x19dfc78, id 226430 (rtti, high); 25 slots.
-#[repr(C)]
-pub struct hkbEvaluateExpressionModifier_vtable {
-    /// `hkbEvaluateExpressionModifier::vdtor` at 0xae2e40 (slot_propagation, medium); signature (low): `hkbEvaluateExpressionModifier * vdtor(hkbEvaluateExpressionModifier * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkbEvaluateExpressionModifier::vfunc_1` at 0xb08120 (rtti, high); signature (untiered): `undefined * vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-    /// `hkbBindable::vfunc_3` at 0xadba10 (rtti, medium); signature (low): `undefined vfunc_3(hkbBindable * this, undefined8 * param_1)`
-    pub slot_3: *const c_void,
-    /// `hkbEvaluateExpressionModifier::vfunc_4` at 0xb083f0 (rtti, high); signature (high): `undefined vfunc_4(hkbEvaluateExpressionModifier * this)`
-    pub slot_4: *const c_void,
-    /// `hkbEvaluateExpressionModifier::vfunc_5` at 0xb08130 (rtti, high); signature (low): `undefined vfunc_5(hkbEvaluateExpressionModifier * this, longlong * param_1)`
-    pub slot_5: *const c_void,
-    /// `hkbNode::vfunc_6` at 0xad2150 (rtti, medium); signature (low): `undefined vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `hkbNode::vfunc_7` at 0xad20e0 (rtti, medium); signature (low): `undefined vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `hkbNode::vfunc_8` at 0xad2140 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `hkbNode::vfunc_9` at 0xad2110 (rtti, medium); signature (low): `undefined vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `hkbEvaluateExpressionModifier::vfunc_10` at 0xb08780 (rtti, high); signature (low): `ulonglong vfunc_10(hkbEvaluateExpressionModifier * this, ulonglong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_10: *const c_void,
-    /// `hkbEvaluateExpressionModifier::vfunc_11` at 0xb084a0 (rtti, high); signature (low): `undefined vfunc_11(hkbEvaluateExpressionModifier * this, longlong param_1)`
-    pub slot_11: *const c_void,
-    /// `hkbEvaluateExpressionModifier::vfunc_12` at 0xb08a90 (rtti, high); signature (high): `undefined vfunc_12(hkbEvaluateExpressionModifier * this)`
-    pub slot_12: *const c_void,
-    /// `hkbEvaluateExpressionModifier::vfunc_13` at 0xb09220 (rtti, high); signature (low): `undefined vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `hkbEvaluateExpressionModifier::vfunc_14` at 0xb09270 (rtti, high); signature (low): `undefined vfunc_14(hkbEvaluateExpressionModifier * this, longlong param_1)`
-    pub slot_14: *const c_void,
-    /// `hkbEvaluateExpressionModifier::vfunc_15` at 0xb08b70 (rtti, high); signature (low): `undefined vfunc_15(hkbEvaluateExpressionModifier * this, undefined8 param_1, longlong param_2)`
-    pub slot_15: *const c_void,
-    /// `hkbEvaluateExpressionModifier::vfunc_16` at 0xb09350 (rtti, high); signature (low): `undefined vfunc_16(hkbEvaluateExpressionModifier * this, longlong param_1)`
-    pub slot_16: *const c_void,
-    /// `hkbEvaluateExpressionModifier::vfunc_17` at 0xb08c20 (rtti, high); signature (low): `undefined vfunc_17(hkbEvaluateExpressionModifier * this, undefined8 param_1, longlong param_2)`
-    pub slot_17: *const c_void,
-    /// `hkbNode::vfunc_18` at 0xad20f0 (rtti, medium); signature (low): `undefined vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `hkbNode::vfunc_19` at 0xadbee0 (rtti, medium); signature (low): `undefined1 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `hkbEvaluateExpressionModifier::vfunc_20` at 0xb08ae0 (rtti, high); signature (low): `undefined vfunc_20(hkbEvaluateExpressionModifier * this, longlong * param_1)`
-    pub slot_20: *const c_void,
-    /// `hkbNode::vfunc_21` at 0xad2190 (rtti, medium); signature (low): `undefined1 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `hkbNode::vfunc_22` at 0xad2170 (rtti, medium); signature (low): `undefined1 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `hkbModifier::vfunc_23` at 0xae6ff0 (rtti, medium); signature (high): `undefined vfunc_23(hkbModifier * this)`
-    pub slot_23: *const c_void,
-    /// `hkbModifier::vfunc_24` at 0xae7000 (rtti, medium); signature (low): `undefined vfunc_24(void)`
-    pub slot_24: *const c_void,
-}
-impl hkbEvaluateExpressionModifier_vtable {
-    pub const ID: u64 = 226430;
-}
-
-/// `hkbEvaluateExpressionModifierInternalState::vftable` at 0x19dfe58, id 226440 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct hkbEvaluateExpressionModifierInternalState_vtable {
-    /// `hkbEvaluateExpressionModifierInternalState::vdtor` at 0xae2ec0 (layout_inference, medium); signature (low): `hkbEvaluateExpressionModifierInternalState * vdtor(hkbEvaluateExpressionModifierInternalState * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-}
-impl hkbEvaluateExpressionModifierInternalState_vtable {
-    pub const ID: u64 = 226440;
-}
-
-/// `hkbEvaluateHandleModifier::vftable` at 0x19dfed8, id 226444 (rtti, high); 25 slots.
-#[repr(C)]
-pub struct hkbEvaluateHandleModifier_vtable {
-    /// `hkbEvaluateHandleModifier::vdtor` at 0xae2f80 (slot_propagation, medium); signature (low): `hkbEvaluateHandleModifier * vdtor(hkbEvaluateHandleModifier * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-    /// `hkbBindable::vfunc_3` at 0xadba10 (rtti, medium); signature (low): `undefined vfunc_3(hkbBindable * this, undefined8 * param_1)`
-    pub slot_3: *const c_void,
-    /// `hkbEvaluateHandleModifier::vfunc_4` at 0xb095a0 (rtti, high); signature (high): `undefined vfunc_4(hkbEvaluateHandleModifier * this)`
-    pub slot_4: *const c_void,
-    /// `hkbEvaluateHandleModifier::vfunc_5` at 0xb095f0 (rtti, high); signature (low): `undefined vfunc_5(hkbEvaluateHandleModifier * this, undefined8 param_1, float param_2)`
-    pub slot_5: *const c_void,
-    /// `hkbNode::vfunc_6` at 0xad2150 (rtti, medium); signature (low): `undefined vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `hkbEvaluateHandleModifier::vfunc_7` at 0xb09610 (rtti, high); signature (high): `undefined vfunc_7(hkbEvaluateHandleModifier * this)`
-    pub slot_7: *const c_void,
-    /// `hkbNode::vfunc_8` at 0xad2140 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `hkbNode::vfunc_9` at 0xad2110 (rtti, medium); signature (low): `undefined vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `hkbNode::vfunc_10` at 0xadbdc0 (rtti, medium); signature (low): `undefined1 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `hkbNode::vfunc_11` at 0xad21a0 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `hkbEvaluateHandleModifier::vfunc_12` at 0xb09640 (rtti, high); signature (high): `undefined vfunc_12(hkbEvaluateHandleModifier * this)`
-    pub slot_12: *const c_void,
-    /// `hkbNode::vfunc_13` at 0xadbed0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `hkbNode::vfunc_14` at 0xad2120 (rtti, medium); signature (low): `undefined vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `hkbNode::vfunc_15` at 0xad2130 (rtti, medium); signature (low): `undefined vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `hkbNode::vfunc_16` at 0xad21b0 (rtti, medium); signature (low): `undefined vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `hkbNode::vfunc_17` at 0xad21c0 (rtti, medium); signature (low): `undefined vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `hkbNode::vfunc_18` at 0xad20f0 (rtti, medium); signature (low): `undefined vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `hkbNode::vfunc_19` at 0xadbee0 (rtti, medium); signature (low): `undefined1 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `hkbNode::vfunc_20` at 0xad2100 (rtti, medium); signature (low): `undefined vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `hkbNode::vfunc_21` at 0xad2190 (rtti, medium); signature (low): `undefined1 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `hkbNode::vfunc_22` at 0xad2170 (rtti, medium); signature (low): `undefined1 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `hkbEvaluateHandleModifier::vfunc_23` at 0xb09690 (rtti, high); signature (low): `undefined vfunc_23(hkbEvaluateHandleModifier * this, longlong * param_1, longlong * param_2)`
-    pub slot_23: *const c_void,
-    /// `hkbModifier::vfunc_24` at 0xae7000 (rtti, medium); signature (low): `undefined vfunc_24(void)`
-    pub slot_24: *const c_void,
-}
-impl hkbEvaluateHandleModifier_vtable {
-    pub const ID: u64 = 226444;
-}
-
-/// `hkbEventDrivenModifier::vftable` at 0x19e0040, id 226452 (rtti, high); 25 slots.
-#[repr(C)]
-pub struct hkbEventDrivenModifier_vtable {
-    /// `hkbEventDrivenModifier::vdtor` at 0xae3030 (slot_propagation, medium); signature (low): `hkbEventDrivenModifier * vdtor(hkbEventDrivenModifier * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkbEventDrivenModifier::vfunc_1` at 0xb09ab0 (rtti, high); signature (untiered): `undefined * vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-    /// `hkbBindable::vfunc_3` at 0xadba10 (rtti, medium); signature (low): `undefined vfunc_3(hkbBindable * this, undefined8 * param_1)`
-    pub slot_3: *const c_void,
-    /// `hkbEventDrivenModifier::vfunc_4` at 0xb09ac0 (rtti, high); signature (high): `undefined vfunc_4(hkbEventDrivenModifier * this)`
-    pub slot_4: *const c_void,
-    /// `hkbNode::vfunc_5` at 0xad21e0 (rtti, medium); signature (high): `undefined vfunc_5(hkbNode * this)`
-    pub slot_5: *const c_void,
-    /// `hkbEventDrivenModifier::vfunc_6` at 0xb09b60 (rtti, high); signature (low): `undefined vfunc_6(hkbEventDrivenModifier * this, longlong * param_1, int * param_2)`
-    pub slot_6: *const c_void,
-    /// `hkbNode::vfunc_7` at 0xad20e0 (rtti, medium); signature (low): `undefined vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `hkbNode::vfunc_8` at 0xad2140 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `hkbEventDrivenModifier::vfunc_9` at 0xb09ad0 (rtti, high); signature (low): `undefined vfunc_9(hkbEventDrivenModifier * this, ulonglong param_1, undefined8 * param_2)`
-    pub slot_9: *const c_void,
-    /// `hkbModifierWrapper::vfunc_10` at 0xb07460 (rtti, medium); signature (low): `undefined8 vfunc_10(hkbModifierWrapper * this, ulonglong * param_1)`
-    pub slot_10: *const c_void,
-    /// `hkbNode::vfunc_11` at 0xad21a0 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `hkbEventDrivenModifier::vfunc_12` at 0xb09bd0 (rtti, high); signature (high): `undefined vfunc_12(hkbEventDrivenModifier * this)`
-    pub slot_12: *const c_void,
-    /// `hkbEventDrivenModifier::vfunc_13` at 0xb09d00 (rtti, high); signature (low): `undefined vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `hkbEventDrivenModifier::vfunc_14` at 0xb09d40 (rtti, high); signature (low): `undefined vfunc_14(hkbEventDrivenModifier * this, longlong param_1)`
-    pub slot_14: *const c_void,
-    /// `hkbNode::vfunc_15` at 0xad2130 (rtti, medium); signature (low): `undefined vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `hkbEventDrivenModifier::vfunc_16` at 0xb09d50 (rtti, high); signature (low): `undefined vfunc_16(hkbEventDrivenModifier * this, longlong param_1)`
-    pub slot_16: *const c_void,
-    /// `hkbNode::vfunc_17` at 0xad21c0 (rtti, medium); signature (low): `undefined vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `hkbEventDrivenModifier::vfunc_18` at 0xb09c20 (rtti, high); signature (low): `undefined vfunc_18(hkbEventDrivenModifier * this, longlong * param_1)`
-    pub slot_18: *const c_void,
-    /// `hkbNode::vfunc_19` at 0xadbee0 (rtti, medium); signature (low): `undefined1 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `hkbNode::vfunc_20` at 0xad2100 (rtti, medium); signature (low): `undefined vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `hkbNode::vfunc_21` at 0xad2190 (rtti, medium); signature (low): `undefined1 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `hkbNode::vfunc_22` at 0xad2170 (rtti, medium); signature (low): `undefined1 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `hkbEventDrivenModifier::vfunc_23` at 0xb09c90 (rtti, high); signature (low): `undefined vfunc_23(hkbEventDrivenModifier * this, longlong * param_1, undefined8 param_2)`
-    pub slot_23: *const c_void,
-    /// `hkbEventDrivenModifier::vfunc_24` at 0xb09cb0 (rtti, high); signature (low): `undefined vfunc_24(hkbEventDrivenModifier * this, longlong * param_1, undefined8 param_2)`
-    pub slot_24: *const c_void,
-}
-impl hkbEventDrivenModifier_vtable {
-    pub const ID: u64 = 226452;
-}
-
-/// `hkbEventDrivenModifierInternalState::vftable` at 0x19e0140, id 226456 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct hkbEventDrivenModifierInternalState_vtable {
-    /// `hkbEventDrivenModifierInternalState::vdtor` at 0xae30d0 (layout_inference, medium); signature (low): `hkbEventDrivenModifierInternalState * vdtor(hkbEventDrivenModifierInternalState * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-}
-impl hkbEventDrivenModifierInternalState_vtable {
-    pub const ID: u64 = 226456;
-}
-
-/// `hkbEventPayload::vftable` at 0x19dd378, id 226132 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct hkbEventPayload_vtable {
-    /// `hkbEventPayload::vdtor` at 0xae3160 (layout_inference, medium); signature (low): `hkbEventPayload * vdtor(hkbEventPayload * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-}
-impl hkbEventPayload_vtable {
-    pub const ID: u64 = 226132;
-}
-
-/// `hkbEventPayloadList::vftable` at 0x19dd478, id 226148 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct hkbEventPayloadList_vtable {
-    /// `hkbEventPayloadList::vdtor` at 0xae31f0 (slot_propagation, medium); signature (low): `hkbEventPayloadList * vdtor(hkbEventPayloadList * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-}
-impl hkbEventPayloadList_vtable {
-    pub const ID: u64 = 226148;
-}
-
-/// `hkbEventRaisedInfo::vftable` at 0x1a95a30, id 241299 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct hkbEventRaisedInfo_vtable {
-    /// `hkbEventRaisedInfo::vdtor` at 0x10d1d00 (layout_inference, medium); signature (low): `hkbEventRaisedInfo * vdtor(hkbEventRaisedInfo * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-}
-impl hkbEventRaisedInfo_vtable {
-    pub const ID: u64 = 241299;
-}
-
-/// `hkbEventRangeDataArray::vftable` at 0x19e01b0, id 226460 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct hkbEventRangeDataArray_vtable {
-    /// `hkbEventRangeDataArray::vdtor` at 0xae3270 (slot_propagation, medium); signature (low): `hkbEventRangeDataArray * vdtor(hkbEventRangeDataArray * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-}
-impl hkbEventRangeDataArray_vtable {
-    pub const ID: u64 = 226460;
-}
-
-/// `hkbEventSequencedData::vftable` at 0x19e25c0, id 226672 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct hkbEventSequencedData_vtable {
-    /// `hkbEventSequencedData::vdtor` at 0xae32f0 (layout_inference, medium); signature (low): `hkbEventSequencedData * vdtor(hkbEventSequencedData * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-    /// `hkbEventSequencedData::vfunc_3` at 0xb1ade0 (rtti, high); signature (low): `undefined vfunc_3(hkbEventSequencedData * this, undefined8 param_1, undefined8 param_2, float param_3, longlong * param_4, undefined8 param_5, int * param_6)`
-    pub slot_3: *const c_void,
-}
-impl hkbEventSequencedData_vtable {
-    pub const ID: u64 = 226672;
-}
-
-/// `hkbEventsFromRangeModifier::vftable` at 0x19e01d0, id 226462 (rtti, high); 25 slots.
-#[repr(C)]
-pub struct hkbEventsFromRangeModifier_vtable {
-    /// `hkbEventsFromRangeModifier::vdtor` at 0xae33c0 (slot_propagation, medium); signature (low): `hkbEventsFromRangeModifier * vdtor(hkbEventsFromRangeModifier * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-    /// `hkbBindable::vfunc_3` at 0xadba10 (rtti, medium); signature (low): `undefined vfunc_3(hkbBindable * this, undefined8 * param_1)`
-    pub slot_3: *const c_void,
-    /// `hkbEventsFromRangeModifier::vfunc_4` at 0xb0a030 (rtti, high); signature (high): `undefined vfunc_4(hkbEventsFromRangeModifier * this)`
-    pub slot_4: *const c_void,
-    /// `hkbEventsFromRangeModifier::vfunc_5` at 0xb0a110 (rtti, high); signature (low): `undefined vfunc_5(hkbEventsFromRangeModifier * this, longlong * param_1)`
-    pub slot_5: *const c_void,
-    /// `hkbNode::vfunc_6` at 0xad2150 (rtti, medium); signature (low): `undefined vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `hkbNode::vfunc_7` at 0xad20e0 (rtti, medium); signature (low): `undefined vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `hkbNode::vfunc_8` at 0xad2140 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `hkbNode::vfunc_9` at 0xad2110 (rtti, medium); signature (low): `undefined vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `hkbEventsFromRangeModifier::vfunc_10` at 0xb0a2f0 (rtti, high); signature (low): `undefined8 vfunc_10(hkbEventsFromRangeModifier * this, ulonglong * param_1)`
-    pub slot_10: *const c_void,
-    /// `hkbNode::vfunc_11` at 0xad21a0 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `hkbEventsFromRangeModifier::vfunc_12` at 0xb0a390 (rtti, high); signature (high): `undefined vfunc_12(hkbEventsFromRangeModifier * this)`
-    pub slot_12: *const c_void,
-    /// `hkbEventsFromRangeModifier::vfunc_13` at 0xb0a3e0 (rtti, high); signature (low): `undefined vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `hkbEventsFromRangeModifier::vfunc_14` at 0xb0a430 (rtti, high); signature (low): `undefined vfunc_14(hkbEventsFromRangeModifier * this, longlong param_1)`
-    pub slot_14: *const c_void,
-    /// `hkbNode::vfunc_15` at 0xad2130 (rtti, medium); signature (low): `undefined vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `hkbEventsFromRangeModifier::vfunc_16` at 0xb0a4e0 (rtti, high); signature (low): `undefined vfunc_16(hkbEventsFromRangeModifier * this, longlong param_1)`
-    pub slot_16: *const c_void,
-    /// `hkbNode::vfunc_17` at 0xad21c0 (rtti, medium); signature (low): `undefined vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `hkbNode::vfunc_18` at 0xad20f0 (rtti, medium); signature (low): `undefined vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `hkbNode::vfunc_19` at 0xadbee0 (rtti, medium); signature (low): `undefined1 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `hkbNode::vfunc_20` at 0xad2100 (rtti, medium); signature (low): `undefined vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `hkbNode::vfunc_21` at 0xad2190 (rtti, medium); signature (low): `undefined1 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `hkbNode::vfunc_22` at 0xad2170 (rtti, medium); signature (low): `undefined1 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `hkbModifier::vfunc_23` at 0xae6ff0 (rtti, medium); signature (high): `undefined vfunc_23(hkbModifier * this)`
-    pub slot_23: *const c_void,
-    /// `hkbModifier::vfunc_24` at 0xae7000 (rtti, medium); signature (low): `undefined vfunc_24(void)`
-    pub slot_24: *const c_void,
-}
-impl hkbEventsFromRangeModifier_vtable {
-    pub const ID: u64 = 226462;
-}
-
-/// `hkbEventsFromRangeModifierInternalState::vftable` at 0x19e0340, id 226470 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct hkbEventsFromRangeModifierInternalState_vtable {
-    /// `hkbEventsFromRangeModifierInternalState::vdtor` at 0xae3440 (layout_inference, medium); signature (low): `hkbEventsFromRangeModifierInternalState * vdtor(hkbEventsFromRangeModifierInternalState * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-}
-impl hkbEventsFromRangeModifierInternalState_vtable {
-    pub const ID: u64 = 226470;
-}
-
-/// `hkbExpressionCondition::vftable` at 0x19ddbb0, id 226226 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct hkbExpressionCondition_vtable {
-    /// `hkbExpressionCondition::vdtor` at 0xae3500 (layout_inference, medium); signature (low): `hkbExpressionCondition * vdtor(hkbExpressionCondition * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-    /// `hkbExpressionCondition::vfunc_3` at 0xb00f20 (rtti, high); signature (low): `ulonglong vfunc_3(hkbExpressionCondition * this, undefined8 param_1)`
-    pub slot_3: *const c_void,
-}
-impl hkbExpressionCondition_vtable {
-    pub const ID: u64 = 226226;
-}
-
-/// `hkbExpressionDataArray::vftable` at 0x19dfc58, id 226428 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct hkbExpressionDataArray_vtable {
-    /// `hkbExpressionDataArray::vdtor` at 0xae35b0 (slot_propagation, medium); signature (low): `hkbExpressionDataArray * vdtor(hkbExpressionDataArray * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-}
-impl hkbExpressionDataArray_vtable {
-    pub const ID: u64 = 226428;
-}
-
-/// `hkbExtractRagdollPoseModifier::vftable` at 0x19e1538, id 226574 (rtti, high); 25 slots.
-#[repr(C)]
-pub struct hkbExtractRagdollPoseModifier_vtable {
-    /// `hkbExtractRagdollPoseModifier::vdtor` at 0xae3630 (semantic, high); signature (low): `hkbExtractRagdollPoseModifier * vdtor(hkbExtractRagdollPoseModifier * this, uint param_1, undefined8 param_2, undefined8 param_3)`; `vdtor`: scalar deleting destructor; frees through the Havok memory router with the object size (high); semantic signature: `hkbExtractRagdollPoseModifier* (hkbExtractRagdollPoseModifier* this, u32 flags)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkbExtractRagdollPoseModifier::VisitMembers` at 0xb15c60 (semantic, low); signature (untiered): `undefined VisitMembers(hkbExtractRagdollPoseModifier * this, undefined8 param_1, undefined * param_2)`; `VisitMembers`: hkReferencedObject default 0xaa2c40 walks the members along the class chain; overridden where the object owns extra references (low); semantic signature: `void (hkbExtractRagdollPoseModifier* this, void* visitor, const hkClass* cls)`
-    pub slot_2: *const c_void,
-    /// `hkbBindable::vfunc_3` at 0xadba10 (rtti, medium); signature (low): `undefined vfunc_3(hkbBindable * this, undefined8 * param_1)`
-    pub slot_3: *const c_void,
-    /// `hkbNode::vfunc_4` at 0xad20d0 (rtti, medium); signature (low): `undefined vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `hkbNode::vfunc_5` at 0xad21e0 (rtti, medium); signature (high): `undefined vfunc_5(hkbNode * this)`
-    pub slot_5: *const c_void,
-    /// `hkbNode::vfunc_6` at 0xad2150 (rtti, medium); signature (low): `undefined vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `hkbNode::vfunc_7` at 0xad20e0 (rtti, medium); signature (low): `undefined vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `hkbNode::vfunc_8` at 0xad2140 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `hkbNode::vfunc_9` at 0xad2110 (rtti, medium); signature (low): `undefined vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `hkbExtractRagdollPoseModifier::IsValid` at 0xb15c70 (semantic, high); signature (low): `undefined8 IsValid(hkbExtractRagdollPoseModifier * this, ulonglong * param_1)`; `IsValid`: validates the node's data, writing an error string (high); semantic signature: `bool (hkbExtractRagdollPoseModifier* this, const hkbCharacter* character, hkStringPtr* errorString)`
-    pub slot_10: *const c_void,
-    /// `hkbNode::vfunc_11` at 0xad21a0 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `hkbExtractRagdollPoseModifier::CloneNode` at 0xb15de0 (semantic, high); signature (high): `hkbExtractRagdollPoseModifier * CloneNode(hkbExtractRagdollPoseModifier * this)`; `CloneNode`: allocates a copy of the node (size argument = object size) through the copy constructor (high); semantic signature: `hkbExtractRagdollPoseModifier* (hkbExtractRagdollPoseModifier* this)`
-    pub slot_12: *const c_void,
-    /// `hkbNode::vfunc_13` at 0xadbed0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `hkbNode::vfunc_14` at 0xad2120 (rtti, medium); signature (low): `undefined vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `hkbNode::vfunc_15` at 0xad2130 (rtti, medium); signature (low): `undefined vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `hkbNode::vfunc_16` at 0xad21b0 (rtti, medium); signature (low): `undefined vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `hkbNode::vfunc_17` at 0xad21c0 (rtti, medium); signature (low): `undefined vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `hkbNode::vfunc_18` at 0xad20f0 (rtti, medium); signature (low): `undefined vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `hkbNode::vfunc_19` at 0xadbee0 (rtti, medium); signature (low): `undefined1 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `hkbNode::vfunc_20` at 0xad2100 (rtti, medium); signature (low): `undefined vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `hkbNode::vfunc_21` at 0xad2190 (rtti, medium); signature (low): `undefined1 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `hkbNode::vfunc_22` at 0xad2170 (rtti, medium); signature (low): `undefined1 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `hkbExtractRagdollPoseModifier::Modify` at 0xb15e50 (semantic, high); signature (low): `undefined Modify(hkbExtractRagdollPoseModifier * this, longlong * param_1)`; `Modify`: applies the modifier to the generated pose/tracks (high); semantic signature: `void (hkbExtractRagdollPoseModifier* this, const hkbContext* ctx, hkbGeneratorOutput* inOut)`
-    pub slot_23: *const c_void,
-    /// `hkbModifier::vfunc_24` at 0xae7000 (rtti, medium); signature (low): `undefined vfunc_24(void)`
-    pub slot_24: *const c_void,
-}
-impl hkbExtractRagdollPoseModifier_vtable {
-    pub const ID: u64 = 226574;
-    pub const SLOT_vdtor: usize = 0;
-    /// Slot 0 as `hkbExtractRagdollPoseModifier_vtable_vdtor`, `None` when the slot is null.
-    #[must_use]
-    pub fn vdtor(&self) -> Option<hkbExtractRagdollPoseModifier_vtable_vdtor> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbExtractRagdollPoseModifier_vtable_vdtor>>(self.slot_0) }
-    }
-    pub const SLOT_VisitMembers: usize = 2;
-    pub const SLOT_IsValid: usize = 10;
-    /// Slot 10 as `hkbExtractRagdollPoseModifier_vtable_IsValid`, `None` when the slot is null.
-    #[must_use]
-    pub fn IsValid(&self) -> Option<hkbExtractRagdollPoseModifier_vtable_IsValid> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbExtractRagdollPoseModifier_vtable_IsValid>>(self.slot_10) }
-    }
-    pub const SLOT_CloneNode: usize = 12;
-    /// Slot 12 as `hkbExtractRagdollPoseModifier_vtable_CloneNode`, `None` when the slot is null.
-    #[must_use]
-    pub fn CloneNode(&self) -> Option<hkbExtractRagdollPoseModifier_vtable_CloneNode> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbExtractRagdollPoseModifier_vtable_CloneNode>>(self.slot_12) }
-    }
-    pub const SLOT_Modify: usize = 23;
-    /// Slot 23 as `hkbExtractRagdollPoseModifier_vtable_Modify`, `None` when the slot is null.
-    #[must_use]
-    pub fn Modify(&self) -> Option<hkbExtractRagdollPoseModifier_vtable_Modify> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbExtractRagdollPoseModifier_vtable_Modify>>(self.slot_23) }
-    }
-}
-/// `hkbExtractRagdollPoseModifier::vdtor`, slot 0: scalar deleting destructor; frees through the Havok memory router with the object size (high).
-pub type hkbExtractRagdollPoseModifier_vtable_vdtor = unsafe extern "C" fn(this: *mut crate::hkbExtractRagdollPoseModifier, flags: u32) -> *mut crate::hkbExtractRagdollPoseModifier;
-/// `hkbExtractRagdollPoseModifier::IsValid`, slot 10: validates the node's data, writing an error string (high).
-pub type hkbExtractRagdollPoseModifier_vtable_IsValid = unsafe extern "C" fn(this: *mut crate::hkbExtractRagdollPoseModifier, character: *const crate::hkbCharacter, errorString: *mut c_void) -> bool;
-/// `hkbExtractRagdollPoseModifier::CloneNode`, slot 12: allocates a copy of the node (size argument = object size) through the copy constructor (high).
-pub type hkbExtractRagdollPoseModifier_vtable_CloneNode = unsafe extern "C" fn(this: *mut crate::hkbExtractRagdollPoseModifier) -> *mut crate::hkbExtractRagdollPoseModifier;
-/// `hkbExtractRagdollPoseModifier::Modify`, slot 23: applies the modifier to the generated pose/tracks (high).
-pub type hkbExtractRagdollPoseModifier_vtable_Modify = unsafe extern "C" fn(this: *mut crate::hkbExtractRagdollPoseModifier, ctx: *const c_void, inOut: *mut crate::hkbGeneratorOutput);
-
-/// `hkbFootIkControlsModifier::vftable` at 0x19e03e8, id 226476 (rtti, high); 25 slots.
-#[repr(C)]
-pub struct hkbFootIkControlsModifier_vtable {
-    /// `hkbFootIkControlsModifier::vdtor` at 0xae36c0 (semantic, high); signature (low): `hkbFootIkControlsModifier * vdtor(hkbFootIkControlsModifier * this, uint param_1, undefined8 param_2, undefined8 param_3)`; `vdtor`: scalar deleting destructor; frees through the Havok memory router with the object size (high); semantic signature: `hkbFootIkControlsModifier* (hkbFootIkControlsModifier* this, u32 flags)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-    /// `hkbBindable::vfunc_3` at 0xadba10 (rtti, medium); signature (low): `undefined vfunc_3(hkbBindable * this, undefined8 * param_1)`
-    pub slot_3: *const c_void,
-    /// `hkbFootIkControlsModifier::Activate` at 0xb0a710 (semantic, high); signature (low): `undefined Activate(hkbFootIkControlsModifier * this, longlong * param_1)`; `Activate`: 0xb0a710: copies the character's foot IK driver legs (character+0x40 -> legs +0x10) into this->legs (high); semantic signature: `void (hkbFootIkControlsModifier* this, const hkbContext* ctx)`
-    pub slot_4: *const c_void,
-    /// `hkbFootIkControlsModifier::Update` at 0xb0a750 (semantic, high); signature (low): `undefined Update(hkbFootIkControlsModifier * this, longlong * param_1)`; `Update`: 0xb0a750: same copy, then queues each leg's ungroundedEvent when isPlantedMS && !hitSomething (high); semantic signature: `void (hkbFootIkControlsModifier* this, const hkbContext* ctx)`
-    pub slot_5: *const c_void,
-    /// `hkbNode::vfunc_6` at 0xad2150 (rtti, medium); signature (low): `undefined vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `hkbNode::vfunc_7` at 0xad20e0 (rtti, medium); signature (low): `undefined vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `hkbNode::vfunc_8` at 0xad2140 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `hkbNode::vfunc_9` at 0xad2110 (rtti, medium); signature (low): `undefined vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `hkbNode::vfunc_10` at 0xadbdc0 (rtti, medium); signature (low): `undefined1 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `hkbNode::vfunc_11` at 0xad21a0 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `hkbFootIkControlsModifier::CloneNode` at 0xb0a6a0 (semantic, high); signature (high): `hkbFootIkControlsModifier * CloneNode(hkbFootIkControlsModifier * this)`; `CloneNode`: 0xb0a6a0: shares itself (cloneState 3) when no binding set, else allocates 0xb0 and copies (high); semantic signature: `hkbFootIkControlsModifier* (hkbFootIkControlsModifier* this)`
-    pub slot_12: *const c_void,
-    /// `hkbNode::vfunc_13` at 0xadbed0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `hkbNode::vfunc_14` at 0xad2120 (rtti, medium); signature (low): `undefined vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `hkbNode::vfunc_15` at 0xad2130 (rtti, medium); signature (low): `undefined vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `hkbNode::vfunc_16` at 0xad21b0 (rtti, medium); signature (low): `undefined vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `hkbNode::vfunc_17` at 0xad21c0 (rtti, medium); signature (low): `undefined vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `hkbNode::vfunc_18` at 0xad20f0 (rtti, medium); signature (low): `undefined vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `hkbNode::vfunc_19` at 0xadbee0 (rtti, medium); signature (low): `undefined1 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `hkbNode::vfunc_20` at 0xad2100 (rtti, medium); signature (low): `undefined vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `hkbNode::vfunc_21` at 0xad2190 (rtti, medium); signature (low): `undefined1 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `hkbNode::vfunc_22` at 0xad2170 (rtti, medium); signature (low): `undefined1 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `hkbFootIkControlsModifier::Modify` at 0xb0a8d0 (semantic, medium); signature (low): `undefined Modify(hkbFootIkControlsModifier * this, longlong * param_1, longlong * param_2)`; `Modify`: 0xb0a8d0 'TtFootIkControlsModifier': writes controlData.gains into the generator output's foot IK track (track 11) and reads the driver's errorOutTranslation / alignWithGroundRotation back (GetField10Address_3 on the driver) (medium); semantic signature: `void (hkbFootIkControlsModifier* this, const hkbContext* ctx, hkbGeneratorOutput* inOut)`
-    pub slot_23: *const c_void,
-    /// `hkbModifier::vfunc_24` at 0xae7000 (rtti, medium); signature (low): `undefined vfunc_24(void)`
-    pub slot_24: *const c_void,
-}
-impl hkbFootIkControlsModifier_vtable {
-    pub const ID: u64 = 226476;
-    pub const SLOT_vdtor: usize = 0;
-    /// Slot 0 as `hkbFootIkControlsModifier_vtable_vdtor`, `None` when the slot is null.
-    #[must_use]
-    pub fn vdtor(&self) -> Option<hkbFootIkControlsModifier_vtable_vdtor> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkControlsModifier_vtable_vdtor>>(self.slot_0) }
-    }
-    pub const SLOT_Activate: usize = 4;
-    /// Slot 4 as `hkbFootIkControlsModifier_vtable_Activate`, `None` when the slot is null.
-    #[must_use]
-    pub fn Activate(&self) -> Option<hkbFootIkControlsModifier_vtable_Activate> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkControlsModifier_vtable_Activate>>(self.slot_4) }
-    }
-    pub const SLOT_Update: usize = 5;
-    /// Slot 5 as `hkbFootIkControlsModifier_vtable_Update`, `None` when the slot is null.
-    #[must_use]
-    pub fn Update(&self) -> Option<hkbFootIkControlsModifier_vtable_Update> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkControlsModifier_vtable_Update>>(self.slot_5) }
-    }
-    pub const SLOT_CloneNode: usize = 12;
-    /// Slot 12 as `hkbFootIkControlsModifier_vtable_CloneNode`, `None` when the slot is null.
-    #[must_use]
-    pub fn CloneNode(&self) -> Option<hkbFootIkControlsModifier_vtable_CloneNode> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkControlsModifier_vtable_CloneNode>>(self.slot_12) }
-    }
-    pub const SLOT_Modify: usize = 23;
-}
-/// `hkbFootIkControlsModifier::vdtor`, slot 0: scalar deleting destructor; frees through the Havok memory router with the object size (high).
-pub type hkbFootIkControlsModifier_vtable_vdtor = unsafe extern "C" fn(this: *mut crate::hkbFootIkControlsModifier, flags: u32) -> *mut crate::hkbFootIkControlsModifier;
-/// `hkbFootIkControlsModifier::Activate`, slot 4: 0xb0a710: copies the character's foot IK driver legs (character+0x40 -> legs +0x10) into this->legs (high).
-pub type hkbFootIkControlsModifier_vtable_Activate = unsafe extern "C" fn(this: *mut crate::hkbFootIkControlsModifier, ctx: *const c_void);
-/// `hkbFootIkControlsModifier::Update`, slot 5: 0xb0a750: same copy, then queues each leg's ungroundedEvent when isPlantedMS && !hitSomething (high).
-pub type hkbFootIkControlsModifier_vtable_Update = unsafe extern "C" fn(this: *mut crate::hkbFootIkControlsModifier, ctx: *const c_void);
-/// `hkbFootIkControlsModifier::CloneNode`, slot 12: 0xb0a6a0: shares itself (cloneState 3) when no binding set, else allocates 0xb0 and copies (high).
-pub type hkbFootIkControlsModifier_vtable_CloneNode = unsafe extern "C" fn(this: *mut crate::hkbFootIkControlsModifier) -> *mut crate::hkbFootIkControlsModifier;
-
-/// `hkbFootIkDriver::vftable` at 0x19c0f18, id 220334 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct hkbFootIkDriver_vtable {
-    /// `hkbFootIkDriver::vdtor` at 0xad7080 (semantic, high); signature (low): `hkbFootIkDriver * vdtor(hkbFootIkDriver * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`; `vdtor`: scalar deleting destructor; frees through the Havok memory router with the object size (high); semantic signature: `hkbFootIkDriver* (hkbFootIkDriver* this, u32 flags)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-}
-impl hkbFootIkDriver_vtable {
-    pub const ID: u64 = 220334;
-    pub const SLOT_vdtor: usize = 0;
-    /// Slot 0 as `hkbFootIkDriver_vtable_vdtor`, `None` when the slot is null.
-    #[must_use]
-    pub fn vdtor(&self) -> Option<hkbFootIkDriver_vtable_vdtor> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkDriver_vtable_vdtor>>(self.slot_0) }
-    }
-}
-/// `hkbFootIkDriver::vdtor`, slot 0: scalar deleting destructor; frees through the Havok memory router with the object size (high).
-pub type hkbFootIkDriver_vtable_vdtor = unsafe extern "C" fn(this: *mut crate::hkbFootIkDriver, flags: u32) -> *mut crate::hkbFootIkDriver;
-
-/// `hkbFootIkDriverInfo::vftable` at 0x19dd9e8, id 226203 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct hkbFootIkDriverInfo_vtable {
-    /// `hkbFootIkDriverInfo::vdtor` at 0xae3740 (semantic, high); signature (low): `hkbFootIkDriverInfo * vdtor(hkbFootIkDriverInfo * this, uint param_1, ulonglong param_2, undefined8 param_3)`; `vdtor`: scalar deleting destructor; frees through the Havok memory router with the object size (high); semantic signature: `hkbFootIkDriverInfo* (hkbFootIkDriverInfo* this, u32 flags)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-}
-impl hkbFootIkDriverInfo_vtable {
-    pub const ID: u64 = 226203;
-    pub const SLOT_vdtor: usize = 0;
-    /// Slot 0 as `hkbFootIkDriverInfo_vtable_vdtor`, `None` when the slot is null.
-    #[must_use]
-    pub fn vdtor(&self) -> Option<hkbFootIkDriverInfo_vtable_vdtor> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkDriverInfo_vtable_vdtor>>(self.slot_0) }
-    }
-}
-/// `hkbFootIkDriverInfo::vdtor`, slot 0: scalar deleting destructor; frees through the Havok memory router with the object size (high).
-pub type hkbFootIkDriverInfo_vtable_vdtor = unsafe extern "C" fn(this: *mut crate::hkbFootIkDriverInfo, flags: u32) -> *mut crate::hkbFootIkDriverInfo;
-
-/// `hkbFootIkModifier::vftable` at 0x19e0558, id 226484 (rtti, high); 25 slots.
-#[repr(C)]
-pub struct hkbFootIkModifier_vtable {
-    /// `hkbFootIkModifier::vdtor` at 0xae3810 (semantic, high); signature (low): `hkbFootIkModifier * vdtor(hkbFootIkModifier * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`; `vdtor`: scalar deleting destructor; frees through the Havok memory router with the object size (high); semantic signature: `hkbFootIkModifier* (hkbFootIkModifier* this, u32 flags)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-    /// `hkbBindable::vfunc_3` at 0xadba10 (rtti, medium); signature (low): `undefined vfunc_3(hkbBindable * this, undefined8 * param_1)`
-    pub slot_3: *const c_void,
-    /// `hkbFootIkModifier::Activate` at 0xb0aee0 (semantic, high); signature (high): `undefined Activate(hkbFootIkModifier * this)`; `Activate`: resets runtime state when the node becomes active (high); semantic signature: `void (hkbFootIkModifier* this, const hkbContext* ctx)`
-    pub slot_4: *const c_void,
-    /// `hkbFootIkModifier::Update` at 0xb0b0a0 (semantic, high); signature (low): `undefined Update(hkbFootIkModifier * this, longlong * param_2, undefined4 param_3)`; `Update`: per-frame update before generate (high); semantic signature: `void (hkbFootIkModifier* this, const hkbContext* ctx, float timestep)`
-    pub slot_5: *const c_void,
-    /// `hkbNode::vfunc_6` at 0xad2150 (rtti, medium); signature (low): `undefined vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `hkbFootIkModifier::Deactivate` at 0xb0b2b0 (semantic, high); signature (high): `undefined Deactivate(hkbFootIkModifier * this)`; `Deactivate`: releases runtime state (high); semantic signature: `void (hkbFootIkModifier* this, const hkbContext* ctx)`
-    pub slot_7: *const c_void,
-    /// `hkbNode::vfunc_8` at 0xad2140 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `hkbNode::vfunc_9` at 0xad2110 (rtti, medium); signature (low): `undefined vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `hkbFootIkModifier::IsValid` at 0xb0b370 (semantic, high); signature (low): `undefined8 IsValid(hkbFootIkModifier * this, ulonglong * param_1, undefined8 param_2, undefined8 param_3)`; `IsValid`: validates the node's data, writing an error string (high); semantic signature: `bool (hkbFootIkModifier* this, const hkbCharacter* character, hkStringPtr* errorString)`
-    pub slot_10: *const c_void,
-    /// `hkbNode::vfunc_11` at 0xad21a0 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `hkbFootIkModifier::CloneNode` at 0xb0b620 (semantic, high); signature (high): `undefined CloneNode(hkbFootIkModifier * this)`; `CloneNode`: allocates a copy of the node (size argument = object size) through the copy constructor (high); semantic signature: `hkbFootIkModifier* (hkbFootIkModifier* this)`
-    pub slot_12: *const c_void,
-    /// `hkbNode::vfunc_13` at 0xadbed0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `hkbNode::vfunc_14` at 0xad2120 (rtti, medium); signature (low): `undefined vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `hkbNode::vfunc_15` at 0xad2130 (rtti, medium); signature (low): `undefined vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `hkbNode::vfunc_16` at 0xad21b0 (rtti, medium); signature (low): `undefined vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `hkbNode::vfunc_17` at 0xad21c0 (rtti, medium); signature (low): `undefined vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `hkbNode::vfunc_18` at 0xad20f0 (rtti, medium); signature (low): `undefined vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `hkbNode::vfunc_19` at 0xadbee0 (rtti, medium); signature (low): `undefined1 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `hkbNode::vfunc_20` at 0xad2100 (rtti, medium); signature (low): `undefined vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `hkbNode::vfunc_21` at 0xad2190 (rtti, medium); signature (low): `undefined1 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `hkbNode::vfunc_22` at 0xad2170 (rtti, medium); signature (low): `undefined1 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `hkbFootIkModifier::Modify` at 0xb0b670 (semantic, high); signature (low): `undefined Modify(hkbFootIkModifier * this, longlong * param_1, longlong * param_2)`; `Modify`: 0xb0b670 (7392 bytes): the modifier version of the driver run; sets up its own hkaFootPlacementIkSolver per leg (0xb0d360, through InitFootIkLegDefaults 0xa9dc60 / ctor 0xa9dd40), uses the same raycast DB 0x325bb88 and SolveFootIkLeg 0xa9ddf0 (call 0xb0c18c) (high); semantic signature: `void (hkbFootIkModifier* this, const hkbContext* ctx, hkbGeneratorOutput* inOut)`
-    pub slot_23: *const c_void,
-    /// `hkbModifier::vfunc_24` at 0xae7000 (rtti, medium); signature (low): `undefined vfunc_24(void)`
-    pub slot_24: *const c_void,
-}
-impl hkbFootIkModifier_vtable {
-    pub const ID: u64 = 226484;
-    pub const SLOT_vdtor: usize = 0;
-    /// Slot 0 as `hkbFootIkModifier_vtable_vdtor`, `None` when the slot is null.
-    #[must_use]
-    pub fn vdtor(&self) -> Option<hkbFootIkModifier_vtable_vdtor> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkModifier_vtable_vdtor>>(self.slot_0) }
-    }
-    pub const SLOT_Activate: usize = 4;
-    /// Slot 4 as `hkbFootIkModifier_vtable_Activate`, `None` when the slot is null.
-    #[must_use]
-    pub fn Activate(&self) -> Option<hkbFootIkModifier_vtable_Activate> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkModifier_vtable_Activate>>(self.slot_4) }
-    }
-    pub const SLOT_Update: usize = 5;
-    /// Slot 5 as `hkbFootIkModifier_vtable_Update`, `None` when the slot is null.
-    #[must_use]
-    pub fn Update(&self) -> Option<hkbFootIkModifier_vtable_Update> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkModifier_vtable_Update>>(self.slot_5) }
-    }
-    pub const SLOT_Deactivate: usize = 7;
-    /// Slot 7 as `hkbFootIkModifier_vtable_Deactivate`, `None` when the slot is null.
-    #[must_use]
-    pub fn Deactivate(&self) -> Option<hkbFootIkModifier_vtable_Deactivate> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkModifier_vtable_Deactivate>>(self.slot_7) }
-    }
-    pub const SLOT_IsValid: usize = 10;
-    /// Slot 10 as `hkbFootIkModifier_vtable_IsValid`, `None` when the slot is null.
-    #[must_use]
-    pub fn IsValid(&self) -> Option<hkbFootIkModifier_vtable_IsValid> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkModifier_vtable_IsValid>>(self.slot_10) }
-    }
-    pub const SLOT_CloneNode: usize = 12;
-    /// Slot 12 as `hkbFootIkModifier_vtable_CloneNode`, `None` when the slot is null.
-    #[must_use]
-    pub fn CloneNode(&self) -> Option<hkbFootIkModifier_vtable_CloneNode> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkModifier_vtable_CloneNode>>(self.slot_12) }
-    }
-    pub const SLOT_Modify: usize = 23;
-    /// Slot 23 as `hkbFootIkModifier_vtable_Modify`, `None` when the slot is null.
-    #[must_use]
-    pub fn Modify(&self) -> Option<hkbFootIkModifier_vtable_Modify> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkModifier_vtable_Modify>>(self.slot_23) }
-    }
-}
-/// `hkbFootIkModifier::vdtor`, slot 0: scalar deleting destructor; frees through the Havok memory router with the object size (high).
-pub type hkbFootIkModifier_vtable_vdtor = unsafe extern "C" fn(this: *mut crate::hkbFootIkModifier, flags: u32) -> *mut crate::hkbFootIkModifier;
-/// `hkbFootIkModifier::Activate`, slot 4: resets runtime state when the node becomes active (high).
-pub type hkbFootIkModifier_vtable_Activate = unsafe extern "C" fn(this: *mut crate::hkbFootIkModifier, ctx: *const c_void);
-/// `hkbFootIkModifier::Update`, slot 5: per-frame update before generate (high).
-pub type hkbFootIkModifier_vtable_Update = unsafe extern "C" fn(this: *mut crate::hkbFootIkModifier, ctx: *const c_void, timestep: f32);
-/// `hkbFootIkModifier::Deactivate`, slot 7: releases runtime state (high).
-pub type hkbFootIkModifier_vtable_Deactivate = unsafe extern "C" fn(this: *mut crate::hkbFootIkModifier, ctx: *const c_void);
-/// `hkbFootIkModifier::IsValid`, slot 10: validates the node's data, writing an error string (high).
-pub type hkbFootIkModifier_vtable_IsValid = unsafe extern "C" fn(this: *mut crate::hkbFootIkModifier, character: *const crate::hkbCharacter, errorString: *mut c_void) -> bool;
-/// `hkbFootIkModifier::CloneNode`, slot 12: allocates a copy of the node (size argument = object size) through the copy constructor (high).
-pub type hkbFootIkModifier_vtable_CloneNode = unsafe extern "C" fn(this: *mut crate::hkbFootIkModifier) -> *mut crate::hkbFootIkModifier;
-/// `hkbFootIkModifier::Modify`, slot 23: 0xb0b670 (7392 bytes): the modifier version of the driver run; sets up its own hkaFootPlacementIkSolver per leg (0xb0d360, through InitFootIkLegDefaults 0xa9dc60 / ctor 0xa9dd40), uses the same raycast DB 0x325bb88 and SolveFootIkLeg 0xa9ddf0 (call 0xb0c18c) (high).
-pub type hkbFootIkModifier_vtable_Modify = unsafe extern "C" fn(this: *mut crate::hkbFootIkModifier, ctx: *const c_void, inOut: *mut crate::hkbGeneratorOutput);
-
-/// `hkbFootIkSceneModifier::vftable` at 0x19c1048, id 220355 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct hkbFootIkSceneModifier_vtable {
-    /// `hkbFootIkSceneModifier::vdtor` at 0xadb750 (semantic, high); signature (low): `hkbFootIkSceneModifier * vdtor(hkbFootIkSceneModifier * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`; `vdtor`: scalar deleting destructor; frees through the Havok memory router with the object size (high); semantic signature: `hkbFootIkSceneModifier* (hkbFootIkSceneModifier* this, u32 flags)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-    /// `hkbFootIkSceneModifier::Modify` at 0xafee20 (semantic, high); signature (low): `undefined Modify(hkbFootIkSceneModifier * this, longlong * param_1)`; `Modify`: runs hkbFootIkDriver::Run 0xad2300 for every character of the scene (driver = character+0x40, args from the entry's context/output pair) (high); semantic signature: `void (hkbFootIkSceneModifier* this, hkbSceneCharacters* characters)`
-    pub slot_3: *const c_void,
-}
-impl hkbFootIkSceneModifier_vtable {
-    pub const ID: u64 = 220355;
-    pub const SLOT_vdtor: usize = 0;
-    /// Slot 0 as `hkbFootIkSceneModifier_vtable_vdtor`, `None` when the slot is null.
-    #[must_use]
-    pub fn vdtor(&self) -> Option<hkbFootIkSceneModifier_vtable_vdtor> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkSceneModifier_vtable_vdtor>>(self.slot_0) }
-    }
-    pub const SLOT_Modify: usize = 3;
-    /// Slot 3 as `hkbFootIkSceneModifier_vtable_Modify`, `None` when the slot is null.
-    #[must_use]
-    pub fn Modify(&self) -> Option<hkbFootIkSceneModifier_vtable_Modify> {
-        unsafe { core::mem::transmute::<*const c_void, Option<hkbFootIkSceneModifier_vtable_Modify>>(self.slot_3) }
-    }
-}
-/// `hkbFootIkSceneModifier::vdtor`, slot 0: scalar deleting destructor; frees through the Havok memory router with the object size (high).
-pub type hkbFootIkSceneModifier_vtable_vdtor = unsafe extern "C" fn(this: *mut crate::hkbFootIkSceneModifier, flags: u32) -> *mut crate::hkbFootIkSceneModifier;
-/// `hkbFootIkSceneModifier::Modify`, slot 3: runs hkbFootIkDriver::Run 0xad2300 for every character of the scene (driver = character+0x40, args from the entry's context/output pair) (high).
-pub type hkbFootIkSceneModifier_vtable_Modify = unsafe extern "C" fn(this: *mut crate::hkbFootIkSceneModifier, characters: *mut c_void);
-
-/// `hkbGenerator::vftable` at 0x19c08c0, id 220253 (rtti, high); 28 slots.
-#[repr(C)]
-pub struct hkbGenerator_vtable {
-    /// `hkbGenerator::vdtor` at 0xad1d70 (slot_propagation, medium); signature (low): `hkbGenerator * vdtor(hkbGenerator * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-    /// `hkbBindable::vfunc_3` at 0xadba10 (rtti, medium); signature (low): `undefined vfunc_3(hkbBindable * this, undefined8 * param_1)`
-    pub slot_3: *const c_void,
-    /// `hkbNode::vfunc_4` at 0xad20d0 (rtti, medium); signature (low): `undefined vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `hkbNode::vfunc_5` at 0xad21e0 (rtti, medium); signature (high): `undefined vfunc_5(hkbNode * this)`
-    pub slot_5: *const c_void,
-    /// `hkbNode::vfunc_6` at 0xad2150 (rtti, medium); signature (low): `undefined vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `hkbNode::vfunc_7` at 0xad20e0 (rtti, medium); signature (low): `undefined vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `hkbNode::vfunc_8` at 0xad2140 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `hkbNode::vfunc_9` at 0xad2110 (rtti, medium); signature (low): `undefined vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `hkbNode::vfunc_10` at 0xadbdc0 (rtti, medium); signature (low): `undefined1 vfunc_10(void)`
-    pub slot_10: *const c_void,
-    /// `hkbNode::vfunc_11` at 0xad21a0 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `hkbNode::vfunc_12` at 0xadbdd0 (rtti, medium); signature (high): `void * vfunc_12(hkbNode * this)`
-    pub slot_12: *const c_void,
-    /// `hkbNode::vfunc_13` at 0xadbed0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `hkbNode::vfunc_14` at 0xad2120 (rtti, medium); signature (low): `undefined vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `hkbNode::vfunc_15` at 0xad2130 (rtti, medium); signature (low): `undefined vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `hkbNode::vfunc_16` at 0xad21b0 (rtti, medium); signature (low): `undefined vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `hkbNode::vfunc_17` at 0xad21c0 (rtti, medium); signature (low): `undefined vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `hkbNode::vfunc_18` at 0xad20f0 (rtti, medium); signature (low): `undefined vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `hkbNode::vfunc_19` at 0xadbee0 (rtti, medium); signature (low): `undefined1 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `hkbNode::vfunc_20` at 0xad2100 (rtti, medium); signature (low): `undefined vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `hkbGenerator::vfunc_21` at 0xad2180 (rtti, medium); signature (low): `undefined1 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `hkbNode::vfunc_22` at 0xad2170 (rtti, medium); signature (low): `undefined1 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_23: *const c_void,
-    /// `hkbGenerator::vfunc_24` at 0xadc020 (rtti, medium); signature (low): `undefined1 vfunc_24(void)`
-    pub slot_24: *const c_void,
-    /// `hkbGenerator::vfunc_25` at 0xadc030 (rtti, medium); signature (low): `undefined vfunc_25(hkbGenerator * this, undefined8 param_1, longlong param_2)`
-    pub slot_25: *const c_void,
-    /// `hkbGenerator::vfunc_26` at 0xadc050 (rtti, medium); signature (low): `undefined vfunc_26(void)`
-    pub slot_26: *const c_void,
-    /// `hkbGenerator::vfunc_27` at 0xad21d0 (rtti, medium); signature (low): `undefined vfunc_27(void)`
-    pub slot_27: *const c_void,
-}
-impl hkbGenerator_vtable {
-    pub const ID: u64 = 220253;
-}
-
-/// `hkbGeneratorTransitionEffect::vftable` at 0x19e2fa0, id 226748 (rtti, high); 33 slots.
-#[repr(C)]
-pub struct hkbGeneratorTransitionEffect_vtable {
-    /// `hkbGeneratorTransitionEffect::vdtor` at 0xae3890 (slot_propagation, medium); signature (low): `hkbGeneratorTransitionEffect * vdtor(hkbGeneratorTransitionEffect * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-    /// `hkbBindable::vfunc_3` at 0xadba10 (rtti, medium); signature (low): `undefined vfunc_3(hkbBindable * this, undefined8 * param_1)`
-    pub slot_3: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_4` at 0xb1c8a0 (rtti, high); signature (low): `undefined vfunc_4(hkbGeneratorTransitionEffect * this, longlong * param_1)`
-    pub slot_4: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_5` at 0xb1c9b0 (rtti, high); signature (low): `undefined vfunc_5(hkbGeneratorTransitionEffect * this, longlong * param_1, float param_2)`
-    pub slot_5: *const c_void,
-    /// `hkbNode::vfunc_6` at 0xad2150 (rtti, medium); signature (low): `undefined vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_7` at 0xb1cac0 (rtti, high); signature (high): `undefined vfunc_7(hkbGeneratorTransitionEffect * this)`
-    pub slot_7: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_8` at 0xb1cad0 (rtti, high); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_9` at 0xb1cae0 (rtti, high); signature (low): `undefined vfunc_9(hkbGeneratorTransitionEffect * this, uint param_1, undefined8 * param_2)`
-    pub slot_9: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_10` at 0xb1cd20 (rtti, high); signature (low): `undefined8 vfunc_10(hkbGeneratorTransitionEffect * this, ulonglong * param_1)`
-    pub slot_10: *const c_void,
-    /// `hkbNode::vfunc_11` at 0xad21a0 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_12` at 0xb1cd60 (rtti, high); signature (high): `undefined vfunc_12(hkbGeneratorTransitionEffect * this)`
-    pub slot_12: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_13` at 0xb1d0f0 (rtti, high); signature (low): `undefined vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_14` at 0xb1d130 (rtti, high); signature (low): `undefined vfunc_14(hkbGeneratorTransitionEffect * this, longlong param_1)`
-    pub slot_14: *const c_void,
-    /// `hkbNode::vfunc_15` at 0xad2130 (rtti, medium); signature (low): `undefined vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_16` at 0xb1d1a0 (rtti, high); signature (low): `undefined vfunc_16(hkbGeneratorTransitionEffect * this, longlong param_1)`
-    pub slot_16: *const c_void,
-    /// `hkbNode::vfunc_17` at 0xad21c0 (rtti, medium); signature (low): `undefined vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `hkbNode::vfunc_18` at 0xad20f0 (rtti, medium); signature (low): `undefined vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `hkbTransitionEffect::vfunc_19` at 0xb00210 (rtti, medium); signature (low): `undefined1 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `hkbNode::vfunc_20` at 0xad2100 (rtti, medium); signature (low): `undefined vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `hkbGenerator::vfunc_21` at 0xad2180 (rtti, medium); signature (low): `undefined1 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `hkbNode::vfunc_22` at 0xad2170 (rtti, medium); signature (low): `undefined1 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_23` at 0xb1cdb0 (rtti, high); signature (low): `undefined vfunc_23(hkbGeneratorTransitionEffect * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_23: *const c_void,
-    /// `hkbGenerator::vfunc_24` at 0xadc020 (rtti, medium); signature (low): `undefined1 vfunc_24(void)`
-    pub slot_24: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_25` at 0xb1cdd0 (rtti, high); signature (low): `undefined vfunc_25(hkbGeneratorTransitionEffect * this, longlong * param_1, void * param_2)`
-    pub slot_25: *const c_void,
-    /// `hkbGenerator::vfunc_26` at 0xadc050 (rtti, medium); signature (low): `undefined vfunc_26(void)`
-    pub slot_26: *const c_void,
-    /// `hkbGenerator::vfunc_27` at 0xad21d0 (rtti, medium); signature (low): `undefined vfunc_27(void)`
-    pub slot_27: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_28` at 0xb1cff0 (rtti, high); signature (high): `undefined1 vfunc_28(hkbGeneratorTransitionEffect * this)`
-    pub slot_28: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_29` at 0xb1d020 (rtti, high); signature (low): `undefined vfunc_29(hkbGeneratorTransitionEffect * this, undefined8 param_1)`
-    pub slot_29: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_30` at 0xb1d030 (rtti, high); signature (low): `undefined vfunc_30(hkbGeneratorTransitionEffect * this, undefined8 param_1)`
-    pub slot_30: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_31` at 0xb1d040 (rtti, high); signature (low): `undefined4 vfunc_31(hkbGeneratorTransitionEffect * this)`
-    pub slot_31: *const c_void,
-    /// `hkbGeneratorTransitionEffect::vfunc_32` at 0xb1d050 (rtti, high); signature (low): `undefined4 vfunc_32(hkbGeneratorTransitionEffect * this)`
-    pub slot_32: *const c_void,
-}
-impl hkbGeneratorTransitionEffect_vtable {
-    pub const ID: u64 = 226748;
-}
-
-/// `hkbGeneratorTransitionEffectInternalState::vftable` at 0x19e30f0, id 226752 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct hkbGeneratorTransitionEffectInternalState_vtable {
-    /// `hkbGeneratorTransitionEffectInternalState::vdtor` at 0xae3930 (layout_inference, medium); signature (low): `hkbGeneratorTransitionEffectInternalState * vdtor(hkbGeneratorTransitionEffectInternalState * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-}
-impl hkbGeneratorTransitionEffectInternalState_vtable {
-    pub const ID: u64 = 226752;
-}
-
-/// `hkbGetHandleOnBoneModifier::vftable` at 0x19e0720, id 226496 (rtti, high); 25 slots.
-#[repr(C)]
-pub struct hkbGetHandleOnBoneModifier_vtable {
-    /// `hkbGetHandleOnBoneModifier::vdtor` at 0xae39c0 (slot_propagation, medium); signature (low): `hkbGetHandleOnBoneModifier * vdtor(hkbGetHandleOnBoneModifier * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-    /// `hkbBindable::vfunc_3` at 0xadba10 (rtti, medium); signature (low): `undefined vfunc_3(hkbBindable * this, undefined8 * param_1)`
-    pub slot_3: *const c_void,
-    /// `hkbGetHandleOnBoneModifier::vfunc_4` at 0xb0f910 (rtti, high); signature (low): `undefined vfunc_4(hkbGetHandleOnBoneModifier * this, longlong * param_1)`
-    pub slot_4: *const c_void,
-    /// `hkbNode::vfunc_5` at 0xad21e0 (rtti, medium); signature (high): `undefined vfunc_5(hkbNode * this)`
-    pub slot_5: *const c_void,
-    /// `hkbNode::vfunc_6` at 0xad2150 (rtti, medium); signature (low): `undefined vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `hkbGetHandleOnBoneModifier::vfunc_7` at 0xb0fc20 (rtti, high); signature (high): `undefined vfunc_7(hkbGetHandleOnBoneModifier * this)`
-    pub slot_7: *const c_void,
-    /// `hkbNode::vfunc_8` at 0xad2140 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `hkbNode::vfunc_9` at 0xad2110 (rtti, medium); signature (low): `undefined vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `hkbGetHandleOnBoneModifier::vfunc_10` at 0xb0fc50 (rtti, high); signature (low): `ulonglong vfunc_10(hkbGetHandleOnBoneModifier * this, ulonglong * param_1)`
-    pub slot_10: *const c_void,
-    /// `hkbNode::vfunc_11` at 0xad21a0 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `hkbGetHandleOnBoneModifier::vfunc_12` at 0xb0fd00 (rtti, high); signature (high): `undefined vfunc_12(hkbGetHandleOnBoneModifier * this)`
-    pub slot_12: *const c_void,
-    /// `hkbNode::vfunc_13` at 0xadbed0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `hkbNode::vfunc_14` at 0xad2120 (rtti, medium); signature (low): `undefined vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `hkbNode::vfunc_15` at 0xad2130 (rtti, medium); signature (low): `undefined vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `hkbNode::vfunc_16` at 0xad21b0 (rtti, medium); signature (low): `undefined vfunc_16(void)`
-    pub slot_16: *const c_void,
-    /// `hkbNode::vfunc_17` at 0xad21c0 (rtti, medium); signature (low): `undefined vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `hkbNode::vfunc_18` at 0xad20f0 (rtti, medium); signature (low): `undefined vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `hkbNode::vfunc_19` at 0xadbee0 (rtti, medium); signature (low): `undefined1 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `hkbNode::vfunc_20` at 0xad2100 (rtti, medium); signature (low): `undefined vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `hkbNode::vfunc_21` at 0xad2190 (rtti, medium); signature (low): `undefined1 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `hkbNode::vfunc_22` at 0xad2170 (rtti, medium); signature (low): `undefined1 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `hkbModifier::vfunc_23` at 0xae6ff0 (rtti, medium); signature (high): `undefined vfunc_23(hkbModifier * this)`
-    pub slot_23: *const c_void,
-    /// `hkbModifier::vfunc_24` at 0xae7000 (rtti, medium); signature (low): `undefined vfunc_24(void)`
-    pub slot_24: *const c_void,
-}
-impl hkbGetHandleOnBoneModifier_vtable {
-    pub const ID: u64 = 226496;
-}
-
-/// `hkbGetUpModifier::vftable` at 0x19e0830, id 226500 (rtti, high); 25 slots.
-#[repr(C)]
-pub struct hkbGetUpModifier_vtable {
-    /// `hkbGetUpModifier::vdtor` at 0xae3a70 (slot_propagation, medium); signature (low): `hkbGetUpModifier * vdtor(hkbGetUpModifier * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-    /// `hkbBindable::vfunc_3` at 0xadba10 (rtti, medium); signature (low): `undefined vfunc_3(hkbBindable * this, undefined8 * param_1)`
-    pub slot_3: *const c_void,
-    /// `hkbGetUpModifier::vfunc_4` at 0xb0fe50 (rtti, high); signature (high): `undefined vfunc_4(hkbGetUpModifier * this)`
-    pub slot_4: *const c_void,
-    /// `hkbGetUpModifier::vfunc_5` at 0xb0fe70 (rtti, high); signature (low): `undefined vfunc_5(hkbGetUpModifier * this, undefined8 param_1, float param_2)`
-    pub slot_5: *const c_void,
-    /// `hkbNode::vfunc_6` at 0xad2150 (rtti, medium); signature (low): `undefined vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `hkbNode::vfunc_7` at 0xad20e0 (rtti, medium); signature (low): `undefined vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `hkbNode::vfunc_8` at 0xad2140 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
-    pub slot_8: *const c_void,
-    /// `hkbNode::vfunc_9` at 0xad2110 (rtti, medium); signature (low): `undefined vfunc_9(void)`
-    pub slot_9: *const c_void,
-    /// `hkbGetUpModifier::vfunc_10` at 0xb0fe90 (rtti, high); signature (low): `ulonglong vfunc_10(hkbGetUpModifier * this, ulonglong * param_1)`
-    pub slot_10: *const c_void,
-    /// `hkbNode::vfunc_11` at 0xad21a0 (rtti, medium); signature (low): `undefined vfunc_11(void)`
-    pub slot_11: *const c_void,
-    /// `hkbGetUpModifier::vfunc_12` at 0xb10040 (rtti, high); signature (high): `undefined vfunc_12(hkbGetUpModifier * this)`
-    pub slot_12: *const c_void,
-    /// `hkbGetUpModifier::vfunc_13` at 0xb10630 (rtti, high); signature (low): `undefined vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `hkbGetUpModifier::vfunc_14` at 0xb10670 (rtti, high); signature (low): `undefined vfunc_14(hkbGetUpModifier * this, longlong param_1)`
-    pub slot_14: *const c_void,
-    /// `hkbNode::vfunc_15` at 0xad2130 (rtti, medium); signature (low): `undefined vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `hkbGetUpModifier::vfunc_16` at 0xb10690 (rtti, high); signature (low): `undefined vfunc_16(hkbGetUpModifier * this, longlong param_1)`
-    pub slot_16: *const c_void,
-    /// `hkbNode::vfunc_17` at 0xad21c0 (rtti, medium); signature (low): `undefined vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `hkbNode::vfunc_18` at 0xad20f0 (rtti, medium); signature (low): `undefined vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `hkbNode::vfunc_19` at 0xadbee0 (rtti, medium); signature (low): `undefined1 vfunc_19(void)`
-    pub slot_19: *const c_void,
-    /// `hkbNode::vfunc_20` at 0xad2100 (rtti, medium); signature (low): `undefined vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `hkbNode::vfunc_21` at 0xad2190 (rtti, medium); signature (low): `undefined1 vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `hkbNode::vfunc_22` at 0xad2170 (rtti, medium); signature (low): `undefined1 vfunc_22(void)`
-    pub slot_22: *const c_void,
-    /// `hkbGetUpModifier::Modify` at 0xb10090 (semantic, low); signature (low): `undefined Modify(hkbGetUpModifier * this, longlong * param_1, longlong * param_2)`
-    pub slot_23: *const c_void,
-    /// `hkbModifier::vfunc_24` at 0xae7000 (rtti, medium); signature (low): `undefined vfunc_24(void)`
-    pub slot_24: *const c_void,
-}
-impl hkbGetUpModifier_vtable {
-    pub const ID: u64 = 226500;
-}
-
-/// `hkbGetUpModifierInternalState::vftable` at 0x19e0930, id 226504 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct hkbGetUpModifierInternalState_vtable {
-    /// `hkbGetUpModifierInternalState::vdtor` at 0xae3b00 (layout_inference, medium); signature (low): `hkbGetUpModifierInternalState * vdtor(hkbGetUpModifierInternalState * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
-    pub slot_2: *const c_void,
-}
-impl hkbGetUpModifierInternalState_vtable {
-    pub const ID: u64 = 226504;
-}
 

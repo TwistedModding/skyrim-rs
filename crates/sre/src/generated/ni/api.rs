@@ -1534,6 +1534,22 @@ impl core::ops::Deref for crate::NiVisController {
 impl crate::NiAmbientLight {
     #[doc(hidden)]
     #[inline]
+    pub fn __member_ambient(this: *const Self) -> *mut crate::NiColor { unsafe { member!(this, "NiAmbientLight.ambient", 0x110, crate::NiColor) } }
+    /// `NiAmbientLight::ambient`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn ambient(&self) -> &crate::NiColor { unsafe { &*Self::__member_ambient(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn ambient_ptr(&self) -> *mut crate::NiColor { Self::__member_ambient(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_diffuse(this: *const Self) -> *mut crate::NiColor { unsafe { member!(this, "NiAmbientLight.diffuse", 0x11C, crate::NiColor) } }
+    /// `NiAmbientLight::diffuse`, at +0x11C on 1.7.104.
+    #[inline]
+    pub fn diffuse(&self) -> &crate::NiColor { unsafe { &*Self::__member_diffuse(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn diffuse_ptr(&self) -> *mut crate::NiColor { Self::__member_diffuse(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_extraDataCapacity(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiAmbientLight.extraDataCapacity", 0x2A, u16) } }
     /// `NiAmbientLight::extraDataCapacity`, at +0x2A on 1.7.104.
     #[inline]
@@ -1542,6 +1558,46 @@ impl crate::NiAmbientLight {
     pub fn set_extraDataCapacity(&mut self, value: u16) { unsafe { Self::__member_extraDataCapacity(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fade(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiAmbientLight.fade", 0x134, f32) } }
+    /// `NiAmbientLight::fade`, at +0x134 on 1.7.104.
+    #[inline]
+    pub fn fade(&self) -> f32 { unsafe { Self::__member_fade(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fade(&mut self, value: f32) { unsafe { Self::__member_fade(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fade_ptr(&self) -> *mut f32 { Self::__member_fade(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiAmbientLight.fadeAmount", 0x100, f32) } }
+    /// `NiAmbientLight::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_138(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiAmbientLight.field_138", 0x138, u64) } }
+    /// `NiAmbientLight::field_138`, at +0x138 on 1.7.104.
+    #[inline]
+    pub fn field_138(&self) -> u64 { unsafe { Self::__member_field_138(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_138(&mut self, value: u64) { unsafe { Self::__member_field_138(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_138_ptr(&self) -> *mut u64 { Self::__member_field_138(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiAmbientLight.flags", 0xF4, u32) } }
+    /// `NiAmbientLight::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiAmbientLight.flags2", 0x109, u8) } }
@@ -1570,6 +1626,34 @@ impl crate::NiAmbientLight {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_radius(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "NiAmbientLight.radius", 0x128, crate::NiPoint3) } }
+    /// `NiAmbientLight::radius`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn radius(&self) -> &crate::NiPoint3 { unsafe { &*Self::__member_radius(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn radius_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_radius(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiAmbientLight.unknown108", 0x108, u8) } }
+    /// `NiAmbientLight::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiAmbientLight.unknownF8", 0xF8, u64) } }
+    /// `NiAmbientLight::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiBSBoneLODController {
@@ -1628,6 +1712,16 @@ impl crate::NiBSBoneLODController {
 impl crate::NiBSPNode {
     #[doc(hidden)]
     #[inline]
+    pub fn __member_children(this: *const Self) -> *mut [u8; 24] { unsafe { member!(this, "NiBSPNode.children", 0x110, [u8; 24]) } }
+    /// `NiBSPNode::children`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn children_raw(&self) -> [u8; 24] { unsafe { Self::__member_children(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_children(&mut self, value: [u8; 24]) { unsafe { Self::__member_children(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn children_ptr(&self) -> *mut [u8; 24] { Self::__member_children(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_extraDataCapacity(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiBSPNode.extraDataCapacity", 0x2A, u16) } }
     /// `NiBSPNode::extraDataCapacity`, at +0x2A on 1.7.104.
     #[inline]
@@ -1636,6 +1730,26 @@ impl crate::NiBSPNode {
     pub fn set_extraDataCapacity(&mut self, value: u16) { unsafe { Self::__member_extraDataCapacity(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiBSPNode.fadeAmount", 0x100, f32) } }
+    /// `NiBSPNode::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiBSPNode.flags", 0xF4, u32) } }
+    /// `NiBSPNode::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiBSPNode.flags2", 0x109, u8) } }
@@ -1664,6 +1778,26 @@ impl crate::NiBSPNode {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiBSPNode.unknown108", 0x108, u8) } }
+    /// `NiBSPNode::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiBSPNode.unknownF8", 0xF8, u64) } }
+    /// `NiBSPNode::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiBSplineCompTransformInterpolator {
@@ -1712,6 +1846,16 @@ impl crate::NiBSplineCompTransformInterpolator {
 impl crate::NiBillboardNode {
     #[doc(hidden)]
     #[inline]
+    pub fn __member_children(this: *const Self) -> *mut [u8; 24] { unsafe { member!(this, "NiBillboardNode.children", 0x110, [u8; 24]) } }
+    /// `NiBillboardNode::children`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn children_raw(&self) -> [u8; 24] { unsafe { Self::__member_children(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_children(&mut self, value: [u8; 24]) { unsafe { Self::__member_children(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn children_ptr(&self) -> *mut [u8; 24] { Self::__member_children(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_extraDataCapacity(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiBillboardNode.extraDataCapacity", 0x2A, u16) } }
     /// `NiBillboardNode::extraDataCapacity`, at +0x2A on 1.7.104.
     #[inline]
@@ -1720,6 +1864,26 @@ impl crate::NiBillboardNode {
     pub fn set_extraDataCapacity(&mut self, value: u16) { unsafe { Self::__member_extraDataCapacity(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiBillboardNode.fadeAmount", 0x100, f32) } }
+    /// `NiBillboardNode::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiBillboardNode.flags", 0xF4, u32) } }
+    /// `NiBillboardNode::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiBillboardNode.flags2", 0x109, u8) } }
@@ -1748,6 +1912,26 @@ impl crate::NiBillboardNode {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiBillboardNode.unknown108", 0x108, u8) } }
+    /// `NiBillboardNode::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiBillboardNode.unknownF8", 0xF8, u64) } }
+    /// `NiBillboardNode::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiBlendAccumTransformInterpolator {
@@ -2202,6 +2386,22 @@ impl crate::NiDirectionalLight {
     pub unsafe fn update_world_data(&self, data: *mut crate::NiUpdateData) { unsafe { function!(71074, (*const Self, *mut crate::NiUpdateData))(core::ptr::from_ref(self), data) } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_ambient(this: *const Self) -> *mut crate::NiColor { unsafe { member!(this, "NiDirectionalLight.ambient", 0x110, crate::NiColor) } }
+    /// `NiDirectionalLight::ambient`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn ambient(&self) -> &crate::NiColor { unsafe { &*Self::__member_ambient(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn ambient_ptr(&self) -> *mut crate::NiColor { Self::__member_ambient(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_diffuse(this: *const Self) -> *mut crate::NiColor { unsafe { member!(this, "NiDirectionalLight.diffuse", 0x11C, crate::NiColor) } }
+    /// `NiDirectionalLight::diffuse`, at +0x11C on 1.7.104.
+    #[inline]
+    pub fn diffuse(&self) -> &crate::NiColor { unsafe { &*Self::__member_diffuse(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn diffuse_ptr(&self) -> *mut crate::NiColor { Self::__member_diffuse(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_extraDataCapacity(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiDirectionalLight.extraDataCapacity", 0x2A, u16) } }
     /// `NiDirectionalLight::extraDataCapacity`, at +0x2A on 1.7.104.
     #[inline]
@@ -2210,6 +2410,86 @@ impl crate::NiDirectionalLight {
     pub fn set_extraDataCapacity(&mut self, value: u16) { unsafe { Self::__member_extraDataCapacity(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fade(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiDirectionalLight.fade", 0x134, f32) } }
+    /// `NiDirectionalLight::fade`, at +0x134 on 1.7.104.
+    #[inline]
+    pub fn fade(&self) -> f32 { unsafe { Self::__member_fade(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fade(&mut self, value: f32) { unsafe { Self::__member_fade(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fade_ptr(&self) -> *mut f32 { Self::__member_fade(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiDirectionalLight.fadeAmount", 0x100, f32) } }
+    /// `NiDirectionalLight::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_138(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiDirectionalLight.field_138", 0x138, u64) } }
+    /// `NiDirectionalLight::field_138`, at +0x138 on 1.7.104.
+    #[inline]
+    pub fn field_138(&self) -> u64 { unsafe { Self::__member_field_138(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_138(&mut self, value: u64) { unsafe { Self::__member_field_138(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_138_ptr(&self) -> *mut u64 { Self::__member_field_138(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_140(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiDirectionalLight.field_140", 0x140, u64) } }
+    /// `NiDirectionalLight::field_140`, at +0x140 on 1.7.104.
+    #[inline]
+    pub fn field_140(&self) -> u64 { unsafe { Self::__member_field_140(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_140(&mut self, value: u64) { unsafe { Self::__member_field_140(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_140_ptr(&self) -> *mut u64 { Self::__member_field_140(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_148(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiDirectionalLight.field_148", 0x148, u32) } }
+    /// `NiDirectionalLight::field_148`, at +0x148 on 1.7.104.
+    #[inline]
+    pub fn field_148(&self) -> u32 { unsafe { Self::__member_field_148(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_148(&mut self, value: u32) { unsafe { Self::__member_field_148(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_148_ptr(&self) -> *mut u32 { Self::__member_field_148(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_14C(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiDirectionalLight.field_14C", 0x14C, u64) } }
+    /// `NiDirectionalLight::field_14C`, at +0x14C on 1.7.104.
+    #[inline]
+    pub fn field_14C(&self) -> u64 { unsafe { Self::__member_field_14C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_14C(&mut self, value: u64) { unsafe { Self::__member_field_14C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_14C_ptr(&self) -> *mut u64 { Self::__member_field_14C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_154(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiDirectionalLight.field_154", 0x154, u32) } }
+    /// `NiDirectionalLight::field_154`, at +0x154 on 1.7.104.
+    #[inline]
+    pub fn field_154(&self) -> u32 { unsafe { Self::__member_field_154(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_154(&mut self, value: u32) { unsafe { Self::__member_field_154(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_154_ptr(&self) -> *mut u32 { Self::__member_field_154(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiDirectionalLight.flags", 0xF4, u32) } }
+    /// `NiDirectionalLight::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiDirectionalLight.flags2", 0x109, u8) } }
@@ -2238,6 +2518,34 @@ impl crate::NiDirectionalLight {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_radius(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "NiDirectionalLight.radius", 0x128, crate::NiPoint3) } }
+    /// `NiDirectionalLight::radius`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn radius(&self) -> &crate::NiPoint3 { unsafe { &*Self::__member_radius(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn radius_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_radius(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiDirectionalLight.unknown108", 0x108, u8) } }
+    /// `NiDirectionalLight::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiDirectionalLight.unknownF8", 0xF8, u64) } }
+    /// `NiDirectionalLight::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiExtraDataController {
@@ -2404,6 +2712,76 @@ impl crate::NiGeometry {
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiGeometry.fadeAmount", 0x100, f32) } }
+    /// `NiGeometry::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_110(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiGeometry.field_110", 0x110, u64) } }
+    /// `NiGeometry::field_110`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn field_110(&self) -> u64 { unsafe { Self::__member_field_110(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_110(&mut self, value: u64) { unsafe { Self::__member_field_110(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_110_ptr(&self) -> *mut u64 { Self::__member_field_110(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_118(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiGeometry.field_118", 0x118, u64) } }
+    /// `NiGeometry::field_118`, at +0x118 on 1.7.104.
+    #[inline]
+    pub fn field_118(&self) -> u64 { unsafe { Self::__member_field_118(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_118(&mut self, value: u64) { unsafe { Self::__member_field_118(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_118_ptr(&self) -> *mut u64 { Self::__member_field_118(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_120(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiGeometry.field_120", 0x120, u64) } }
+    /// `NiGeometry::field_120`, at +0x120 on 1.7.104.
+    #[inline]
+    pub fn field_120(&self) -> u64 { unsafe { Self::__member_field_120(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_120(&mut self, value: u64) { unsafe { Self::__member_field_120(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_120_ptr(&self) -> *mut u64 { Self::__member_field_120(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_128(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiGeometry.field_128", 0x128, u64) } }
+    /// `NiGeometry::field_128`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn field_128(&self) -> u64 { unsafe { Self::__member_field_128(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_128(&mut self, value: u64) { unsafe { Self::__member_field_128(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_128_ptr(&self) -> *mut u64 { Self::__member_field_128(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_130(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiGeometry.field_130", 0x130, u64) } }
+    /// `NiGeometry::field_130`, at +0x130 on 1.7.104.
+    #[inline]
+    pub fn field_130(&self) -> u64 { unsafe { Self::__member_field_130(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_130(&mut self, value: u64) { unsafe { Self::__member_field_130(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_130_ptr(&self) -> *mut u64 { Self::__member_field_130(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiGeometry.flags", 0xF4, u32) } }
+    /// `NiGeometry::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiGeometry.flags2", 0x109, u8) } }
     /// `NiGeometry::flags2`, at +0x109 on 1.7.104.
     #[inline]
@@ -2430,6 +2808,99 @@ impl crate::NiGeometry {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiGeometry.unknown108", 0x108, u8) } }
+    /// `NiGeometry::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiGeometry.unknownF8", 0xF8, u64) } }
+    /// `NiGeometry::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
+}
+
+impl crate::NiGeometryData {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiGeometryData.field_28", 0x28, u64) } }
+    /// `NiGeometryData::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_30(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiGeometryData.field_30", 0x30, u64) } }
+    /// `NiGeometryData::field_30`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn field_30(&self) -> u64 { unsafe { Self::__member_field_30(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_30(&mut self, value: u64) { unsafe { Self::__member_field_30(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_30_ptr(&self) -> *mut u64 { Self::__member_field_30(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiGeometryData.field_38", 0x38, u64) } }
+    /// `NiGeometryData::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_40(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiGeometryData.field_40", 0x40, u64) } }
+    /// `NiGeometryData::field_40`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn field_40(&self) -> u64 { unsafe { Self::__member_field_40(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_40(&mut self, value: u64) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_40_ptr(&self) -> *mut u64 { Self::__member_field_40(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_50(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiGeometryData.field_50", 0x50, u32) } }
+    /// `NiGeometryData::field_50`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn field_50(&self) -> u32 { unsafe { Self::__member_field_50(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_50(&mut self, value: u32) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_50_ptr(&self) -> *mut u32 { Self::__member_field_50(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiGeometryData.field_58", 0x58, u64) } }
+    /// `NiGeometryData::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_60(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiGeometryData.field_60", 0x60, u32) } }
+    /// `NiGeometryData::field_60`, at +0x60 on 1.7.104.
+    #[inline]
+    pub fn field_60(&self) -> u32 { unsafe { Self::__member_field_60(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_60(&mut self, value: u32) { unsafe { Self::__member_field_60(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_60_ptr(&self) -> *mut u32 { Self::__member_field_60(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiInterpController {
@@ -2527,6 +2998,186 @@ impl crate::NiLightDimmerController {
 impl crate::NiMeshPSysData {
     #[doc(hidden)]
     #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshPSysData.field_28", 0x28, u64) } }
+    /// `NiMeshPSysData::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_30(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshPSysData.field_30", 0x30, u64) } }
+    /// `NiMeshPSysData::field_30`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn field_30(&self) -> u64 { unsafe { Self::__member_field_30(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_30(&mut self, value: u64) { unsafe { Self::__member_field_30(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_30_ptr(&self) -> *mut u64 { Self::__member_field_30(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshPSysData.field_38", 0x38, u64) } }
+    /// `NiMeshPSysData::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_40(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshPSysData.field_40", 0x40, u64) } }
+    /// `NiMeshPSysData::field_40`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn field_40(&self) -> u64 { unsafe { Self::__member_field_40(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_40(&mut self, value: u64) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_40_ptr(&self) -> *mut u64 { Self::__member_field_40(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_48(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshPSysData.field_48", 0x48, u64) } }
+    /// `NiMeshPSysData::field_48`, at +0x48 on 1.7.104.
+    #[inline]
+    pub fn field_48(&self) -> u64 { unsafe { Self::__member_field_48(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_48(&mut self, value: u64) { unsafe { Self::__member_field_48(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_48_ptr(&self) -> *mut u64 { Self::__member_field_48(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_50(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshPSysData.field_50", 0x50, u64) } }
+    /// `NiMeshPSysData::field_50`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn field_50(&self) -> u64 { unsafe { Self::__member_field_50(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_50(&mut self, value: u64) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_50_ptr(&self) -> *mut u64 { Self::__member_field_50(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshPSysData.field_58", 0x58, u64) } }
+    /// `NiMeshPSysData::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_60(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshPSysData.field_60", 0x60, u64) } }
+    /// `NiMeshPSysData::field_60`, at +0x60 on 1.7.104.
+    #[inline]
+    pub fn field_60(&self) -> u64 { unsafe { Self::__member_field_60(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_60(&mut self, value: u64) { unsafe { Self::__member_field_60(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_60_ptr(&self) -> *mut u64 { Self::__member_field_60(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshPSysData.field_68", 0x68, u32) } }
+    /// `NiMeshPSysData::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u32 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u32) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u32 { Self::__member_field_68(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_6C(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshPSysData.field_6C", 0x6C, u32) } }
+    /// `NiMeshPSysData::field_6C`, at +0x6C on 1.7.104.
+    #[inline]
+    pub fn field_6C(&self) -> u32 { unsafe { Self::__member_field_6C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_6C(&mut self, value: u32) { unsafe { Self::__member_field_6C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_6C_ptr(&self) -> *mut u32 { Self::__member_field_6C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_70(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshPSysData.field_70", 0x70, u32) } }
+    /// `NiMeshPSysData::field_70`, at +0x70 on 1.7.104.
+    #[inline]
+    pub fn field_70(&self) -> u32 { unsafe { Self::__member_field_70(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_70(&mut self, value: u32) { unsafe { Self::__member_field_70(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_70_ptr(&self) -> *mut u32 { Self::__member_field_70(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_74(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshPSysData.field_74", 0x74, u32) } }
+    /// `NiMeshPSysData::field_74`, at +0x74 on 1.7.104.
+    #[inline]
+    pub fn field_74(&self) -> u32 { unsafe { Self::__member_field_74(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_74(&mut self, value: u32) { unsafe { Self::__member_field_74(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_74_ptr(&self) -> *mut u32 { Self::__member_field_74(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_78(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshPSysData.field_78", 0x78, u32) } }
+    /// `NiMeshPSysData::field_78`, at +0x78 on 1.7.104.
+    #[inline]
+    pub fn field_78(&self) -> u32 { unsafe { Self::__member_field_78(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_78(&mut self, value: u32) { unsafe { Self::__member_field_78(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_78_ptr(&self) -> *mut u32 { Self::__member_field_78(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_7C(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiMeshPSysData.field_7C", 0x7C, u16) } }
+    /// `NiMeshPSysData::field_7C`, at +0x7C on 1.7.104.
+    #[inline]
+    pub fn field_7C(&self) -> u16 { unsafe { Self::__member_field_7C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_7C(&mut self, value: u16) { unsafe { Self::__member_field_7C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_7C_ptr(&self) -> *mut u16 { Self::__member_field_7C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_80(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshPSysData.field_80", 0x80, u64) } }
+    /// `NiMeshPSysData::field_80`, at +0x80 on 1.7.104.
+    #[inline]
+    pub fn field_80(&self) -> u64 { unsafe { Self::__member_field_80(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_80(&mut self, value: u64) { unsafe { Self::__member_field_80(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_80_ptr(&self) -> *mut u64 { Self::__member_field_80(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_88(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiMeshPSysData.field_88", 0x88, u16) } }
+    /// `NiMeshPSysData::field_88`, at +0x88 on 1.7.104.
+    #[inline]
+    pub fn field_88(&self) -> u16 { unsafe { Self::__member_field_88(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_88(&mut self, value: u16) { unsafe { Self::__member_field_88(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_88_ptr(&self) -> *mut u16 { Self::__member_field_88(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_90(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshPSysData.field_90", 0x90, u64) } }
+    /// `NiMeshPSysData::field_90`, at +0x90 on 1.7.104.
+    #[inline]
+    pub fn field_90(&self) -> u64 { unsafe { Self::__member_field_90(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_90(&mut self, value: u64) { unsafe { Self::__member_field_90(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_90_ptr(&self) -> *mut u64 { Self::__member_field_90(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_98(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshPSysData.field_98", 0x98, u64) } }
+    /// `NiMeshPSysData::field_98`, at +0x98 on 1.7.104.
+    #[inline]
+    pub fn field_98(&self) -> u64 { unsafe { Self::__member_field_98(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_98(&mut self, value: u64) { unsafe { Self::__member_field_98(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_98_ptr(&self) -> *mut u64 { Self::__member_field_98(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_field_A0(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshPSysData.field_A0", 0xA0, u32) } }
     /// `NiMeshPSysData::field_A0`, at +0xA0 on 1.7.104.
     #[inline]
@@ -2535,9 +3186,89 @@ impl crate::NiMeshPSysData {
     pub fn set_field_A0(&mut self, value: u32) { unsafe { Self::__member_field_A0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_A0_ptr(&self) -> *mut u32 { Self::__member_field_A0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_A8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshPSysData.field_A8", 0xA8, u64) } }
+    /// `NiMeshPSysData::field_A8`, at +0xA8 on 1.7.104.
+    #[inline]
+    pub fn field_A8(&self) -> u64 { unsafe { Self::__member_field_A8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_A8(&mut self, value: u64) { unsafe { Self::__member_field_A8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_A8_ptr(&self) -> *mut u64 { Self::__member_field_A8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_B0(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiMeshPSysData.field_B0", 0xB0, u8) } }
+    /// `NiMeshPSysData::field_B0`, at +0xB0 on 1.7.104.
+    #[inline]
+    pub fn field_B0(&self) -> u8 { unsafe { Self::__member_field_B0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_B0(&mut self, value: u8) { unsafe { Self::__member_field_B0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_B0_ptr(&self) -> *mut u8 { Self::__member_field_B0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_B4(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshPSysData.field_B4", 0xB4, u32) } }
+    /// `NiMeshPSysData::field_B4`, at +0xB4 on 1.7.104.
+    #[inline]
+    pub fn field_B4(&self) -> u32 { unsafe { Self::__member_field_B4(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_B4(&mut self, value: u32) { unsafe { Self::__member_field_B4(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_B4_ptr(&self) -> *mut u32 { Self::__member_field_B4(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_C0(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshPSysData.field_C0", 0xC0, u64) } }
+    /// `NiMeshPSysData::field_C0`, at +0xC0 on 1.7.104.
+    #[inline]
+    pub fn field_C0(&self) -> u64 { unsafe { Self::__member_field_C0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_C0(&mut self, value: u64) { unsafe { Self::__member_field_C0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_C0_ptr(&self) -> *mut u64 { Self::__member_field_C0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_C8(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshPSysData.field_C8", 0xC8, u32) } }
+    /// `NiMeshPSysData::field_C8`, at +0xC8 on 1.7.104.
+    #[inline]
+    pub fn field_C8(&self) -> u32 { unsafe { Self::__member_field_C8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_C8(&mut self, value: u32) { unsafe { Self::__member_field_C8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_C8_ptr(&self) -> *mut u32 { Self::__member_field_C8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_CC(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshPSysData.field_CC", 0xCC, u32) } }
+    /// `NiMeshPSysData::field_CC`, at +0xCC on 1.7.104.
+    #[inline]
+    pub fn field_CC(&self) -> u32 { unsafe { Self::__member_field_CC(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_CC(&mut self, value: u32) { unsafe { Self::__member_field_CC(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_CC_ptr(&self) -> *mut u32 { Self::__member_field_CC(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_m_NiTPrimitiveArray_B8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshPSysData.m_NiTPrimitiveArray_B8", 0xB8, u64) } }
+    /// `NiMeshPSysData::m_NiTPrimitiveArray_B8`, at +0xB8 on 1.7.104.
+    #[inline]
+    pub fn m_NiTPrimitiveArray_B8(&self) -> u64 { unsafe { Self::__member_m_NiTPrimitiveArray_B8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_m_NiTPrimitiveArray_B8(&mut self, value: u64) { unsafe { Self::__member_m_NiTPrimitiveArray_B8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn m_NiTPrimitiveArray_B8_ptr(&self) -> *mut u64 { Self::__member_m_NiTPrimitiveArray_B8(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiMeshParticleSystem {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_alphaProperty(this: *const Self) -> *mut *mut crate::NiAlphaProperty { unsafe { member!(this, "NiMeshParticleSystem.alphaProperty", 0x120, *mut crate::NiAlphaProperty) } }
+    /// `NiMeshParticleSystem::alphaProperty`, at +0x120 on 1.7.104.
+    #[inline]
+    pub fn alphaProperty(&self) -> *mut crate::NiAlphaProperty { unsafe { Self::__member_alphaProperty(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_alphaProperty(&mut self, value: *mut crate::NiAlphaProperty) { unsafe { Self::__member_alphaProperty(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn alphaProperty_ptr(&self) -> *mut *mut crate::NiAlphaProperty { Self::__member_alphaProperty(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_extraDataCapacity(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiMeshParticleSystem.extraDataCapacity", 0x2A, u16) } }
@@ -2548,6 +3279,216 @@ impl crate::NiMeshParticleSystem {
     pub fn set_extraDataCapacity(&mut self, value: u16) { unsafe { Self::__member_extraDataCapacity(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiMeshParticleSystem.fadeAmount", 0x100, f32) } }
+    /// `NiMeshParticleSystem::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_110(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiMeshParticleSystem.field_110", 0x110, f32) } }
+    /// `NiMeshParticleSystem::field_110`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn field_110(&self) -> f32 { unsafe { Self::__member_field_110(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_110(&mut self, value: f32) { unsafe { Self::__member_field_110(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_110_ptr(&self) -> *mut f32 { Self::__member_field_110(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_114(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiMeshParticleSystem.field_114", 0x114, f32) } }
+    /// `NiMeshParticleSystem::field_114`, at +0x114 on 1.7.104.
+    #[inline]
+    pub fn field_114(&self) -> f32 { unsafe { Self::__member_field_114(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_114(&mut self, value: f32) { unsafe { Self::__member_field_114(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_114_ptr(&self) -> *mut f32 { Self::__member_field_114(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_118(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiMeshParticleSystem.field_118", 0x118, f32) } }
+    /// `NiMeshParticleSystem::field_118`, at +0x118 on 1.7.104.
+    #[inline]
+    pub fn field_118(&self) -> f32 { unsafe { Self::__member_field_118(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_118(&mut self, value: f32) { unsafe { Self::__member_field_118(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_118_ptr(&self) -> *mut f32 { Self::__member_field_118(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_11C(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshParticleSystem.field_11C", 0x11C, u32) } }
+    /// `NiMeshParticleSystem::field_11C`, at +0x11C on 1.7.104.
+    #[inline]
+    pub fn field_11C(&self) -> u32 { unsafe { Self::__member_field_11C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_11C(&mut self, value: u32) { unsafe { Self::__member_field_11C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_11C_ptr(&self) -> *mut u32 { Self::__member_field_11C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_138(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshParticleSystem.field_138", 0x138, u64) } }
+    /// `NiMeshParticleSystem::field_138`, at +0x138 on 1.7.104.
+    #[inline]
+    pub fn field_138(&self) -> u64 { unsafe { Self::__member_field_138(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_138(&mut self, value: u64) { unsafe { Self::__member_field_138(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_138_ptr(&self) -> *mut u64 { Self::__member_field_138(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_140(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshParticleSystem.field_140", 0x140, u64) } }
+    /// `NiMeshParticleSystem::field_140`, at +0x140 on 1.7.104.
+    #[inline]
+    pub fn field_140(&self) -> u64 { unsafe { Self::__member_field_140(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_140(&mut self, value: u64) { unsafe { Self::__member_field_140(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_140_ptr(&self) -> *mut u64 { Self::__member_field_140(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_158(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshParticleSystem.field_158", 0x158, u64) } }
+    /// `NiMeshParticleSystem::field_158`, at +0x158 on 1.7.104.
+    #[inline]
+    pub fn field_158(&self) -> u64 { unsafe { Self::__member_field_158(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_158(&mut self, value: u64) { unsafe { Self::__member_field_158(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_158_ptr(&self) -> *mut u64 { Self::__member_field_158(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_160(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshParticleSystem.field_160", 0x160, u64) } }
+    /// `NiMeshParticleSystem::field_160`, at +0x160 on 1.7.104.
+    #[inline]
+    pub fn field_160(&self) -> u64 { unsafe { Self::__member_field_160(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_160(&mut self, value: u64) { unsafe { Self::__member_field_160(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_160_ptr(&self) -> *mut u64 { Self::__member_field_160(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_168(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshParticleSystem.field_168", 0x168, u64) } }
+    /// `NiMeshParticleSystem::field_168`, at +0x168 on 1.7.104.
+    #[inline]
+    pub fn field_168(&self) -> u64 { unsafe { Self::__member_field_168(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_168(&mut self, value: u64) { unsafe { Self::__member_field_168(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_168_ptr(&self) -> *mut u64 { Self::__member_field_168(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_170(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshParticleSystem.field_170", 0x170, u64) } }
+    /// `NiMeshParticleSystem::field_170`, at +0x170 on 1.7.104.
+    #[inline]
+    pub fn field_170(&self) -> u64 { unsafe { Self::__member_field_170(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_170(&mut self, value: u64) { unsafe { Self::__member_field_170(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_170_ptr(&self) -> *mut u64 { Self::__member_field_170(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_178(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshParticleSystem.field_178", 0x178, u32) } }
+    /// `NiMeshParticleSystem::field_178`, at +0x178 on 1.7.104.
+    #[inline]
+    pub fn field_178(&self) -> u32 { unsafe { Self::__member_field_178(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_178(&mut self, value: u32) { unsafe { Self::__member_field_178(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_178_ptr(&self) -> *mut u32 { Self::__member_field_178(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_180(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshParticleSystem.field_180", 0x180, u32) } }
+    /// `NiMeshParticleSystem::field_180`, at +0x180 on 1.7.104.
+    #[inline]
+    pub fn field_180(&self) -> u32 { unsafe { Self::__member_field_180(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_180(&mut self, value: u32) { unsafe { Self::__member_field_180(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_180_ptr(&self) -> *mut u32 { Self::__member_field_180(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_184(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshParticleSystem.field_184", 0x184, u32) } }
+    /// `NiMeshParticleSystem::field_184`, at +0x184 on 1.7.104.
+    #[inline]
+    pub fn field_184(&self) -> u32 { unsafe { Self::__member_field_184(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_184(&mut self, value: u32) { unsafe { Self::__member_field_184(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_184_ptr(&self) -> *mut u32 { Self::__member_field_184(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_188(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshParticleSystem.field_188", 0x188, u32) } }
+    /// `NiMeshParticleSystem::field_188`, at +0x188 on 1.7.104.
+    #[inline]
+    pub fn field_188(&self) -> u32 { unsafe { Self::__member_field_188(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_188(&mut self, value: u32) { unsafe { Self::__member_field_188(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_188_ptr(&self) -> *mut u32 { Self::__member_field_188(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_18C(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshParticleSystem.field_18C", 0x18C, u32) } }
+    /// `NiMeshParticleSystem::field_18C`, at +0x18C on 1.7.104.
+    #[inline]
+    pub fn field_18C(&self) -> u32 { unsafe { Self::__member_field_18C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_18C(&mut self, value: u32) { unsafe { Self::__member_field_18C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_18C_ptr(&self) -> *mut u32 { Self::__member_field_18C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_190(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiMeshParticleSystem.field_190", 0x190, u16) } }
+    /// `NiMeshParticleSystem::field_190`, at +0x190 on 1.7.104.
+    #[inline]
+    pub fn field_190(&self) -> u16 { unsafe { Self::__member_field_190(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_190(&mut self, value: u16) { unsafe { Self::__member_field_190(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_190_ptr(&self) -> *mut u16 { Self::__member_field_190(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_192(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiMeshParticleSystem.field_192", 0x192, u8) } }
+    /// `NiMeshParticleSystem::field_192`, at +0x192 on 1.7.104.
+    #[inline]
+    pub fn field_192(&self) -> u8 { unsafe { Self::__member_field_192(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_192(&mut self, value: u8) { unsafe { Self::__member_field_192(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_192_ptr(&self) -> *mut u8 { Self::__member_field_192(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_198(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshParticleSystem.field_198", 0x198, u32) } }
+    /// `NiMeshParticleSystem::field_198`, at +0x198 on 1.7.104.
+    #[inline]
+    pub fn field_198(&self) -> u32 { unsafe { Self::__member_field_198(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_198(&mut self, value: u32) { unsafe { Self::__member_field_198(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_198_ptr(&self) -> *mut u32 { Self::__member_field_198(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_19C(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiMeshParticleSystem.field_19C", 0x19C, u8) } }
+    /// `NiMeshParticleSystem::field_19C`, at +0x19C on 1.7.104.
+    #[inline]
+    pub fn field_19C(&self) -> u8 { unsafe { Self::__member_field_19C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_19C(&mut self, value: u8) { unsafe { Self::__member_field_19C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_19C_ptr(&self) -> *mut u8 { Self::__member_field_19C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiMeshParticleSystem.flags", 0xF4, u32) } }
+    /// `NiMeshParticleSystem::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiMeshParticleSystem.flags2", 0x109, u8) } }
@@ -2576,6 +3517,66 @@ impl crate::NiMeshParticleSystem {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_shaderProperty(this: *const Self) -> *mut *mut crate::BSShaderProperty { unsafe { member!(this, "NiMeshParticleSystem.shaderProperty", 0x128, *mut crate::BSShaderProperty) } }
+    /// `NiMeshParticleSystem::shaderProperty`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn shaderProperty(&self) -> *mut crate::BSShaderProperty { unsafe { Self::__member_shaderProperty(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_shaderProperty(&mut self, value: *mut crate::BSShaderProperty) { unsafe { Self::__member_shaderProperty(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn shaderProperty_ptr(&self) -> *mut *mut crate::BSShaderProperty { Self::__member_shaderProperty(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_skinInstance(this: *const Self) -> *mut *mut crate::NiSkinInstance { unsafe { member!(this, "NiMeshParticleSystem.skinInstance", 0x130, *mut crate::NiSkinInstance) } }
+    /// `NiMeshParticleSystem::skinInstance`, at +0x130 on 1.7.104.
+    #[inline]
+    pub fn skinInstance(&self) -> *mut crate::NiSkinInstance { unsafe { Self::__member_skinInstance(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_skinInstance(&mut self, value: *mut crate::NiSkinInstance) { unsafe { Self::__member_skinInstance(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn skinInstance_ptr(&self) -> *mut *mut crate::NiSkinInstance { Self::__member_skinInstance(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_type_(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiMeshParticleSystem.type", 0x150, u8) } }
+    /// `NiMeshParticleSystem::type`, at +0x150 on 1.7.104.
+    #[inline]
+    pub fn type_(&self) -> u8 { unsafe { Self::__member_type_(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_type_(&mut self, value: u8) { unsafe { Self::__member_type_(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn type__ptr(&self) -> *mut u8 { Self::__member_type_(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiMeshParticleSystem.unknown108", 0x108, u8) } }
+    /// `NiMeshParticleSystem::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshParticleSystem.unknownF8", 0xF8, u64) } }
+    /// `NiMeshParticleSystem::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_vertexDesc(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiMeshParticleSystem.vertexDesc", 0x148, u64) } }
+    /// `NiMeshParticleSystem::vertexDesc`, at +0x148 on 1.7.104.
+    #[inline]
+    pub fn vertexDesc(&self) -> u64 { unsafe { Self::__member_vertexDesc(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_vertexDesc(&mut self, value: u64) { unsafe { Self::__member_vertexDesc(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn vertexDesc_ptr(&self) -> *mut u64 { Self::__member_vertexDesc(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiMultiTargetTransformController {
@@ -3066,6 +4067,186 @@ impl crate::NiPSysBombModifier {
 }
 
 impl crate::NiPSysData {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiPSysData.field_28", 0x28, u64) } }
+    /// `NiPSysData::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_30(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiPSysData.field_30", 0x30, u64) } }
+    /// `NiPSysData::field_30`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn field_30(&self) -> u64 { unsafe { Self::__member_field_30(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_30(&mut self, value: u64) { unsafe { Self::__member_field_30(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_30_ptr(&self) -> *mut u64 { Self::__member_field_30(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiPSysData.field_38", 0x38, u64) } }
+    /// `NiPSysData::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_40(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiPSysData.field_40", 0x40, u64) } }
+    /// `NiPSysData::field_40`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn field_40(&self) -> u64 { unsafe { Self::__member_field_40(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_40(&mut self, value: u64) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_40_ptr(&self) -> *mut u64 { Self::__member_field_40(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_48(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiPSysData.field_48", 0x48, u64) } }
+    /// `NiPSysData::field_48`, at +0x48 on 1.7.104.
+    #[inline]
+    pub fn field_48(&self) -> u64 { unsafe { Self::__member_field_48(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_48(&mut self, value: u64) { unsafe { Self::__member_field_48(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_48_ptr(&self) -> *mut u64 { Self::__member_field_48(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_50(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiPSysData.field_50", 0x50, u64) } }
+    /// `NiPSysData::field_50`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn field_50(&self) -> u64 { unsafe { Self::__member_field_50(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_50(&mut self, value: u64) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_50_ptr(&self) -> *mut u64 { Self::__member_field_50(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiPSysData.field_58", 0x58, u64) } }
+    /// `NiPSysData::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_60(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiPSysData.field_60", 0x60, u64) } }
+    /// `NiPSysData::field_60`, at +0x60 on 1.7.104.
+    #[inline]
+    pub fn field_60(&self) -> u64 { unsafe { Self::__member_field_60(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_60(&mut self, value: u64) { unsafe { Self::__member_field_60(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_60_ptr(&self) -> *mut u64 { Self::__member_field_60(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiPSysData.field_68", 0x68, u32) } }
+    /// `NiPSysData::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u32 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u32) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u32 { Self::__member_field_68(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_6C(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiPSysData.field_6C", 0x6C, u32) } }
+    /// `NiPSysData::field_6C`, at +0x6C on 1.7.104.
+    #[inline]
+    pub fn field_6C(&self) -> u32 { unsafe { Self::__member_field_6C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_6C(&mut self, value: u32) { unsafe { Self::__member_field_6C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_6C_ptr(&self) -> *mut u32 { Self::__member_field_6C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_70(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiPSysData.field_70", 0x70, u32) } }
+    /// `NiPSysData::field_70`, at +0x70 on 1.7.104.
+    #[inline]
+    pub fn field_70(&self) -> u32 { unsafe { Self::__member_field_70(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_70(&mut self, value: u32) { unsafe { Self::__member_field_70(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_70_ptr(&self) -> *mut u32 { Self::__member_field_70(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_74(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiPSysData.field_74", 0x74, u32) } }
+    /// `NiPSysData::field_74`, at +0x74 on 1.7.104.
+    #[inline]
+    pub fn field_74(&self) -> u32 { unsafe { Self::__member_field_74(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_74(&mut self, value: u32) { unsafe { Self::__member_field_74(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_74_ptr(&self) -> *mut u32 { Self::__member_field_74(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_78(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiPSysData.field_78", 0x78, u32) } }
+    /// `NiPSysData::field_78`, at +0x78 on 1.7.104.
+    #[inline]
+    pub fn field_78(&self) -> u32 { unsafe { Self::__member_field_78(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_78(&mut self, value: u32) { unsafe { Self::__member_field_78(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_78_ptr(&self) -> *mut u32 { Self::__member_field_78(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_7C(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiPSysData.field_7C", 0x7C, u16) } }
+    /// `NiPSysData::field_7C`, at +0x7C on 1.7.104.
+    #[inline]
+    pub fn field_7C(&self) -> u16 { unsafe { Self::__member_field_7C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_7C(&mut self, value: u16) { unsafe { Self::__member_field_7C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_7C_ptr(&self) -> *mut u16 { Self::__member_field_7C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_80(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiPSysData.field_80", 0x80, u64) } }
+    /// `NiPSysData::field_80`, at +0x80 on 1.7.104.
+    #[inline]
+    pub fn field_80(&self) -> u64 { unsafe { Self::__member_field_80(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_80(&mut self, value: u64) { unsafe { Self::__member_field_80(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_80_ptr(&self) -> *mut u64 { Self::__member_field_80(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_88(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiPSysData.field_88", 0x88, u16) } }
+    /// `NiPSysData::field_88`, at +0x88 on 1.7.104.
+    #[inline]
+    pub fn field_88(&self) -> u16 { unsafe { Self::__member_field_88(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_88(&mut self, value: u16) { unsafe { Self::__member_field_88(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_88_ptr(&self) -> *mut u16 { Self::__member_field_88(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_90(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiPSysData.field_90", 0x90, u64) } }
+    /// `NiPSysData::field_90`, at +0x90 on 1.7.104.
+    #[inline]
+    pub fn field_90(&self) -> u64 { unsafe { Self::__member_field_90(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_90(&mut self, value: u64) { unsafe { Self::__member_field_90(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_90_ptr(&self) -> *mut u64 { Self::__member_field_90(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_98(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiPSysData.field_98", 0x98, u64) } }
+    /// `NiPSysData::field_98`, at +0x98 on 1.7.104.
+    #[inline]
+    pub fn field_98(&self) -> u64 { unsafe { Self::__member_field_98(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_98(&mut self, value: u64) { unsafe { Self::__member_field_98(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_98_ptr(&self) -> *mut u64 { Self::__member_field_98(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_field_A0(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiPSysData.field_A0", 0xA0, u32) } }
@@ -3796,6 +4977,16 @@ impl crate::NiPSysUpdateCtlr {
 impl crate::NiParticleMeshes {
     #[doc(hidden)]
     #[inline]
+    pub fn __member_alphaProperty(this: *const Self) -> *mut *mut crate::NiAlphaProperty { unsafe { member!(this, "NiParticleMeshes.alphaProperty", 0x120, *mut crate::NiAlphaProperty) } }
+    /// `NiParticleMeshes::alphaProperty`, at +0x120 on 1.7.104.
+    #[inline]
+    pub fn alphaProperty(&self) -> *mut crate::NiAlphaProperty { unsafe { Self::__member_alphaProperty(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_alphaProperty(&mut self, value: *mut crate::NiAlphaProperty) { unsafe { Self::__member_alphaProperty(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn alphaProperty_ptr(&self) -> *mut *mut crate::NiAlphaProperty { Self::__member_alphaProperty(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_extraDataCapacity(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiParticleMeshes.extraDataCapacity", 0x2A, u16) } }
     /// `NiParticleMeshes::extraDataCapacity`, at +0x2A on 1.7.104.
     #[inline]
@@ -3804,6 +4995,126 @@ impl crate::NiParticleMeshes {
     pub fn set_extraDataCapacity(&mut self, value: u16) { unsafe { Self::__member_extraDataCapacity(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiParticleMeshes.fadeAmount", 0x100, f32) } }
+    /// `NiParticleMeshes::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_110(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiParticleMeshes.field_110", 0x110, f32) } }
+    /// `NiParticleMeshes::field_110`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn field_110(&self) -> f32 { unsafe { Self::__member_field_110(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_110(&mut self, value: f32) { unsafe { Self::__member_field_110(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_110_ptr(&self) -> *mut f32 { Self::__member_field_110(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_114(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiParticleMeshes.field_114", 0x114, f32) } }
+    /// `NiParticleMeshes::field_114`, at +0x114 on 1.7.104.
+    #[inline]
+    pub fn field_114(&self) -> f32 { unsafe { Self::__member_field_114(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_114(&mut self, value: f32) { unsafe { Self::__member_field_114(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_114_ptr(&self) -> *mut f32 { Self::__member_field_114(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_118(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiParticleMeshes.field_118", 0x118, f32) } }
+    /// `NiParticleMeshes::field_118`, at +0x118 on 1.7.104.
+    #[inline]
+    pub fn field_118(&self) -> f32 { unsafe { Self::__member_field_118(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_118(&mut self, value: f32) { unsafe { Self::__member_field_118(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_118_ptr(&self) -> *mut f32 { Self::__member_field_118(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_11C(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleMeshes.field_11C", 0x11C, u32) } }
+    /// `NiParticleMeshes::field_11C`, at +0x11C on 1.7.104.
+    #[inline]
+    pub fn field_11C(&self) -> u32 { unsafe { Self::__member_field_11C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_11C(&mut self, value: u32) { unsafe { Self::__member_field_11C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_11C_ptr(&self) -> *mut u32 { Self::__member_field_11C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_138(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshes.field_138", 0x138, u64) } }
+    /// `NiParticleMeshes::field_138`, at +0x138 on 1.7.104.
+    #[inline]
+    pub fn field_138(&self) -> u64 { unsafe { Self::__member_field_138(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_138(&mut self, value: u64) { unsafe { Self::__member_field_138(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_138_ptr(&self) -> *mut u64 { Self::__member_field_138(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_140(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshes.field_140", 0x140, u64) } }
+    /// `NiParticleMeshes::field_140`, at +0x140 on 1.7.104.
+    #[inline]
+    pub fn field_140(&self) -> u64 { unsafe { Self::__member_field_140(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_140(&mut self, value: u64) { unsafe { Self::__member_field_140(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_140_ptr(&self) -> *mut u64 { Self::__member_field_140(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_158(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshes.field_158", 0x158, u64) } }
+    /// `NiParticleMeshes::field_158`, at +0x158 on 1.7.104.
+    #[inline]
+    pub fn field_158(&self) -> u64 { unsafe { Self::__member_field_158(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_158(&mut self, value: u64) { unsafe { Self::__member_field_158(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_158_ptr(&self) -> *mut u64 { Self::__member_field_158(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_160(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshes.field_160", 0x160, u64) } }
+    /// `NiParticleMeshes::field_160`, at +0x160 on 1.7.104.
+    #[inline]
+    pub fn field_160(&self) -> u64 { unsafe { Self::__member_field_160(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_160(&mut self, value: u64) { unsafe { Self::__member_field_160(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_160_ptr(&self) -> *mut u64 { Self::__member_field_160(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_168(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleMeshes.field_168", 0x168, u32) } }
+    /// `NiParticleMeshes::field_168`, at +0x168 on 1.7.104.
+    #[inline]
+    pub fn field_168(&self) -> u32 { unsafe { Self::__member_field_168(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_168(&mut self, value: u32) { unsafe { Self::__member_field_168(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_168_ptr(&self) -> *mut u32 { Self::__member_field_168(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_16C(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiParticleMeshes.field_16C", 0x16C, u8) } }
+    /// `NiParticleMeshes::field_16C`, at +0x16C on 1.7.104.
+    #[inline]
+    pub fn field_16C(&self) -> u8 { unsafe { Self::__member_field_16C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_16C(&mut self, value: u8) { unsafe { Self::__member_field_16C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_16C_ptr(&self) -> *mut u8 { Self::__member_field_16C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleMeshes.flags", 0xF4, u32) } }
+    /// `NiParticleMeshes::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiParticleMeshes.flags2", 0x109, u8) } }
@@ -3832,9 +5143,252 @@ impl crate::NiParticleMeshes {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_shaderProperty(this: *const Self) -> *mut *mut crate::BSShaderProperty { unsafe { member!(this, "NiParticleMeshes.shaderProperty", 0x128, *mut crate::BSShaderProperty) } }
+    /// `NiParticleMeshes::shaderProperty`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn shaderProperty(&self) -> *mut crate::BSShaderProperty { unsafe { Self::__member_shaderProperty(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_shaderProperty(&mut self, value: *mut crate::BSShaderProperty) { unsafe { Self::__member_shaderProperty(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn shaderProperty_ptr(&self) -> *mut *mut crate::BSShaderProperty { Self::__member_shaderProperty(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_skinInstance(this: *const Self) -> *mut *mut crate::NiSkinInstance { unsafe { member!(this, "NiParticleMeshes.skinInstance", 0x130, *mut crate::NiSkinInstance) } }
+    /// `NiParticleMeshes::skinInstance`, at +0x130 on 1.7.104.
+    #[inline]
+    pub fn skinInstance(&self) -> *mut crate::NiSkinInstance { unsafe { Self::__member_skinInstance(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_skinInstance(&mut self, value: *mut crate::NiSkinInstance) { unsafe { Self::__member_skinInstance(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn skinInstance_ptr(&self) -> *mut *mut crate::NiSkinInstance { Self::__member_skinInstance(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_type_(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiParticleMeshes.type", 0x150, u8) } }
+    /// `NiParticleMeshes::type`, at +0x150 on 1.7.104.
+    #[inline]
+    pub fn type_(&self) -> u8 { unsafe { Self::__member_type_(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_type_(&mut self, value: u8) { unsafe { Self::__member_type_(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn type__ptr(&self) -> *mut u8 { Self::__member_type_(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiParticleMeshes.unknown108", 0x108, u8) } }
+    /// `NiParticleMeshes::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshes.unknownF8", 0xF8, u64) } }
+    /// `NiParticleMeshes::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_vertexDesc(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshes.vertexDesc", 0x148, u64) } }
+    /// `NiParticleMeshes::vertexDesc`, at +0x148 on 1.7.104.
+    #[inline]
+    pub fn vertexDesc(&self) -> u64 { unsafe { Self::__member_vertexDesc(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_vertexDesc(&mut self, value: u64) { unsafe { Self::__member_vertexDesc(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn vertexDesc_ptr(&self) -> *mut u64 { Self::__member_vertexDesc(core::ptr::from_ref(self)) }
+}
+
+impl crate::NiParticleMeshesData {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshesData.field_28", 0x28, u64) } }
+    /// `NiParticleMeshesData::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_30(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshesData.field_30", 0x30, u64) } }
+    /// `NiParticleMeshesData::field_30`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn field_30(&self) -> u64 { unsafe { Self::__member_field_30(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_30(&mut self, value: u64) { unsafe { Self::__member_field_30(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_30_ptr(&self) -> *mut u64 { Self::__member_field_30(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshesData.field_38", 0x38, u64) } }
+    /// `NiParticleMeshesData::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_40(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshesData.field_40", 0x40, u64) } }
+    /// `NiParticleMeshesData::field_40`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn field_40(&self) -> u64 { unsafe { Self::__member_field_40(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_40(&mut self, value: u64) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_40_ptr(&self) -> *mut u64 { Self::__member_field_40(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_48(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshesData.field_48", 0x48, u64) } }
+    /// `NiParticleMeshesData::field_48`, at +0x48 on 1.7.104.
+    #[inline]
+    pub fn field_48(&self) -> u64 { unsafe { Self::__member_field_48(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_48(&mut self, value: u64) { unsafe { Self::__member_field_48(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_48_ptr(&self) -> *mut u64 { Self::__member_field_48(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_50(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshesData.field_50", 0x50, u64) } }
+    /// `NiParticleMeshesData::field_50`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn field_50(&self) -> u64 { unsafe { Self::__member_field_50(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_50(&mut self, value: u64) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_50_ptr(&self) -> *mut u64 { Self::__member_field_50(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshesData.field_58", 0x58, u64) } }
+    /// `NiParticleMeshesData::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_60(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshesData.field_60", 0x60, u64) } }
+    /// `NiParticleMeshesData::field_60`, at +0x60 on 1.7.104.
+    #[inline]
+    pub fn field_60(&self) -> u64 { unsafe { Self::__member_field_60(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_60(&mut self, value: u64) { unsafe { Self::__member_field_60(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_60_ptr(&self) -> *mut u64 { Self::__member_field_60(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleMeshesData.field_68", 0x68, u32) } }
+    /// `NiParticleMeshesData::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u32 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u32) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u32 { Self::__member_field_68(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_6C(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleMeshesData.field_6C", 0x6C, u32) } }
+    /// `NiParticleMeshesData::field_6C`, at +0x6C on 1.7.104.
+    #[inline]
+    pub fn field_6C(&self) -> u32 { unsafe { Self::__member_field_6C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_6C(&mut self, value: u32) { unsafe { Self::__member_field_6C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_6C_ptr(&self) -> *mut u32 { Self::__member_field_6C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_70(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleMeshesData.field_70", 0x70, u32) } }
+    /// `NiParticleMeshesData::field_70`, at +0x70 on 1.7.104.
+    #[inline]
+    pub fn field_70(&self) -> u32 { unsafe { Self::__member_field_70(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_70(&mut self, value: u32) { unsafe { Self::__member_field_70(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_70_ptr(&self) -> *mut u32 { Self::__member_field_70(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_74(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleMeshesData.field_74", 0x74, u32) } }
+    /// `NiParticleMeshesData::field_74`, at +0x74 on 1.7.104.
+    #[inline]
+    pub fn field_74(&self) -> u32 { unsafe { Self::__member_field_74(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_74(&mut self, value: u32) { unsafe { Self::__member_field_74(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_74_ptr(&self) -> *mut u32 { Self::__member_field_74(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_78(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleMeshesData.field_78", 0x78, u32) } }
+    /// `NiParticleMeshesData::field_78`, at +0x78 on 1.7.104.
+    #[inline]
+    pub fn field_78(&self) -> u32 { unsafe { Self::__member_field_78(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_78(&mut self, value: u32) { unsafe { Self::__member_field_78(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_78_ptr(&self) -> *mut u32 { Self::__member_field_78(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_7C(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiParticleMeshesData.field_7C", 0x7C, u16) } }
+    /// `NiParticleMeshesData::field_7C`, at +0x7C on 1.7.104.
+    #[inline]
+    pub fn field_7C(&self) -> u16 { unsafe { Self::__member_field_7C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_7C(&mut self, value: u16) { unsafe { Self::__member_field_7C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_7C_ptr(&self) -> *mut u16 { Self::__member_field_7C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_80(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshesData.field_80", 0x80, u64) } }
+    /// `NiParticleMeshesData::field_80`, at +0x80 on 1.7.104.
+    #[inline]
+    pub fn field_80(&self) -> u64 { unsafe { Self::__member_field_80(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_80(&mut self, value: u64) { unsafe { Self::__member_field_80(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_80_ptr(&self) -> *mut u64 { Self::__member_field_80(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_88(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiParticleMeshesData.field_88", 0x88, u16) } }
+    /// `NiParticleMeshesData::field_88`, at +0x88 on 1.7.104.
+    #[inline]
+    pub fn field_88(&self) -> u16 { unsafe { Self::__member_field_88(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_88(&mut self, value: u16) { unsafe { Self::__member_field_88(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_88_ptr(&self) -> *mut u16 { Self::__member_field_88(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_90(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleMeshesData.field_90", 0x90, u64) } }
+    /// `NiParticleMeshesData::field_90`, at +0x90 on 1.7.104.
+    #[inline]
+    pub fn field_90(&self) -> u64 { unsafe { Self::__member_field_90(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_90(&mut self, value: u64) { unsafe { Self::__member_field_90(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_90_ptr(&self) -> *mut u64 { Self::__member_field_90(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiParticleSystem {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_alphaProperty(this: *const Self) -> *mut *mut crate::NiAlphaProperty { unsafe { member!(this, "NiParticleSystem.alphaProperty", 0x120, *mut crate::NiAlphaProperty) } }
+    /// `NiParticleSystem::alphaProperty`, at +0x120 on 1.7.104.
+    #[inline]
+    pub fn alphaProperty(&self) -> *mut crate::NiAlphaProperty { unsafe { Self::__member_alphaProperty(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_alphaProperty(&mut self, value: *mut crate::NiAlphaProperty) { unsafe { Self::__member_alphaProperty(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn alphaProperty_ptr(&self) -> *mut *mut crate::NiAlphaProperty { Self::__member_alphaProperty(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_extraDataCapacity(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiParticleSystem.extraDataCapacity", 0x2A, u16) } }
@@ -3845,6 +5399,196 @@ impl crate::NiParticleSystem {
     pub fn set_extraDataCapacity(&mut self, value: u16) { unsafe { Self::__member_extraDataCapacity(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiParticleSystem.fadeAmount", 0x100, f32) } }
+    /// `NiParticleSystem::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_110(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiParticleSystem.field_110", 0x110, f32) } }
+    /// `NiParticleSystem::field_110`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn field_110(&self) -> f32 { unsafe { Self::__member_field_110(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_110(&mut self, value: f32) { unsafe { Self::__member_field_110(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_110_ptr(&self) -> *mut f32 { Self::__member_field_110(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_114(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiParticleSystem.field_114", 0x114, f32) } }
+    /// `NiParticleSystem::field_114`, at +0x114 on 1.7.104.
+    #[inline]
+    pub fn field_114(&self) -> f32 { unsafe { Self::__member_field_114(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_114(&mut self, value: f32) { unsafe { Self::__member_field_114(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_114_ptr(&self) -> *mut f32 { Self::__member_field_114(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_118(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiParticleSystem.field_118", 0x118, f32) } }
+    /// `NiParticleSystem::field_118`, at +0x118 on 1.7.104.
+    #[inline]
+    pub fn field_118(&self) -> f32 { unsafe { Self::__member_field_118(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_118(&mut self, value: f32) { unsafe { Self::__member_field_118(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_118_ptr(&self) -> *mut f32 { Self::__member_field_118(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_11C(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleSystem.field_11C", 0x11C, u32) } }
+    /// `NiParticleSystem::field_11C`, at +0x11C on 1.7.104.
+    #[inline]
+    pub fn field_11C(&self) -> u32 { unsafe { Self::__member_field_11C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_11C(&mut self, value: u32) { unsafe { Self::__member_field_11C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_11C_ptr(&self) -> *mut u32 { Self::__member_field_11C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_138(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleSystem.field_138", 0x138, u64) } }
+    /// `NiParticleSystem::field_138`, at +0x138 on 1.7.104.
+    #[inline]
+    pub fn field_138(&self) -> u64 { unsafe { Self::__member_field_138(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_138(&mut self, value: u64) { unsafe { Self::__member_field_138(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_138_ptr(&self) -> *mut u64 { Self::__member_field_138(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_140(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleSystem.field_140", 0x140, u64) } }
+    /// `NiParticleSystem::field_140`, at +0x140 on 1.7.104.
+    #[inline]
+    pub fn field_140(&self) -> u64 { unsafe { Self::__member_field_140(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_140(&mut self, value: u64) { unsafe { Self::__member_field_140(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_140_ptr(&self) -> *mut u64 { Self::__member_field_140(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_158(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleSystem.field_158", 0x158, u64) } }
+    /// `NiParticleSystem::field_158`, at +0x158 on 1.7.104.
+    #[inline]
+    pub fn field_158(&self) -> u64 { unsafe { Self::__member_field_158(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_158(&mut self, value: u64) { unsafe { Self::__member_field_158(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_158_ptr(&self) -> *mut u64 { Self::__member_field_158(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_160(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleSystem.field_160", 0x160, u64) } }
+    /// `NiParticleSystem::field_160`, at +0x160 on 1.7.104.
+    #[inline]
+    pub fn field_160(&self) -> u64 { unsafe { Self::__member_field_160(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_160(&mut self, value: u64) { unsafe { Self::__member_field_160(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_160_ptr(&self) -> *mut u64 { Self::__member_field_160(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_168(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleSystem.field_168", 0x168, u64) } }
+    /// `NiParticleSystem::field_168`, at +0x168 on 1.7.104.
+    #[inline]
+    pub fn field_168(&self) -> u64 { unsafe { Self::__member_field_168(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_168(&mut self, value: u64) { unsafe { Self::__member_field_168(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_168_ptr(&self) -> *mut u64 { Self::__member_field_168(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_170(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleSystem.field_170", 0x170, u64) } }
+    /// `NiParticleSystem::field_170`, at +0x170 on 1.7.104.
+    #[inline]
+    pub fn field_170(&self) -> u64 { unsafe { Self::__member_field_170(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_170(&mut self, value: u64) { unsafe { Self::__member_field_170(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_170_ptr(&self) -> *mut u64 { Self::__member_field_170(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_178(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleSystem.field_178", 0x178, u32) } }
+    /// `NiParticleSystem::field_178`, at +0x178 on 1.7.104.
+    #[inline]
+    pub fn field_178(&self) -> u32 { unsafe { Self::__member_field_178(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_178(&mut self, value: u32) { unsafe { Self::__member_field_178(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_178_ptr(&self) -> *mut u32 { Self::__member_field_178(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_180(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleSystem.field_180", 0x180, u32) } }
+    /// `NiParticleSystem::field_180`, at +0x180 on 1.7.104.
+    #[inline]
+    pub fn field_180(&self) -> u32 { unsafe { Self::__member_field_180(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_180(&mut self, value: u32) { unsafe { Self::__member_field_180(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_180_ptr(&self) -> *mut u32 { Self::__member_field_180(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_184(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleSystem.field_184", 0x184, u32) } }
+    /// `NiParticleSystem::field_184`, at +0x184 on 1.7.104.
+    #[inline]
+    pub fn field_184(&self) -> u32 { unsafe { Self::__member_field_184(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_184(&mut self, value: u32) { unsafe { Self::__member_field_184(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_184_ptr(&self) -> *mut u32 { Self::__member_field_184(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_188(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleSystem.field_188", 0x188, u32) } }
+    /// `NiParticleSystem::field_188`, at +0x188 on 1.7.104.
+    #[inline]
+    pub fn field_188(&self) -> u32 { unsafe { Self::__member_field_188(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_188(&mut self, value: u32) { unsafe { Self::__member_field_188(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_188_ptr(&self) -> *mut u32 { Self::__member_field_188(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_18C(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleSystem.field_18C", 0x18C, u32) } }
+    /// `NiParticleSystem::field_18C`, at +0x18C on 1.7.104.
+    #[inline]
+    pub fn field_18C(&self) -> u32 { unsafe { Self::__member_field_18C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_18C(&mut self, value: u32) { unsafe { Self::__member_field_18C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_18C_ptr(&self) -> *mut u32 { Self::__member_field_18C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_190(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiParticleSystem.field_190", 0x190, u16) } }
+    /// `NiParticleSystem::field_190`, at +0x190 on 1.7.104.
+    #[inline]
+    pub fn field_190(&self) -> u16 { unsafe { Self::__member_field_190(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_190(&mut self, value: u16) { unsafe { Self::__member_field_190(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_190_ptr(&self) -> *mut u16 { Self::__member_field_190(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_192(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiParticleSystem.field_192", 0x192, u8) } }
+    /// `NiParticleSystem::field_192`, at +0x192 on 1.7.104.
+    #[inline]
+    pub fn field_192(&self) -> u8 { unsafe { Self::__member_field_192(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_192(&mut self, value: u8) { unsafe { Self::__member_field_192(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_192_ptr(&self) -> *mut u8 { Self::__member_field_192(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticleSystem.flags", 0xF4, u32) } }
+    /// `NiParticleSystem::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiParticleSystem.flags2", 0x109, u8) } }
@@ -3873,9 +5617,79 @@ impl crate::NiParticleSystem {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_shaderProperty(this: *const Self) -> *mut *mut crate::BSShaderProperty { unsafe { member!(this, "NiParticleSystem.shaderProperty", 0x128, *mut crate::BSShaderProperty) } }
+    /// `NiParticleSystem::shaderProperty`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn shaderProperty(&self) -> *mut crate::BSShaderProperty { unsafe { Self::__member_shaderProperty(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_shaderProperty(&mut self, value: *mut crate::BSShaderProperty) { unsafe { Self::__member_shaderProperty(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn shaderProperty_ptr(&self) -> *mut *mut crate::BSShaderProperty { Self::__member_shaderProperty(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_skinInstance(this: *const Self) -> *mut *mut crate::NiSkinInstance { unsafe { member!(this, "NiParticleSystem.skinInstance", 0x130, *mut crate::NiSkinInstance) } }
+    /// `NiParticleSystem::skinInstance`, at +0x130 on 1.7.104.
+    #[inline]
+    pub fn skinInstance(&self) -> *mut crate::NiSkinInstance { unsafe { Self::__member_skinInstance(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_skinInstance(&mut self, value: *mut crate::NiSkinInstance) { unsafe { Self::__member_skinInstance(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn skinInstance_ptr(&self) -> *mut *mut crate::NiSkinInstance { Self::__member_skinInstance(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_type_(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiParticleSystem.type", 0x150, u8) } }
+    /// `NiParticleSystem::type`, at +0x150 on 1.7.104.
+    #[inline]
+    pub fn type_(&self) -> u8 { unsafe { Self::__member_type_(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_type_(&mut self, value: u8) { unsafe { Self::__member_type_(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn type__ptr(&self) -> *mut u8 { Self::__member_type_(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiParticleSystem.unknown108", 0x108, u8) } }
+    /// `NiParticleSystem::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleSystem.unknownF8", 0xF8, u64) } }
+    /// `NiParticleSystem::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_vertexDesc(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticleSystem.vertexDesc", 0x148, u64) } }
+    /// `NiParticleSystem::vertexDesc`, at +0x148 on 1.7.104.
+    #[inline]
+    pub fn vertexDesc(&self) -> u64 { unsafe { Self::__member_vertexDesc(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_vertexDesc(&mut self, value: u64) { unsafe { Self::__member_vertexDesc(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn vertexDesc_ptr(&self) -> *mut u64 { Self::__member_vertexDesc(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiParticles {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_alphaProperty(this: *const Self) -> *mut *mut crate::NiAlphaProperty { unsafe { member!(this, "NiParticles.alphaProperty", 0x120, *mut crate::NiAlphaProperty) } }
+    /// `NiParticles::alphaProperty`, at +0x120 on 1.7.104.
+    #[inline]
+    pub fn alphaProperty(&self) -> *mut crate::NiAlphaProperty { unsafe { Self::__member_alphaProperty(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_alphaProperty(&mut self, value: *mut crate::NiAlphaProperty) { unsafe { Self::__member_alphaProperty(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn alphaProperty_ptr(&self) -> *mut *mut crate::NiAlphaProperty { Self::__member_alphaProperty(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_extraDataCapacity(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiParticles.extraDataCapacity", 0x2A, u16) } }
@@ -3886,6 +5700,106 @@ impl crate::NiParticles {
     pub fn set_extraDataCapacity(&mut self, value: u16) { unsafe { Self::__member_extraDataCapacity(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiParticles.fadeAmount", 0x100, f32) } }
+    /// `NiParticles::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_110(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiParticles.field_110", 0x110, f32) } }
+    /// `NiParticles::field_110`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn field_110(&self) -> f32 { unsafe { Self::__member_field_110(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_110(&mut self, value: f32) { unsafe { Self::__member_field_110(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_110_ptr(&self) -> *mut f32 { Self::__member_field_110(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_114(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiParticles.field_114", 0x114, f32) } }
+    /// `NiParticles::field_114`, at +0x114 on 1.7.104.
+    #[inline]
+    pub fn field_114(&self) -> f32 { unsafe { Self::__member_field_114(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_114(&mut self, value: f32) { unsafe { Self::__member_field_114(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_114_ptr(&self) -> *mut f32 { Self::__member_field_114(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_118(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiParticles.field_118", 0x118, f32) } }
+    /// `NiParticles::field_118`, at +0x118 on 1.7.104.
+    #[inline]
+    pub fn field_118(&self) -> f32 { unsafe { Self::__member_field_118(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_118(&mut self, value: f32) { unsafe { Self::__member_field_118(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_118_ptr(&self) -> *mut f32 { Self::__member_field_118(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_11C(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticles.field_11C", 0x11C, u32) } }
+    /// `NiParticles::field_11C`, at +0x11C on 1.7.104.
+    #[inline]
+    pub fn field_11C(&self) -> u32 { unsafe { Self::__member_field_11C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_11C(&mut self, value: u32) { unsafe { Self::__member_field_11C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_11C_ptr(&self) -> *mut u32 { Self::__member_field_11C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_138(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticles.field_138", 0x138, u64) } }
+    /// `NiParticles::field_138`, at +0x138 on 1.7.104.
+    #[inline]
+    pub fn field_138(&self) -> u64 { unsafe { Self::__member_field_138(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_138(&mut self, value: u64) { unsafe { Self::__member_field_138(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_138_ptr(&self) -> *mut u64 { Self::__member_field_138(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_140(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticles.field_140", 0x140, u64) } }
+    /// `NiParticles::field_140`, at +0x140 on 1.7.104.
+    #[inline]
+    pub fn field_140(&self) -> u64 { unsafe { Self::__member_field_140(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_140(&mut self, value: u64) { unsafe { Self::__member_field_140(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_140_ptr(&self) -> *mut u64 { Self::__member_field_140(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_158(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticles.field_158", 0x158, u64) } }
+    /// `NiParticles::field_158`, at +0x158 on 1.7.104.
+    #[inline]
+    pub fn field_158(&self) -> u64 { unsafe { Self::__member_field_158(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_158(&mut self, value: u64) { unsafe { Self::__member_field_158(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_158_ptr(&self) -> *mut u64 { Self::__member_field_158(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_160(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticles.field_160", 0x160, u64) } }
+    /// `NiParticles::field_160`, at +0x160 on 1.7.104.
+    #[inline]
+    pub fn field_160(&self) -> u64 { unsafe { Self::__member_field_160(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_160(&mut self, value: u64) { unsafe { Self::__member_field_160(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_160_ptr(&self) -> *mut u64 { Self::__member_field_160(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticles.flags", 0xF4, u32) } }
+    /// `NiParticles::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiParticles.flags2", 0x109, u8) } }
@@ -3914,6 +5828,229 @@ impl crate::NiParticles {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_shaderProperty(this: *const Self) -> *mut *mut crate::BSShaderProperty { unsafe { member!(this, "NiParticles.shaderProperty", 0x128, *mut crate::BSShaderProperty) } }
+    /// `NiParticles::shaderProperty`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn shaderProperty(&self) -> *mut crate::BSShaderProperty { unsafe { Self::__member_shaderProperty(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_shaderProperty(&mut self, value: *mut crate::BSShaderProperty) { unsafe { Self::__member_shaderProperty(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn shaderProperty_ptr(&self) -> *mut *mut crate::BSShaderProperty { Self::__member_shaderProperty(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_skinInstance(this: *const Self) -> *mut *mut crate::NiSkinInstance { unsafe { member!(this, "NiParticles.skinInstance", 0x130, *mut crate::NiSkinInstance) } }
+    /// `NiParticles::skinInstance`, at +0x130 on 1.7.104.
+    #[inline]
+    pub fn skinInstance(&self) -> *mut crate::NiSkinInstance { unsafe { Self::__member_skinInstance(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_skinInstance(&mut self, value: *mut crate::NiSkinInstance) { unsafe { Self::__member_skinInstance(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn skinInstance_ptr(&self) -> *mut *mut crate::NiSkinInstance { Self::__member_skinInstance(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_type_(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiParticles.type", 0x150, u8) } }
+    /// `NiParticles::type`, at +0x150 on 1.7.104.
+    #[inline]
+    pub fn type_(&self) -> u8 { unsafe { Self::__member_type_(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_type_(&mut self, value: u8) { unsafe { Self::__member_type_(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn type__ptr(&self) -> *mut u8 { Self::__member_type_(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiParticles.unknown108", 0x108, u8) } }
+    /// `NiParticles::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticles.unknownF8", 0xF8, u64) } }
+    /// `NiParticles::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_vertexDesc(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticles.vertexDesc", 0x148, u64) } }
+    /// `NiParticles::vertexDesc`, at +0x148 on 1.7.104.
+    #[inline]
+    pub fn vertexDesc(&self) -> u64 { unsafe { Self::__member_vertexDesc(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_vertexDesc(&mut self, value: u64) { unsafe { Self::__member_vertexDesc(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn vertexDesc_ptr(&self) -> *mut u64 { Self::__member_vertexDesc(core::ptr::from_ref(self)) }
+}
+
+impl crate::NiParticlesData {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticlesData.field_28", 0x28, u64) } }
+    /// `NiParticlesData::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_30(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticlesData.field_30", 0x30, u64) } }
+    /// `NiParticlesData::field_30`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn field_30(&self) -> u64 { unsafe { Self::__member_field_30(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_30(&mut self, value: u64) { unsafe { Self::__member_field_30(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_30_ptr(&self) -> *mut u64 { Self::__member_field_30(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticlesData.field_38", 0x38, u64) } }
+    /// `NiParticlesData::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_40(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticlesData.field_40", 0x40, u64) } }
+    /// `NiParticlesData::field_40`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn field_40(&self) -> u64 { unsafe { Self::__member_field_40(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_40(&mut self, value: u64) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_40_ptr(&self) -> *mut u64 { Self::__member_field_40(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_48(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticlesData.field_48", 0x48, u64) } }
+    /// `NiParticlesData::field_48`, at +0x48 on 1.7.104.
+    #[inline]
+    pub fn field_48(&self) -> u64 { unsafe { Self::__member_field_48(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_48(&mut self, value: u64) { unsafe { Self::__member_field_48(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_48_ptr(&self) -> *mut u64 { Self::__member_field_48(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_50(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticlesData.field_50", 0x50, u64) } }
+    /// `NiParticlesData::field_50`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn field_50(&self) -> u64 { unsafe { Self::__member_field_50(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_50(&mut self, value: u64) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_50_ptr(&self) -> *mut u64 { Self::__member_field_50(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticlesData.field_58", 0x58, u64) } }
+    /// `NiParticlesData::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_60(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticlesData.field_60", 0x60, u64) } }
+    /// `NiParticlesData::field_60`, at +0x60 on 1.7.104.
+    #[inline]
+    pub fn field_60(&self) -> u64 { unsafe { Self::__member_field_60(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_60(&mut self, value: u64) { unsafe { Self::__member_field_60(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_60_ptr(&self) -> *mut u64 { Self::__member_field_60(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticlesData.field_68", 0x68, u32) } }
+    /// `NiParticlesData::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u32 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u32) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u32 { Self::__member_field_68(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_6C(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticlesData.field_6C", 0x6C, u32) } }
+    /// `NiParticlesData::field_6C`, at +0x6C on 1.7.104.
+    #[inline]
+    pub fn field_6C(&self) -> u32 { unsafe { Self::__member_field_6C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_6C(&mut self, value: u32) { unsafe { Self::__member_field_6C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_6C_ptr(&self) -> *mut u32 { Self::__member_field_6C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_70(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticlesData.field_70", 0x70, u32) } }
+    /// `NiParticlesData::field_70`, at +0x70 on 1.7.104.
+    #[inline]
+    pub fn field_70(&self) -> u32 { unsafe { Self::__member_field_70(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_70(&mut self, value: u32) { unsafe { Self::__member_field_70(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_70_ptr(&self) -> *mut u32 { Self::__member_field_70(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_74(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticlesData.field_74", 0x74, u32) } }
+    /// `NiParticlesData::field_74`, at +0x74 on 1.7.104.
+    #[inline]
+    pub fn field_74(&self) -> u32 { unsafe { Self::__member_field_74(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_74(&mut self, value: u32) { unsafe { Self::__member_field_74(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_74_ptr(&self) -> *mut u32 { Self::__member_field_74(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_78(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiParticlesData.field_78", 0x78, u32) } }
+    /// `NiParticlesData::field_78`, at +0x78 on 1.7.104.
+    #[inline]
+    pub fn field_78(&self) -> u32 { unsafe { Self::__member_field_78(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_78(&mut self, value: u32) { unsafe { Self::__member_field_78(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_78_ptr(&self) -> *mut u32 { Self::__member_field_78(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_7C(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiParticlesData.field_7C", 0x7C, u16) } }
+    /// `NiParticlesData::field_7C`, at +0x7C on 1.7.104.
+    #[inline]
+    pub fn field_7C(&self) -> u16 { unsafe { Self::__member_field_7C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_7C(&mut self, value: u16) { unsafe { Self::__member_field_7C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_7C_ptr(&self) -> *mut u16 { Self::__member_field_7C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_80(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiParticlesData.field_80", 0x80, u64) } }
+    /// `NiParticlesData::field_80`, at +0x80 on 1.7.104.
+    #[inline]
+    pub fn field_80(&self) -> u64 { unsafe { Self::__member_field_80(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_80(&mut self, value: u64) { unsafe { Self::__member_field_80(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_80_ptr(&self) -> *mut u64 { Self::__member_field_80(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_88(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiParticlesData.field_88", 0x88, u16) } }
+    /// `NiParticlesData::field_88`, at +0x88 on 1.7.104.
+    #[inline]
+    pub fn field_88(&self) -> u16 { unsafe { Self::__member_field_88(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_88(&mut self, value: u16) { unsafe { Self::__member_field_88(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_88_ptr(&self) -> *mut u16 { Self::__member_field_88(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiPathController {
@@ -4175,6 +6312,32 @@ impl crate::NiSpotLight {
     pub fn create() -> Option<&'static crate::NiObject> { unsafe { function!(71548, () -> Option<&'static crate::NiObject>)() } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_ambient(this: *const Self) -> *mut crate::NiColor { unsafe { member!(this, "NiSpotLight.ambient", 0x110, crate::NiColor) } }
+    /// `NiSpotLight::ambient`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn ambient(&self) -> &crate::NiColor { unsafe { &*Self::__member_ambient(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn ambient_ptr(&self) -> *mut crate::NiColor { Self::__member_ambient(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_constantAttenuation(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiSpotLight.constantAttenuation", 0x140, f32) } }
+    /// `NiSpotLight::constantAttenuation`, at +0x140 on 1.7.104.
+    #[inline]
+    pub fn constantAttenuation(&self) -> f32 { unsafe { Self::__member_constantAttenuation(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_constantAttenuation(&mut self, value: f32) { unsafe { Self::__member_constantAttenuation(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn constantAttenuation_ptr(&self) -> *mut f32 { Self::__member_constantAttenuation(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_diffuse(this: *const Self) -> *mut crate::NiColor { unsafe { member!(this, "NiSpotLight.diffuse", 0x11C, crate::NiColor) } }
+    /// `NiSpotLight::diffuse`, at +0x11C on 1.7.104.
+    #[inline]
+    pub fn diffuse(&self) -> &crate::NiColor { unsafe { &*Self::__member_diffuse(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn diffuse_ptr(&self) -> *mut crate::NiColor { Self::__member_diffuse(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_extraDataCapacity(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiSpotLight.extraDataCapacity", 0x2A, u16) } }
     /// `NiSpotLight::extraDataCapacity`, at +0x2A on 1.7.104.
     #[inline]
@@ -4185,6 +6348,86 @@ impl crate::NiSpotLight {
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_fade(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiSpotLight.fade", 0x134, f32) } }
+    /// `NiSpotLight::fade`, at +0x134 on 1.7.104.
+    #[inline]
+    pub fn fade(&self) -> f32 { unsafe { Self::__member_fade(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fade(&mut self, value: f32) { unsafe { Self::__member_fade(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fade_ptr(&self) -> *mut f32 { Self::__member_fade(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiSpotLight.fadeAmount", 0x100, f32) } }
+    /// `NiSpotLight::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_138(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiSpotLight.field_138", 0x138, u64) } }
+    /// `NiSpotLight::field_138`, at +0x138 on 1.7.104.
+    #[inline]
+    pub fn field_138(&self) -> u64 { unsafe { Self::__member_field_138(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_138(&mut self, value: u64) { unsafe { Self::__member_field_138(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_138_ptr(&self) -> *mut u64 { Self::__member_field_138(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_150(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiSpotLight.field_150", 0x150, u64) } }
+    /// `NiSpotLight::field_150`, at +0x150 on 1.7.104.
+    #[inline]
+    pub fn field_150(&self) -> u64 { unsafe { Self::__member_field_150(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_150(&mut self, value: u64) { unsafe { Self::__member_field_150(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_150_ptr(&self) -> *mut u64 { Self::__member_field_150(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_158(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiSpotLight.field_158", 0x158, u64) } }
+    /// `NiSpotLight::field_158`, at +0x158 on 1.7.104.
+    #[inline]
+    pub fn field_158(&self) -> u64 { unsafe { Self::__member_field_158(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_158(&mut self, value: u64) { unsafe { Self::__member_field_158(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_158_ptr(&self) -> *mut u64 { Self::__member_field_158(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_160(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiSpotLight.field_160", 0x160, u32) } }
+    /// `NiSpotLight::field_160`, at +0x160 on 1.7.104.
+    #[inline]
+    pub fn field_160(&self) -> u32 { unsafe { Self::__member_field_160(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_160(&mut self, value: u32) { unsafe { Self::__member_field_160(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_160_ptr(&self) -> *mut u32 { Self::__member_field_160(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_164(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiSpotLight.field_164", 0x164, u32) } }
+    /// `NiSpotLight::field_164`, at +0x164 on 1.7.104.
+    #[inline]
+    pub fn field_164(&self) -> u32 { unsafe { Self::__member_field_164(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_164(&mut self, value: u32) { unsafe { Self::__member_field_164(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_164_ptr(&self) -> *mut u32 { Self::__member_field_164(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiSpotLight.flags", 0xF4, u32) } }
+    /// `NiSpotLight::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiSpotLight.flags2", 0x109, u8) } }
     /// `NiSpotLight::flags2`, at +0x109 on 1.7.104.
     #[inline]
@@ -4193,6 +6436,16 @@ impl crate::NiSpotLight {
     pub fn set_flags2(&mut self, value: u8) { unsafe { Self::__member_flags2(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn flags2_ptr(&self) -> *mut u8 { Self::__member_flags2(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_linearAttenuation(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiSpotLight.linearAttenuation", 0x144, f32) } }
+    /// `NiSpotLight::linearAttenuation`, at +0x144 on 1.7.104.
+    #[inline]
+    pub fn linearAttenuation(&self) -> f32 { unsafe { Self::__member_linearAttenuation(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_linearAttenuation(&mut self, value: f32) { unsafe { Self::__member_linearAttenuation(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn linearAttenuation_ptr(&self) -> *mut f32 { Self::__member_linearAttenuation(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_local(this: *const Self) -> *mut crate::NiTransform { unsafe { member!(this, "NiSpotLight.local", 0x48, crate::NiTransform) } }
@@ -4221,6 +6474,34 @@ impl crate::NiSpotLight {
     pub fn set_quadraticAttenuation(&mut self, value: f32) { unsafe { Self::__member_quadraticAttenuation(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn quadraticAttenuation_ptr(&self) -> *mut f32 { Self::__member_quadraticAttenuation(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_radius(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "NiSpotLight.radius", 0x128, crate::NiPoint3) } }
+    /// `NiSpotLight::radius`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn radius(&self) -> &crate::NiPoint3 { unsafe { &*Self::__member_radius(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn radius_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_radius(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiSpotLight.unknown108", 0x108, u8) } }
+    /// `NiSpotLight::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiSpotLight.unknownF8", 0xF8, u64) } }
+    /// `NiSpotLight::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiStream {
@@ -4239,6 +6520,16 @@ impl crate::NiStream {
 impl crate::NiSwitchNode {
     #[doc(hidden)]
     #[inline]
+    pub fn __member_children(this: *const Self) -> *mut [u8; 24] { unsafe { member!(this, "NiSwitchNode.children", 0x110, [u8; 24]) } }
+    /// `NiSwitchNode::children`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn children_raw(&self) -> [u8; 24] { unsafe { Self::__member_children(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_children(&mut self, value: [u8; 24]) { unsafe { Self::__member_children(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn children_ptr(&self) -> *mut [u8; 24] { Self::__member_children(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_extraDataCapacity(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiSwitchNode.extraDataCapacity", 0x2A, u16) } }
     /// `NiSwitchNode::extraDataCapacity`, at +0x2A on 1.7.104.
     #[inline]
@@ -4247,6 +6538,86 @@ impl crate::NiSwitchNode {
     pub fn set_extraDataCapacity(&mut self, value: u16) { unsafe { Self::__member_extraDataCapacity(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiSwitchNode.fadeAmount", 0x100, f32) } }
+    /// `NiSwitchNode::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_128(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiSwitchNode.field_128", 0x128, u16) } }
+    /// `NiSwitchNode::field_128`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn field_128(&self) -> u16 { unsafe { Self::__member_field_128(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_128(&mut self, value: u16) { unsafe { Self::__member_field_128(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_128_ptr(&self) -> *mut u16 { Self::__member_field_128(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_12C(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiSwitchNode.field_12C", 0x12C, u32) } }
+    /// `NiSwitchNode::field_12C`, at +0x12C on 1.7.104.
+    #[inline]
+    pub fn field_12C(&self) -> u32 { unsafe { Self::__member_field_12C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_12C(&mut self, value: u32) { unsafe { Self::__member_field_12C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_12C_ptr(&self) -> *mut u32 { Self::__member_field_12C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_130(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiSwitchNode.field_130", 0x130, u32) } }
+    /// `NiSwitchNode::field_130`, at +0x130 on 1.7.104.
+    #[inline]
+    pub fn field_130(&self) -> u32 { unsafe { Self::__member_field_130(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_130(&mut self, value: u32) { unsafe { Self::__member_field_130(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_130_ptr(&self) -> *mut u32 { Self::__member_field_130(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_134(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiSwitchNode.field_134", 0x134, u32) } }
+    /// `NiSwitchNode::field_134`, at +0x134 on 1.7.104.
+    #[inline]
+    pub fn field_134(&self) -> u32 { unsafe { Self::__member_field_134(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_134(&mut self, value: u32) { unsafe { Self::__member_field_134(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_134_ptr(&self) -> *mut u32 { Self::__member_field_134(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_148(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiSwitchNode.field_148", 0x148, u32) } }
+    /// `NiSwitchNode::field_148`, at +0x148 on 1.7.104.
+    #[inline]
+    pub fn field_148(&self) -> u32 { unsafe { Self::__member_field_148(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_148(&mut self, value: u32) { unsafe { Self::__member_field_148(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_148_ptr(&self) -> *mut u32 { Self::__member_field_148(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_14C(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiSwitchNode.field_14C", 0x14C, u32) } }
+    /// `NiSwitchNode::field_14C`, at +0x14C on 1.7.104.
+    #[inline]
+    pub fn field_14C(&self) -> u32 { unsafe { Self::__member_field_14C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_14C(&mut self, value: u32) { unsafe { Self::__member_field_14C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_14C_ptr(&self) -> *mut u32 { Self::__member_field_14C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiSwitchNode.flags", 0xF4, u32) } }
+    /// `NiSwitchNode::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiSwitchNode.flags2", 0x109, u8) } }
@@ -4267,6 +6638,26 @@ impl crate::NiSwitchNode {
     pub fn local_ptr(&self) -> *mut crate::NiTransform { Self::__member_local(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_m_NiTArray_140(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiSwitchNode.m_NiTArray_140", 0x140, u64) } }
+    /// `NiSwitchNode::m_NiTArray_140`, at +0x140 on 1.7.104.
+    #[inline]
+    pub fn m_NiTArray_140(&self) -> u64 { unsafe { Self::__member_m_NiTArray_140(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_m_NiTArray_140(&mut self, value: u64) { unsafe { Self::__member_m_NiTArray_140(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn m_NiTArray_140_ptr(&self) -> *mut u64 { Self::__member_m_NiTArray_140(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_m_NiTPrimitiveArray_138(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiSwitchNode.m_NiTPrimitiveArray_138", 0x138, u64) } }
+    /// `NiSwitchNode::m_NiTPrimitiveArray_138`, at +0x138 on 1.7.104.
+    #[inline]
+    pub fn m_NiTPrimitiveArray_138(&self) -> u64 { unsafe { Self::__member_m_NiTPrimitiveArray_138(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_m_NiTPrimitiveArray_138(&mut self, value: u64) { unsafe { Self::__member_m_NiTPrimitiveArray_138(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn m_NiTPrimitiveArray_138_ptr(&self) -> *mut u64 { Self::__member_m_NiTPrimitiveArray_138(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_previousWorldFrame(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiSwitchNode.previousWorldFrame", 0x104, u32) } }
     /// `NiSwitchNode::previousWorldFrame`, at +0x104 on 1.7.104.
     #[inline]
@@ -4275,6 +6666,26 @@ impl crate::NiSwitchNode {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiSwitchNode.unknown108", 0x108, u8) } }
+    /// `NiSwitchNode::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiSwitchNode.unknownF8", 0xF8, u64) } }
+    /// `NiSwitchNode::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiSwitchStringExtraData {
@@ -4349,6 +6760,76 @@ impl crate::NiTriBasedGeom {
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiTriBasedGeom.fadeAmount", 0x100, f32) } }
+    /// `NiTriBasedGeom::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_110(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriBasedGeom.field_110", 0x110, u64) } }
+    /// `NiTriBasedGeom::field_110`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn field_110(&self) -> u64 { unsafe { Self::__member_field_110(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_110(&mut self, value: u64) { unsafe { Self::__member_field_110(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_110_ptr(&self) -> *mut u64 { Self::__member_field_110(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_118(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriBasedGeom.field_118", 0x118, u64) } }
+    /// `NiTriBasedGeom::field_118`, at +0x118 on 1.7.104.
+    #[inline]
+    pub fn field_118(&self) -> u64 { unsafe { Self::__member_field_118(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_118(&mut self, value: u64) { unsafe { Self::__member_field_118(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_118_ptr(&self) -> *mut u64 { Self::__member_field_118(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_120(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriBasedGeom.field_120", 0x120, u64) } }
+    /// `NiTriBasedGeom::field_120`, at +0x120 on 1.7.104.
+    #[inline]
+    pub fn field_120(&self) -> u64 { unsafe { Self::__member_field_120(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_120(&mut self, value: u64) { unsafe { Self::__member_field_120(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_120_ptr(&self) -> *mut u64 { Self::__member_field_120(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_128(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriBasedGeom.field_128", 0x128, u64) } }
+    /// `NiTriBasedGeom::field_128`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn field_128(&self) -> u64 { unsafe { Self::__member_field_128(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_128(&mut self, value: u64) { unsafe { Self::__member_field_128(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_128_ptr(&self) -> *mut u64 { Self::__member_field_128(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_130(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriBasedGeom.field_130", 0x130, u64) } }
+    /// `NiTriBasedGeom::field_130`, at +0x130 on 1.7.104.
+    #[inline]
+    pub fn field_130(&self) -> u64 { unsafe { Self::__member_field_130(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_130(&mut self, value: u64) { unsafe { Self::__member_field_130(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_130_ptr(&self) -> *mut u64 { Self::__member_field_130(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiTriBasedGeom.flags", 0xF4, u32) } }
+    /// `NiTriBasedGeom::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiTriBasedGeom.flags2", 0x109, u8) } }
     /// `NiTriBasedGeom::flags2`, at +0x109 on 1.7.104.
     #[inline]
@@ -4375,6 +6856,109 @@ impl crate::NiTriBasedGeom {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiTriBasedGeom.unknown108", 0x108, u8) } }
+    /// `NiTriBasedGeom::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriBasedGeom.unknownF8", 0xF8, u64) } }
+    /// `NiTriBasedGeom::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
+}
+
+impl crate::NiTriBasedGeomData {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriBasedGeomData.field_28", 0x28, u64) } }
+    /// `NiTriBasedGeomData::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_30(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriBasedGeomData.field_30", 0x30, u64) } }
+    /// `NiTriBasedGeomData::field_30`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn field_30(&self) -> u64 { unsafe { Self::__member_field_30(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_30(&mut self, value: u64) { unsafe { Self::__member_field_30(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_30_ptr(&self) -> *mut u64 { Self::__member_field_30(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriBasedGeomData.field_38", 0x38, u64) } }
+    /// `NiTriBasedGeomData::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_40(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriBasedGeomData.field_40", 0x40, u64) } }
+    /// `NiTriBasedGeomData::field_40`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn field_40(&self) -> u64 { unsafe { Self::__member_field_40(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_40(&mut self, value: u64) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_40_ptr(&self) -> *mut u64 { Self::__member_field_40(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_50(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiTriBasedGeomData.field_50", 0x50, u32) } }
+    /// `NiTriBasedGeomData::field_50`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn field_50(&self) -> u32 { unsafe { Self::__member_field_50(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_50(&mut self, value: u32) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_50_ptr(&self) -> *mut u32 { Self::__member_field_50(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriBasedGeomData.field_58", 0x58, u64) } }
+    /// `NiTriBasedGeomData::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_60(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiTriBasedGeomData.field_60", 0x60, u32) } }
+    /// `NiTriBasedGeomData::field_60`, at +0x60 on 1.7.104.
+    #[inline]
+    pub fn field_60(&self) -> u32 { unsafe { Self::__member_field_60(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_60(&mut self, value: u32) { unsafe { Self::__member_field_60(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_60_ptr(&self) -> *mut u32 { Self::__member_field_60(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiTriBasedGeomData.field_68", 0x68, u16) } }
+    /// `NiTriBasedGeomData::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u16 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u16) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u16 { Self::__member_field_68(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiTriShape {
@@ -4388,6 +6972,76 @@ impl crate::NiTriShape {
     pub fn set_extraDataCapacity(&mut self, value: u16) { unsafe { Self::__member_extraDataCapacity(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiTriShape.fadeAmount", 0x100, f32) } }
+    /// `NiTriShape::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_110(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriShape.field_110", 0x110, u64) } }
+    /// `NiTriShape::field_110`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn field_110(&self) -> u64 { unsafe { Self::__member_field_110(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_110(&mut self, value: u64) { unsafe { Self::__member_field_110(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_110_ptr(&self) -> *mut u64 { Self::__member_field_110(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_118(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriShape.field_118", 0x118, u64) } }
+    /// `NiTriShape::field_118`, at +0x118 on 1.7.104.
+    #[inline]
+    pub fn field_118(&self) -> u64 { unsafe { Self::__member_field_118(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_118(&mut self, value: u64) { unsafe { Self::__member_field_118(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_118_ptr(&self) -> *mut u64 { Self::__member_field_118(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_120(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriShape.field_120", 0x120, u64) } }
+    /// `NiTriShape::field_120`, at +0x120 on 1.7.104.
+    #[inline]
+    pub fn field_120(&self) -> u64 { unsafe { Self::__member_field_120(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_120(&mut self, value: u64) { unsafe { Self::__member_field_120(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_120_ptr(&self) -> *mut u64 { Self::__member_field_120(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_128(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriShape.field_128", 0x128, u64) } }
+    /// `NiTriShape::field_128`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn field_128(&self) -> u64 { unsafe { Self::__member_field_128(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_128(&mut self, value: u64) { unsafe { Self::__member_field_128(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_128_ptr(&self) -> *mut u64 { Self::__member_field_128(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_130(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriShape.field_130", 0x130, u64) } }
+    /// `NiTriShape::field_130`, at +0x130 on 1.7.104.
+    #[inline]
+    pub fn field_130(&self) -> u64 { unsafe { Self::__member_field_130(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_130(&mut self, value: u64) { unsafe { Self::__member_field_130(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_130_ptr(&self) -> *mut u64 { Self::__member_field_130(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiTriShape.flags", 0xF4, u32) } }
+    /// `NiTriShape::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiTriShape.flags2", 0x109, u8) } }
@@ -4416,6 +7070,129 @@ impl crate::NiTriShape {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiTriShape.unknown108", 0x108, u8) } }
+    /// `NiTriShape::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriShape.unknownF8", 0xF8, u64) } }
+    /// `NiTriShape::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
+}
+
+impl crate::NiTriShapeData {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriShapeData.field_28", 0x28, u64) } }
+    /// `NiTriShapeData::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_30(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriShapeData.field_30", 0x30, u64) } }
+    /// `NiTriShapeData::field_30`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn field_30(&self) -> u64 { unsafe { Self::__member_field_30(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_30(&mut self, value: u64) { unsafe { Self::__member_field_30(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_30_ptr(&self) -> *mut u64 { Self::__member_field_30(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriShapeData.field_38", 0x38, u64) } }
+    /// `NiTriShapeData::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_40(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriShapeData.field_40", 0x40, u64) } }
+    /// `NiTriShapeData::field_40`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn field_40(&self) -> u64 { unsafe { Self::__member_field_40(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_40(&mut self, value: u64) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_40_ptr(&self) -> *mut u64 { Self::__member_field_40(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_50(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiTriShapeData.field_50", 0x50, u32) } }
+    /// `NiTriShapeData::field_50`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn field_50(&self) -> u32 { unsafe { Self::__member_field_50(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_50(&mut self, value: u32) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_50_ptr(&self) -> *mut u32 { Self::__member_field_50(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriShapeData.field_58", 0x58, u64) } }
+    /// `NiTriShapeData::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_60(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiTriShapeData.field_60", 0x60, u32) } }
+    /// `NiTriShapeData::field_60`, at +0x60 on 1.7.104.
+    #[inline]
+    pub fn field_60(&self) -> u32 { unsafe { Self::__member_field_60(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_60(&mut self, value: u32) { unsafe { Self::__member_field_60(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_60_ptr(&self) -> *mut u32 { Self::__member_field_60(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiTriShapeData.field_68", 0x68, u16) } }
+    /// `NiTriShapeData::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u16 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u16) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u16 { Self::__member_field_68(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_70(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiTriShapeData.field_70", 0x70, u32) } }
+    /// `NiTriShapeData::field_70`, at +0x70 on 1.7.104.
+    #[inline]
+    pub fn field_70(&self) -> u32 { unsafe { Self::__member_field_70(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_70(&mut self, value: u32) { unsafe { Self::__member_field_70(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_70_ptr(&self) -> *mut u32 { Self::__member_field_70(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_78(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriShapeData.field_78", 0x78, u64) } }
+    /// `NiTriShapeData::field_78`, at +0x78 on 1.7.104.
+    #[inline]
+    pub fn field_78(&self) -> u64 { unsafe { Self::__member_field_78(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_78(&mut self, value: u64) { unsafe { Self::__member_field_78(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_78_ptr(&self) -> *mut u64 { Self::__member_field_78(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiTriStrips {
@@ -4429,6 +7206,76 @@ impl crate::NiTriStrips {
     pub fn set_extraDataCapacity(&mut self, value: u16) { unsafe { Self::__member_extraDataCapacity(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiTriStrips.fadeAmount", 0x100, f32) } }
+    /// `NiTriStrips::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_110(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriStrips.field_110", 0x110, u64) } }
+    /// `NiTriStrips::field_110`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn field_110(&self) -> u64 { unsafe { Self::__member_field_110(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_110(&mut self, value: u64) { unsafe { Self::__member_field_110(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_110_ptr(&self) -> *mut u64 { Self::__member_field_110(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_118(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriStrips.field_118", 0x118, u64) } }
+    /// `NiTriStrips::field_118`, at +0x118 on 1.7.104.
+    #[inline]
+    pub fn field_118(&self) -> u64 { unsafe { Self::__member_field_118(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_118(&mut self, value: u64) { unsafe { Self::__member_field_118(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_118_ptr(&self) -> *mut u64 { Self::__member_field_118(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_120(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriStrips.field_120", 0x120, u64) } }
+    /// `NiTriStrips::field_120`, at +0x120 on 1.7.104.
+    #[inline]
+    pub fn field_120(&self) -> u64 { unsafe { Self::__member_field_120(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_120(&mut self, value: u64) { unsafe { Self::__member_field_120(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_120_ptr(&self) -> *mut u64 { Self::__member_field_120(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_128(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriStrips.field_128", 0x128, u64) } }
+    /// `NiTriStrips::field_128`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn field_128(&self) -> u64 { unsafe { Self::__member_field_128(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_128(&mut self, value: u64) { unsafe { Self::__member_field_128(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_128_ptr(&self) -> *mut u64 { Self::__member_field_128(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_130(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriStrips.field_130", 0x130, u64) } }
+    /// `NiTriStrips::field_130`, at +0x130 on 1.7.104.
+    #[inline]
+    pub fn field_130(&self) -> u64 { unsafe { Self::__member_field_130(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_130(&mut self, value: u64) { unsafe { Self::__member_field_130(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_130_ptr(&self) -> *mut u64 { Self::__member_field_130(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiTriStrips.flags", 0xF4, u32) } }
+    /// `NiTriStrips::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiTriStrips.flags2", 0x109, u8) } }
@@ -4457,6 +7304,139 @@ impl crate::NiTriStrips {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiTriStrips.unknown108", 0x108, u8) } }
+    /// `NiTriStrips::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriStrips.unknownF8", 0xF8, u64) } }
+    /// `NiTriStrips::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
+}
+
+impl crate::NiTriStripsData {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_28(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriStripsData.field_28", 0x28, u64) } }
+    /// `NiTriStripsData::field_28`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn field_28(&self) -> u64 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_28(&mut self, value: u64) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_28_ptr(&self) -> *mut u64 { Self::__member_field_28(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_30(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriStripsData.field_30", 0x30, u64) } }
+    /// `NiTriStripsData::field_30`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn field_30(&self) -> u64 { unsafe { Self::__member_field_30(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_30(&mut self, value: u64) { unsafe { Self::__member_field_30(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_30_ptr(&self) -> *mut u64 { Self::__member_field_30(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriStripsData.field_38", 0x38, u64) } }
+    /// `NiTriStripsData::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_40(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriStripsData.field_40", 0x40, u64) } }
+    /// `NiTriStripsData::field_40`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn field_40(&self) -> u64 { unsafe { Self::__member_field_40(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_40(&mut self, value: u64) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_40_ptr(&self) -> *mut u64 { Self::__member_field_40(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_50(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiTriStripsData.field_50", 0x50, u32) } }
+    /// `NiTriStripsData::field_50`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn field_50(&self) -> u32 { unsafe { Self::__member_field_50(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_50(&mut self, value: u32) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_50_ptr(&self) -> *mut u32 { Self::__member_field_50(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriStripsData.field_58", 0x58, u64) } }
+    /// `NiTriStripsData::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> u64 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_60(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiTriStripsData.field_60", 0x60, u32) } }
+    /// `NiTriStripsData::field_60`, at +0x60 on 1.7.104.
+    #[inline]
+    pub fn field_60(&self) -> u32 { unsafe { Self::__member_field_60(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_60(&mut self, value: u32) { unsafe { Self::__member_field_60(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_60_ptr(&self) -> *mut u32 { Self::__member_field_60(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_68(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiTriStripsData.field_68", 0x68, u16) } }
+    /// `NiTriStripsData::field_68`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn field_68(&self) -> u16 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_68(&mut self, value: u16) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_68_ptr(&self) -> *mut u16 { Self::__member_field_68(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_70(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiTriStripsData.field_70", 0x70, u16) } }
+    /// `NiTriStripsData::field_70`, at +0x70 on 1.7.104.
+    #[inline]
+    pub fn field_70(&self) -> u16 { unsafe { Self::__member_field_70(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_70(&mut self, value: u16) { unsafe { Self::__member_field_70(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_70_ptr(&self) -> *mut u16 { Self::__member_field_70(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_78(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriStripsData.field_78", 0x78, u64) } }
+    /// `NiTriStripsData::field_78`, at +0x78 on 1.7.104.
+    #[inline]
+    pub fn field_78(&self) -> u64 { unsafe { Self::__member_field_78(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_78(&mut self, value: u64) { unsafe { Self::__member_field_78(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_78_ptr(&self) -> *mut u64 { Self::__member_field_78(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_80(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiTriStripsData.field_80", 0x80, u64) } }
+    /// `NiTriStripsData::field_80`, at +0x80 on 1.7.104.
+    #[inline]
+    pub fn field_80(&self) -> u64 { unsafe { Self::__member_field_80(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_80(&mut self, value: u64) { unsafe { Self::__member_field_80(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_80_ptr(&self) -> *mut u64 { Self::__member_field_80(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiVisController {

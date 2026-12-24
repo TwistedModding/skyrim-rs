@@ -4494,9 +4494,10 @@ const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESNPC_int
 pub struct BSScript__NativeFunction0_TESObjectARMO_float {
     /// +0x0 `vtbl:BSScript::NativeFunction0<TESObjectARMO,float>:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::BSScript__NativeFunction0_TESObjectARMO_float_vtable,
+    pub ____vftable: [u8; 8],
     /// +0x8 `undefined4`, base BSScript::NF_util::NativeFunctionBase, semantic; BSIntrusiveRefCounted count; BindNativeMethod increments it and the ObjectTypeInfo keeps a reference (high)
-    pub refCount: u32,
+    #[doc(hidden)]
+    pub __refCount: [u8; 4],
     unknown_C: [u8; 4],
     /// +0x10 `class:BSFixedString`, base BSScript::NF_util::NativeFunctionBase, semantic; the function name as the script declares it (high)
     #[doc(hidden)]
@@ -4508,25 +4509,31 @@ pub struct BSScript__NativeFunction0_TESObjectARMO_float {
     #[doc(hidden)]
     pub __stateName: [u8; 8],
     /// +0x28 `class:BSScript::TypeInfo`, base BSScript::NF_util::NativeFunctionBase, semantic; the return type; 0 (None) from the ctor, set by the NativeFunction<N> ctor from its template argument (form types through GetScriptObjectTypeByID, 1 when that fails); for a latent native the value type the native returns through ReturnFromLatent (high)
-    pub returnType: crate::BSScript__TypeInfo,
+    #[doc(hidden)]
+    pub __returnType: [u8; 8],
     /// +0x30 `ptr:BSScript::NF_util::ParamInfo`, base BSScript::NF_util::NativeFunctionBase, semantic; the parameter array, 0x10 per entry, allocated as count*0x10+8 with the count stored in front (high)
-    pub params: *mut crate::BSScript__NF_util__ParamInfo,
+    #[doc(hidden)]
+    pub __params: [u8; 8],
     /// +0x38 `undefined2`, base BSScript::NF_util::NativeFunctionBase, semantic; the declared parameter count (high)
     #[doc(hidden)]
     pub __paramCount: [u8; 2],
     /// +0x3A `undefined2`, base BSScript::NF_util::NativeFunctionBase, semantic; parameters plus locals: what GetParamCount and GetStackFrameSize return (equal to paramCount for natives) (high)
-    pub variableCount: u16,
+    #[doc(hidden)]
+    pub __variableCount: [u8; 2],
     unknown_3C: [u8; 4],
     /// +0x40 `undefined1`, base BSScript::NF_util::NativeFunctionBase, semantic; 1 for global functions (BSScript::StaticFunctionTag self): the VM passes a null self (high)
-    pub isStatic: u8,
+    #[doc(hidden)]
+    pub __isStatic: [u8; 1],
     /// +0x41 `undefined1`, base BSScript::NF_util::NativeFunctionBase, semantic; read by slot 19; stays 0 for natives (SetCallableFromTasklets flags the type's table instead) (high)
-    pub isCallableFromTasklet: u8,
+    #[doc(hidden)]
+    pub __isCallableFromTasklet: [u8; 1],
     /// +0x42 `undefined1`, base BSScript::NF_util::NativeFunctionBase, semantic; 1 for NativeLatentFunction<N>: Call returns 2 and the callback's bool result means 'started' (high)
     #[doc(hidden)]
     pub __isLatent: [u8; 1],
     unknown_43: [u8; 1],
     /// +0x44 `undefined4`, base BSScript::NF_util::NativeFunctionBase, semantic; 0 for natives (high)
-    pub userFlags: u32,
+    #[doc(hidden)]
+    pub __userFlags: [u8; 4],
     /// +0x48 `class:BSFixedString`, base BSScript::NF_util::NativeFunctionBase, semantic; empty for natives (high)
     #[doc(hidden)]
     pub __docString: [u8; 8],
@@ -4537,19 +4544,19 @@ pub struct BSScript__NativeFunction0_TESObjectARMO_float {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<BSScript__NativeFunction0_TESObjectARMO_float>() == 0x58);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, refCount) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, ____vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __refCount) == 0x8);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __name) == 0x10);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __objectTypeName) == 0x18);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __stateName) == 0x20);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, returnType) == 0x28);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, params) == 0x30);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __returnType) == 0x28);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __params) == 0x30);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __paramCount) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, variableCount) == 0x3A);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, isStatic) == 0x40);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, isCallableFromTasklet) == 0x41);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __variableCount) == 0x3A);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __isStatic) == 0x40);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __isCallableFromTasklet) == 0x41);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __isLatent) == 0x42);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, userFlags) == 0x44);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __userFlags) == 0x44);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __docString) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectARMO_float, __binding) == 0x50);
 
@@ -4824,9 +4831,10 @@ const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectC
 pub struct BSScript__NativeFunction0_TESObjectLIGH_float {
     /// +0x0 `vtbl:BSScript::NativeFunction0<TESObjectLIGH,float>:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::BSScript__NativeFunction0_TESObjectLIGH_float_vtable,
+    pub ____vftable: [u8; 8],
     /// +0x8 `undefined4`, base BSScript::NF_util::NativeFunctionBase, semantic; BSIntrusiveRefCounted count; BindNativeMethod increments it and the ObjectTypeInfo keeps a reference (high)
-    pub refCount: u32,
+    #[doc(hidden)]
+    pub __refCount: [u8; 4],
     unknown_C: [u8; 4],
     /// +0x10 `class:BSFixedString`, base BSScript::NF_util::NativeFunctionBase, semantic; the function name as the script declares it (high)
     #[doc(hidden)]
@@ -4838,25 +4846,31 @@ pub struct BSScript__NativeFunction0_TESObjectLIGH_float {
     #[doc(hidden)]
     pub __stateName: [u8; 8],
     /// +0x28 `class:BSScript::TypeInfo`, base BSScript::NF_util::NativeFunctionBase, semantic; the return type; 0 (None) from the ctor, set by the NativeFunction<N> ctor from its template argument (form types through GetScriptObjectTypeByID, 1 when that fails); for a latent native the value type the native returns through ReturnFromLatent (high)
-    pub returnType: crate::BSScript__TypeInfo,
+    #[doc(hidden)]
+    pub __returnType: [u8; 8],
     /// +0x30 `ptr:BSScript::NF_util::ParamInfo`, base BSScript::NF_util::NativeFunctionBase, semantic; the parameter array, 0x10 per entry, allocated as count*0x10+8 with the count stored in front (high)
-    pub params: *mut crate::BSScript__NF_util__ParamInfo,
+    #[doc(hidden)]
+    pub __params: [u8; 8],
     /// +0x38 `undefined2`, base BSScript::NF_util::NativeFunctionBase, semantic; the declared parameter count (high)
     #[doc(hidden)]
     pub __paramCount: [u8; 2],
     /// +0x3A `undefined2`, base BSScript::NF_util::NativeFunctionBase, semantic; parameters plus locals: what GetParamCount and GetStackFrameSize return (equal to paramCount for natives) (high)
-    pub variableCount: u16,
+    #[doc(hidden)]
+    pub __variableCount: [u8; 2],
     unknown_3C: [u8; 4],
     /// +0x40 `undefined1`, base BSScript::NF_util::NativeFunctionBase, semantic; 1 for global functions (BSScript::StaticFunctionTag self): the VM passes a null self (high)
-    pub isStatic: u8,
+    #[doc(hidden)]
+    pub __isStatic: [u8; 1],
     /// +0x41 `undefined1`, base BSScript::NF_util::NativeFunctionBase, semantic; read by slot 19; stays 0 for natives (SetCallableFromTasklets flags the type's table instead) (high)
-    pub isCallableFromTasklet: u8,
+    #[doc(hidden)]
+    pub __isCallableFromTasklet: [u8; 1],
     /// +0x42 `undefined1`, base BSScript::NF_util::NativeFunctionBase, semantic; 1 for NativeLatentFunction<N>: Call returns 2 and the callback's bool result means 'started' (high)
     #[doc(hidden)]
     pub __isLatent: [u8; 1],
     unknown_43: [u8; 1],
     /// +0x44 `undefined4`, base BSScript::NF_util::NativeFunctionBase, semantic; 0 for natives (high)
-    pub userFlags: u32,
+    #[doc(hidden)]
+    pub __userFlags: [u8; 4],
     /// +0x48 `class:BSFixedString`, base BSScript::NF_util::NativeFunctionBase, semantic; empty for natives (high)
     #[doc(hidden)]
     pub __docString: [u8; 8],
@@ -4867,19 +4881,19 @@ pub struct BSScript__NativeFunction0_TESObjectLIGH_float {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<BSScript__NativeFunction0_TESObjectLIGH_float>() == 0x58);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, refCount) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, ____vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __refCount) == 0x8);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __name) == 0x10);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __objectTypeName) == 0x18);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __stateName) == 0x20);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, returnType) == 0x28);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, params) == 0x30);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __returnType) == 0x28);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __params) == 0x30);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __paramCount) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, variableCount) == 0x3A);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, isStatic) == 0x40);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, isCallableFromTasklet) == 0x41);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __variableCount) == 0x3A);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __isStatic) == 0x40);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __isCallableFromTasklet) == 0x41);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __isLatent) == 0x42);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, userFlags) == 0x44);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __userFlags) == 0x44);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __docString) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction0_TESObjectLIGH_float, __binding) == 0x50);
 
@@ -6672,9 +6686,10 @@ const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_Spel
 pub struct BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int {
     /// +0x0 `vtbl:BSScript::NativeFunction1<Actor,TESObjectARMO*___ptr64,unsigned_int>:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int_vtable,
+    pub ____vftable: [u8; 8],
     /// +0x8 `undefined4`, base BSScript::NF_util::NativeFunctionBase, semantic; BSIntrusiveRefCounted count; BindNativeMethod increments it and the ObjectTypeInfo keeps a reference (high)
-    pub refCount: u32,
+    #[doc(hidden)]
+    pub __refCount: [u8; 4],
     unknown_C: [u8; 4],
     /// +0x10 `class:BSFixedString`, base BSScript::NF_util::NativeFunctionBase, semantic; the function name as the script declares it (high)
     #[doc(hidden)]
@@ -6686,25 +6701,31 @@ pub struct BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int {
     #[doc(hidden)]
     pub __stateName: [u8; 8],
     /// +0x28 `class:BSScript::TypeInfo`, base BSScript::NF_util::NativeFunctionBase, semantic; the return type; 0 (None) from the ctor, set by the NativeFunction<N> ctor from its template argument (form types through GetScriptObjectTypeByID, 1 when that fails); for a latent native the value type the native returns through ReturnFromLatent (high)
-    pub returnType: crate::BSScript__TypeInfo,
+    #[doc(hidden)]
+    pub __returnType: [u8; 8],
     /// +0x30 `ptr:BSScript::NF_util::ParamInfo`, base BSScript::NF_util::NativeFunctionBase, semantic; the parameter array, 0x10 per entry, allocated as count*0x10+8 with the count stored in front (high)
-    pub params: *mut crate::BSScript__NF_util__ParamInfo,
+    #[doc(hidden)]
+    pub __params: [u8; 8],
     /// +0x38 `undefined2`, base BSScript::NF_util::NativeFunctionBase, semantic; the declared parameter count (high)
     #[doc(hidden)]
     pub __paramCount: [u8; 2],
     /// +0x3A `undefined2`, base BSScript::NF_util::NativeFunctionBase, semantic; parameters plus locals: what GetParamCount and GetStackFrameSize return (equal to paramCount for natives) (high)
-    pub variableCount: u16,
+    #[doc(hidden)]
+    pub __variableCount: [u8; 2],
     unknown_3C: [u8; 4],
     /// +0x40 `undefined1`, base BSScript::NF_util::NativeFunctionBase, semantic; 1 for global functions (BSScript::StaticFunctionTag self): the VM passes a null self (high)
-    pub isStatic: u8,
+    #[doc(hidden)]
+    pub __isStatic: [u8; 1],
     /// +0x41 `undefined1`, base BSScript::NF_util::NativeFunctionBase, semantic; read by slot 19; stays 0 for natives (SetCallableFromTasklets flags the type's table instead) (high)
-    pub isCallableFromTasklet: u8,
+    #[doc(hidden)]
+    pub __isCallableFromTasklet: [u8; 1],
     /// +0x42 `undefined1`, base BSScript::NF_util::NativeFunctionBase, semantic; 1 for NativeLatentFunction<N>: Call returns 2 and the callback's bool result means 'started' (high)
     #[doc(hidden)]
     pub __isLatent: [u8; 1],
     unknown_43: [u8; 1],
     /// +0x44 `undefined4`, base BSScript::NF_util::NativeFunctionBase, semantic; 0 for natives (high)
-    pub userFlags: u32,
+    #[doc(hidden)]
+    pub __userFlags: [u8; 4],
     /// +0x48 `class:BSFixedString`, base BSScript::NF_util::NativeFunctionBase, semantic; empty for natives (high)
     #[doc(hidden)]
     pub __docString: [u8; 8],
@@ -6715,19 +6736,19 @@ pub struct BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int>() == 0x58);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, refCount) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, ____vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __refCount) == 0x8);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __name) == 0x10);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __objectTypeName) == 0x18);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __stateName) == 0x20);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, returnType) == 0x28);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, params) == 0x30);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __returnType) == 0x28);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __params) == 0x30);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __paramCount) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, variableCount) == 0x3A);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, isStatic) == 0x40);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, isCallableFromTasklet) == 0x41);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __variableCount) == 0x3A);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __isStatic) == 0x40);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __isCallableFromTasklet) == 0x41);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __isLatent) == 0x42);
-const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, userFlags) == 0x44);
+const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __userFlags) == 0x44);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __docString) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BSScript__NativeFunction1_Actor_TESObjectARMO____ptr64_unsigned_int, __binding) == 0x50);
 

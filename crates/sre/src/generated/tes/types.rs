@@ -493,35 +493,42 @@ pub struct TESAmmo {
     unknown_AC: [u8; 4],
     /// +0xB0 `vtbl:TESAmmo:B0`, rtti
     #[doc(hidden)]
-    pub __vftable_B0: *const crate::raw::vtables::TESAmmo_vtable_B0,
+    pub ____vftable_B0: [u8; 8],
     /// +0xB8 `undefined4`, base TESWeightForm
-    pub field_B8: u32,
+    #[doc(hidden)]
+    pub __field_B8: [u8; 4],
     unknown_BC: [u8; 4],
     /// +0xC0 `vtbl:TESAmmo:C0`, rtti
     #[doc(hidden)]
-    pub __vftable_C0: *const crate::raw::vtables::TESAmmo_vtable_C0,
+    pub ____vftable_C0: [u8; 8],
     /// +0xC8 `undefined8`, base BGSDestructibleObjectForm
-    pub field_C8: u64,
+    #[doc(hidden)]
+    pub __field_C8: [u8; 8],
     /// +0xD0 `vtbl:TESAmmo:D0`, rtti
     #[doc(hidden)]
-    pub __vftable_D0: *const crate::raw::vtables::TESAmmo_vtable_D0,
+    pub ____vftable_D0: [u8; 8],
     /// +0xD8 `undefined8`, base BGSPickupPutdownSounds
-    pub field_D8: u64,
+    #[doc(hidden)]
+    pub __field_D8: [u8; 8],
     /// +0xE0 `undefined8`, base BGSPickupPutdownSounds
-    pub field_E0: u64,
+    #[doc(hidden)]
+    pub __field_E0: [u8; 8],
     /// +0xE8 `vtbl:TESAmmo:E8`, rtti
     #[doc(hidden)]
-    pub __vftable_E8: *const crate::raw::vtables::TESAmmo_vtable_E8,
+    pub ____vftable_E8: [u8; 8],
     /// +0xF0 `undefined4`, base TESDescription
-    pub field_F0: u32,
+    #[doc(hidden)]
+    pub __field_F0: [u8; 4],
     unknown_F4: [u8; 4],
     /// +0xF8 `vtbl:TESAmmo:F8`, rtti
     #[doc(hidden)]
-    pub __vftable_F8: *const crate::raw::vtables::TESAmmo_vtable_F8,
+    pub ____vftable_F8: [u8; 8],
     /// +0x100 `pointer`, base BGSKeywordForm, semantic; BGSKeyword*[numKeywords] (high)
-    pub keywords: *mut c_void,
+    #[doc(hidden)]
+    pub __keywords: [u8; 8],
     /// +0x108 `undefined4`, base BGSKeywordForm, semantic; number of keywords (high)
-    pub numKeywords: u32,
+    #[doc(hidden)]
+    pub __numKeywords: [u8; 4],
     unknown_10C: [u8; 28],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -544,18 +551,18 @@ const _: () = assert!(core::mem::offset_of!(TESAmmo, __vftable_78) == 0x78);
 const _: () = assert!(core::mem::offset_of!(TESAmmo, __vftable_88) == 0x88);
 const _: () = assert!(core::mem::offset_of!(TESAmmo, __vftable_A0) == 0xA0);
 const _: () = assert!(core::mem::offset_of!(TESAmmo, field_A8) == 0xA8);
-const _: () = assert!(core::mem::offset_of!(TESAmmo, __vftable_B0) == 0xB0);
-const _: () = assert!(core::mem::offset_of!(TESAmmo, field_B8) == 0xB8);
-const _: () = assert!(core::mem::offset_of!(TESAmmo, __vftable_C0) == 0xC0);
-const _: () = assert!(core::mem::offset_of!(TESAmmo, field_C8) == 0xC8);
-const _: () = assert!(core::mem::offset_of!(TESAmmo, __vftable_D0) == 0xD0);
-const _: () = assert!(core::mem::offset_of!(TESAmmo, field_D8) == 0xD8);
-const _: () = assert!(core::mem::offset_of!(TESAmmo, field_E0) == 0xE0);
-const _: () = assert!(core::mem::offset_of!(TESAmmo, __vftable_E8) == 0xE8);
-const _: () = assert!(core::mem::offset_of!(TESAmmo, field_F0) == 0xF0);
-const _: () = assert!(core::mem::offset_of!(TESAmmo, __vftable_F8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(TESAmmo, keywords) == 0x100);
-const _: () = assert!(core::mem::offset_of!(TESAmmo, numKeywords) == 0x108);
+const _: () = assert!(core::mem::offset_of!(TESAmmo, ____vftable_B0) == 0xB0);
+const _: () = assert!(core::mem::offset_of!(TESAmmo, __field_B8) == 0xB8);
+const _: () = assert!(core::mem::offset_of!(TESAmmo, ____vftable_C0) == 0xC0);
+const _: () = assert!(core::mem::offset_of!(TESAmmo, __field_C8) == 0xC8);
+const _: () = assert!(core::mem::offset_of!(TESAmmo, ____vftable_D0) == 0xD0);
+const _: () = assert!(core::mem::offset_of!(TESAmmo, __field_D8) == 0xD8);
+const _: () = assert!(core::mem::offset_of!(TESAmmo, __field_E0) == 0xE0);
+const _: () = assert!(core::mem::offset_of!(TESAmmo, ____vftable_E8) == 0xE8);
+const _: () = assert!(core::mem::offset_of!(TESAmmo, __field_F0) == 0xF0);
+const _: () = assert!(core::mem::offset_of!(TESAmmo, ____vftable_F8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(TESAmmo, __keywords) == 0x100);
+const _: () = assert!(core::mem::offset_of!(TESAmmo, __numKeywords) == 0x108);
 
 /// `TESAnimGroup`: size >= 0x58 (lower bound); partial, the struct stops at the lower bound; primary base `NiRefObject`.
 /// Evidence: field field_50.
@@ -2290,28 +2297,35 @@ pub struct TESModelDB__TESQueuedHandles {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `vtbl:TESModelDB::TESQueuedHandles:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::TESModelDB__TESQueuedHandles_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined4`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_40: u32,
+    #[doc(hidden)]
+    pub __field_40: [u8; 4],
     unknown_44: [u8; 4],
     /// +0x48 `undefined8`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, base BSQueuedResourceCollectionBase
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined2`, base BSQueuedResourceCollectionBase
-    pub field_54: u16,
+    #[doc(hidden)]
+    pub __field_54: [u8; 2],
     unknown_56: [u8; 50],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -2321,15 +2335,15 @@ const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, __vfta
 const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(TESModelDB__TESQueuedHandles, __field_54) == 0x54);
 
 /// `TESModelDB::_anon_42B16DF0::TESProcessor`: size 0x8 (exact, medium); primary base `BSModelDB::BSModelProcessor`.
 /// Evidence: runtime: 0x8 at 1 allocation sites.

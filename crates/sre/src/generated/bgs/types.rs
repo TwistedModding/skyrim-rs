@@ -577,38 +577,49 @@ pub struct BGSArtObjectCloneTask {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `vtbl:BGSArtObjectCloneTask:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::BGSArtObjectCloneTask_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined4`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_40: u32,
+    #[doc(hidden)]
+    pub __field_40: [u8; 4],
     unknown_44: [u8; 4],
     /// +0x48 `undefined8`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, base BSQueuedResourceCollectionBase
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined2`, base BSQueuedResourceCollectionBase
-    pub field_54: u16,
+    #[doc(hidden)]
+    pub __field_54: [u8; 2],
     unknown_56: [u8; 2],
     /// +0x58 `undefined4`, ctor store
-    pub field_58: u32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     unknown_5C: [u8; 28],
     /// +0x78 `undefined8`, ctor store
-    pub field_78: u64,
+    #[doc(hidden)]
+    pub __field_78: [u8; 8],
     /// +0x80 `undefined8`, ctor store
-    pub field_80: u64,
+    #[doc(hidden)]
+    pub __field_80: [u8; 8],
     /// +0x88 `undefined4`, ctor store
-    pub field_88: u32,
+    #[doc(hidden)]
+    pub __field_88: [u8; 4],
     unknown_8C: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -618,19 +629,19 @@ const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, __vftable) ==
 const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, field_78) == 0x78);
-const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, field_80) == 0x80);
-const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, field_88) == 0x88);
+const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, __field_78) == 0x78);
+const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, __field_80) == 0x80);
+const _: () = assert!(core::mem::offset_of!(BGSArtObjectCloneTask, __field_88) == 0x88);
 
 /// `BGSAssociationType`: size 0x48 (exact, medium); primary base `TESForm`.
 /// Evidence: runtime: 0x48 at 1 allocation sites.
@@ -978,25 +989,31 @@ pub struct BGSDecalNode {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `undefined1`, base NiNode, semantic; NiTObjectArray<NiPointer<NiAVObject>>: vtable +0x110, data +0x118, capacity u16 +0x120, slots in use u16 +0x122, non-null count u16 +0x124, grow step u16 +0x126 (high)
-    pub children: [u8; 24],
+    #[doc(hidden)]
+    pub __children: [u8; 24],
     unknown_128: [u8; 24],
     /// +0x140 `undefined1`, ctor store
-    pub field_140: u8,
+    #[doc(hidden)]
+    pub __field_140: [u8; 1],
     unknown_141: [u8; 7],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -1016,14 +1033,14 @@ const _: () = assert!(core::mem::offset_of!(BGSDecalNode, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BGSDecalNode, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(BGSDecalNode, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(BGSDecalNode, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(BGSDecalNode, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(BGSDecalNode, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(BGSDecalNode, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(BGSDecalNode, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(BGSDecalNode, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BGSDecalNode, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(BGSDecalNode, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(BGSDecalNode, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(BGSDecalNode, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(BGSDecalNode, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(BGSDecalNode, children) == 0x110);
-const _: () = assert!(core::mem::offset_of!(BGSDecalNode, field_140) == 0x140);
+const _: () = assert!(core::mem::offset_of!(BGSDecalNode, __children) == 0x110);
+const _: () = assert!(core::mem::offset_of!(BGSDecalNode, __field_140) == 0x140);
 
 /// `BGSDefaultObjectManager`: size >= 0x20 (lower bound); partial, the struct stops at the lower bound; primary base `TESForm`.
 /// Evidence: base TESForm at 0x0.
@@ -2541,23 +2558,32 @@ pub struct BGSMaterialObject {
     #[doc(hidden)]
     pub __vftable_48: *const crate::raw::vtables::BGSMaterialObject_vtable_48,
     /// +0x50 `undefined4`, ctor store
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined4`, ctor store
-    pub field_54: u32,
+    #[doc(hidden)]
+    pub __field_54: [u8; 4],
     /// +0x58 `undefined4`, ctor store
-    pub field_58: u32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     /// +0x5C `undefined8`, ctor store
-    pub field_5C: u64,
+    #[doc(hidden)]
+    pub __field_5C: [u8; 8],
     /// +0x64 `undefined4`, ctor store
-    pub field_64: u32,
+    #[doc(hidden)]
+    pub __field_64: [u8; 4],
     /// +0x68 `undefined4`, ctor store
-    pub field_68: u32,
+    #[doc(hidden)]
+    pub __field_68: [u8; 4],
     /// +0x6C `undefined8`, ctor store
-    pub field_6C: u64,
+    #[doc(hidden)]
+    pub __field_6C: [u8; 8],
     /// +0x74 `undefined8`, ctor store
-    pub field_74: u64,
+    #[doc(hidden)]
+    pub __field_74: [u8; 8],
     /// +0x7C `undefined8`, ctor store
-    pub field_7C: u64,
+    #[doc(hidden)]
+    pub __field_7C: [u8; 8],
     unknown_84: [u8; 52],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -2572,15 +2598,15 @@ const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, formType) == 0x1A
 const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, __vftable_20) == 0x20);
 const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, __model) == 0x28);
 const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, __vftable_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, field_5C) == 0x5C);
-const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, field_64) == 0x64);
-const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, field_68) == 0x68);
-const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, field_6C) == 0x6C);
-const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, field_74) == 0x74);
-const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, field_7C) == 0x7C);
+const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, __field_5C) == 0x5C);
+const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, __field_64) == 0x64);
+const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, __field_68) == 0x68);
+const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, __field_6C) == 0x6C);
+const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, __field_74) == 0x74);
+const _: () = assert!(core::mem::offset_of!(BGSMaterialObject, __field_7C) == 0x7C);
 
 /// `BGSMaterialType`: size 0x50 (exact, medium); primary base `TESForm`.
 /// Evidence: runtime: 0x50 at 1 allocation sites.
@@ -7267,31 +7293,39 @@ pub struct BGSQueuedGrassModelHandles {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `vtbl:BGSQueuedGrassModelHandles:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::BGSQueuedGrassModelHandles_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined4`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_40: u32,
+    #[doc(hidden)]
+    pub __field_40: [u8; 4],
     unknown_44: [u8; 4],
     /// +0x48 `undefined8`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, base BSQueuedResourceCollectionBase
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined2`, base BSQueuedResourceCollectionBase
-    pub field_54: u16,
+    #[doc(hidden)]
+    pub __field_54: [u8; 2],
     unknown_56: [u8; 2],
     /// +0x58 `undefined4`, ctor store
-    pub field_58: u32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     unknown_5C: [u8; 44],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -7301,16 +7335,16 @@ const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, __vftabl
 const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(BGSQueuedGrassModelHandles, __field_58) == 0x58);
 
 /// `BGSQueuedObjectDowngrade`: size 0x20 (exact, low); primary base `BGSQueuedTerrainUpdate`.
 /// Evidence: runtime: 0x20 at 1 allocation sites.

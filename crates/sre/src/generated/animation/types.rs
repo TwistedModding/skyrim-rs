@@ -98,12 +98,15 @@ pub struct BSDismemberSkinInstance {
     #[doc(hidden)]
     pub __paletteLock: [u8; 40],
     /// +0x88 `undefined4`, semantic; entries in partitions (one per NiSkinPartition partition) (high)
-    pub partitionCount: u32,
+    #[doc(hidden)]
+    pub __partitionCount: [u8; 4],
     unknown_8C: [u8; 4],
     /// +0x90 `pointer`, semantic; 4-byte entries {u8 visible, u8 flag2, u16 slot} (high)
-    pub partitions: *mut c_void,
+    #[doc(hidden)]
+    pub __partitions: [u8; 8],
     /// +0x98 `undefined1`, semantic; OR of the entries' byte 0 (high)
-    pub anyPartitionVisible: u8,
+    #[doc(hidden)]
+    pub __anyPartitionVisible: [u8; 1],
     unknown_99: [u8; 7],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -124,9 +127,9 @@ const _: () = assert!(core::mem::offset_of!(BSDismemberSkinInstance, palette) ==
 const _: () = assert!(core::mem::offset_of!(BSDismemberSkinInstance, previousPalette) == 0x50);
 const _: () = assert!(core::mem::offset_of!(BSDismemberSkinInstance, field58) == 0x58);
 const _: () = assert!(core::mem::offset_of!(BSDismemberSkinInstance, __paletteLock) == 0x60);
-const _: () = assert!(core::mem::offset_of!(BSDismemberSkinInstance, partitionCount) == 0x88);
-const _: () = assert!(core::mem::offset_of!(BSDismemberSkinInstance, partitions) == 0x90);
-const _: () = assert!(core::mem::offset_of!(BSDismemberSkinInstance, anyPartitionVisible) == 0x98);
+const _: () = assert!(core::mem::offset_of!(BSDismemberSkinInstance, __partitionCount) == 0x88);
+const _: () = assert!(core::mem::offset_of!(BSDismemberSkinInstance, __partitions) == 0x90);
+const _: () = assert!(core::mem::offset_of!(BSDismemberSkinInstance, __anyPartitionVisible) == 0x98);
 
 /// `BSFaceGenAnimationData`: size 0x230 (exact, high); primary base `NiExtraData`.
 /// Meaning: NiExtraData named 'FAD' holding the face keyframe channels advanced by the face node's update (medium, animation pass).
@@ -342,33 +345,43 @@ pub struct BSFaceGenNiNode {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `undefined1`, base NiNode, semantic; NiTObjectArray<NiPointer<NiAVObject>>: vtable +0x110, data +0x118, capacity u16 +0x120, slots in use u16 +0x122, non-null count u16 +0x124, grow step u16 +0x126 (high)
-    pub children: [u8; 24],
+    #[doc(hidden)]
+    pub __children: [u8; 24],
     /// +0x128 `class:NiMatrix3`, semantic; 9 floats initialised from constants ID_388567..ID_388575 (3x3 matrix by shape) (low); retyped undefined1 -> class:NiMatrix3: ctor 0x439500 initialises the nine floats from ID_388567..ID_388575, the identity-matrix constants NiTransform::IsIdentity 0xef5c60 compares rotate against; no matrix reader seen (medium)
-    pub field128: crate::NiMatrix3,
+    #[doc(hidden)]
+    pub __field128: [u8; 36],
     unknown_14C: [u8; 4],
     /// +0x150 `ptr:BSFaceGenAnimationData`, semantic; face keyframe channels (high)
-    pub animationData: *mut crate::BSFaceGenAnimationData,
+    #[doc(hidden)]
+    pub __animationData: [u8; 8],
     /// +0x158 `float`, semantic; time value of the last update (-1 initially) (medium)
-    pub lastUpdateTime: f32,
+    #[doc(hidden)]
+    pub __lastUpdateTime: [u8; 4],
     /// +0x15C `undefined4`, semantic; reference handle of the owning actor (high)
-    pub actorHandle: u32,
+    #[doc(hidden)]
+    pub __actorHandle: [u8; 4],
     /// +0x160 `undefined2`, semantic; face update flags (see flags); see the flag rows (high)
-    pub faceFlags: u16,
+    #[doc(hidden)]
+    pub __faceFlags: [u8; 2],
     unknown_162: [u8; 6],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -388,18 +401,18 @@ const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, children) == 0x110);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, field128) == 0x128);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, animationData) == 0x150);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, lastUpdateTime) == 0x158);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, actorHandle) == 0x15C);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, faceFlags) == 0x160);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, __children) == 0x110);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, __field128) == 0x128);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, __animationData) == 0x150);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, __lastUpdateTime) == 0x158);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, __actorHandle) == 0x15C);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenNiNode, __faceFlags) == 0x160);
 
 /// `BShkbAnimationGraph`: size 0x250 (exact, high); primary base `BSIRagdollDriver`.
 /// Meaning: one behaviour project instance for one reference: hkbCharacter + cloned hkbBehaviorGraph + project data, the bone-node mapping it poses, and the two event sources (high, animation pass).

@@ -148,7 +148,7 @@ pub fn install() -> Result<Placement, Error> {
     let ctx = themed_context(font_definitions().ok_or(Error::NoFont)?.clone(), &theme::Values::default());
     let reloc = skyrim::reloc();
     let render_frame = reloc.address(sre::id!(fns::RenderFrame))?;
-    let present = reloc.address(sre::id!(fns::PresentFrame))?;
+    let present = reloc.location(sre::address_id!(fns::PresentFrame))?;
     let mut state = STATE.lock().unwrap();
     if state.is_some() {
         return Err(Error::AlreadyInstalled);
@@ -321,11 +321,11 @@ unsafe extern "C" fn render_frame_detour(a: usize, b: usize, c: usize, d: usize)
     IN_RENDER_FRAME.set(false);
 }
 
-unsafe extern "C" fn present_detour() {
+unsafe extern "C" fn present_detour(renderer: usize, skip: usize) {
     if RENDER_FRAME.get().is_none() || IN_RENDER_FRAME.get() {
         before_present();
     }
-    unsafe { PRESENT.get().expect("stored before the hook was enabled")() }
+    unsafe { PRESENT.get().expect("stored before the hook was enabled")(renderer, skip) }
 }
 
 fn before_present() {

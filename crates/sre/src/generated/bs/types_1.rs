@@ -518,24 +518,30 @@ pub struct BSBlastNode {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `undefined1`, base NiNode, semantic; NiTObjectArray<NiPointer<NiAVObject>>: vtable +0x110, data +0x118, capacity u16 +0x120, slots in use u16 +0x122, non-null count u16 +0x124, grow step u16 +0x126 (high)
-    pub children: [u8; 24],
+    #[doc(hidden)]
+    pub __children: [u8; 24],
     /// +0x128 `undefined4`, base BSRangeNode
-    pub field_128: u32,
+    #[doc(hidden)]
+    pub __field_128: [u8; 4],
     unknown_12C: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -555,14 +561,14 @@ const _: () = assert!(core::mem::offset_of!(BSBlastNode, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BSBlastNode, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(BSBlastNode, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(BSBlastNode, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(BSBlastNode, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(BSBlastNode, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(BSBlastNode, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(BSBlastNode, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(BSBlastNode, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BSBlastNode, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(BSBlastNode, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(BSBlastNode, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(BSBlastNode, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(BSBlastNode, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(BSBlastNode, children) == 0x110);
-const _: () = assert!(core::mem::offset_of!(BSBlastNode, field_128) == 0x128);
+const _: () = assert!(core::mem::offset_of!(BSBlastNode, __children) == 0x110);
+const _: () = assert!(core::mem::offset_of!(BSBlastNode, __field_128) == 0x128);
 
 /// `BSBlendTreadTransfInterpolator`: size >= 0x50 (lower bound); partial, the struct stops at the lower bound; primary base `NiBlendInterpolator`.
 /// Evidence: field field_48.
@@ -1317,29 +1323,37 @@ pub struct BSClearZNode {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `undefined1`, base NiNode, semantic; NiTObjectArray<NiPointer<NiAVObject>>: vtable +0x110, data +0x118, capacity u16 +0x120, slots in use u16 +0x122, non-null count u16 +0x124, grow step u16 +0x126 (high)
-    pub children: [u8; 24],
+    #[doc(hidden)]
+    pub __children: [u8; 24],
     /// +0x128 `undefined2`, ctor store
-    pub field_128: u16,
+    #[doc(hidden)]
+    pub __field_128: [u8; 2],
     unknown_12A: [u8; 2],
     /// +0x12C `undefined4`, ctor store
-    pub field_12C: u32,
+    #[doc(hidden)]
+    pub __field_12C: [u8; 4],
     /// +0x130 `undefined4`, ctor store
-    pub field_130: u32,
+    #[doc(hidden)]
+    pub __field_130: [u8; 4],
     unknown_134: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -1359,16 +1373,16 @@ const _: () = assert!(core::mem::offset_of!(BSClearZNode, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BSClearZNode, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(BSClearZNode, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(BSClearZNode, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(BSClearZNode, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(BSClearZNode, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(BSClearZNode, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(BSClearZNode, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(BSClearZNode, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BSClearZNode, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(BSClearZNode, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(BSClearZNode, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(BSClearZNode, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(BSClearZNode, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(BSClearZNode, children) == 0x110);
-const _: () = assert!(core::mem::offset_of!(BSClearZNode, field_128) == 0x128);
-const _: () = assert!(core::mem::offset_of!(BSClearZNode, field_12C) == 0x12C);
-const _: () = assert!(core::mem::offset_of!(BSClearZNode, field_130) == 0x130);
+const _: () = assert!(core::mem::offset_of!(BSClearZNode, __children) == 0x110);
+const _: () = assert!(core::mem::offset_of!(BSClearZNode, __field_128) == 0x128);
+const _: () = assert!(core::mem::offset_of!(BSClearZNode, __field_12C) == 0x12C);
+const _: () = assert!(core::mem::offset_of!(BSClearZNode, __field_130) == 0x130);
 
 /// `BSComputeAddBoneAnimModifier`: size >= 0x118 (lower bound); partial, the struct stops at the lower bound; primary base `hkbModifier`.
 /// Evidence: field field_114.
@@ -1638,16 +1652,20 @@ pub struct BSCubeMapCamera {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
@@ -1658,7 +1676,8 @@ pub struct BSCubeMapCamera {
     #[doc(hidden)]
     pub __worldToCam: [u8; 64],
     /// +0x150 `float`, base NiCamera, semantic (high)
-    pub frustumLeft: f32,
+    #[doc(hidden)]
+    pub __frustumLeft: [u8; 4],
     /// +0x154 `float`, base NiCamera, semantic (high)
     #[doc(hidden)]
     pub __frustumRight: [u8; 4],
@@ -1669,41 +1688,54 @@ pub struct BSCubeMapCamera {
     #[doc(hidden)]
     pub __frustumBottom: [u8; 4],
     /// +0x160 `float`, base NiCamera, semantic; clamped up to far / maxFarNearRatio and to minNear (high)
-    pub frustumNear: f32,
+    #[doc(hidden)]
+    pub __frustumNear: [u8; 4],
     /// +0x164 `float`, base NiCamera, semantic (high)
     #[doc(hidden)]
     pub __frustumFar: [u8; 4],
     /// +0x168 `undefined1`, base NiCamera, semantic; true for an orthographic frustum (high)
-    pub frustumOrtho: u8,
+    #[doc(hidden)]
+    pub __frustumOrtho: [u8; 1],
     /// +0x169 `undefined1`, base NiCamera, semantic; alignment padding after frustumOrtho (high)
     #[doc(hidden)]
     pub __padding169: [u8; 3],
     /// +0x16C `float`, base NiCamera, semantic; lower clamp for near (high)
-    pub minNear: f32,
+    #[doc(hidden)]
+    pub __minNear: [u8; 4],
     /// +0x170 `float`, base NiCamera, semantic; far/near cap: near >= far / this (high)
-    pub maxFarNearRatio: f32,
+    #[doc(hidden)]
+    pub __maxFarNearRatio: [u8; 4],
     /// +0x174 `float`, base NiCamera, semantic; viewport left (high)
-    pub portLeft: f32,
+    #[doc(hidden)]
+    pub __portLeft: [u8; 4],
     /// +0x178 `float`, base NiCamera, semantic; viewport right (high)
-    pub portRight: f32,
+    #[doc(hidden)]
+    pub __portRight: [u8; 4],
     /// +0x17C `float`, base NiCamera, semantic; viewport top (high)
-    pub portTop: f32,
+    #[doc(hidden)]
+    pub __portTop: [u8; 4],
     /// +0x180 `float`, base NiCamera, semantic; viewport bottom (high)
     #[doc(hidden)]
     pub __portBottom: [u8; 4],
     /// +0x184 `float`, base NiCamera, semantic; fov / reference FOV, written only when the 'set LOD adjust' flag is passed (world camera: fDefaultFOV:Display 80) (high)
-    pub lodAdjust: f32,
+    #[doc(hidden)]
+    pub __lodAdjust: [u8; 4],
     unknown_188: [u8; 24],
     /// +0x1A0 `undefined8`, ctor store
-    pub field_1A0: u64,
+    #[doc(hidden)]
+    pub __field_1A0: [u8; 8],
     /// +0x1A8 `undefined8`, ctor store
-    pub field_1A8: u64,
+    #[doc(hidden)]
+    pub __field_1A8: [u8; 8],
     /// +0x1B0 `undefined8`, ctor store
-    pub field_1B0: u64,
+    #[doc(hidden)]
+    pub __field_1B0: [u8; 8],
     /// +0x1B8 `undefined8`, ctor store
-    pub field_1B8: u64,
+    #[doc(hidden)]
+    pub __field_1B8: [u8; 8],
     /// +0x1C0 `undefined8`, ctor store
-    pub field_1C0: u64,
+    #[doc(hidden)]
+    pub __field_1C0: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -1725,34 +1757,34 @@ const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __flags2) == 0x109);
 const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __padding10A) == 0x10A);
 const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __worldToCam) == 0x110);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, frustumLeft) == 0x150);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __frustumLeft) == 0x150);
 const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __frustumRight) == 0x154);
 const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __frustumTop) == 0x158);
 const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __frustumBottom) == 0x15C);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, frustumNear) == 0x160);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __frustumNear) == 0x160);
 const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __frustumFar) == 0x164);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, frustumOrtho) == 0x168);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __frustumOrtho) == 0x168);
 const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __padding169) == 0x169);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, minNear) == 0x16C);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, maxFarNearRatio) == 0x170);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, portLeft) == 0x174);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, portRight) == 0x178);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, portTop) == 0x17C);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __minNear) == 0x16C);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __maxFarNearRatio) == 0x170);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __portLeft) == 0x174);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __portRight) == 0x178);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __portTop) == 0x17C);
 const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __portBottom) == 0x180);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, lodAdjust) == 0x184);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, field_1A0) == 0x1A0);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, field_1A8) == 0x1A8);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, field_1B0) == 0x1B0);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, field_1B8) == 0x1B8);
-const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, field_1C0) == 0x1C0);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __lodAdjust) == 0x184);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __field_1A0) == 0x1A0);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __field_1A8) == 0x1A8);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __field_1B0) == 0x1B0);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __field_1B8) == 0x1B8);
+const _: () = assert!(core::mem::offset_of!(BSCubeMapCamera, __field_1C0) == 0x1C0);
 
 /// `BSCyclicBlendTransitionGenerator`: size >= 0x118 (lower bound); partial, the struct stops at the lower bound; primary base `hkbGenerator`.
 /// Evidence: field field_114.
@@ -1964,24 +1996,30 @@ pub struct BSDamageStage {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `undefined1`, base NiNode, semantic; NiTObjectArray<NiPointer<NiAVObject>>: vtable +0x110, data +0x118, capacity u16 +0x120, slots in use u16 +0x122, non-null count u16 +0x124, grow step u16 +0x126 (high)
-    pub children: [u8; 24],
+    #[doc(hidden)]
+    pub __children: [u8; 24],
     /// +0x128 `undefined4`, base BSRangeNode
-    pub field_128: u32,
+    #[doc(hidden)]
+    pub __field_128: [u8; 4],
     unknown_12C: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -2001,14 +2039,14 @@ const _: () = assert!(core::mem::offset_of!(BSDamageStage, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BSDamageStage, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(BSDamageStage, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(BSDamageStage, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(BSDamageStage, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(BSDamageStage, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(BSDamageStage, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(BSDamageStage, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(BSDamageStage, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BSDamageStage, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(BSDamageStage, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(BSDamageStage, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(BSDamageStage, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(BSDamageStage, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(BSDamageStage, children) == 0x110);
-const _: () = assert!(core::mem::offset_of!(BSDamageStage, field_128) == 0x128);
+const _: () = assert!(core::mem::offset_of!(BSDamageStage, __children) == 0x110);
+const _: () = assert!(core::mem::offset_of!(BSDamageStage, __field_128) == 0x128);
 
 /// `BSDebrisNode`: size 0x130 (exact, high); primary base `BSRangeNode`.
 /// Evidence: allocation sites (high): {'304': 3}.
@@ -2050,24 +2088,30 @@ pub struct BSDebrisNode {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `undefined1`, base NiNode, semantic; NiTObjectArray<NiPointer<NiAVObject>>: vtable +0x110, data +0x118, capacity u16 +0x120, slots in use u16 +0x122, non-null count u16 +0x124, grow step u16 +0x126 (high)
-    pub children: [u8; 24],
+    #[doc(hidden)]
+    pub __children: [u8; 24],
     /// +0x128 `undefined4`, base BSRangeNode
-    pub field_128: u32,
+    #[doc(hidden)]
+    pub __field_128: [u8; 4],
     unknown_12C: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -2087,14 +2131,14 @@ const _: () = assert!(core::mem::offset_of!(BSDebrisNode, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BSDebrisNode, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(BSDebrisNode, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(BSDebrisNode, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(BSDebrisNode, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(BSDebrisNode, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(BSDebrisNode, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(BSDebrisNode, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(BSDebrisNode, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BSDebrisNode, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(BSDebrisNode, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(BSDebrisNode, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(BSDebrisNode, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(BSDebrisNode, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(BSDebrisNode, children) == 0x110);
-const _: () = assert!(core::mem::offset_of!(BSDebrisNode, field_128) == 0x128);
+const _: () = assert!(core::mem::offset_of!(BSDebrisNode, __children) == 0x110);
+const _: () = assert!(core::mem::offset_of!(BSDebrisNode, __field_128) == 0x128);
 
 /// `BSDecalPlacementVectorExtraData`: size 0x80 (exact, medium); primary base `NiIntegerExtraData`.
 /// Evidence: runtime: 0x80 at 1 allocation sites; agrees with the static allocation sites.
@@ -2804,55 +2848,75 @@ pub struct BSDynamicLines {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `float`, base BSGeometry
-    pub field_110: f32,
+    #[doc(hidden)]
+    pub __field_110: [u8; 4],
     /// +0x114 `float`, base BSGeometry
-    pub field_114: f32,
+    #[doc(hidden)]
+    pub __field_114: [u8; 4],
     /// +0x118 `float`, base BSGeometry
-    pub field_118: f32,
+    #[doc(hidden)]
+    pub __field_118: [u8; 4],
     /// +0x11C `undefined4`, base BSGeometry
-    pub field_11C: u32,
+    #[doc(hidden)]
+    pub __field_11C: [u8; 4],
     /// +0x120 `ptr:NiAlphaProperty`, base BSGeometry, semantic; alpha property; bit 0 of its +0x30 flags (blending) keeps a geometry out of the shadow passes (medium)
-    pub alphaProperty: *mut crate::NiAlphaProperty,
+    #[doc(hidden)]
+    pub __alphaProperty: [u8; 8],
     /// +0x128 `ptr:BSShaderProperty`, base BSGeometry, semantic; shader property that produces the geometry's render passes (medium)
-    pub shaderProperty: *mut crate::BSShaderProperty,
+    #[doc(hidden)]
+    pub __shaderProperty: [u8; 8],
     /// +0x130 `ptr:NiSkinInstance`, base BSGeometry, semantic; skin instance of a skinned geometry, null otherwise (high)
-    pub skinInstance: *mut crate::NiSkinInstance,
+    #[doc(hidden)]
+    pub __skinInstance: [u8; 8],
     /// +0x138 `undefined8`, base BSGeometry
-    pub field_138: u64,
+    #[doc(hidden)]
+    pub __field_138: [u8; 8],
     /// +0x140 `undefined8`, base BSGeometry
-    pub field_140: u64,
+    #[doc(hidden)]
+    pub __field_140: [u8; 8],
     /// +0x148 `u64`, base BSGeometry, semantic; vertex descriptor, the layout of NiSkinPartition::Partition.vertexDesc (VertexDescriptorNibble offsets, attribute bits in its flag rows) (high)
-    pub vertexDesc: u64,
+    #[doc(hidden)]
+    pub __vertexDesc: [u8; 8],
     /// +0x150 `undefined1`, base BSGeometry, semantic; geometry type byte (3 for BSTriShape) (high)
-    pub type_: u8,
+    #[doc(hidden)]
+    pub __type_: [u8; 1],
     unknown_151: [u8; 7],
     /// +0x158 `undefined2`, base BSLines
-    pub field_158: u16,
+    #[doc(hidden)]
+    pub __field_158: [u8; 2],
     /// +0x15A `undefined2`, base BSLines
-    pub field_15A: u16,
+    #[doc(hidden)]
+    pub __field_15A: [u8; 2],
     unknown_15C: [u8; 4],
     /// +0x160 `undefined4`, ctor store (widths [4, 8])
-    pub field_160: u32,
+    #[doc(hidden)]
+    pub __field_160: [u8; 4],
     /// +0x164 `undefined8`, ctor store
-    pub field_164: u64,
+    #[doc(hidden)]
+    pub __field_164: [u8; 8],
     unknown_16C: [u8; 4],
     /// +0x170 `undefined8`, ctor store
-    pub field_170: u64,
+    #[doc(hidden)]
+    pub __field_170: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -2871,28 +2935,28 @@ const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BSDynamicLines, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(BSDynamicLines, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(BSDynamicLines, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, field_110) == 0x110);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, field_114) == 0x114);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, field_118) == 0x118);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, field_11C) == 0x11C);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, alphaProperty) == 0x120);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, shaderProperty) == 0x128);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, skinInstance) == 0x130);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, field_138) == 0x138);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, field_140) == 0x140);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, vertexDesc) == 0x148);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, type_) == 0x150);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, field_158) == 0x158);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, field_15A) == 0x15A);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, field_160) == 0x160);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, field_164) == 0x164);
-const _: () = assert!(core::mem::offset_of!(BSDynamicLines, field_170) == 0x170);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __field_110) == 0x110);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __field_114) == 0x114);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __field_118) == 0x118);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __field_11C) == 0x11C);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __alphaProperty) == 0x120);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __shaderProperty) == 0x128);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __skinInstance) == 0x130);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __field_138) == 0x138);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __field_140) == 0x140);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __vertexDesc) == 0x148);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __type_) == 0x150);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __field_158) == 0x158);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __field_15A) == 0x15A);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __field_160) == 0x160);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __field_164) == 0x164);
+const _: () = assert!(core::mem::offset_of!(BSDynamicLines, __field_170) == 0x170);
 
 /// `BSEffectShader`: size 0x98 (exact, medium); primary base `BSShader`.
 /// Evidence: runtime: 0x98 at 1 allocation sites; agrees with the static allocation sites.
@@ -3598,28 +3662,35 @@ pub struct BSFaceGenDB__TRI__QueuedHandles {
     /// +0x10 `undefined8`, base QueuedFile
     pub field_10: u64,
     /// +0x18 `undefined4`, base QueuedFile
-    pub field_18: u32,
+    #[doc(hidden)]
+    pub __field_18: [u8; 4],
     unknown_1C: [u8; 4],
     /// +0x20 `undefined8`, base QueuedFile
     #[doc(hidden)]
     pub __field_20: [u8; 8],
     /// +0x28 `undefined8`, base QueuedFile
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     /// +0x30 `undefined4`, base QueuedFile
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `vtbl:BSFaceGenDB::TRI::QueuedHandles:38`, rtti
     #[doc(hidden)]
-    pub __vftable_38: *const crate::raw::vtables::BSFaceGenDB__TRI__QueuedHandles_vtable_38,
+    pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined4`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_40: u32,
+    #[doc(hidden)]
+    pub __field_40: [u8; 4],
     unknown_44: [u8; 4],
     /// +0x48 `undefined8`, base BSResource::IEntryDB::PostFlushNotify
-    pub field_48: u64,
+    #[doc(hidden)]
+    pub __field_48: [u8; 8],
     /// +0x50 `undefined4`, base BSQueuedResourceCollectionBase
-    pub field_50: u32,
+    #[doc(hidden)]
+    pub __field_50: [u8; 4],
     /// +0x54 `undefined2`, base BSQueuedResourceCollectionBase
-    pub field_54: u16,
+    #[doc(hidden)]
+    pub __field_54: [u8; 2],
     unknown_56: [u8; 50],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -3629,15 +3700,15 @@ const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, __v
 const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, field_8) == 0x8);
 const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, field_10) == 0x10);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, field_18) == 0x18);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, __field_18) == 0x18);
 const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, __field_20) == 0x20);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, field_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, __vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, __field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, ____vftable_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(BSFaceGenDB__TRI__QueuedHandles, __field_54) == 0x54);
 
 /// `BSFaceGenKeyframe`: size 0x8 (exact, low).
 /// Evidence: lower bound vptr at 0x0 meets upper bound first own field of BSFaceGenKeyframeMultiple at 0x8 (soft).
@@ -4712,31 +4783,41 @@ pub struct BSGrassShaderProperty {
     pub __lightDataStorage: [u8; 36],
     unknown_15C: [u8; 20],
     /// +0x170 `undefined4`, ctor store
-    pub field_170: u32,
+    #[doc(hidden)]
+    pub __field_170: [u8; 4],
     unknown_174: [u8; 4],
     /// +0x178 `undefined8`, ctor store
-    pub field_178: u64,
+    #[doc(hidden)]
+    pub __field_178: [u8; 8],
     unknown_180: [u8; 8],
     /// +0x188 `undefined4`, ctor store
-    pub field_188: u32,
+    #[doc(hidden)]
+    pub __field_188: [u8; 4],
     unknown_18C: [u8; 4],
     /// +0x190 `undefined8`, ctor store
-    pub field_190: u64,
+    #[doc(hidden)]
+    pub __field_190: [u8; 8],
     unknown_198: [u8; 16],
     /// +0x1A8 `undefined4`, ctor store
-    pub field_1A8: u32,
+    #[doc(hidden)]
+    pub __field_1A8: [u8; 4],
     unknown_1AC: [u8; 4],
     /// +0x1B0 `undefined4`, ctor store
-    pub field_1B0: u32,
+    #[doc(hidden)]
+    pub __field_1B0: [u8; 4],
     /// +0x1B4 `undefined4`, ctor store
-    pub field_1B4: u32,
+    #[doc(hidden)]
+    pub __field_1B4: [u8; 4],
     /// +0x1B8 `undefined1`, ctor store
-    pub field_1B8: u8,
+    #[doc(hidden)]
+    pub __field_1B8: [u8; 1],
     unknown_1B9: [u8; 7],
     /// +0x1C0 `undefined8`, ctor store
-    pub field_1C0: u64,
+    #[doc(hidden)]
+    pub __field_1C0: [u8; 8],
     /// +0x1C8 `undefined8`, ctor store
-    pub field_1C8: u64,
+    #[doc(hidden)]
+    pub __field_1C8: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -4774,16 +4855,16 @@ const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, field_12C) ==
 const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, currentDepthList) == 0x132);
 const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, nextDepthList) == 0x133);
 const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, __lightDataStorage) == 0x138);
-const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, field_170) == 0x170);
-const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, field_178) == 0x178);
-const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, field_188) == 0x188);
-const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, field_190) == 0x190);
-const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, field_1A8) == 0x1A8);
-const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, field_1B0) == 0x1B0);
-const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, field_1B4) == 0x1B4);
-const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, field_1B8) == 0x1B8);
-const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, field_1C0) == 0x1C0);
-const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, field_1C8) == 0x1C8);
+const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, __field_170) == 0x170);
+const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, __field_178) == 0x178);
+const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, __field_188) == 0x188);
+const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, __field_190) == 0x190);
+const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, __field_1A8) == 0x1A8);
+const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, __field_1B0) == 0x1B0);
+const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, __field_1B4) == 0x1B4);
+const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, __field_1B8) == 0x1B8);
+const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, __field_1C0) == 0x1C0);
+const _: () = assert!(core::mem::offset_of!(BSGrassShaderProperty, __field_1C8) == 0x1C8);
 
 /// `BSIDirectAtModifierSingleton`: size 0x8 (exact, medium).
 /// Evidence: lower bound vptr at 0x0 meets upper bound next base of BSDirectAtModifierInterface at 0x8.

@@ -7,6 +7,384 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard>::vftable` at 0x194efd8, id 211632 (rtti, high); 23 slots.
+#[repr(C)]
+pub struct CombatInventoryItemMagicT_CombatInventoryItemPotion_CombatMagicCasterWard_vtable {
+    /// `CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard>::vdtor` at 0x848280 (slot_propagation, medium); signature (low): `CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard> * vdtor(CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard>::vfunc_2` at 0x848240 (rtti, high); signature (untiered): `uint vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_3` at 0x82eda0 (rtti, medium); signature (low): `undefined vfunc_3(CombatInventoryItemMagic * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_3: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_4` at 0x82ee90 (rtti, medium); signature (low): `undefined vfunc_4(CombatInventoryItemMagic * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_4: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_5` at 0x82e920 (rtti, medium); signature (low): `undefined4 vfunc_5(CombatInventoryItemMagic * this)`
+    pub slot_5: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_6` at 0x82e930 (rtti, medium); signature (low): `undefined4 vfunc_6(CombatInventoryItemMagic * this)`
+    pub slot_6: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_7` at 0x82e940 (rtti, medium); signature (high): `float vfunc_7(CombatInventoryItemMagic * this)`
+    pub slot_7: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_8` at 0x82e960 (rtti, medium); signature (high): `float vfunc_8(CombatInventoryItemMagic * this)`
+    pub slot_8: *const c_void,
+    /// `CombatInventoryItemPotion::vfunc_9` at 0x82f170 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_10` at 0x82e840 (rtti, medium); signature (low): `ulonglong vfunc_10(CombatInventoryItemMagic * this, longlong param_1)`
+    pub slot_10: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard>::vfunc_11` at 0x8480c0 (rtti, high); signature (high): `char vfunc_11(CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard> * this)`
+    pub slot_11: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_12` at 0x82e980 (rtti, medium); signature (low): `undefined vfunc_12(CombatInventoryItemMagic * this, longlong param_1)`
+    pub slot_12: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard>::vfunc_13` at 0x8480e0 (rtti, high); signature (low): `CombatInventoryItem * vfunc_13(CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_13: *const c_void,
+    /// `CombatInventoryItemPotion::vfunc_14` at 0x82f180 (rtti, medium); signature (low): `undefined1 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard>::vfunc_15` at 0x8481a0 (rtti, high); signature (low): `undefined1 vfunc_15(CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard> * this, longlong param_1)`
+    pub slot_15: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_16` at 0x82e890 (rtti, medium); signature (low): `ulonglong vfunc_16(CombatInventoryItemMagic * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_16: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard>::vfunc_17` at 0x848220 (rtti, high); signature (low): `undefined vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard>::vfunc_18` at 0x848230 (rtti, high); signature (low): `undefined vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_19` at 0x82ed80 (rtti, medium); signature (high): `undefined1 vfunc_19(CombatInventoryItemMagic * this)`
+    pub slot_19: *const c_void,
+    /// `CombatInventoryItem::vfunc_20` at 0x82d040 (rtti, medium); signature (low): `undefined vfunc_20(CombatInventoryItem * this, char * param_1, ulonglong param_2)`
+    pub slot_20: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard>::vfunc_21` at 0x848050 (rtti, high); signature (low): `CombatMagicCasterWard * vfunc_21(CombatInventoryItemMagicT<CombatInventoryItemPotion,CombatMagicCasterWard> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_21: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_22` at 0x82ec70 (rtti, medium); signature (high): `undefined8 vfunc_22(CombatInventoryItemMagic * this)`
+    pub slot_22: *const c_void,
+}
+impl CombatInventoryItemMagicT_CombatInventoryItemPotion_CombatMagicCasterWard_vtable {
+    pub const ID: u64 = 211632;
+}
+
+/// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor>::vftable` at 0x194bda8, id 211214 (rtti, high); 23 slots.
+#[repr(C)]
+pub struct CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterArmor_vtable {
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor>::vdtor` at 0x840360 (slot_propagation, medium); signature (low): `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor> * vdtor(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor>::vfunc_2` at 0x840320 (rtti, high); signature (untiered): `uint vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_3` at 0x82eda0 (rtti, medium); signature (low): `undefined vfunc_3(CombatInventoryItemMagic * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_3: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_4` at 0x82ee90 (rtti, medium); signature (low): `undefined vfunc_4(CombatInventoryItemMagic * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_4: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_5` at 0x82e920 (rtti, medium); signature (low): `undefined4 vfunc_5(CombatInventoryItemMagic * this)`
+    pub slot_5: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_6` at 0x82e930 (rtti, medium); signature (low): `undefined4 vfunc_6(CombatInventoryItemMagic * this)`
+    pub slot_6: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_7` at 0x82e940 (rtti, medium); signature (high): `float vfunc_7(CombatInventoryItemMagic * this)`
+    pub slot_7: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_8` at 0x82e960 (rtti, medium); signature (high): `float vfunc_8(CombatInventoryItemMagic * this)`
+    pub slot_8: *const c_void,
+    /// `CombatInventoryItemScroll::vfunc_9` at 0x82f190 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_10` at 0x82e840 (rtti, medium); signature (low): `ulonglong vfunc_10(CombatInventoryItemMagic * this, longlong param_1)`
+    pub slot_10: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor>::vfunc_11` at 0x8401d0 (rtti, high); signature (high): `char vfunc_11(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor> * this)`
+    pub slot_11: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_12` at 0x82e980 (rtti, medium); signature (low): `undefined vfunc_12(CombatInventoryItemMagic * this, longlong param_1)`
+    pub slot_12: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor>::vfunc_13` at 0x8401f0 (rtti, high); signature (low): `CombatInventoryItem * vfunc_13(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_13: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_14` at 0x82ec80 (rtti, medium); signature (low): `undefined8 vfunc_14(CombatInventoryItemMagic * this, longlong * * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_14: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor>::vfunc_15` at 0x8402b0 (rtti, high); signature (low): `undefined1 vfunc_15(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor> * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_15: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_16` at 0x82e890 (rtti, medium); signature (low): `ulonglong vfunc_16(CombatInventoryItemMagic * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_16: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor>::vfunc_17` at 0x840300 (rtti, high); signature (low): `undefined vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor>::vfunc_18` at 0x840310 (rtti, high); signature (low): `undefined vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_19` at 0x82ed80 (rtti, medium); signature (high): `undefined1 vfunc_19(CombatInventoryItemMagic * this)`
+    pub slot_19: *const c_void,
+    /// `CombatInventoryItem::vfunc_20` at 0x82d040 (rtti, medium); signature (low): `undefined vfunc_20(CombatInventoryItem * this, char * param_1, ulonglong param_2)`
+    pub slot_20: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor>::vfunc_21` at 0x840160 (rtti, high); signature (low): `undefined8 vfunc_21(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterArmor> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_21: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_22` at 0x82ec70 (rtti, medium); signature (high): `undefined8 vfunc_22(CombatInventoryItemMagic * this)`
+    pub slot_22: *const c_void,
+}
+impl CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterArmor_vtable {
+    pub const ID: u64 = 211214;
+}
+
+/// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem>::vftable` at 0x194c4d0, id 211274 (rtti, high); 23 slots.
+#[repr(C)]
+pub struct CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterBoundItem_vtable {
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem>::vdtor` at 0x841260 (slot_propagation, medium); signature (low): `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem> * vdtor(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem>::vfunc_2` at 0x841250 (rtti, high); signature (untiered): `uint vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_3` at 0x82eda0 (rtti, medium); signature (low): `undefined vfunc_3(CombatInventoryItemMagic * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_3: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_4` at 0x82ee90 (rtti, medium); signature (low): `undefined vfunc_4(CombatInventoryItemMagic * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_4: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_5` at 0x82e920 (rtti, medium); signature (low): `undefined4 vfunc_5(CombatInventoryItemMagic * this)`
+    pub slot_5: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_6` at 0x82e930 (rtti, medium); signature (low): `undefined4 vfunc_6(CombatInventoryItemMagic * this)`
+    pub slot_6: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_7` at 0x82e940 (rtti, medium); signature (high): `float vfunc_7(CombatInventoryItemMagic * this)`
+    pub slot_7: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_8` at 0x82e960 (rtti, medium); signature (high): `float vfunc_8(CombatInventoryItemMagic * this)`
+    pub slot_8: *const c_void,
+    /// `CombatInventoryItemScroll::vfunc_9` at 0x82f190 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_10` at 0x82e840 (rtti, medium); signature (low): `ulonglong vfunc_10(CombatInventoryItemMagic * this, longlong param_1)`
+    pub slot_10: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem>::vfunc_11` at 0x8410c0 (rtti, high); signature (high): `char vfunc_11(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem> * this)`
+    pub slot_11: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_12` at 0x82e980 (rtti, medium); signature (low): `undefined vfunc_12(CombatInventoryItemMagic * this, longlong param_1)`
+    pub slot_12: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem>::vfunc_13` at 0x8410e0 (rtti, high); signature (low): `CombatInventoryItem * vfunc_13(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_13: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_14` at 0x82ec80 (rtti, medium); signature (low): `undefined8 vfunc_14(CombatInventoryItemMagic * this, longlong * * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_14: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem>::vfunc_15` at 0x8411a0 (rtti, high); signature (low): `undefined1 vfunc_15(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem> * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_15: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_16` at 0x82e890 (rtti, medium); signature (low): `ulonglong vfunc_16(CombatInventoryItemMagic * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_16: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem>::vfunc_17` at 0x841230 (rtti, high); signature (low): `undefined vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem>::vfunc_18` at 0x841240 (rtti, high); signature (low): `undefined vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_19` at 0x82ed80 (rtti, medium); signature (high): `undefined1 vfunc_19(CombatInventoryItemMagic * this)`
+    pub slot_19: *const c_void,
+    /// `CombatInventoryItem::vfunc_20` at 0x82d040 (rtti, medium); signature (low): `undefined vfunc_20(CombatInventoryItem * this, char * param_1, ulonglong param_2)`
+    pub slot_20: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem>::vfunc_21` at 0x841050 (rtti, high); signature (low): `undefined8 vfunc_21(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterBoundItem> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_21: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_22` at 0x82ec70 (rtti, medium); signature (high): `undefined8 vfunc_22(CombatInventoryItemMagic * this)`
+    pub slot_22: *const c_void,
+}
+impl CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterBoundItem_vtable {
+    pub const ID: u64 = 211274;
+}
+
+/// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak>::vftable` at 0x194d498, id 211402 (rtti, high); 23 slots.
+#[repr(C)]
+pub struct CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterCloak_vtable {
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak>::vdtor` at 0x843ab0 (slot_propagation, medium); signature (low): `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak> * vdtor(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak>::vfunc_2` at 0x843a70 (rtti, high); signature (untiered): `uint vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_3` at 0x82eda0 (rtti, medium); signature (low): `undefined vfunc_3(CombatInventoryItemMagic * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_3: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_4` at 0x82ee90 (rtti, medium); signature (low): `undefined vfunc_4(CombatInventoryItemMagic * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_4: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_5` at 0x82e920 (rtti, medium); signature (low): `undefined4 vfunc_5(CombatInventoryItemMagic * this)`
+    pub slot_5: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_6` at 0x82e930 (rtti, medium); signature (low): `undefined4 vfunc_6(CombatInventoryItemMagic * this)`
+    pub slot_6: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_7` at 0x82e940 (rtti, medium); signature (high): `float vfunc_7(CombatInventoryItemMagic * this)`
+    pub slot_7: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_8` at 0x82e960 (rtti, medium); signature (high): `float vfunc_8(CombatInventoryItemMagic * this)`
+    pub slot_8: *const c_void,
+    /// `CombatInventoryItemScroll::vfunc_9` at 0x82f190 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_10` at 0x82e840 (rtti, medium); signature (low): `ulonglong vfunc_10(CombatInventoryItemMagic * this, longlong param_1)`
+    pub slot_10: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak>::vfunc_11` at 0x843920 (rtti, high); signature (high): `char vfunc_11(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak> * this)`
+    pub slot_11: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_12` at 0x82e980 (rtti, medium); signature (low): `undefined vfunc_12(CombatInventoryItemMagic * this, longlong param_1)`
+    pub slot_12: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak>::vfunc_13` at 0x843940 (rtti, high); signature (low): `CombatInventoryItem * vfunc_13(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_13: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_14` at 0x82ec80 (rtti, medium); signature (low): `undefined8 vfunc_14(CombatInventoryItemMagic * this, longlong * * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_14: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak>::vfunc_15` at 0x843a00 (rtti, high); signature (low): `undefined1 vfunc_15(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak> * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_15: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_16` at 0x82e890 (rtti, medium); signature (low): `ulonglong vfunc_16(CombatInventoryItemMagic * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_16: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak>::vfunc_17` at 0x843a50 (rtti, high); signature (low): `undefined vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak>::vfunc_18` at 0x843a60 (rtti, high); signature (low): `undefined vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_19` at 0x82ed80 (rtti, medium); signature (high): `undefined1 vfunc_19(CombatInventoryItemMagic * this)`
+    pub slot_19: *const c_void,
+    /// `CombatInventoryItem::vfunc_20` at 0x82d040 (rtti, medium); signature (low): `undefined vfunc_20(CombatInventoryItem * this, char * param_1, ulonglong param_2)`
+    pub slot_20: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak>::vfunc_21` at 0x8438b0 (rtti, high); signature (low): `CombatMagicCasterCloak * vfunc_21(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterCloak> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_21: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_22` at 0x82ec70 (rtti, medium); signature (high): `undefined8 vfunc_22(CombatInventoryItemMagic * this)`
+    pub slot_22: *const c_void,
+}
+impl CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterCloak_vtable {
+    pub const ID: u64 = 211402;
+}
+
+/// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterDisarm>::vftable` at 0x194d9d8, id 211448 (rtti, high); 23 slots.
+#[repr(C)]
+pub struct CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterDisarm_vtable {
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterDisarm>::vdtor` at 0x844910 (slot_propagation, medium); signature (low): `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterDisarm> * vdtor(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterDisarm> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterDisarm>::vfunc_2` at 0x8448d0 (rtti, high); signature (untiered): `uint vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_3` at 0x82eda0 (rtti, medium); signature (low): `undefined vfunc_3(CombatInventoryItemMagic * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_3: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_4` at 0x82ee90 (rtti, medium); signature (low): `undefined vfunc_4(CombatInventoryItemMagic * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_4: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_5` at 0x82e920 (rtti, medium); signature (low): `undefined4 vfunc_5(CombatInventoryItemMagic * this)`
+    pub slot_5: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_6` at 0x82e930 (rtti, medium); signature (low): `undefined4 vfunc_6(CombatInventoryItemMagic * this)`
+    pub slot_6: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_7` at 0x82e940 (rtti, medium); signature (high): `float vfunc_7(CombatInventoryItemMagic * this)`
+    pub slot_7: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_8` at 0x82e960 (rtti, medium); signature (high): `float vfunc_8(CombatInventoryItemMagic * this)`
+    pub slot_8: *const c_void,
+    /// `CombatInventoryItemScroll::vfunc_9` at 0x82f190 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_10` at 0x82e840 (rtti, medium); signature (low): `ulonglong vfunc_10(CombatInventoryItemMagic * this, longlong param_1)`
+    pub slot_10: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterDisarm>::vfunc_11` at 0x844760 (rtti, high); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_12` at 0x82e980 (rtti, medium); signature (low): `undefined vfunc_12(CombatInventoryItemMagic * this, longlong param_1)`
+    pub slot_12: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterDisarm>::vfunc_13` at 0x844770 (rtti, high); signature (low): `CombatInventoryItem * vfunc_13(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterDisarm> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_13: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_14` at 0x82ec80 (rtti, medium); signature (low): `undefined8 vfunc_14(CombatInventoryItemMagic * this, longlong * * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_14: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterDisarm>::vfunc_15` at 0x844830 (rtti, high); signature (low): `undefined1 vfunc_15(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterDisarm> * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_15: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_16` at 0x82e890 (rtti, medium); signature (low): `ulonglong vfunc_16(CombatInventoryItemMagic * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_16: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterDisarm>::vfunc_17` at 0x8448b0 (rtti, high); signature (low): `undefined vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterDisarm>::vfunc_18` at 0x8448c0 (rtti, high); signature (low): `undefined vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_19` at 0x82ed80 (rtti, medium); signature (high): `undefined1 vfunc_19(CombatInventoryItemMagic * this)`
+    pub slot_19: *const c_void,
+    /// `CombatInventoryItem::vfunc_20` at 0x82d040 (rtti, medium); signature (low): `undefined vfunc_20(CombatInventoryItem * this, char * param_1, ulonglong param_2)`
+    pub slot_20: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterDisarm>::vfunc_21` at 0x8446f0 (rtti, high); signature (low): `undefined8 vfunc_21(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterDisarm> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_21: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_22` at 0x82ec70 (rtti, medium); signature (high): `undefined8 vfunc_22(CombatInventoryItemMagic * this)`
+    pub slot_22: *const c_void,
+}
+impl CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterDisarm_vtable {
+    pub const ID: u64 = 211448;
+}
+
+/// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility>::vftable` at 0x194c990, id 211310 (rtti, high); 23 slots.
+#[repr(C)]
+pub struct CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterInvisibility_vtable {
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility>::vdtor` at 0x842010 (slot_propagation, medium); signature (low): `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility> * vdtor(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility>::vfunc_2` at 0x841f60 (rtti, high); signature (untiered): `uint vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_3` at 0x82eda0 (rtti, medium); signature (low): `undefined vfunc_3(CombatInventoryItemMagic * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_3: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_4` at 0x82ee90 (rtti, medium); signature (low): `undefined vfunc_4(CombatInventoryItemMagic * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_4: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_5` at 0x82e920 (rtti, medium); signature (low): `undefined4 vfunc_5(CombatInventoryItemMagic * this)`
+    pub slot_5: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_6` at 0x82e930 (rtti, medium); signature (low): `undefined4 vfunc_6(CombatInventoryItemMagic * this)`
+    pub slot_6: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_7` at 0x82e940 (rtti, medium); signature (high): `float vfunc_7(CombatInventoryItemMagic * this)`
+    pub slot_7: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_8` at 0x82e960 (rtti, medium); signature (high): `float vfunc_8(CombatInventoryItemMagic * this)`
+    pub slot_8: *const c_void,
+    /// `CombatInventoryItemScroll::vfunc_9` at 0x82f190 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_10` at 0x82e840 (rtti, medium); signature (low): `ulonglong vfunc_10(CombatInventoryItemMagic * this, longlong param_1)`
+    pub slot_10: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility>::vfunc_11` at 0x841e10 (rtti, high); signature (high): `char vfunc_11(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility> * this)`
+    pub slot_11: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_12` at 0x82e980 (rtti, medium); signature (low): `undefined vfunc_12(CombatInventoryItemMagic * this, longlong param_1)`
+    pub slot_12: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility>::vfunc_13` at 0x841e30 (rtti, high); signature (low): `CombatInventoryItem * vfunc_13(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_13: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_14` at 0x82ec80 (rtti, medium); signature (low): `undefined8 vfunc_14(CombatInventoryItemMagic * this, longlong * * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_14: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility>::vfunc_15` at 0x841ef0 (rtti, high); signature (low): `undefined8 vfunc_15(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility> * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_15: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_16` at 0x82e890 (rtti, medium); signature (low): `ulonglong vfunc_16(CombatInventoryItemMagic * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_16: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility>::vfunc_17` at 0x841f40 (rtti, high); signature (low): `undefined vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility>::vfunc_18` at 0x841f50 (rtti, high); signature (low): `undefined vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_19` at 0x82ed80 (rtti, medium); signature (high): `undefined1 vfunc_19(CombatInventoryItemMagic * this)`
+    pub slot_19: *const c_void,
+    /// `CombatInventoryItem::vfunc_20` at 0x82d040 (rtti, medium); signature (low): `undefined vfunc_20(CombatInventoryItem * this, char * param_1, ulonglong param_2)`
+    pub slot_20: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility>::vfunc_21` at 0x841da0 (rtti, high); signature (low): `undefined8 vfunc_21(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterInvisibility> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_21: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_22` at 0x82ec70 (rtti, medium); signature (high): `undefined8 vfunc_22(CombatInventoryItemMagic * this)`
+    pub slot_22: *const c_void,
+}
+impl CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterInvisibility_vtable {
+    pub const ID: u64 = 211310;
+}
+
+/// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterLight>::vftable` at 0x194cf38, id 211356 (rtti, high); 23 slots.
+#[repr(C)]
+pub struct CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterLight_vtable {
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterLight>::vdtor` at 0x842dd0 (slot_propagation, medium); signature (low): `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterLight> * vdtor(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterLight> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterLight>::vfunc_2` at 0x842d90 (rtti, high); signature (untiered): `uint vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_3` at 0x82eda0 (rtti, medium); signature (low): `undefined vfunc_3(CombatInventoryItemMagic * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_3: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_4` at 0x82ee90 (rtti, medium); signature (low): `undefined vfunc_4(CombatInventoryItemMagic * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_4: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_5` at 0x82e920 (rtti, medium); signature (low): `undefined4 vfunc_5(CombatInventoryItemMagic * this)`
+    pub slot_5: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_6` at 0x82e930 (rtti, medium); signature (low): `undefined4 vfunc_6(CombatInventoryItemMagic * this)`
+    pub slot_6: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_7` at 0x82e940 (rtti, medium); signature (high): `float vfunc_7(CombatInventoryItemMagic * this)`
+    pub slot_7: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_8` at 0x82e960 (rtti, medium); signature (high): `float vfunc_8(CombatInventoryItemMagic * this)`
+    pub slot_8: *const c_void,
+    /// `CombatInventoryItemScroll::vfunc_9` at 0x82f190 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_10` at 0x82e840 (rtti, medium); signature (low): `ulonglong vfunc_10(CombatInventoryItemMagic * this, longlong param_1)`
+    pub slot_10: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterLight>::vfunc_11` at 0x842c50 (rtti, high); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_12` at 0x82e980 (rtti, medium); signature (low): `undefined vfunc_12(CombatInventoryItemMagic * this, longlong param_1)`
+    pub slot_12: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterLight>::vfunc_13` at 0x842c60 (rtti, high); signature (low): `CombatInventoryItem * vfunc_13(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterLight> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_13: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_14` at 0x82ec80 (rtti, medium); signature (low): `undefined8 vfunc_14(CombatInventoryItemMagic * this, longlong * * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_14: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterLight>::vfunc_15` at 0x842d20 (rtti, high); signature (low): `undefined1 vfunc_15(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterLight> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_15: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_16` at 0x82e890 (rtti, medium); signature (low): `ulonglong vfunc_16(CombatInventoryItemMagic * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_16: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterLight>::vfunc_17` at 0x842d70 (rtti, high); signature (low): `undefined vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterLight>::vfunc_18` at 0x842d80 (rtti, high); signature (low): `undefined vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_19` at 0x82ed80 (rtti, medium); signature (high): `undefined1 vfunc_19(CombatInventoryItemMagic * this)`
+    pub slot_19: *const c_void,
+    /// `CombatInventoryItem::vfunc_20` at 0x82d040 (rtti, medium); signature (low): `undefined vfunc_20(CombatInventoryItem * this, char * param_1, ulonglong param_2)`
+    pub slot_20: *const c_void,
+    /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterLight>::vfunc_21` at 0x842be0 (rtti, high); signature (low): `undefined8 vfunc_21(CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterLight> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_21: *const c_void,
+    /// `CombatInventoryItemMagic::vfunc_22` at 0x82ec70 (rtti, medium); signature (high): `undefined8 vfunc_22(CombatInventoryItemMagic * this)`
+    pub slot_22: *const c_void,
+}
+impl CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterLight_vtable {
+    pub const ID: u64 = 211356;
+}
+
 /// `CombatInventoryItemMagicT<CombatInventoryItemScroll,CombatMagicCasterOffensive>::vftable` at 0x194f418, id 211670 (rtti, high); 23 slots.
 #[repr(C)]
 pub struct CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterOffensive_vtable {
@@ -10509,273 +10887,5 @@ pub struct ConcreteObjectFormFactory_TESSound_15_23_8_vtable {
 }
 impl ConcreteObjectFormFactory_TESSound_15_23_8_vtable {
     pub const ID: u64 = 194999;
-}
-
-/// `ConcreteObjectFormFactory<TESWaterForm,84,29,7>::vftable` at 0x182a930, id 190372 (rtti, high); 7 slots.
-#[repr(C)]
-pub struct ConcreteObjectFormFactory_TESWaterForm_84_29_7_vtable {
-    /// `ConcreteObjectFormFactory<TESWaterForm,84,29,7>::vdtor` at 0x305ec0 (layout_inference, medium); signature (low): `ConcreteObjectFormFactory<TESWaterForm,84,29,7> * vdtor(ConcreteObjectFormFactory<TESWaterForm,84,29,7> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteFormFactory<TESWaterForm,84>::vfunc_1` at 0x305db0 (rtti, medium); signature (low): `TESWaterForm * vfunc_1(ConcreteFormFactory<TESWaterForm,84> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `ConcreteFormFactory<TESWaterForm,84>::vfunc_2` at 0x305e10 (rtti, medium); signature (high): `ConcreteFormFactory<TESWaterForm,84>_vtbl * vfunc_2(ConcreteFormFactory<TESWaterForm,84> * this)`
-    pub slot_2: *const c_void,
-    /// `ConcreteFormFactory<TESWaterForm,84>::vfunc_3` at 0x305e20 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `ConcreteObjectFormFactory<TESWaterForm,84,29,7>::vfunc_4` at 0x305e90 (rtti, high); signature (high): `ConcreteObjectFormFactory<TESWaterForm,84,29,7>_vtbl * vfunc_4(ConcreteObjectFormFactory<TESWaterForm,84,29,7> * this)`
-    pub slot_4: *const c_void,
-    /// `ConcreteObjectFormFactory<TESWaterForm,84,29,7>::vfunc_5` at 0x305ea0 (rtti, high); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `ConcreteObjectFormFactory<TESWaterForm,84,29,7>::vfunc_6` at 0x305eb0 (rtti, high); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-}
-impl ConcreteObjectFormFactory_TESWaterForm_84_29_7_vtable {
-    pub const ID: u64 = 190372;
-}
-
-/// `ConcreteObjectFormFactory<TESWeather,54,55,7>::vftable` at 0x182aef8, id 190398 (rtti, high); 7 slots.
-#[repr(C)]
-pub struct ConcreteObjectFormFactory_TESWeather_54_55_7_vtable {
-    /// `ConcreteObjectFormFactory<TESWeather,54,55,7>::vdtor` at 0x307ca0 (layout_inference, medium); signature (low): `ConcreteObjectFormFactory<TESWeather,54,55,7> * vdtor(ConcreteObjectFormFactory<TESWeather,54,55,7> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteFormFactory<TESWeather,54>::vfunc_1` at 0x307b90 (rtti, medium); signature (low): `TESWeather * vfunc_1(ConcreteFormFactory<TESWeather,54> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `ConcreteFormFactory<TESWeather,54>::vfunc_2` at 0x307bf0 (rtti, medium); signature (high): `ConcreteFormFactory<TESWeather,54>_vtbl * vfunc_2(ConcreteFormFactory<TESWeather,54> * this)`
-    pub slot_2: *const c_void,
-    /// `ConcreteFormFactory<TESWeather,54>::vfunc_3` at 0x307c00 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `ConcreteObjectFormFactory<TESWeather,54,55,7>::vfunc_4` at 0x307c70 (rtti, high); signature (high): `ConcreteObjectFormFactory<TESWeather,54,55,7>_vtbl * vfunc_4(ConcreteObjectFormFactory<TESWeather,54,55,7> * this)`
-    pub slot_4: *const c_void,
-    /// `ConcreteObjectFormFactory<TESWeather,54,55,7>::vfunc_5` at 0x307c80 (rtti, high); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `ConcreteObjectFormFactory<TESWeather,54,55,7>::vfunc_6` at 0x307c90 (rtti, high); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-}
-impl ConcreteObjectFormFactory_TESWeather_54_55_7_vtable {
-    pub const ID: u64 = 190398;
-}
-
-/// `ConcreteObjectFormFactory<TESWordOfPower,118,78,2>::vftable` at 0x1852570, id 195006 (rtti, high); 7 slots.
-#[repr(C)]
-pub struct ConcreteObjectFormFactory_TESWordOfPower_118_78_2_vtable {
-    /// `ConcreteObjectFormFactory<TESWordOfPower,118,78,2>::vdtor` at 0x388a80 (layout_inference, medium); signature (low): `ConcreteObjectFormFactory<TESWordOfPower,118,78,2> * vdtor(ConcreteObjectFormFactory<TESWordOfPower,118,78,2> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteFormFactory<TESWordOfPower,118>::vfunc_1` at 0x388910 (rtti, medium); signature (low): `TESForm * vfunc_1(ConcreteFormFactory<TESWordOfPower,118> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `ConcreteFormFactory<TESWordOfPower,118>::vfunc_2` at 0x3889d0 (rtti, medium); signature (high): `ConcreteFormFactory<TESWordOfPower,118>_vtbl * vfunc_2(ConcreteFormFactory<TESWordOfPower,118> * this)`
-    pub slot_2: *const c_void,
-    /// `ConcreteFormFactory<TESWordOfPower,118>::vfunc_3` at 0x3889e0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `ConcreteObjectFormFactory<TESWordOfPower,118,78,2>::vfunc_4` at 0x388a50 (rtti, high); signature (high): `ConcreteObjectFormFactory<TESWordOfPower,118,78,2>_vtbl * vfunc_4(ConcreteObjectFormFactory<TESWordOfPower,118,78,2> * this)`
-    pub slot_4: *const c_void,
-    /// `ConcreteObjectFormFactory<TESWordOfPower,118,78,2>::vfunc_5` at 0x388a60 (rtti, high); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `ConcreteObjectFormFactory<TESWordOfPower,118,78,2>::vfunc_6` at 0x388a70 (rtti, high); signature (low): `undefined8 vfunc_6(void)`
-    pub slot_6: *const c_void,
-}
-impl ConcreteObjectFormFactory_TESWordOfPower_118_78_2_vtable {
-    pub const ID: u64 = 195006;
-}
-
-/// `ConcreteTempEffectFactory<BSTempEffect,1>::vftable` at 0x18d67c0, id 204063 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct ConcreteTempEffectFactory_BSTempEffect_1_vtable {
-    /// `ConcreteTempEffectFactory<BSTempEffect,1>::vdtor` at 0x4a9290 (layout_inference, medium); signature (low): `ConcreteTempEffectFactory<BSTempEffect,1> * vdtor(ConcreteTempEffectFactory<BSTempEffect,1> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteTempEffectFactory<BSTempEffect,1>::vfunc_1` at 0x4a9200 (rtti, high); signature (low): `NiObject * vfunc_1(ConcreteTempEffectFactory<BSTempEffect,1> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl ConcreteTempEffectFactory_BSTempEffect_1_vtable {
-    pub const ID: u64 = 204063;
-}
-
-/// `ConcreteTempEffectFactory<BSTempEffect,2>::vftable` at 0x18d67d8, id 204066 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct ConcreteTempEffectFactory_BSTempEffect_2_vtable {
-    /// `ConcreteTempEffectFactory<BSTempEffect,2>::vdtor` at 0x4a9390 (layout_inference, medium); signature (low): `ConcreteTempEffectFactory<BSTempEffect,2> * vdtor(ConcreteTempEffectFactory<BSTempEffect,2> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteTempEffectFactory<BSTempEffect,2>::vfunc_1` at 0x4a9300 (rtti, high); signature (low): `NiObject * vfunc_1(ConcreteTempEffectFactory<BSTempEffect,2> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl ConcreteTempEffectFactory_BSTempEffect_2_vtable {
-    pub const ID: u64 = 204066;
-}
-
-/// `ConcreteTempEffectFactory<BSTempEffect,3>::vftable` at 0x18d67f0, id 204069 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct ConcreteTempEffectFactory_BSTempEffect_3_vtable {
-    /// `ConcreteTempEffectFactory<BSTempEffect,3>::vdtor` at 0x4a9490 (layout_inference, medium); signature (low): `ConcreteTempEffectFactory<BSTempEffect,3> * vdtor(ConcreteTempEffectFactory<BSTempEffect,3> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteTempEffectFactory<BSTempEffect,3>::vfunc_1` at 0x4a9400 (rtti, high); signature (low): `NiObject * vfunc_1(ConcreteTempEffectFactory<BSTempEffect,3> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl ConcreteTempEffectFactory_BSTempEffect_3_vtable {
-    pub const ID: u64 = 204069;
-}
-
-/// `ConcreteTempEffectFactory<BSTempEffect,4>::vftable` at 0x18d6808, id 204072 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct ConcreteTempEffectFactory_BSTempEffect_4_vtable {
-    /// `ConcreteTempEffectFactory<BSTempEffect,4>::vdtor` at 0x4a9590 (layout_inference, medium); signature (low): `ConcreteTempEffectFactory<BSTempEffect,4> * vdtor(ConcreteTempEffectFactory<BSTempEffect,4> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteTempEffectFactory<BSTempEffect,4>::vfunc_1` at 0x4a9500 (rtti, high); signature (low): `NiObject * vfunc_1(ConcreteTempEffectFactory<BSTempEffect,4> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl ConcreteTempEffectFactory_BSTempEffect_4_vtable {
-    pub const ID: u64 = 204072;
-}
-
-/// `ConcreteTempEffectFactory<BSTempEffect,5>::vftable` at 0x18d6820, id 204075 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct ConcreteTempEffectFactory_BSTempEffect_5_vtable {
-    /// `ConcreteTempEffectFactory<BSTempEffect,5>::vdtor` at 0x4a9690 (layout_inference, medium); signature (low): `ConcreteTempEffectFactory<BSTempEffect,5> * vdtor(ConcreteTempEffectFactory<BSTempEffect,5> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteTempEffectFactory<BSTempEffect,5>::vfunc_1` at 0x4a9600 (rtti, high); signature (low): `NiObject * vfunc_1(ConcreteTempEffectFactory<BSTempEffect,5> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl ConcreteTempEffectFactory_BSTempEffect_5_vtable {
-    pub const ID: u64 = 204075;
-}
-
-/// `ConcreteTempEffectFactory<BSTempEffect,7>::vftable` at 0x18d67a8, id 204060 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct ConcreteTempEffectFactory_BSTempEffect_7_vtable {
-    /// `ConcreteTempEffectFactory<BSTempEffect,7>::vdtor` at 0x4a9190 (layout_inference, medium); signature (low): `ConcreteTempEffectFactory<BSTempEffect,7> * vdtor(ConcreteTempEffectFactory<BSTempEffect,7> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteTempEffectFactory<BSTempEffect,7>::vfunc_1` at 0x4a9100 (rtti, high); signature (low): `NiObject * vfunc_1(ConcreteTempEffectFactory<BSTempEffect,7> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl ConcreteTempEffectFactory_BSTempEffect_7_vtable {
-    pub const ID: u64 = 204060;
-}
-
-/// `ConcreteTempEffectFactory<BSTempEffectSPG,6>::vftable` at 0x18d7c30, id 204137 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct ConcreteTempEffectFactory_BSTempEffectSPG_6_vtable {
-    /// `ConcreteTempEffectFactory<BSTempEffectSPG,6>::vdtor` at 0x4b4b70 (layout_inference, medium); signature (low): `ConcreteTempEffectFactory<BSTempEffectSPG,6> * vdtor(ConcreteTempEffectFactory<BSTempEffectSPG,6> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteTempEffectFactory<BSTempEffectSPG,6>::vfunc_1` at 0x4b4ae0 (rtti, high); signature (low): `BSTempEffect * vfunc_1(ConcreteTempEffectFactory<BSTempEffectSPG,6> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl ConcreteTempEffectFactory_BSTempEffectSPG_6_vtable {
-    pub const ID: u64 = 204137;
-}
-
-/// `ConcreteTempEffectFactory<BSTerrainEffect,0>::vftable` at 0x18d8468, id 204150 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct ConcreteTempEffectFactory_BSTerrainEffect_0_vtable {
-    /// `ConcreteTempEffectFactory<BSTerrainEffect,0>::vdtor` at 0x4b6a90 (layout_inference, medium); signature (low): `ConcreteTempEffectFactory<BSTerrainEffect,0> * vdtor(ConcreteTempEffectFactory<BSTerrainEffect,0> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteTempEffectFactory<BSTerrainEffect,0>::vfunc_1` at 0x4b6940 (rtti, high); signature (low): `BSTempEffect * vfunc_1(ConcreteTempEffectFactory<BSTerrainEffect,0> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl ConcreteTempEffectFactory_BSTerrainEffect_0_vtable {
-    pub const ID: u64 = 204150;
-}
-
-/// `ConcreteTempEffectFactory<ModelReferenceEffect,9>::vftable` at 0x18f9210, id 205956 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct ConcreteTempEffectFactory_ModelReferenceEffect_9_vtable {
-    /// `ConcreteTempEffectFactory<ModelReferenceEffect,9>::vdtor` at 0x5d6770 (layout_inference, medium); signature (low): `ConcreteTempEffectFactory<ModelReferenceEffect,9> * vdtor(ConcreteTempEffectFactory<ModelReferenceEffect,9> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteTempEffectFactory<ModelReferenceEffect,9>::vfunc_1` at 0x5d6660 (rtti, high); signature (low): `ReferenceEffect * vfunc_1(ConcreteTempEffectFactory<ModelReferenceEffect,9> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl ConcreteTempEffectFactory_ModelReferenceEffect_9_vtable {
-    pub const ID: u64 = 205956;
-}
-
-/// `ConcreteTempEffectFactory<ReferenceEffect,8>::vftable` at 0x18fa418, id 206019 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct ConcreteTempEffectFactory_ReferenceEffect_8_vtable {
-    /// `ConcreteTempEffectFactory<ReferenceEffect,8>::vdtor` at 0x5daf70 (layout_inference, medium); signature (low): `ConcreteTempEffectFactory<ReferenceEffect,8> * vdtor(ConcreteTempEffectFactory<ReferenceEffect,8> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteTempEffectFactory<ReferenceEffect,8>::vfunc_1` at 0x5daee0 (rtti, high); signature (low): `BSTempEffect * vfunc_1(ConcreteTempEffectFactory<ReferenceEffect,8> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl ConcreteTempEffectFactory_ReferenceEffect_8_vtable {
-    pub const ID: u64 = 206019;
-}
-
-/// `ConcreteTempEffectFactory<ShaderReferenceEffect,10>::vftable` at 0x18fb118, id 206034 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct ConcreteTempEffectFactory_ShaderReferenceEffect_10_vtable {
-    /// `ConcreteTempEffectFactory<ShaderReferenceEffect,10>::vdtor` at 0x5de0b0 (layout_inference, medium); signature (low): `ConcreteTempEffectFactory<ShaderReferenceEffect,10> * vdtor(ConcreteTempEffectFactory<ShaderReferenceEffect,10> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteTempEffectFactory<ShaderReferenceEffect,10>::vfunc_1` at 0x5ddf10 (rtti, high); signature (low): `ReferenceEffect * vfunc_1(ConcreteTempEffectFactory<ShaderReferenceEffect,10> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl ConcreteTempEffectFactory_ShaderReferenceEffect_10_vtable {
-    pub const ID: u64 = 206034;
-}
-
-/// `ConcreteTempEffectFactory<SummonPlacementEffect,11>::vftable` at 0x18fbc68, id 206076 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct ConcreteTempEffectFactory_SummonPlacementEffect_11_vtable {
-    /// `ConcreteTempEffectFactory<SummonPlacementEffect,11>::vdtor` at 0x5e2e80 (layout_inference, medium); signature (low): `ConcreteTempEffectFactory<SummonPlacementEffect,11> * vdtor(ConcreteTempEffectFactory<SummonPlacementEffect,11> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `ConcreteTempEffectFactory<SummonPlacementEffect,11>::vfunc_1` at 0x5e2e20 (rtti, high); signature (low): `undefined8 vfunc_1(ConcreteTempEffectFactory<SummonPlacementEffect,11> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl ConcreteTempEffectFactory_SummonPlacementEffect_11_vtable {
-    pub const ID: u64 = 206076;
-}
-
-/// `ConcussionEffect::vftable` at 0x18f7a90, id 205885 (rtti, high); 25 slots.
-#[repr(C)]
-pub struct ConcussionEffect_vtable {
-    /// `ActiveEffect::vfunc_0` at 0x5baed0 (rtti, medium); signature (low): `undefined vfunc_0(ActiveEffect * this, longlong * param_1, longlong * param_2)`
-    pub slot_0: *const c_void,
-    /// `ActiveEffect::vfunc_1` at 0x5baf80 (rtti, medium); signature (high): `undefined vfunc_1(ActiveEffect * this)`
-    pub slot_1: *const c_void,
-    /// `ActiveEffect::vfunc_2` at 0x5ba080 (rtti, medium); signature (low): `undefined vfunc_2(void)`
-    pub slot_2: *const c_void,
-    /// `ActiveEffect::vfunc_3` at 0x5bb070 (rtti, medium); signature (high): `undefined8 vfunc_3(ActiveEffect * this)`
-    pub slot_3: *const c_void,
-    /// `ActiveEffect::vfunc_4` at 0x5bf0c0 (rtti, medium); signature (low): `undefined vfunc_4(void)`
-    pub slot_4: *const c_void,
-    /// `ActiveEffect::UpdateConditions` at 0x5bb6c0 (semantic, medium); signature (low): `undefined UpdateConditions(ActiveEffect * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_5: *const c_void,
-    /// `ActiveEffect::vfunc_6` at 0x5bb9c0 (rtti, medium); signature (low): `undefined1 vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `ActiveEffect::vfunc_7` at 0x5ba0a0 (rtti, medium); signature (low): `undefined vfunc_7(void)`
-    pub slot_7: *const c_void,
-    /// `ActiveEffect::vfunc_8` at 0x5bb9d0 (rtti, medium); signature (low): `undefined vfunc_8(ActiveEffect * this, longlong param_1)`
-    pub slot_8: *const c_void,
-    /// `ActiveEffect::vfunc_9` at 0x5bbc00 (rtti, medium); signature (low): `undefined vfunc_9(ActiveEffect * this, longlong param_1)`
-    pub slot_9: *const c_void,
-    /// `ActiveEffect::vfunc_10` at 0x5bc030 (rtti, medium); signature (low): `undefined vfunc_10(ActiveEffect * this, undefined8 param_1)`
-    pub slot_10: *const c_void,
-    /// `ActiveEffect::vfunc_11` at 0x5bc0b0 (rtti, medium); signature (high): `undefined vfunc_11(ActiveEffect * this)`
-    pub slot_11: *const c_void,
-    /// `ActiveEffect::vfunc_12` at 0x5bc8a0 (rtti, medium); signature (low): `undefined vfunc_12(ActiveEffect * this, longlong param_1)`
-    pub slot_12: *const c_void,
-    /// `ActiveEffect::vfunc_13` at 0x5ba060 (rtti, medium); signature (low): `undefined vfunc_13(void)`
-    pub slot_13: *const c_void,
-    /// `ActiveEffect::vfunc_14` at 0x5ba0b0 (rtti, medium); signature (low): `undefined vfunc_14(void)`
-    pub slot_14: *const c_void,
-    /// `ActiveEffect::vfunc_15` at 0x5ba070 (rtti, medium); signature (low): `undefined vfunc_15(void)`
-    pub slot_15: *const c_void,
-    /// `ActiveEffect::vfunc_16` at 0x5bcb70 (rtti, medium); signature (high): `byte vfunc_16(ActiveEffect * this)`
-    pub slot_16: *const c_void,
-    /// `ActiveEffect::vfunc_17` at 0x5bcb90 (rtti, medium); signature (low): `undefined1 vfunc_17(void)`
-    pub slot_17: *const c_void,
-    /// `ActiveEffect::vfunc_18` at 0x5bcc10 (rtti, medium); signature (low): `undefined vfunc_18(void)`
-    pub slot_18: *const c_void,
-    /// `ConcussionEffect::vdtor` at 0x5c7d70 (slot_propagation, medium); signature (low): `ConcussionEffect * vdtor(ConcussionEffect * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_19: *const c_void,
-    /// `ActiveEffect::vfunc_20` at 0x5bf0b0 (rtti, medium); signature (low): `undefined vfunc_20(void)`
-    pub slot_20: *const c_void,
-    /// `ActiveEffect::vfunc_21` at 0x5bedb0 (rtti, medium); signature (low): `undefined vfunc_21(void)`
-    pub slot_21: *const c_void,
-    /// `ActiveEffect::vfunc_22` at 0x5bcda0 (rtti, medium); signature (high): `undefined8 vfunc_22(ActiveEffect * this)`
-    pub slot_22: *const c_void,
-    /// `ActiveEffect::vfunc_23` at 0x5bdc00 (rtti, medium); signature (low): `undefined1 vfunc_23(void)`
-    pub slot_23: *const c_void,
-    /// `ActiveEffect::vfunc_24` at 0x5bdc10 (rtti, medium); signature (low): `undefined4 vfunc_24(void)`
-    pub slot_24: *const c_void,
-}
-impl ConcussionEffect_vtable {
-    pub const ID: u64 = 205885;
 }
 

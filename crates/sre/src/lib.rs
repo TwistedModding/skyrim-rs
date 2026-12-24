@@ -117,6 +117,21 @@ pub fn member_offset(member: &'static str, canonical: usize) -> usize {
     usable(format_args!("member {member}"), profile().member(member), canonical)
 }
 
+/// What [`optional_member_offset`] answers on a runtime without the member; [`Cached`] stores one more.
+#[doc(hidden)]
+pub const NO_MEMBER: usize = usize::MAX - 1;
+
+#[doc(hidden)]
+#[cold]
+#[inline(never)]
+#[must_use]
+pub fn optional_member_offset(member: &'static str, canonical: usize) -> usize {
+    match profile().member(member) {
+        Row::Missing => NO_MEMBER,
+        row => usable(format_args!("member {member}"), row, canonical),
+    }
+}
+
 #[doc(hidden)]
 #[cold]
 #[inline(never)]
@@ -323,6 +338,21 @@ macro_rules! member_offset {
             None => panic!(concat!("the ledger has no member ", $name)),
         };
         $crate::__row!(2, 0, 0, $name, $crate::member_offset($name, CANONICAL))
+    }};
+}
+
+/// [`member_offset!`] for a member some runtimes lack, `None` there. It is not in the manifest, so
+/// that a DLL which goes without the member still loads.
+#[macro_export]
+macro_rules! optional_member_offset {
+    ($name:literal) => {{
+        const CANONICAL: usize = match $crate::ledger::member($name) {
+            Some(offset) => offset,
+            None => panic!(concat!("the ledger has no member ", $name)),
+        };
+        static VALUE: $crate::Cached = $crate::Cached::new();
+        let offset = VALUE.get(|| $crate::optional_member_offset($name, CANONICAL));
+        (offset != $crate::NO_MEMBER).then_some(offset)
     }};
 }
 

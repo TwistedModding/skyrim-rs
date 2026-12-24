@@ -294,6 +294,32 @@ impl crate::TESDataHandler {
     pub fn cells_ptr(&self) -> *mut [u8; 24] { Self::__member_cells(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_compiledFiles(this: *const Self) -> *mut crate::BSTArray { unsafe { member!(this, "TESDataHandler.compiledFiles", 0xD70, crate::BSTArray) } }
+    /// `TESDataHandler::compiledFiles`, at +0xD70 on 1.7.104.
+    #[inline]
+    pub fn compiledFiles(&self) -> &crate::BSTArray { unsafe { &*Self::__member_compiledFiles(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn compiledFiles_ptr(&self) -> *mut crate::BSTArray { Self::__member_compiledFiles(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_lightFiles(this: *const Self) -> *mut crate::BSTArray { unsafe { member!(this, "TESDataHandler.lightFiles", 0xD88, crate::BSTArray) } }
+    /// `TESDataHandler::lightFiles`, at +0xD88 on 1.7.104.
+    #[inline]
+    pub fn lightFiles(&self) -> &crate::BSTArray { unsafe { &*Self::__member_lightFiles(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn lightFiles_ptr(&self) -> *mut crate::BSTArray { Self::__member_lightFiles(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_lockNextFormID(this: *const Self) -> *mut u8 { unsafe { member!(this, "TESDataHandler.lockNextFormID", 0xDA9, u8) } }
+    /// `TESDataHandler::lockNextFormID`, at +0xDA9 on 1.7.104.
+    #[inline]
+    pub fn lockNextFormID(&self) -> u8 { unsafe { Self::__member_lockNextFormID(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_lockNextFormID(&mut self, value: u8) { unsafe { Self::__member_lockNextFormID(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn lockNextFormID_ptr(&self) -> *mut u8 { Self::__member_lockNextFormID(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_regionDataManager(this: *const Self) -> *mut *mut crate::TESRegionDataManager { unsafe { member!(this, "TESDataHandler.regionDataManager", 0xDB0, *mut crate::TESRegionDataManager) } }
     /// `TESDataHandler::regionDataManager`, at +0xDB0 on 1.7.104.
     #[inline]
@@ -543,6 +569,16 @@ impl crate::TESFile {
     /// It constructs or destroys an object in place.
     #[inline]
     pub unsafe fn ctor(&self, path: *const c_char, name: *const c_char, bufferSize: i32, unused: u32, arg: *mut c_void) -> *mut Self { unsafe { function!(441548, (*const Self, *const c_char, *const c_char, i32, u32, *mut c_void) -> *mut Self)(core::ptr::from_ref(self), path, name, bufferSize, unused, arg) } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_lightFileIndex(this: *const Self) -> *mut u16 { unsafe { member!(this, "TESFile.lightFileIndex", 0x47A, u16) } }
+    /// `TESFile::lightFileIndex`, at +0x47A on 1.7.104.
+    #[inline]
+    pub fn lightFileIndex(&self) -> u16 { unsafe { Self::__member_lightFileIndex(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_lightFileIndex(&mut self, value: u16) { unsafe { Self::__member_lightFileIndex(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn lightFileIndex_ptr(&self) -> *mut u16 { Self::__member_lightFileIndex(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_path(this: *const Self) -> *mut [u8; 260] { unsafe { member!(this, "TESFile.path", 0x15C, [u8; 260]) } }

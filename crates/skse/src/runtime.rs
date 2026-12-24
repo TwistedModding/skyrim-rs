@@ -7,7 +7,7 @@
 //! The packed version is the number the SKSE loader prints after the version in its log
 //! (`version = 2.3.1 01070680` for 1.7.104.0, `01050610` for 1.5.97.0): major in the top byte,
 //! minor in the next, build in the next twelve bits, the store in the low nibble: 0 on Steam, 1 on
-//! GOG (its 2.2.6 loader logs `010649B1` for 1.6.1179.0). The table lists the runtimes an Address Library file or a game install on
+//! GOG (its 2.2.6 loader logs `010649B1` for 1.6.1179.0) and on Skyrim VR (`010400F1` in SKSEVR 2.0.12). The table lists the runtimes an Address Library file or a game install on
 //! this machine proved; a runtime missing here is unknown, not unsupported.
 
 use std::os::windows::ffi::OsStrExt;
@@ -37,10 +37,16 @@ pub const fn is_canonical(packed: u32) -> bool {
 /// The GOG release, whose user folder is `My Games\Skyrim Special Edition GOG`.
 #[must_use]
 pub const fn is_gog(packed: u32) -> bool {
-    packed & 0xF == 1
+    packed & 0xF == 1 && !is_vr(packed)
 }
 
-/// 1.5.x is Special Edition; 1.6 and later are Anniversary Edition.
+/// Skyrim VR, whose user folder is `My Games\Skyrim VR`.
+#[must_use]
+pub const fn is_vr(packed: u32) -> bool {
+    packed >> 16 == 0x0104
+}
+
+/// 1.5.x is Special Edition, and Skyrim VR's 1.4.15 uses its ids; 1.6 and later are Anniversary Edition.
 #[must_use]
 pub const fn is_se(packed: u32) -> bool {
     packed >> 16 <= 0x0105
@@ -56,11 +62,23 @@ pub fn versionlib_name(packed: u32) -> String {
     format!("{prefix}-{major}-{minor}-{build}-0.bin")
 }
 
-/// Whether the script extender's DLL for a runtime (`skse64_M_m_b.dll`, as in the game folder) is loaded in this process.
+/// The game's executable.
+#[must_use]
+pub const fn exe_name(packed: u32) -> &'static str {
+    if is_vr(packed) { "SkyrimVR.exe" } else { "SkyrimSE.exe" }
+}
+
+/// The script extender's own name: its DLL is `<name>_M_m_b.dll` and its log `<name>.log`.
+#[must_use]
+pub const fn script_extender(packed: u32) -> &'static str {
+    if is_vr(packed) { "sksevr" } else { "skse64" }
+}
+
+/// Whether the script extender's DLL for a runtime is loaded in this process.
 #[must_use]
 pub fn script_extender_loaded(packed: u32) -> bool {
     let [major, minor, build, _] = unpack(packed);
-    let name: Vec<u16> = format!("skse64_{major}_{minor}_{build}.dll").encode_utf16().chain([0]).collect();
+    let name: Vec<u16> = format!("{}_{major}_{minor}_{build}.dll", script_extender(packed)).encode_utf16().chain([0]).collect();
     !unsafe { windows_sys::Win32::System::LibraryLoader::GetModuleHandleW(name.as_ptr()) }.is_null()
 }
 
@@ -118,6 +136,7 @@ pub struct Runtime {
 }
 
 pub const RUNTIMES: &[Runtime] = &[
+    Runtime { file_version: [1, 4, 15, 0], packed: pack(1, 4, 15, 1), name: "VR 1.4.15", versionlib: "version-1-4-15-0.bin", v5: false },
     Runtime { file_version: [1, 5, 97, 0], packed: pack(1, 5, 97, 0), name: "SE 1.5.97", versionlib: "version-1-5-97-0.bin", v5: false },
     Runtime { file_version: [1, 6, 353, 0], packed: pack(1, 6, 353, 0), name: "AE 1.6.353", versionlib: "versionlib-1-6-353-0.bin", v5: false },
     Runtime { file_version: [1, 6, 640, 0], packed: pack(1, 6, 640, 0), name: "AE 1.6.640", versionlib: "versionlib-1-6-640-0.bin", v5: false },
@@ -145,7 +164,9 @@ mod tests {
         assert_eq!(pack(1, 6, 640, 0), 0x0106_2800);
         assert_eq!(pack(1, 6, 659, 1), 0x0106_2931);
         assert_eq!(pack(1, 6, 1179, 1), 0x0106_49B1);
+        assert_eq!(pack(1, 4, 15, 1), 0x0104_00F1);
         assert!(is_gog(0x0106_49B1) && !is_gog(0x0106_4920));
+        assert!(is_vr(0x0104_00F1) && !is_gog(0x0104_00F1) && !is_vr(0x0105_0610));
     }
 
     #[test]
@@ -156,7 +177,7 @@ mod tests {
             assert_eq!(versionlib_name(r.packed), r.versionlib);
             assert_eq!(r.v5, r.packed >= pack(1, 7, 99, 0));
         }
-        assert!(is_se(pack(1, 5, 97, 0)) && !is_se(pack(1, 6, 1170, 0)));
+        assert!(is_se(pack(1, 4, 15, 1)) && is_se(pack(1, 5, 97, 0)) && !is_se(pack(1, 6, 1170, 0)));
     }
 
     #[test]

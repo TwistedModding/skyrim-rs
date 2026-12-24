@@ -1086,28 +1086,28 @@ impl crate::RaceSexMenu {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn can_process(&self, param_1: *mut i64) -> u64 { unsafe { function!(52384, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn can_process(&self, param_1: *mut i64) -> u64 { unsafe { function!(52384, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("RaceSexMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `RaceSexMenu::ProcessButton` (decompiler signature, tier low; ledger semantic evidence, name high; id 52386, rva 0x96b480).
     /// `ulonglong ProcessButton(RaceSexMenu * this, longlong param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn process_button(&self, param_1: i64) -> u64 { unsafe { function!(52386, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn process_button(&self, param_1: i64) -> u64 { unsafe { function!(52386, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("RaceSexMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `RaceSexMenu::ProcessMouseMove` (decompiler signature, tier low; ledger semantic evidence, name high; id 52387, rva 0x96b4e0).
     /// `undefined8 ProcessMouseMove(RaceSexMenu * this, longlong param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn process_mouse_move(&self, param_1: i64) -> u64 { unsafe { function!(52387, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn process_mouse_move(&self, param_1: i64) -> u64 { unsafe { function!(52387, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("RaceSexMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `RaceSexMenu::ProcessThumbstick` (decompiler signature, tier low; ledger semantic evidence, name high; id 52385, rva 0x96b140).
     /// `undefined8 ProcessThumbstick(RaceSexMenu * this, longlong param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn process_thumbstick(&self, param_1: i64) -> u64 { unsafe { function!(52385, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn process_thumbstick(&self, param_1: i64) -> u64 { unsafe { function!(52385, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("RaceSexMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `RaceSexMenu::vdtor` (decompiler signature, tier low; ledger slot_propagation evidence, name medium; id 52450, rva 0x972f20).
     /// `RaceSexMenu * vdtor(RaceSexMenu * this, uint param_1)`
     ///
@@ -1172,28 +1172,28 @@ impl crate::StatsMenu {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vdtor(&self, param_1: u64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(52598, (*const Self, u64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1, param_2, param_3) } }
+    pub unsafe fn menu_event_handler_vdtor(&self, param_1: u64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(52598, (*const Self, u64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("StatsMenu:MenuEventHandler", 0x30)), param_1, param_2, param_3) } }
     /// `StatsMenu::MenuEventHandler_vfunc_1` (decompiler signature, tier low; ledger rtti evidence, name high; id 52518, rva 0x978370).
     /// `undefined8 MenuEventHandler_vfunc_1(StatsMenu * this, longlong * param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_1(&self, param_1: *mut i64) -> u64 { unsafe { function!(52518, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn menu_event_handler_vfunc_1(&self, param_1: *mut i64) -> u64 { unsafe { function!(52518, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("StatsMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `StatsMenu::MenuEventHandler_vfunc_5` (decompiler signature, tier low; ledger rtti evidence, name high; id 52519, rva 0x978550).
     /// `undefined1 MenuEventHandler_vfunc_5(StatsMenu * this, longlong param_1, undefined8 param_2, undefined * param_3)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_5(&self, param_1: i64, param_2: u64, param_3: *mut c_void) -> u8 { unsafe { function!(52519, (*const Self, i64, u64, *mut c_void) -> u8)(core::ptr::from_ref(self).byte_add(0x30), param_1, param_2, param_3) } }
+    pub unsafe fn menu_event_handler_vfunc_5(&self, param_1: i64, param_2: u64, param_3: *mut c_void) -> u8 { unsafe { function!(52519, (*const Self, i64, u64, *mut c_void) -> u8)(core::ptr::from_ref(self).byte_add(base_at!("StatsMenu:MenuEventHandler", 0x30)), param_1, param_2, param_3) } }
     /// `StatsMenu::MenuEventHandler_vfunc_7` (decompiler signature, tier low; ledger rtti evidence, name high; id 52520, rva 0x978580).
     /// `undefined8 MenuEventHandler_vfunc_7(StatsMenu * this, longlong * param_1, undefined8 param_2, undefined * param_3)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_7(&self, param_1: *mut i64, param_2: u64, param_3: *mut c_void) -> u64 { unsafe { function!(52520, (*const Self, *mut i64, u64, *mut c_void) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1, param_2, param_3) } }
+    pub unsafe fn menu_event_handler_vfunc_7(&self, param_1: *mut i64, param_2: u64, param_3: *mut c_void) -> u64 { unsafe { function!(52520, (*const Self, *mut i64, u64, *mut c_void) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("StatsMenu:MenuEventHandler", 0x30)), param_1, param_2, param_3) } }
     /// `StatsMenu::ProcessMessage` (decompiler signature, tier low; ledger runtime evidence, name high; id 52510, rva 0x976a50).
     /// `longlong * ProcessMessage(StatsMenu * this, longlong param_1, char * param_2, longlong * param_3)`
     ///

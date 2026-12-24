@@ -1341,14 +1341,14 @@ impl crate::BookMenu {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bst_event_sink_bs_animation_graph_event_vfunc_1(&self, param_1: *mut i64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(51059, (*const Self, *mut i64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(0x48), param_1, param_2, param_3) } }
+    pub unsafe fn bst_event_sink_bs_animation_graph_event_vfunc_1(&self, param_1: *mut i64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(51059, (*const Self, *mut i64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BookMenu:BSTEventSink<BSAnimationGraphEvent>", 0x48)), param_1, param_2, param_3) } }
     /// `BookMenu::SimpleAnimationGraphManagerHolder_vfunc_8` (decompiler signature, tier low; ledger rtti evidence, name high; id 51060, rva 0x908840).
     /// `undefined8 SimpleAnimationGraphManagerHolder_vfunc_8(BookMenu * this, longlong * param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn simple_animation_graph_manager_holder_vfunc_8(&self, param_1: *mut i64) -> u64 { unsafe { function!(51060, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn simple_animation_graph_manager_holder_vfunc_8(&self, param_1: *mut i64) -> u64 { unsafe { function!(51060, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BookMenu:SimpleAnimationGraphManagerHolder", 0x30)), param_1) } }
     /// `BookMenu::dtor` (decompiler signature, tier low; ledger layout_inference evidence, name high; id 51048, rva 0x906110).
     /// `undefined dtor(BookMenu * this, undefined8 param_1, ulonglong param_2, ulonglong param_3)`
     ///
@@ -2197,7 +2197,7 @@ impl crate::CreditsMenu {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn g_fx_function_handler_vfunc_1(&self, param_1: *mut u64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(51489, (*const Self, *mut u64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1, param_2, param_3) } }
+    pub unsafe fn g_fx_function_handler_vfunc_1(&self, param_1: *mut u64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(51489, (*const Self, *mut u64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("CreditsMenu:GFxFunctionHandler", 0x30)), param_1, param_2, param_3) } }
     /// `CreditsMenu::vdtor` (decompiler signature, tier low; ledger slot_propagation evidence, name medium; id 51493, rva 0x929d40).
     /// `CreditsMenu * vdtor(CreditsMenu * this, uint param_1, undefined8 param_2, undefined8 param_3)`
     ///
@@ -2950,21 +2950,21 @@ impl crate::FavoritesMenu {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_1(&self, param_1: *mut i64) -> u64 { unsafe { function!(51538, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn menu_event_handler_vfunc_1(&self, param_1: *mut i64) -> u64 { unsafe { function!(51538, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("FavoritesMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `FavoritesMenu::MenuEventHandler_vfunc_4` (decompiler signature, tier low; ledger rtti evidence, name high; id 51540, rva 0x92ce30).
     /// `undefined8 MenuEventHandler_vfunc_4(FavoritesMenu * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_4(&self, param_1: *mut i64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(51540, (*const Self, *mut i64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1, param_2, param_3) } }
+    pub unsafe fn menu_event_handler_vfunc_4(&self, param_1: *mut i64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(51540, (*const Self, *mut i64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("FavoritesMenu:MenuEventHandler", 0x30)), param_1, param_2, param_3) } }
     /// `FavoritesMenu::MenuEventHandler_vfunc_7` (decompiler signature, tier low; ledger rtti evidence, name high; id 51539, rva 0x92cda0).
     /// `char MenuEventHandler_vfunc_7(FavoritesMenu * this, longlong * param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_7(&self, param_1: *mut i64) -> c_char { unsafe { function!(51539, (*const Self, *mut i64) -> c_char)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn menu_event_handler_vfunc_7(&self, param_1: *mut i64) -> c_char { unsafe { function!(51539, (*const Self, *mut i64) -> c_char)(core::ptr::from_ref(self).byte_add(base_at!("FavoritesMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `FavoritesMenu::ctor` (decompiler signature, tier low; ledger layout_inference evidence, name medium; id 51533, rva 0x92c820).
     /// `undefined ctor(FavoritesMenu * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
     ///
@@ -6241,21 +6241,21 @@ impl crate::JournalMenu {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bst_event_sink_bs_system_event_vfunc_1(&self, param_1: i64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(53331, (*const Self, i64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(0x40), param_1, param_2, param_3) } }
+    pub unsafe fn bst_event_sink_bs_system_event_vfunc_1(&self, param_1: i64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(53331, (*const Self, i64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("JournalMenu:BSTEventSink<BSSystemEvent>", 0x40)), param_1, param_2, param_3) } }
     /// `JournalMenu::MenuEventHandler_vfunc_1` (decompiler signature, tier low; ledger rtti evidence, name high; id 53325, rva 0x9acd50).
     /// `undefined8 MenuEventHandler_vfunc_1(JournalMenu * this, longlong param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_1(&self, param_1: i64) -> u64 { unsafe { function!(53325, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn menu_event_handler_vfunc_1(&self, param_1: i64) -> u64 { unsafe { function!(53325, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("JournalMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `JournalMenu::MenuEventHandler_vfunc_5` (decompiler signature, tier low; ledger rtti evidence, name high; id 53326, rva 0x9acd90).
     /// `undefined8 MenuEventHandler_vfunc_5(JournalMenu * this, longlong param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_5(&self, param_1: i64) -> u64 { unsafe { function!(53326, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn menu_event_handler_vfunc_5(&self, param_1: i64) -> u64 { unsafe { function!(53326, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("JournalMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `JournalMenu::dtor` (decompiler signature, tier low; ledger layout_inference evidence, name high; id 53314, rva 0x9abcb0).
     /// `undefined dtor(JournalMenu * this, undefined8 param_1, ulonglong param_2, ulonglong param_3)`
     ///
@@ -6962,21 +6962,21 @@ impl crate::LoadWaitSpinner {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bst_event_sink_bgs_save_load_manager_event_vfunc_1(&self, param_1: *mut c_char) -> u64 { unsafe { function!(33995, (*const Self, *mut c_char) -> u64)(core::ptr::from_ref(self).byte_add(0x40), param_1) } }
+    pub unsafe fn bst_event_sink_bgs_save_load_manager_event_vfunc_1(&self, param_1: *mut c_char) -> u64 { unsafe { function!(33995, (*const Self, *mut c_char) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("LoadWaitSpinner:BSTEventSink<BGSSaveLoadManagerEvent>", 0x40)), param_1) } }
     /// `LoadWaitSpinner::BSTEventSink_BSGamerProfileEvent_vfunc_1` (decompiler signature, tier low; ledger rtti evidence, name high; id 33994, rva 0x5b9090).
     /// `undefined8 BSTEventSink_BSGamerProfileEvent_vfunc_1(LoadWaitSpinner * this, longlong param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bst_event_sink_bs_gamer_profile_event_vfunc_1(&self, param_1: i64) -> u64 { unsafe { function!(33994, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(0x38), param_1) } }
+    pub unsafe fn bst_event_sink_bs_gamer_profile_event_vfunc_1(&self, param_1: i64) -> u64 { unsafe { function!(33994, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("LoadWaitSpinner:BSTEventSink<BSGamerProfileEvent>", 0x38)), param_1) } }
     /// `LoadWaitSpinner::BSTEventSink_BSSystemEvent_vfunc_1` (decompiler signature, tier low; ledger rtti evidence, name high; id 33993, rva 0x5b9020).
     /// `undefined8 BSTEventSink_BSSystemEvent_vfunc_1(LoadWaitSpinner * this, longlong param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bst_event_sink_bs_system_event_vfunc_1(&self, param_1: i64) -> u64 { unsafe { function!(33993, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn bst_event_sink_bs_system_event_vfunc_1(&self, param_1: i64) -> u64 { unsafe { function!(33993, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("LoadWaitSpinner:BSTEventSink<BSSystemEvent>", 0x30)), param_1) } }
     /// `LoadWaitSpinner::ctor` (decompiler signature, tier low; ledger layout_inference evidence, name medium; id 33990, rva 0x5b8d40).
     /// `undefined ctor(LoadWaitSpinner * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
     ///
@@ -7047,35 +7047,35 @@ impl crate::LockpickingMenu {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_1(&self, param_1: *mut i64) -> u64 { unsafe { function!(524006, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn menu_event_handler_vfunc_1(&self, param_1: *mut i64) -> u64 { unsafe { function!(524006, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("LockpickingMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `LockpickingMenu::MenuEventHandler_vfunc_3` (decompiler signature, tier low; ledger rtti evidence, name high; id 524008, rva 0x94d980).
     /// `undefined8 MenuEventHandler_vfunc_3(LockpickingMenu * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_3(&self, param_1: i64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(524008, (*const Self, i64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1, param_2, param_3) } }
+    pub unsafe fn menu_event_handler_vfunc_3(&self, param_1: i64, param_2: u64, param_3: u64) -> u64 { unsafe { function!(524008, (*const Self, i64, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("LockpickingMenu:MenuEventHandler", 0x30)), param_1, param_2, param_3) } }
     /// `LockpickingMenu::MenuEventHandler_vfunc_5` (decompiler signature, tier low; ledger rtti evidence, name high; id 51954, rva 0x94d700).
     /// `undefined8 MenuEventHandler_vfunc_5(LockpickingMenu * this, longlong * param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_5(&self, param_1: *mut i64) -> u64 { unsafe { function!(51954, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn menu_event_handler_vfunc_5(&self, param_1: *mut i64) -> u64 { unsafe { function!(51954, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("LockpickingMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `LockpickingMenu::MenuEventHandler_vfunc_6` (decompiler signature, tier low; ledger rtti evidence, name high; id 51955, rva 0x94d7d0).
     /// `undefined8 MenuEventHandler_vfunc_6(LockpickingMenu * this, longlong * param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_6(&self, param_1: *mut i64) -> u64 { unsafe { function!(51955, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn menu_event_handler_vfunc_6(&self, param_1: *mut i64) -> u64 { unsafe { function!(51955, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("LockpickingMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `LockpickingMenu::MenuEventHandler_vfunc_7` (decompiler signature, tier low; ledger rtti evidence, name high; id 524007, rva 0x94d840).
     /// `undefined8 MenuEventHandler_vfunc_7(LockpickingMenu * this, longlong * param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_7(&self, param_1: *mut i64) -> u64 { unsafe { function!(524007, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn menu_event_handler_vfunc_7(&self, param_1: *mut i64) -> u64 { unsafe { function!(524007, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("LockpickingMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `LockpickingMenu::vdtor` (decompiler signature, tier low; ledger layout_inference evidence, name medium; id 51991, rva 0x950740).
     /// `LockpickingMenu * vdtor(LockpickingMenu * this, uint param_1, undefined8 param_2, undefined8 param_3)`
     ///
@@ -7340,7 +7340,7 @@ impl crate::Main {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bst_event_sink_bs_gamer_profile_event_vfunc_1(&self, param_1: *mut u16, param_2: u64, param_3: u64) -> u64 { unsafe { function!(36624, (*const Self, *mut u16, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(0x8), param_1, param_2, param_3) } }
+    pub unsafe fn bst_event_sink_bs_gamer_profile_event_vfunc_1(&self, param_1: *mut u16, param_2: u64, param_3: u64) -> u64 { unsafe { function!(36624, (*const Self, *mut u16, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("Main:BSTEventSink<BSGamerProfileEvent>", 0x8)), param_1, param_2, param_3) } }
     /// `Main::dtor` (decompiler signature, tier low; ledger layout_inference evidence, name high; id 36546, rva 0x652600).
     /// `undefined dtor(Main * this, undefined8 param_1, undefined8 param_2, ulonglong param_3)`
     ///
@@ -7384,14 +7384,14 @@ impl crate::MapMenu {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bst_event_sink_menu_open_close_event_vdtor(&self, param_1: u32, param_2: u64, param_3: u64) -> u64 { unsafe { function!(53129, (*const Self, u32, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1, param_2, param_3) } }
+    pub unsafe fn bst_event_sink_menu_open_close_event_vdtor(&self, param_1: u32, param_2: u64, param_3: u64) -> u64 { unsafe { function!(53129, (*const Self, u32, u64, u64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("MapMenu:BSTEventSink<MenuOpenCloseEvent>", 0x30)), param_1, param_2, param_3) } }
     /// `MapMenu::BSTEventSink_MenuOpenCloseEvent_vfunc_1` (decompiler signature, tier low; ledger rtti evidence, name high; id 53106, rva 0x99d000).
     /// `undefined8 BSTEventSink_MenuOpenCloseEvent_vfunc_1(MapMenu * this, longlong * param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bst_event_sink_menu_open_close_event_vfunc_1(&self, param_1: *mut i64) -> u64 { unsafe { function!(53106, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn bst_event_sink_menu_open_close_event_vfunc_1(&self, param_1: *mut i64) -> u64 { unsafe { function!(53106, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("MapMenu:BSTEventSink<MenuOpenCloseEvent>", 0x30)), param_1) } }
     /// `MapMenu::ctor` (decompiler signature, tier low; ledger layout_inference evidence, name high; id 53093, rva 0x99ac90).
     /// `MapMenu * ctor(MapMenu * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
     ///
@@ -7432,7 +7432,7 @@ impl crate::MapZoomHandler {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn can_process(&self, param_1: *mut i64) -> u64 { unsafe { virtual_function!(self, 1, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self), param_1) } }
+    pub unsafe fn can_process(&self, param_1: *mut i64) -> u64 { unsafe { virtual_function!(self, "MapZoomHandler", 0x0, 1, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self), param_1) } }
     /// `MapZoomHandler::Destroy`, vtable slot 0, through the object's vtable (decompiler signature, tier low; ledger semantic evidence, name high; id 53137, rva 0x99f9f0).
     /// `MapZoomHandler * Destroy(MapZoomHandler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
     ///
@@ -7726,21 +7726,21 @@ impl crate::MistMenu {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_5(&self, param_1: i64) -> u64 { unsafe { function!(52310, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(0x48), param_1) } }
+    pub unsafe fn menu_event_handler_vfunc_5(&self, param_1: i64) -> u64 { unsafe { function!(52310, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("MistMenu:MenuEventHandler", 0x48)), param_1) } }
     /// `MistMenu::MenuEventHandler_vfunc_6` (decompiler signature, tier low; ledger rtti evidence, name high; id 52311, rva 0x965340).
     /// `undefined1 MenuEventHandler_vfunc_6(MistMenu * this, longlong param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_6(&self, param_1: i64) -> u8 { unsafe { function!(52311, (*const Self, i64) -> u8)(core::ptr::from_ref(self).byte_add(0x48), param_1) } }
+    pub unsafe fn menu_event_handler_vfunc_6(&self, param_1: i64) -> u8 { unsafe { function!(52311, (*const Self, i64) -> u8)(core::ptr::from_ref(self).byte_add(base_at!("MistMenu:MenuEventHandler", 0x48)), param_1) } }
     /// `MistMenu::MenuEventHandler_vfunc_7` (decompiler signature, tier low; ledger rtti evidence, name high; id 52312, rva 0x965400).
     /// `undefined8 MenuEventHandler_vfunc_7(MistMenu * this, longlong param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_7(&self, param_1: i64) -> u64 { unsafe { function!(52312, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(0x48), param_1) } }
+    pub unsafe fn menu_event_handler_vfunc_7(&self, param_1: i64) -> u64 { unsafe { function!(52312, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("MistMenu:MenuEventHandler", 0x48)), param_1) } }
     /// `MistMenu::ctor` (decompiler signature, tier low; ledger layout_inference evidence, name high; id 52304, rva 0x9644d0).
     /// `MistMenu * ctor(MistMenu * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
     ///
@@ -7861,21 +7861,21 @@ impl crate::ModManagerMenu {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn g_fx_function_handler_vfunc_1(&self, param_1: *mut u64, param_2: u64, param_3: *mut c_char) -> u64 { unsafe { function!(33755, (*const Self, *mut u64, u64, *mut c_char) -> u64)(core::ptr::from_ref(self).byte_add(0x40), param_1, param_2, param_3) } }
+    pub unsafe fn g_fx_function_handler_vfunc_1(&self, param_1: *mut u64, param_2: u64, param_3: *mut c_char) -> u64 { unsafe { function!(33755, (*const Self, *mut u64, u64, *mut c_char) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("ModManagerMenu:GFxFunctionHandler", 0x40)), param_1, param_2, param_3) } }
     /// `ModManagerMenu::MenuEventHandler_vfunc_1` (decompiler signature, tier low; ledger rtti evidence, name high; id 33759, rva 0x5b1150).
     /// `undefined1 MenuEventHandler_vfunc_1(ModManagerMenu * this, longlong param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_1(&self, param_1: i64) -> u8 { unsafe { function!(33759, (*const Self, i64) -> u8)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn menu_event_handler_vfunc_1(&self, param_1: i64) -> u8 { unsafe { function!(33759, (*const Self, i64) -> u8)(core::ptr::from_ref(self).byte_add(base_at!("ModManagerMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `ModManagerMenu::MenuEventHandler_vfunc_5` (decompiler signature, tier low; ledger rtti evidence, name high; id 33760, rva 0x5b1170).
     /// `undefined8 MenuEventHandler_vfunc_5(ModManagerMenu * this, longlong param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn menu_event_handler_vfunc_5(&self, param_1: i64) -> u64 { unsafe { function!(33760, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn menu_event_handler_vfunc_5(&self, param_1: i64) -> u64 { unsafe { function!(33760, (*const Self, i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("ModManagerMenu:MenuEventHandler", 0x30)), param_1) } }
     /// `ModManagerMenu::vdtor` (decompiler signature, tier low; ledger slot_propagation evidence, name medium; id 33914, rva 0x5b7c80).
     /// `ModManagerMenu * vdtor(ModManagerMenu * this, ulonglong param_1, longlong * param_2, undefined8 param_3)`
     ///
@@ -9065,7 +9065,7 @@ impl crate::QueuedPlayer {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self, param_1: u64) -> u64 { unsafe { function!(13186, (*const Self, u64) -> u64)(core::ptr::from_ref(self).byte_add(0x38), param_1) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self, param_1: u64) -> u64 { unsafe { function!(13186, (*const Self, u64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("QueuedPlayer:BSResource::IEntryDB::PostFlushNotify", 0x38)), param_1) } }
     /// `QueuedPlayer::ctor` (decompiler signature, tier low; ledger layout_inference evidence, name high; id 13112, rva 0x199220).
     /// `QueuedPlayer * ctor(QueuedPlayer * this, undefined4 param_1)`
     ///
@@ -10547,7 +10547,7 @@ impl crate::TrainingMenu {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bst_event_sink_menu_open_close_event_vfunc_1(&self, param_1: *mut i64) -> u64 { unsafe { function!(52663, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(0x30), param_1) } }
+    pub unsafe fn bst_event_sink_menu_open_close_event_vfunc_1(&self, param_1: *mut i64) -> u64 { unsafe { function!(52663, (*const Self, *mut i64) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("TrainingMenu:BSTEventSink<MenuOpenCloseEvent>", 0x30)), param_1) } }
     /// `TrainingMenu::vdtor` (decompiler signature, tier low; ledger slot_propagation evidence, name medium; id 52675, rva 0x986290).
     /// `TrainingMenu * vdtor(TrainingMenu * this, uint param_1, undefined8 param_2, undefined8 param_3)`
     ///
@@ -12121,7 +12121,7 @@ impl crate::_anon_569CF5D7__QueuedMagicItem {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self, param_1: u32) -> u64 { unsafe { function!(11386, (*const Self, u32) -> u64)(core::ptr::from_ref(self).byte_add(0x38), param_1) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self, param_1: u32) -> u64 { unsafe { function!(11386, (*const Self, u32) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("_anon_569CF5D7::QueuedMagicItem:BSResource::IEntryDB::PostFlushNotify", 0x38)), param_1) } }
     /// `_anon_569CF5D7::QueuedMagicItem::vdtor` (decompiler signature, tier low; ledger layout_inference evidence, name medium; id 11385, rva 0x152830).
     /// `QueuedMagicItem * vdtor(QueuedMagicItem * this, uint param_1)`
     ///
@@ -13790,17 +13790,3 @@ pub unsafe fn accumulate_scope_stats_and_optionally_clear(param_1: i64, param_2:
 /// The decompiler's prototype: nothing checks the arguments or the result.
 #[inline]
 pub unsafe fn accumulate_shader_flag_bits_recursive(param_1: *mut i64, param_2: *mut u8) -> u64 { unsafe { function!(106482, (*mut i64, *mut u8) -> u64)(param_1, param_2) } }
-/// `AccumulateUserContentAndProcessRequest25` (decompiler signature, tier low; ledger decompiler evidence, name medium; id 441915, rva 0x5934c0).
-/// `undefined8 AccumulateUserContentAndProcessRequest25(longlong param_1, longlong * param_2, undefined8 param_3, undefined8 param_4)`
-///
-/// # Safety
-/// The decompiler's prototype: nothing checks the arguments or the result.
-#[inline]
-pub unsafe fn accumulate_user_content_and_process_request25(param_1: i64, param_2: *mut i64, param_3: u64, param_4: u64) -> u64 { unsafe { function!(441915, (i64, *mut i64, u64, u64) -> u64)(param_1, param_2, param_3, param_4) } }
-/// `AccumulateUserContentAndProcessRequest26` (decompiler signature, tier low; ledger decompiler evidence, name medium; id 441917, rva 0x593820).
-/// `undefined8 AccumulateUserContentAndProcessRequest26(longlong param_1, longlong * param_2)`
-///
-/// # Safety
-/// The decompiler's prototype: nothing checks the arguments or the result.
-#[inline]
-pub unsafe fn accumulate_user_content_and_process_request26(param_1: i64, param_2: *mut i64) -> u64 { unsafe { function!(441917, (i64, *mut i64) -> u64)(param_1, param_2) } }

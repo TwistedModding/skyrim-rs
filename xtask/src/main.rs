@@ -39,15 +39,15 @@ fn generate() -> ExitCode {
         println!("removed {}", path.display());
     }
     let mut unchanged = 0;
-    for (path, text) in &files {
+    for (path, bytes) in &files {
         let path = root.join(path);
-        if std::fs::read(&path).is_ok_and(|old| old == text.as_bytes()) {
+        if std::fs::read(&path).is_ok_and(|old| old == *bytes) {
             unchanged += 1;
             continue;
         }
         std::fs::create_dir_all(path.parent().unwrap()).unwrap();
-        std::fs::write(&path, text).unwrap();
-        println!("wrote {} ({} bytes)", path.display(), text.len());
+        std::fs::write(&path, bytes).unwrap();
+        println!("wrote {} ({} bytes)", path.display(), bytes.len());
     }
     println!("{unchanged} files unchanged");
     println!(

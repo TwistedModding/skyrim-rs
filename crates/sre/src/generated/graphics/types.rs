@@ -16,12 +16,14 @@ pub struct CameraMatrixEntry {
     pub camera: *mut crate::NiCamera,
     unknown_8: [u8; 8],
     /// +0x10 `undefined1`, semantic; camera world rotation rows (medium)
-    pub worldRotation: [u8; 48],
+    #[doc(hidden)]
+    pub __worldRotation: [u8; 48],
     /// +0x40 `undefined1`, semantic; view matrix without translation (rows right, up, forward); rendering is camera-relative, the eye is subtracted through g_CurrentCameraState's eye position (medium)
     #[doc(hidden)]
     pub __view: [u8; 64],
     /// +0x80 `undefined1`, semantic; projection (jittered when TAA is on and the entry's jitter flag is set) (high)
-    pub projection: [u8; 64],
+    #[doc(hidden)]
+    pub __projection: [u8; 64],
     /// +0xC0 `undefined1`, semantic; view * projection (jittered) (medium)
     pub viewProjection: [u8; 64],
     /// +0x100 `undefined1`, semantic; unjittered view-projection of the previous update (low)
@@ -32,10 +34,12 @@ pub struct CameraMatrixEntry {
     pub __viewProjectionUnjittered: [u8; 64],
     unknown_180: [u8; 64],
     /// +0x1C0 `undefined1`, semantic (high)
-    pub projectionUnjittered: [u8; 64],
+    #[doc(hidden)]
+    pub __projectionUnjittered: [u8; 64],
     unknown_200: [u8; 96],
     /// +0x260 `class:NiPoint3`, semantic; camera world translation at the update; +0x26c and +0x278 hold the two previous ones (medium); retyped float -> class:NiPoint3: UpdateCameraMatricesWithJitter 0x101e4e0 copies camera +0xa0..+0xa8
-    pub eyePosition: crate::NiPoint3,
+    #[doc(hidden)]
+    pub __eyePosition: [u8; 12],
     unknown_26C: [u8; 24],
     /// +0x284 `u8`, semantic; second lookup key: entry built with TAA jitter (high)
     pub jittered: u8,
@@ -45,14 +49,14 @@ pub struct CameraMatrixEntry {
 }
 const _: () = assert!(size_of::<CameraMatrixEntry>() == 0x290);
 const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, camera) == 0x0);
-const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, worldRotation) == 0x10);
+const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __worldRotation) == 0x10);
 const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __view) == 0x40);
-const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, projection) == 0x80);
+const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __projection) == 0x80);
 const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, viewProjection) == 0xC0);
 const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __previousViewProjection) == 0x100);
 const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __viewProjectionUnjittered) == 0x140);
-const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, projectionUnjittered) == 0x1C0);
-const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, eyePosition) == 0x260);
+const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __projectionUnjittered) == 0x1C0);
+const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __eyePosition) == 0x260);
 const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, jittered) == 0x284);
 
 /// `CurrentCameraState`: size 0x250 (exact).
@@ -63,20 +67,23 @@ pub struct CurrentCameraState {
     /// +0x0 `undefined1`, semantic; CameraMatrixEntry.worldRotation (high)
     pub worldRotation: [u8; 48],
     /// +0x30 `undefined1`, semantic; CameraMatrixEntry.view (high)
-    pub view: [u8; 64],
+    #[doc(hidden)]
+    pub __view: [u8; 64],
     /// +0x70 `undefined1`, semantic; CameraMatrixEntry.projection, the bound camera's projection (high)
-    pub projection: [u8; 64],
+    #[doc(hidden)]
+    pub __projection: [u8; 64],
     /// +0xB0 `undefined1`, semantic; CameraMatrixEntry.viewProjection (high)
-    pub viewProjection: [u8; 64],
-    pub unknown_F0: [u8; 352],
+    #[doc(hidden)]
+    pub __viewProjection: [u8; 64],
+    unknown_F0: [u8; 352],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<CurrentCameraState>() == 0x250);
 const _: () = assert!(core::mem::offset_of!(CurrentCameraState, worldRotation) == 0x0);
-const _: () = assert!(core::mem::offset_of!(CurrentCameraState, view) == 0x30);
-const _: () = assert!(core::mem::offset_of!(CurrentCameraState, projection) == 0x70);
-const _: () = assert!(core::mem::offset_of!(CurrentCameraState, viewProjection) == 0xB0);
+const _: () = assert!(core::mem::offset_of!(CurrentCameraState, __view) == 0x30);
+const _: () = assert!(core::mem::offset_of!(CurrentCameraState, __projection) == 0x70);
+const _: () = assert!(core::mem::offset_of!(CurrentCameraState, __viewProjection) == 0xB0);
 
 /// `ImageSpaceModifierInstanceForm`: size 0x50 (exact, medium); primary base `ImageSpaceModifierInstance`.
 /// Meaning: a running TESImageSpaceModifier on the instance list g_TES+0x108 (high, graphics pass).

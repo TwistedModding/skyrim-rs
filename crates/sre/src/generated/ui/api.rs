@@ -615,7 +615,7 @@ impl crate::ContainerMenu {
 impl crate::CursorMenu {
     /// The `MenuEventHandler` base at +0x30.
     #[inline]
-    pub fn as_menu_event_handler(&self) -> &crate::MenuEventHandler { unsafe { &*core::ptr::from_ref(self).byte_add(0x30).cast() } }
+    pub fn as_menu_event_handler(&self) -> &crate::MenuEventHandler { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("CursorMenu:MenuEventHandler", 0x30)).cast() } }
     /// `CursorMenu::Create`: menu creator registered under 'Cursor Menu' (ctor inlined except ContainerMenu)
     ///
     /// Semantic, ui pass, high; ledger semantic evidence, name high; id 51503, rva 0x92a300.
@@ -651,12 +651,20 @@ impl crate::CursorMenu {
     pub fn set_field_12(&mut self, value: u16) { unsafe { Self::__member_field_12(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_12_ptr(&self) -> *mut u16 { Self::__member_field_12(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_inputHandler(this: *const Self) -> *mut crate::MenuEventHandler { unsafe { member!(this, "CursorMenu.inputHandler", 0x30, crate::MenuEventHandler) } }
+    /// `CursorMenu::inputHandler`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn inputHandler(&self) -> &crate::MenuEventHandler { unsafe { &*Self::__member_inputHandler(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn inputHandler_ptr(&self) -> *mut crate::MenuEventHandler { Self::__member_inputHandler(core::ptr::from_ref(self)) }
 }
 
 impl crate::DialogueMenu {
     /// The `BSTEventSink<MenuOpenCloseEvent>` base at +0x30.
     #[inline]
-    pub fn as_bst_event_sink_menu_open_close_event(&self) -> &crate::BSTEventSink_MenuOpenCloseEvent { unsafe { &*core::ptr::from_ref(self).byte_add(0x30).cast() } }
+    pub fn as_bst_event_sink_menu_open_close_event(&self) -> &crate::BSTEventSink_MenuOpenCloseEvent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("DialogueMenu:BSTEventSink<MenuOpenCloseEvent>", 0x30)).cast() } }
     /// `DialogueMenu::Create`: menu creator registered under 'Dialogue Menu' (ctor inlined except ContainerMenu)
     ///
     /// Semantic, ui pass, high; ledger semantic evidence, name high; id 51520, rva 0x92bbe0.
@@ -683,6 +691,14 @@ impl crate::DialogueMenu {
     pub fn set_field_12(&mut self, value: u16) { unsafe { Self::__member_field_12(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_12_ptr(&self) -> *mut u16 { Self::__member_field_12(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_menuOpenCloseSink(this: *const Self) -> *mut crate::BSTEventSink_MenuOpenCloseEvent { unsafe { member!(this, "DialogueMenu.menuOpenCloseSink", 0x30, crate::BSTEventSink_MenuOpenCloseEvent) } }
+    /// `DialogueMenu::menuOpenCloseSink`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn menuOpenCloseSink(&self) -> &crate::BSTEventSink_MenuOpenCloseEvent { unsafe { &*Self::__member_menuOpenCloseSink(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn menuOpenCloseSink_ptr(&self) -> *mut crate::BSTEventSink_MenuOpenCloseEvent { Self::__member_menuOpenCloseSink(core::ptr::from_ref(self)) }
 }
 
 impl crate::GFxFunctionHandler {
@@ -1279,10 +1295,10 @@ impl crate::HUDData {
 impl crate::HUDMenu {
     /// The `BSTEventSink<BSRemoteGamepadEvent>` base at +0x38.
     #[inline]
-    pub fn as_bst_event_sink_bs_remote_gamepad_event(&self) -> &crate::BSTEventSink_BSRemoteGamepadEvent { unsafe { &*core::ptr::from_ref(self).byte_add(0x38).cast() } }
+    pub fn as_bst_event_sink_bs_remote_gamepad_event(&self) -> &crate::BSTEventSink_BSRemoteGamepadEvent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("HUDMenu:BSTEventSink<BSRemoteGamepadEvent>", 0x38)).cast() } }
     /// The `BSTEventSink<UserEventEnabledEvent>` base at +0x30.
     #[inline]
-    pub fn as_bst_event_sink_user_event_enabled_event(&self) -> &crate::BSTEventSink_UserEventEnabledEvent { unsafe { &*core::ptr::from_ref(self).byte_add(0x30).cast() } }
+    pub fn as_bst_event_sink_user_event_enabled_event(&self) -> &crate::BSTEventSink_UserEventEnabledEvent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("HUDMenu:BSTEventSink<UserEventEnabledEvent>", 0x30)).cast() } }
     /// `HUDMenu::Dtor`, vtable slot 0: deleting destructor
     ///
     /// Semantic, ui pass, high; called through the object's vtable.
@@ -1339,7 +1355,7 @@ impl crate::HUDMenu {
     ///
     /// Semantic field, ui pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn remote_gamepad_sink(&self) -> Option<&crate::BSTEventSink_BSRemoteGamepadEvent> { unsafe { { self.remoteGamepadSink }.as_ref() } }
+    pub fn remote_gamepad_sink(&self) -> Option<&crate::BSTEventSink_BSRemoteGamepadEvent> { unsafe { Self::__member_remoteGamepadSink(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
     /// `HUDMenu::shoutMeter` at +0x70: shout cooldown meter
     ///
     /// Semantic field, ui pass, high; `None` while the pointer is null.
@@ -1354,7 +1370,7 @@ impl crate::HUDMenu {
     ///
     /// Semantic field, ui pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn user_event_enabled_sink(&self) -> Option<&crate::BSTEventSink_UserEventEnabledEvent> { unsafe { { self.userEventEnabledSink }.as_ref() } }
+    pub fn user_event_enabled_sink(&self) -> Option<&crate::BSTEventSink_UserEventEnabledEvent> { unsafe { Self::__member_userEventEnabledSink(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
     #[doc(hidden)]
     #[inline]
     pub fn __member_field_11(this: *const Self) -> *mut u8 { unsafe { member!(this, "HUDMenu.field_11", 0x11, u8) } }
@@ -1375,6 +1391,26 @@ impl crate::HUDMenu {
     pub fn set_field_12(&mut self, value: u16) { unsafe { Self::__member_field_12(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_12_ptr(&self) -> *mut u16 { Self::__member_field_12(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_remoteGamepadSink(this: *const Self) -> *mut *mut crate::BSTEventSink_BSRemoteGamepadEvent { unsafe { member!(this, "HUDMenu.remoteGamepadSink", 0x38, *mut crate::BSTEventSink_BSRemoteGamepadEvent) } }
+    /// `HUDMenu::remoteGamepadSink`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn remoteGamepadSink(&self) -> *mut crate::BSTEventSink_BSRemoteGamepadEvent { unsafe { Self::__member_remoteGamepadSink(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_remoteGamepadSink(&mut self, value: *mut crate::BSTEventSink_BSRemoteGamepadEvent) { unsafe { Self::__member_remoteGamepadSink(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn remoteGamepadSink_ptr(&self) -> *mut *mut crate::BSTEventSink_BSRemoteGamepadEvent { Self::__member_remoteGamepadSink(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_userEventEnabledSink(this: *const Self) -> *mut *mut crate::BSTEventSink_UserEventEnabledEvent { unsafe { member!(this, "HUDMenu.userEventEnabledSink", 0x30, *mut crate::BSTEventSink_UserEventEnabledEvent) } }
+    /// `HUDMenu::userEventEnabledSink`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn userEventEnabledSink(&self) -> *mut crate::BSTEventSink_UserEventEnabledEvent { unsafe { Self::__member_userEventEnabledSink(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_userEventEnabledSink(&mut self, value: *mut crate::BSTEventSink_UserEventEnabledEvent) { unsafe { Self::__member_userEventEnabledSink(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn userEventEnabledSink_ptr(&self) -> *mut *mut crate::BSTEventSink_UserEventEnabledEvent { Self::__member_userEventEnabledSink(core::ptr::from_ref(self)) }
 }
 
 impl crate::HUDNotificationEntry {
@@ -1875,13 +1911,13 @@ impl crate::MagicMenu {
 impl crate::MainMenu {
     /// The `BSTEventSink<BSSaveDataEvent>` base at +0x38.
     #[inline]
-    pub fn as_bst_event_sink_bs_save_data_event(&self) -> &crate::BSTEventSink_BSSaveDataEvent { unsafe { &*core::ptr::from_ref(self).byte_add(0x38).cast() } }
+    pub fn as_bst_event_sink_bs_save_data_event(&self) -> &crate::BSTEventSink_BSSaveDataEvent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("MainMenu:BSTEventSink<BSSaveDataEvent>", 0x38)).cast() } }
     /// The `BSTEventSink<BSSystemEvent>` base at +0x30.
     #[inline]
-    pub fn as_bst_event_sink_bs_system_event(&self) -> &crate::BSTEventSink_BSSystemEvent { unsafe { &*core::ptr::from_ref(self).byte_add(0x30).cast() } }
+    pub fn as_bst_event_sink_bs_system_event(&self) -> &crate::BSTEventSink_BSSystemEvent { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("MainMenu:BSTEventSink<BSSystemEvent>", 0x30)).cast() } }
     /// The `GFxFunctionHandler` base at +0x40.
     #[inline]
-    pub fn as_g_fx_function_handler(&self) -> &crate::GFxFunctionHandler { unsafe { &*core::ptr::from_ref(self).byte_add(0x40).cast() } }
+    pub fn as_g_fx_function_handler(&self) -> &crate::GFxFunctionHandler { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("MainMenu:GFxFunctionHandler", 0x40)).cast() } }
     /// `MainMenu::Create`: menu creator registered under 'Main Menu' (ctor inlined except ContainerMenu)
     ///
     /// Semantic, ui pass, high; ledger semantic evidence, name high; id 52183, rva 0x95e790.
@@ -1924,6 +1960,16 @@ impl crate::MainMenu {
     pub fn set_field_52(&mut self, value: u16) { unsafe { Self::__member_field_52(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_52_ptr(&self) -> *mut u16 { Self::__member_field_52(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_6C(this: *const Self) -> *mut u32 { unsafe { member!(this, "MainMenu.field_6C", 0x6C, u32) } }
+    /// `MainMenu::field_6C`, at +0x6C on 1.7.104.
+    #[inline]
+    pub fn field_6C(&self) -> u32 { unsafe { Self::__member_field_6C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_6C(&mut self, value: u32) { unsafe { Self::__member_field_6C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_6C_ptr(&self) -> *mut u32 { Self::__member_field_6C(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_functionHandler(this: *const Self) -> *mut crate::GFxFunctionHandler { unsafe { member!(this, "MainMenu.functionHandler", 0x40, crate::GFxFunctionHandler) } }
@@ -2050,6 +2096,16 @@ impl crate::MenuControls {
     pub fn screenshot_handler(&self) -> Option<&crate::ScreenshotHandler> { unsafe { { self.screenshotHandler }.as_ref() } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_dispatching(this: *const Self) -> *mut u8 { unsafe { member!(this, "MenuControls.dispatching", 0x80, u8) } }
+    /// `MenuControls::dispatching`, at +0x80 on 1.7.104.
+    #[inline]
+    pub fn dispatching(&self) -> u8 { unsafe { Self::__member_dispatching(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_dispatching(&mut self, value: u8) { unsafe { Self::__member_dispatching(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn dispatching_ptr(&self) -> *mut u8 { Self::__member_dispatching(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_ignoreInput(this: *const Self) -> *mut u8 { unsafe { member!(this, "MenuControls.ignoreInput", 0x83, u8) } }
     /// `MenuControls::ignoreInput`, at +0x83 on 1.7.104.
     #[inline]
@@ -2058,6 +2114,16 @@ impl crate::MenuControls {
     pub fn set_ignoreInput(&mut self, value: u8) { unsafe { Self::__member_ignoreInput(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn ignoreInput_ptr(&self) -> *mut u8 { Self::__member_ignoreInput(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_menuHotkeysDisabled(this: *const Self) -> *mut u8 { unsafe { member!(this, "MenuControls.menuHotkeysDisabled", 0x81, u8) } }
+    /// `MenuControls::menuHotkeysDisabled`, at +0x81 on 1.7.104.
+    #[inline]
+    pub fn menuHotkeysDisabled(&self) -> u8 { unsafe { Self::__member_menuHotkeysDisabled(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_menuHotkeysDisabled(&mut self, value: u8) { unsafe { Self::__member_menuHotkeysDisabled(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn menuHotkeysDisabled_ptr(&self) -> *mut u8 { Self::__member_menuHotkeysDisabled(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_pendingHandlerChanges(this: *const Self) -> *mut crate::BSTArray { unsafe { member!(this, "MenuControls.pendingHandlerChanges", 0x30, crate::BSTArray) } }
@@ -2157,7 +2223,7 @@ impl crate::MenuOpenHandler {
     /// `bool (MenuOpenHandler* this, InputEvent* event)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
+    pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, "MenuOpenHandler", 0x0, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
     /// `MenuOpenHandler::OpenTweenMenu`: opens the TweenMenu (UIStrings+0xf0 'TweenMenu') and closes the FavoritesMenu (+0x158) unless VATS is active, the player is busy, the camera is in cameraStates[8] or the +0xe0/+0x48 check holds (save-on-pause option)
     ///
     /// Semantic, camera pass, high; ledger semantic evidence, name high; id 52714, rva 0x988600.
@@ -2258,6 +2324,16 @@ impl crate::MessageBoxData {
     pub fn buttons(&self) -> &crate::BSTArray { unsafe { &*Self::__member_buttons(core::ptr::from_ref(self)) } }
     #[inline]
     pub fn buttons_ptr(&self) -> *mut crate::BSTArray { Self::__member_buttons(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_depth(this: *const Self) -> *mut u32 { unsafe { member!(this, "MessageBoxData.depth", 0x48, u32) } }
+    /// `MessageBoxData::depth`, at +0x48 on 1.7.104.
+    #[inline]
+    pub fn depth(&self) -> u32 { unsafe { Self::__member_depth(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_depth(&mut self, value: u32) { unsafe { Self::__member_depth(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn depth_ptr(&self) -> *mut u32 { Self::__member_depth(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_isCancellable(this: *const Self) -> *mut u8 { unsafe { member!(this, "MessageBoxData.isCancellable", 0x4F, u8) } }

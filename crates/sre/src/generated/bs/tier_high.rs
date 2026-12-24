@@ -3813,7 +3813,7 @@ impl crate::BSModelDB__QueuedHandles {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(11370, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x38)) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(11370, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BSModelDB::QueuedHandles:BSResource::IEntryDB::PostFlushNotify", 0x38))) } }
     /// `BSModelDB::QueuedHandles::dtor` (decompiler signature, tier high; ledger layout_inference evidence, name high; id 75787, rva 0xfc9870).
     /// `undefined dtor(QueuedHandles * this)`
     ///
@@ -4634,7 +4634,7 @@ impl crate::BSQueuedResourceCollection_BSResource__EntryDB_BSFaceGenDB__TRI__DBT
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(26856, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x38)) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(26856, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BSQueuedResourceCollection<BSResource::EntryDB<BSFaceGenDB::TRI::DBTraits>,2>:BSResource::IEntryDB::PostFlushNotify", 0x38))) } }
 }
 
 impl crate::BSQueuedResourceCollection_BSResource__EntryDB_BSModelDB__DBTraits_1 {
@@ -4644,7 +4644,7 @@ impl crate::BSQueuedResourceCollection_BSResource__EntryDB_BSModelDB__DBTraits_1
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(16888, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x38)) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(16888, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BSQueuedResourceCollection<BSResource::EntryDB<BSModelDB::DBTraits>,1>:BSResource::IEntryDB::PostFlushNotify", 0x38))) } }
 }
 
 impl crate::BSQueuedResourceCollection_BSResource__EntryDB_BSModelDB__DBTraits_2 {
@@ -4654,7 +4654,7 @@ impl crate::BSQueuedResourceCollection_BSResource__EntryDB_BSModelDB__DBTraits_2
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(11366, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x38)) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(11366, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BSQueuedResourceCollection<BSResource::EntryDB<BSModelDB::DBTraits>,2>:BSResource::IEntryDB::PostFlushNotify", 0x38))) } }
 }
 
 impl crate::BSQueuedResourceCollection_BSResource__EntryDB_BSModelDB__DBTraits_42 {
@@ -4664,7 +4664,7 @@ impl crate::BSQueuedResourceCollection_BSResource__EntryDB_BSModelDB__DBTraits_4
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(13180, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x38)) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(13180, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BSQueuedResourceCollection<BSResource::EntryDB<BSModelDB::DBTraits>,42>:BSResource::IEntryDB::PostFlushNotify", 0x38))) } }
 }
 
 impl crate::BSQueuedResourceCollection_BSResource__EntryDB_BSTextureDB__DBTraits_2 {
@@ -4674,7 +4674,7 @@ impl crate::BSQueuedResourceCollection_BSResource__EntryDB_BSTextureDB__DBTraits
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(76057, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x38)) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(76057, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BSQueuedResourceCollection<BSResource::EntryDB<BSTextureDB::DBTraits>,2>:BSResource::IEntryDB::PostFlushNotify", 0x38))) } }
 }
 
 impl crate::BSQueuedResourceCollection_BSResource__EntryDB_BShkbHkxDB__DBTraits_2 {
@@ -4684,7 +4684,7 @@ impl crate::BSQueuedResourceCollection_BSResource__EntryDB_BShkbHkxDB__DBTraits_
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(63499, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x38)) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(63499, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BSQueuedResourceCollection<BSResource::EntryDB<BShkbHkxDB::DBTraits>,2>:BSResource::IEntryDB::PostFlushNotify", 0x38))) } }
 }
 
 impl crate::BSQueuedResourceCollectionBase {
@@ -4694,21 +4694,21 @@ impl crate::BSQueuedResourceCollectionBase {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(75771, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x38)) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(75771, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BSQueuedResourceCollectionBase:BSResource::IEntryDB::PostFlushNotify", 0x38))) } }
     /// `BSQueuedResourceCollectionBase::BSResource_IEntryDB_PostFlushNotify_vfunc_1` (decompiler signature, tier high; ledger rtti evidence, name medium; id 75766, rva 0xfc8540).
     /// `undefined1 BSResource_IEntryDB_PostFlushNotify_vfunc_1(BSQueuedResourceCollectionBase * this)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vfunc_1(&self) -> u8 { unsafe { function!(75766, (*const Self) -> u8)(core::ptr::from_ref(self).byte_add(0x38)) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vfunc_1(&self) -> u8 { unsafe { function!(75766, (*const Self) -> u8)(core::ptr::from_ref(self).byte_add(base_at!("BSQueuedResourceCollectionBase:BSResource::IEntryDB::PostFlushNotify", 0x38))) } }
     /// `BSQueuedResourceCollectionBase::BSResource_IEntryDB_PostFlushNotify_vfunc_2` (decompiler signature, tier high; ledger rtti evidence, name medium; id 75767, rva 0xfc8610).
     /// `undefined BSResource_IEntryDB_PostFlushNotify_vfunc_2(BSQueuedResourceCollectionBase * this)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vfunc_2(&self) -> u64 { unsafe { function!(75767, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x38)) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vfunc_2(&self) -> u64 { unsafe { function!(75767, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BSQueuedResourceCollectionBase:BSResource::IEntryDB::PostFlushNotify", 0x38))) } }
     /// `BSQueuedResourceCollectionBase::ctor` (decompiler signature, tier high; ledger layout_inference evidence, name high; id 75760, rva 0xfc8380).
     /// `BSQueuedResourceCollectionBase * ctor(BSQueuedResourceCollectionBase * this)`
     ///
@@ -5114,7 +5114,7 @@ impl crate::BSSceneGraph {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn get_far_distance(&self) -> f32 { unsafe { virtual_function!(self, 62, (*const Self) -> f32)(core::ptr::from_ref(self)) } }
+    pub unsafe fn get_far_distance(&self) -> f32 { unsafe { virtual_function!(self, "BSSceneGraph", 0x0, 62, (*const Self) -> f32)(core::ptr::from_ref(self)) } }
 }
 
 impl crate::BSShaderProperty__ForEachVisitor {
@@ -6768,7 +6768,7 @@ impl crate::BSTextureDB__QueuedHandles {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(524232, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(0x38)) } }
+    pub unsafe fn bs_resource_i_entry_db_post_flush_notify_vdtor(&self) -> u64 { unsafe { function!(524232, (*const Self) -> u64)(core::ptr::from_ref(self).byte_add(base_at!("BSTextureDB::QueuedHandles:BSResource::IEntryDB::PostFlushNotify", 0x38))) } }
     /// `BSTextureDB::QueuedHandles::ctor` (decompiler signature, tier high; ledger layout_inference evidence, name high; id 76035, rva 0xfd6790).
     /// `QueuedHandles * ctor(QueuedHandles * this)`
     ///

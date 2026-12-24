@@ -57,15 +57,15 @@ impl EventSink<InputEventList> for Keys {
             let stats = keys.entry(button.idCode).or_default();
             if button.is_pressed() {
                 stats.presses += 1;
-            } else if button.value == 0.0 {
+            } else if button.value() == 0.0 {
                 stats.releases += 1;
             } else {
                 stats.holds += 1;
-                if keyboard.is_some_and(|k| k.keyState.get(button.idCode as usize).is_some_and(|s| s & 0x80 != 0)) {
+                if keyboard.is_some_and(|k| k.keyState().get(button.idCode as usize).is_some_and(|s| s & 0x80 != 0)) {
                     stats.polled_down += 1;
                 }
             }
-            stats.max_held = stats.max_held.max(button.heldDownSecs);
+            stats.max_held = stats.max_held.max(button.heldDownSecs());
             let name = BSFixedString::view(&button.userEvent).to_string();
             if !stats.user_events.contains(&name) {
                 stats.user_events.push(name);

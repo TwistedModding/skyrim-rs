@@ -407,7 +407,8 @@ pub struct BSAudioManager {
     #[doc(hidden)]
     pub __threadId: [u8; 4],
     /// +0xF8 `ptr:BSAudioManagerThread`, semantic; the audio thread object (high)
-    pub thread: *mut crate::BSAudioManagerThread,
+    #[doc(hidden)]
+    pub __thread: [u8; 8],
     unknown_100: [u8; 4],
     /// +0x104 `undefined4`, semantic; settings uiAudioHWThread (medium)
     #[doc(hidden)]
@@ -422,7 +423,8 @@ pub struct BSAudioManager {
     /// +0x170 `float`, semantic; master volume (linear): fDefaultMasterVolume:Audio, then fAudioMasterVolume:AudioMenu (medium)
     pub masterVolume: f32,
     /// +0x174 `undefined4`, semantic; size threshold used by command 0x19 when deciding to queue an AudioLoadForPlaybackTask; ctor 0x40 (low)
-    pub asyncReadThreshold: u32,
+    #[doc(hidden)]
+    pub __asyncReadThreshold: [u8; 4],
     /// +0x178 `ptr`, semantic; callback bool(uint32 formId, BSISoundDescriptor** out), set to 0x559760 (FindFormByID then 0x559d00) (high)
     pub resolveDescriptorByFormId: [u8; 8],
     /// +0x180 `ptr`, semantic; callback bool(const char* editorId, BSISoundDescriptor** out), set to 0x559790 (editor-id map, then 0x559d00) (high)
@@ -446,12 +448,12 @@ const _: () = assert!(core::mem::offset_of!(BSAudioManager, __nodeOutputModels) 
 const _: () = assert!(core::mem::offset_of!(BSAudioManager, __cacheList) == 0xE8);
 const _: () = assert!(core::mem::offset_of!(BSAudioManager, __cacheCount) == 0xF0);
 const _: () = assert!(core::mem::offset_of!(BSAudioManager, __threadId) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(BSAudioManager, thread) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BSAudioManager, __thread) == 0xF8);
 const _: () = assert!(core::mem::offset_of!(BSAudioManager, __hwThread) == 0x104);
 const _: () = assert!(core::mem::offset_of!(BSAudioManager, __settings) == 0x108);
 const _: () = assert!(core::mem::offset_of!(BSAudioManager, __flags) == 0x16C);
 const _: () = assert!(core::mem::offset_of!(BSAudioManager, masterVolume) == 0x170);
-const _: () = assert!(core::mem::offset_of!(BSAudioManager, asyncReadThreshold) == 0x174);
+const _: () = assert!(core::mem::offset_of!(BSAudioManager, __asyncReadThreshold) == 0x174);
 const _: () = assert!(core::mem::offset_of!(BSAudioManager, resolveDescriptorByFormId) == 0x178);
 const _: () = assert!(core::mem::offset_of!(BSAudioManager, resolveDescriptorByEditorId) == 0x180);
 const _: () = assert!(core::mem::offset_of!(BSAudioManager, __callback3) == 0x188);
@@ -474,14 +476,18 @@ pub struct BSAudioManagerThread {
     pub threadId: u32,
     unknown_44: [u8; 4],
     /// +0x48 `undefined1`, base BSThread
-    pub field_48: u8,
+    #[doc(hidden)]
+    pub __field_48: [u8; 1],
     unknown_49: [u8; 7],
     /// +0x50 `ptr`, semantic; waited on at start and while parked (high)
-    pub resumeSemaphore: [u8; 8],
+    #[doc(hidden)]
+    pub __resumeSemaphore: [u8; 8],
     /// +0x58 `ptr`, semantic; released when the thread parks or exits (high)
-    pub ackSemaphore: [u8; 8],
+    #[doc(hidden)]
+    pub __ackSemaphore: [u8; 8],
     /// +0x60 `undefined1`, semantic; loop exit flag (high)
-    pub stopRequested: u8,
+    #[doc(hidden)]
+    pub __stopRequested: [u8; 1],
     /// +0x61 `undefined1`, semantic; set while parked by SetAudioMultithreading (command 0x27) (high)
     #[doc(hidden)]
     pub __parked: [u8; 1],
@@ -497,10 +503,10 @@ const _: () = assert!(core::mem::offset_of!(BSAudioManagerThread, __vftable) == 
 const _: () = assert!(core::mem::offset_of!(BSAudioManagerThread, field_30) == 0x30);
 const _: () = assert!(core::mem::offset_of!(BSAudioManagerThread, field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(BSAudioManagerThread, threadId) == 0x40);
-const _: () = assert!(core::mem::offset_of!(BSAudioManagerThread, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(BSAudioManagerThread, resumeSemaphore) == 0x50);
-const _: () = assert!(core::mem::offset_of!(BSAudioManagerThread, ackSemaphore) == 0x58);
-const _: () = assert!(core::mem::offset_of!(BSAudioManagerThread, stopRequested) == 0x60);
+const _: () = assert!(core::mem::offset_of!(BSAudioManagerThread, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(BSAudioManagerThread, __resumeSemaphore) == 0x50);
+const _: () = assert!(core::mem::offset_of!(BSAudioManagerThread, __ackSemaphore) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BSAudioManagerThread, __stopRequested) == 0x60);
 const _: () = assert!(core::mem::offset_of!(BSAudioManagerThread, __parked) == 0x61);
 const _: () = assert!(core::mem::offset_of!(BSAudioManagerThread, __sleepMs) == 0x64);
 

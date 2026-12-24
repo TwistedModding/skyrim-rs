@@ -59,10 +59,14 @@ pub fn commit_of(re_dir: &Path) -> String {
         .map_or_else(|| "unknown".to_owned(), |o| String::from_utf8_lossy(&o.stdout).trim().to_owned())
 }
 
-/// Generated files keyed by path relative to the workspace root; `commit` is recorded as the inputs' provenance.
-pub fn generate(re_dir: &Path, commit: &str) -> Result<(BTreeMap<String, String>, Stats), Box<dyn Error>> {
+/// Bytes keyed by path relative to the workspace root.
+pub type Files = BTreeMap<String, Vec<u8>>;
+
+/// The generated files; `commit` is recorded as the inputs' provenance.
+pub fn generate(re_dir: &Path, commit: &str) -> Result<(Files, Stats), Box<dyn Error>> {
     let inputs = inputs::read(re_dir)?;
-    let (runtimes, hashes) = versions::read(re_dir)?;
+    let (runtimes, mut hashes) = versions::read(re_dir)?;
+    let libraries = versions::libraries(re_dir, &runtimes, &mut hashes);
     let variance = versions::Variance::of(&inputs, &runtimes);
     let (modules, mut stats) = emit::all(&inputs, &variance, commit);
     let mut files: BTreeMap<String, String> =
@@ -78,6 +82,7 @@ pub fn generate(re_dir: &Path, commit: &str) -> Result<(BTreeMap<String, String>
     for (_, text) in files.iter_mut().filter(|(path, _)| Path::new(path).extension().is_some_and(|e| e == "rs")) {
         text.insert_str(0, NOTICE);
     }
+    let files = files.into_iter().map(|(path, text)| (path, text.into_bytes())).chain(libraries).collect();
     Ok((files, stats))
 }
 
@@ -130,9 +135,9 @@ mod tests {
         let lock = std::fs::read_to_string(root.join(LOCK)).unwrap_or_default();
         let commit = lock.lines().find_map(|l| l.strip_prefix("commit ")).map_or_else(|| commit_of(&re), str::to_owned);
         let (files, _) = generate(&re, &commit).unwrap();
-        for (path, text) in &files {
-            let on_disk = std::fs::read_to_string(root.join(path)).unwrap_or_default();
-            assert!(on_disk == *text, "{path} is stale; run `cargo xtask gen`");
+        for (path, bytes) in &files {
+            let on_disk = std::fs::read(root.join(path)).unwrap_or_default();
+            assert!(on_disk == *bytes, "{path} is stale; run `cargo xtask gen`");
         }
         for relative in generated_on_disk(&root) {
             assert!(files.contains_key(&relative), "{relative} is not generated any more; run `cargo xtask gen`");

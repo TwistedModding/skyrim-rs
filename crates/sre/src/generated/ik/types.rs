@@ -1130,10 +1130,12 @@ pub struct JobList {
     pub doneEvent: *mut c_void,
     unknown_B8: [u8; 12],
     /// +0xC4 `u32`, semantic; entryCount when the last signal marker was appended (high)
-    pub countAtLastSignal: u32,
+    #[doc(hidden)]
+    pub __countAtLastSignal: [u8; 4],
     unknown_C8: [u8; 8],
     /// +0xD0 `u32`, semantic; bit 1 = completed/waited, bit 2 = signal pending (a sync is only appended after a signal), bit 3 = end marker appended, bit 4 = copy counters (medium)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     unknown_D4: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -1149,8 +1151,8 @@ const _: () = assert!(core::mem::offset_of!(JobList, nextEntry) == 0x90);
 const _: () = assert!(core::mem::offset_of!(JobList, __activeExecutors) == 0x98);
 const _: () = assert!(core::mem::offset_of!(JobList, generation) == 0xA0);
 const _: () = assert!(core::mem::offset_of!(JobList, doneEvent) == 0xB0);
-const _: () = assert!(core::mem::offset_of!(JobList, countAtLastSignal) == 0xC4);
-const _: () = assert!(core::mem::offset_of!(JobList, flags) == 0xD0);
+const _: () = assert!(core::mem::offset_of!(JobList, __countAtLastSignal) == 0xC4);
+const _: () = assert!(core::mem::offset_of!(JobList, __flags) == 0xD0);
 
 /// `NiLookAtController`: size 0x58 (exact, high); primary base `NiTimeController`.
 /// Meaning: Gamebryo time controller that turns a node toward a target node (NIF data) (high, ik pass).

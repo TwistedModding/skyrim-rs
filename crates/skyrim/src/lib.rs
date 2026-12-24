@@ -151,6 +151,15 @@ pub(crate) unsafe fn engine_fn<F: Copy>(id: u64) -> F {
     unsafe { core::mem::transmute_copy::<usize, F>(&address) }
 }
 
+/// [`engine_fn`] for a function Skyrim VR lacks, `None` there. It is not in the manifest, which would refuse the DLL on VR.
+///
+/// # Safety
+/// As [`engine_fn`].
+#[cfg(any(feature = "forms", feature = "save"))]
+pub(crate) unsafe fn engine_fn_but_vr<F: Copy>(id: u64) -> Option<F> {
+    (!is_vr()).then(|| unsafe { engine_fn(id) })
+}
+
 /// The ledger's vtable for a live object from the vtable pointer in its first 8 bytes: the
 /// object's dynamic class, `None` when the pointer is not a vtable the ledger knows or the running
 /// game has no usable id for it.
@@ -214,6 +223,12 @@ impl Drop for RwGuard {
         let f: unsafe extern "C" fn(*const sre::BSReadWriteLock) = unsafe { engine_fn(id) };
         unsafe { f(self.lock) };
     }
+}
+
+/// Whether the game is Skyrim VR, where a few engine objects hold other things, not the same ones elsewhere.
+#[must_use]
+pub fn is_vr() -> bool {
+    versionlib::profile::current().is_ok_and(|p| skse::runtime::is_vr(p.runtime()))
 }
 
 /// The calling thread's id, as the engine's locks record their owner.

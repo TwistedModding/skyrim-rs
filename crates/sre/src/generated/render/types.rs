@@ -183,56 +183,77 @@ pub struct BSDynamicTriShape {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `float`, base BSGeometry
-    pub field_110: f32,
+    #[doc(hidden)]
+    pub __field_110: [u8; 4],
     /// +0x114 `float`, base BSGeometry
-    pub field_114: f32,
+    #[doc(hidden)]
+    pub __field_114: [u8; 4],
     /// +0x118 `float`, base BSGeometry
-    pub field_118: f32,
+    #[doc(hidden)]
+    pub __field_118: [u8; 4],
     /// +0x11C `undefined4`, base BSGeometry
-    pub field_11C: u32,
+    #[doc(hidden)]
+    pub __field_11C: [u8; 4],
     /// +0x120 `ptr:NiAlphaProperty`, base BSGeometry, semantic; alpha property; bit 0 of its +0x30 flags (blending) keeps a geometry out of the shadow passes (medium)
-    pub alphaProperty: *mut crate::NiAlphaProperty,
+    #[doc(hidden)]
+    pub __alphaProperty: [u8; 8],
     /// +0x128 `ptr:BSShaderProperty`, base BSGeometry, semantic; shader property that produces the geometry's render passes (medium)
-    pub shaderProperty: *mut crate::BSShaderProperty,
+    #[doc(hidden)]
+    pub __shaderProperty: [u8; 8],
     /// +0x130 `ptr:NiSkinInstance`, base BSGeometry, semantic; skin instance of a skinned geometry, null otherwise (high)
-    pub skinInstance: *mut crate::NiSkinInstance,
+    #[doc(hidden)]
+    pub __skinInstance: [u8; 8],
     /// +0x138 `undefined8`, base BSGeometry
-    pub field_138: u64,
+    #[doc(hidden)]
+    pub __field_138: [u8; 8],
     /// +0x140 `undefined8`, base BSGeometry
-    pub field_140: u64,
+    #[doc(hidden)]
+    pub __field_140: [u8; 8],
     /// +0x148 `u64`, base BSGeometry, semantic; vertex descriptor, the layout of NiSkinPartition::Partition.vertexDesc (VertexDescriptorNibble offsets, attribute bits in its flag rows) (high)
-    pub vertexDesc: u64,
+    #[doc(hidden)]
+    pub __vertexDesc: [u8; 8],
     /// +0x150 `undefined1`, base BSGeometry, semantic; geometry type byte (3 for BSTriShape) (high)
-    pub type_: u8,
+    #[doc(hidden)]
+    pub __type_: [u8; 1],
     unknown_151: [u8; 7],
     /// +0x158 `u16`, base BSTriShape, semantic; triangle count (high)
-    pub triangleCount: u16,
+    #[doc(hidden)]
+    pub __triangleCount: [u8; 2],
     /// +0x15A `u16`, base BSTriShape, semantic; vertex count (high)
-    pub vertexCount: u16,
+    #[doc(hidden)]
+    pub __vertexCount: [u8; 2],
     unknown_15C: [u8; 4],
     /// +0x160 `ptr`, semantic; the CPU copy of vertex stream 1 (float4 positions when the descriptor has bit 54; vertexCount of them), uploaded to the GPU by the render passes; read it under dynamicVerticesLock (high)
-    pub dynamicVertices: [u8; 8],
+    #[doc(hidden)]
+    pub __dynamicVertices: [u8; 8],
     /// +0x168 `u64`, semantic; recursive spin lock guarding dynamicVertices (owner thread +0x168, count +0x16c): read +0x160 between 0xefd6e0 (or 0xefd6b0) and the release 0xefd710; the render passes take it on the main thread, the face-morph jobs on job threads (high)
-    pub dynamicVerticesLock: u64,
+    #[doc(hidden)]
+    pub __dynamicVerticesLock: [u8; 8],
     /// +0x170 `u32`, semantic; byte size of the dynamic block (high)
-    pub dynamicVerticesSize: u32,
+    #[doc(hidden)]
+    pub __dynamicVerticesSize: [u8; 4],
     /// +0x174 `undefined4`, ctor store
-    pub field_174: u32,
+    #[doc(hidden)]
+    pub __field_174: [u8; 4],
     unknown_178: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -252,29 +273,29 @@ const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __local) == 0x48)
 const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, field_110) == 0x110);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, field_114) == 0x114);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, field_118) == 0x118);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, field_11C) == 0x11C);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, alphaProperty) == 0x120);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, shaderProperty) == 0x128);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, skinInstance) == 0x130);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, field_138) == 0x138);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, field_140) == 0x140);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, vertexDesc) == 0x148);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, type_) == 0x150);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, triangleCount) == 0x158);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, vertexCount) == 0x15A);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, dynamicVertices) == 0x160);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, dynamicVerticesLock) == 0x168);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, dynamicVerticesSize) == 0x170);
-const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, field_174) == 0x174);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __field_110) == 0x110);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __field_114) == 0x114);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __field_118) == 0x118);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __field_11C) == 0x11C);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __alphaProperty) == 0x120);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __shaderProperty) == 0x128);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __skinInstance) == 0x130);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __field_138) == 0x138);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __field_140) == 0x140);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __vertexDesc) == 0x148);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __type_) == 0x150);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __triangleCount) == 0x158);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __vertexCount) == 0x15A);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __dynamicVertices) == 0x160);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __dynamicVerticesLock) == 0x168);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __dynamicVerticesSize) == 0x170);
+const _: () = assert!(core::mem::offset_of!(BSDynamicTriShape, __field_174) == 0x174);
 
 /// `BSGeometry`: size 0x158 (exact, low); primary base `NiAVObject`.
 /// Meaning: renderable geometry: alpha and shader properties, skin instance, type (medium, render pass).
@@ -317,42 +338,57 @@ pub struct BSGeometry {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `float`, ctor store
-    pub field_110: f32,
+    #[doc(hidden)]
+    pub __field_110: [u8; 4],
     /// +0x114 `float`, ctor store
-    pub field_114: f32,
+    #[doc(hidden)]
+    pub __field_114: [u8; 4],
     /// +0x118 `float`, ctor store
-    pub field_118: f32,
+    #[doc(hidden)]
+    pub __field_118: [u8; 4],
     /// +0x11C `undefined4`, ctor store
-    pub field_11C: u32,
+    #[doc(hidden)]
+    pub __field_11C: [u8; 4],
     /// +0x120 `ptr:NiAlphaProperty`, semantic; alpha property; bit 0 of its +0x30 flags (blending) keeps a geometry out of the shadow passes (medium)
-    pub alphaProperty: *mut crate::NiAlphaProperty,
+    #[doc(hidden)]
+    pub __alphaProperty: [u8; 8],
     /// +0x128 `ptr:BSShaderProperty`, semantic; shader property that produces the geometry's render passes (medium)
-    pub shaderProperty: *mut crate::BSShaderProperty,
+    #[doc(hidden)]
+    pub __shaderProperty: [u8; 8],
     /// +0x130 `ptr:NiSkinInstance`, ctor store, semantic, runtime; skin instance of a skinned geometry, null otherwise (high)
-    pub skinInstance: *mut crate::NiSkinInstance,
+    #[doc(hidden)]
+    pub __skinInstance: [u8; 8],
     /// +0x138 `undefined8`, ctor store
-    pub field_138: u64,
+    #[doc(hidden)]
+    pub __field_138: [u8; 8],
     /// +0x140 `undefined8`, ctor store
-    pub field_140: u64,
+    #[doc(hidden)]
+    pub __field_140: [u8; 8],
     /// +0x148 `u64`, semantic; vertex descriptor, the layout of NiSkinPartition::Partition.vertexDesc (VertexDescriptorNibble offsets, attribute bits in its flag rows) (high)
-    pub vertexDesc: u64,
+    #[doc(hidden)]
+    pub __vertexDesc: [u8; 8],
     /// +0x150 `undefined1`, ctor store, semantic, runtime; geometry type byte (3 for BSTriShape) (high)
-    pub type_: u8,
+    #[doc(hidden)]
+    pub __type_: [u8; 1],
     unknown_151: [u8; 7],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -372,23 +408,23 @@ const _: () = assert!(core::mem::offset_of!(BSGeometry, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BSGeometry, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(BSGeometry, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(BSGeometry, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(BSGeometry, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(BSGeometry, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, field_110) == 0x110);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, field_114) == 0x114);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, field_118) == 0x118);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, field_11C) == 0x11C);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, alphaProperty) == 0x120);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, shaderProperty) == 0x128);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, skinInstance) == 0x130);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, field_138) == 0x138);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, field_140) == 0x140);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, vertexDesc) == 0x148);
-const _: () = assert!(core::mem::offset_of!(BSGeometry, type_) == 0x150);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __field_110) == 0x110);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __field_114) == 0x114);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __field_118) == 0x118);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __field_11C) == 0x11C);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __alphaProperty) == 0x120);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __shaderProperty) == 0x128);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __skinInstance) == 0x130);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __field_138) == 0x138);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __field_140) == 0x140);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __vertexDesc) == 0x148);
+const _: () = assert!(core::mem::offset_of!(BSGeometry, __type_) == 0x150);
 
 /// `BSLight`: size 0x140 (exact, high); primary base `NiRefObject`.
 /// Meaning: the renderer's wrapper around a NiLight: position, portal graph and per-light lists; base of the shadow lights (high, render pass).
@@ -686,35 +722,45 @@ pub struct BSShaderAccumulator {
     pub field_BA: u8,
     unknown_BB: [u8; 21],
     /// +0xD0 `undefined1`, semantic; BSMap<BSFadeNode const*, unsigned int> (the vtables written by the ctor name the type) (high)
-    pub fadeNodeMap: [u8; 48],
+    #[doc(hidden)]
+    pub __fadeNodeMap: [u8; 48],
     unknown_100: [u8; 8],
     /// +0x108 `undefined8`, ctor store
-    pub field_108: u64,
+    #[doc(hidden)]
+    pub __field_108: [u8; 8],
     /// +0x110 `undefined4`, ctor store
-    pub field_110: u32,
+    #[doc(hidden)]
+    pub __field_110: [u8; 4],
     /// +0x114 `undefined1`, ctor store
-    pub field_114: u8,
+    #[doc(hidden)]
+    pub __field_114: [u8; 1],
     unknown_115: [u8; 3],
     /// +0x118 `class:NiColorA`, semantic; four floats, ctor 0.3,0.3,0.3,1.0; BSCubeMapCamera copies its own +0x1b8 here (low); retyped undefined1 -> class:NiColorA: ctor 0x151dea0 0.3, 0.3, 0.3, 1.0 (RGBA); BSCubeMapCamera copies its +0x1b8 (MOVUPS 16 bytes at 0x1559ffa)
-    pub clearColor: crate::NiColorA,
+    #[doc(hidden)]
+    pub __clearColor: [u8; 16],
     /// +0x128 `undefined1`, semantic; with +0x129 enables the techniques 0x5c000058..0x5c00005b and excludes water properties from registration (low)
-    pub field_128: u8,
+    #[doc(hidden)]
+    pub __field_128: [u8; 1],
     /// +0x129 `undefined1`, semantic; see +0x128; mode 0x18 registers only when set (low)
     #[doc(hidden)]
     pub __field_129: [u8; 1],
     /// +0x12A `undefined1`, ctor store
-    pub field_12A: u8,
+    #[doc(hidden)]
+    pub __field_12A: [u8; 1],
     unknown_12B: [u8; 1],
     /// +0x12C `u8`, semantic; RegisterDepthGeometry lets decal-flagged geometry (0xc000000) through (high)
-    pub acceptDecalsInDepth: u8,
+    #[doc(hidden)]
+    pub __acceptDecalsInDepth: [u8; 1],
     /// +0x12D `u8`, semantic; with +0x12c clear: decals pass only with property bits 32 and 18 and a blended NiAlphaProperty (high)
     #[doc(hidden)]
     pub __acceptAlphaDecalsInDepth: [u8; 1],
     /// +0x12E `undefined1`, semantic; set on the accumulators of the sun's maps; BSLightingShaderProperty slot 43 adds the pre-pass in mode 0xe only for them (medium)
-    pub isCascadeAccumulator: u8,
+    #[doc(hidden)]
+    pub __isCascadeAccumulator: [u8; 1],
     unknown_12F: [u8; 1],
     /// +0x130 `ptr:BSBatchRenderer`, semantic; batch renderer the passes are sorted into (high)
-    pub batchRenderer: *mut crate::BSBatchRenderer,
+    #[doc(hidden)]
+    pub __batchRenderer: [u8; 8],
     /// +0x138 `undefined4`, semantic; iteration state of RenderBatches: technique being drawn (medium)
     #[doc(hidden)]
     pub __currentTechnique: [u8; 4],
@@ -729,21 +775,27 @@ pub struct BSShaderAccumulator {
     #[doc(hidden)]
     pub __shadowSceneNode: [u8; 8],
     /// +0x150 `undefined4`, semantic; mode handed to the property's pass builders (0xc-0xf for depth and shadow maps; values in pass 6's AccumulatorRenderMode) (high)
-    pub renderMode: u32,
+    #[doc(hidden)]
+    pub __renderMode: [u8; 4],
     unknown_154: [u8; 4],
     /// +0x158 `undefined8`, ctor store
-    pub field_158: u64,
+    #[doc(hidden)]
+    pub __field_158: [u8; 8],
     /// +0x160 `undefined4`, semantic; map index + 1 of the shadow map this accumulator draws (high)
-    pub shadowMapIndex: u32,
+    #[doc(hidden)]
+    pub __shadowMapIndex: [u8; 4],
     /// +0x164 `undefined4`, semantic; bit ORed into the property's shadow-map receiver mask (property+0x70 object +0x1c) when shadowMapIndex != 0; index 0xffff clears that mask (medium)
     #[doc(hidden)]
     pub __shadowMapMask: [u8; 4],
     /// +0x168 `u32`, semantic; cascade number of a sun map accumulator (high)
-    pub cascadeIndex: u32,
+    #[doc(hidden)]
+    pub __cascadeIndex: [u8; 4],
     /// +0x16C `class:NiPoint3`, semantic; camera world position (vec3) (high); retyped float -> class:NiPoint3: RenderWorld 0x656d10 copies camera +0xa0..+0xa8; ctor 0x151dea0 seeds it from the zero point ID_410468..ID_410470
-    pub eyePosition: crate::NiPoint3,
+    #[doc(hidden)]
+    pub __eyePosition: [u8; 12],
     /// +0x178 `undefined1`, semantic; set to 1 on the main colour and first-person accumulators (low)
-    pub field_178: u8,
+    #[doc(hidden)]
+    pub __field_178: [u8; 1],
     unknown_179: [u8; 7],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -779,29 +831,29 @@ const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __field_B0) == 
 const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __field_B4) == 0xB4);
 const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, field_B8) == 0xB8);
 const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, field_BA) == 0xBA);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, fadeNodeMap) == 0xD0);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, field_108) == 0x108);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, field_110) == 0x110);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, field_114) == 0x114);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, clearColor) == 0x118);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, field_128) == 0x128);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __fadeNodeMap) == 0xD0);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __field_108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __field_110) == 0x110);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __field_114) == 0x114);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __clearColor) == 0x118);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __field_128) == 0x128);
 const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __field_129) == 0x129);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, field_12A) == 0x12A);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, acceptDecalsInDepth) == 0x12C);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __field_12A) == 0x12A);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __acceptDecalsInDepth) == 0x12C);
 const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __acceptAlphaDecalsInDepth) == 0x12D);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, isCascadeAccumulator) == 0x12E);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, batchRenderer) == 0x130);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __isCascadeAccumulator) == 0x12E);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __batchRenderer) == 0x130);
 const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __currentTechnique) == 0x138);
 const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __currentBucket) == 0x13C);
 const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __hasMoreBatches) == 0x140);
 const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __shadowSceneNode) == 0x148);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, renderMode) == 0x150);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, field_158) == 0x158);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, shadowMapIndex) == 0x160);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __renderMode) == 0x150);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __field_158) == 0x158);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __shadowMapIndex) == 0x160);
 const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __shadowMapMask) == 0x164);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, cascadeIndex) == 0x168);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, eyePosition) == 0x16C);
-const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, field_178) == 0x178);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __cascadeIndex) == 0x168);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __eyePosition) == 0x16C);
+const _: () = assert!(core::mem::offset_of!(BSShaderAccumulator, __field_178) == 0x178);
 
 /// `BSShaderProperty`: size 0x88 (exact, low); primary base `NiShadeProperty`.
 /// Meaning: material state of a geometry and the source of its render passes (medium, render pass).
@@ -945,7 +997,8 @@ pub struct BSShadowDirectionalLight {
     #[doc(hidden)]
     pub __focusShadowMaps: [u8; 960],
     /// +0x520 `undefined4`, base BSShadowLight, semantic; index of the light among the shadow lights processed this frame (0xff when unused) (medium)
-    pub frameIndex: u32,
+    #[doc(hidden)]
+    pub __frameIndex: [u8; 4],
     unknown_524: [u8; 4],
     /// +0x528 `class:BSTArray`, base BSShadowLight, semantic; objects inside the light's sphere/portal set, collected by UpdateLight, culled as casters by the map cull and released after the draw (medium)
     #[doc(hidden)]
@@ -955,33 +1008,42 @@ pub struct BSShadowDirectionalLight {
     pub __casterCandidateCount: [u8; 4],
     unknown_53C: [u8; 4],
     /// +0x540 `float`, base BSShadowLight, semantic; shadow depth bias scale (fShadowBiasScale; the sun uses 60) (high)
-    pub biasScale: f32,
+    #[doc(hidden)]
+    pub __biasScale: [u8; 4],
     /// +0x544 `u32`, base BSShadowLight, semantic; pixel rect of the light sphere on screen: left +0x544, right +0x548, top +0x54c, bottom +0x550 (medium)
-    pub screenRect: [u8; 16],
+    #[doc(hidden)]
+    pub __screenRect: [u8; 16],
     /// +0x554 `u32`, base BSShadowLight, semantic; index into g_ShadowSceneNode[] whose root a light without candidates culls (medium)
     #[doc(hidden)]
     pub __sceneIndex: [u8; 4],
     /// +0x558 `undefined1`, base BSShadowLight, semantic; whether this frame renders the focus shadow maps (high)
-    pub focusShadowsActive: u8,
+    #[doc(hidden)]
+    pub __focusShadowsActive: [u8; 1],
     unknown_559: [u8; 7],
     /// +0x560 `class:NiPoint3`, ctor store (widths [4, 8]), semantic, runtime; unit direction of the sunlight used for the cascades this frame (high); retyped undefined1 -> class:NiPoint3: BlendDirection 0x1581730 reads/writes +0x560/+0x564/+0x568 as a direction (dot with the new one, copy)
-    pub lightDirection: crate::NiPoint3,
+    #[doc(hidden)]
+    pub __lightDirection: [u8; 12],
     /// +0x56C `class:NiPoint3`, semantic; direction the blend starts from (high); retyped float -> class:NiPoint3: BlendDirection 0x1581730 copies +0x560..+0x568 to +0x56c..+0x574
     #[doc(hidden)]
     pub __previousLightDirection: [u8; 12],
     /// +0x578 `ptr:NiCamera`, ctor store, semantic, runtime; camera looking along the sun used by the geometry list cull (0x157ed80) (high)
-    pub lightCamera: *mut crate::NiCamera,
+    #[doc(hidden)]
+    pub __lightCamera: [u8; 8],
     /// +0x580 `class:BSTArray`, semantic, runtime; one BSGeometryListCullingProcess per culling job (6 on the test machine) (high)
-    pub geometryListCullers: crate::BSTArray,
+    #[doc(hidden)]
+    pub __geometryListCullers: [u8; 24],
     /// +0x598 `float`, semantic, runtime; start distance of cascade i (view depth), i < 3 (high)
-    pub cascadeNear: [u8; 12],
+    #[doc(hidden)]
+    pub __cascadeNear: [u8; 12],
     /// +0x5A4 `float`, semantic, runtime; end distance of cascade i (high)
-    pub cascadeFar: [u8; 12],
+    #[doc(hidden)]
+    pub __cascadeFar: [u8; 12],
     /// +0x5B0 `float`, semantic; 0..1 progress of the direction change (high)
     #[doc(hidden)]
     pub __directionBlend: [u8; 4],
     /// +0x5B4 `u32`, semantic; 1 when the frame camera moved more than 0.01 since its previous world position (+0xd4) (high)
-    pub cameraJumped: u32,
+    #[doc(hidden)]
+    pub __cameraJumped: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -1008,21 +1070,21 @@ const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, field_138)
 const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, shadowMapCount) == 0x140);
 const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, shadowMaps) == 0x148);
 const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __focusShadowMaps) == 0x160);
-const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, frameIndex) == 0x520);
+const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __frameIndex) == 0x520);
 const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __casterCandidates) == 0x528);
 const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __casterCandidateCount) == 0x538);
-const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, biasScale) == 0x540);
-const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, screenRect) == 0x544);
+const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __biasScale) == 0x540);
+const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __screenRect) == 0x544);
 const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __sceneIndex) == 0x554);
-const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, focusShadowsActive) == 0x558);
-const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, lightDirection) == 0x560);
+const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __focusShadowsActive) == 0x558);
+const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __lightDirection) == 0x560);
 const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __previousLightDirection) == 0x56C);
-const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, lightCamera) == 0x578);
-const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, geometryListCullers) == 0x580);
-const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, cascadeNear) == 0x598);
-const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, cascadeFar) == 0x5A4);
+const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __lightCamera) == 0x578);
+const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __geometryListCullers) == 0x580);
+const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __cascadeNear) == 0x598);
+const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __cascadeFar) == 0x5A4);
 const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __directionBlend) == 0x5B0);
-const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, cameraJumped) == 0x5B4);
+const _: () = assert!(core::mem::offset_of!(BSShadowDirectionalLight, __cameraJumped) == 0x5B4);
 
 /// `BSShadowFrustumLight`: size 0x578 (exact, medium); primary base `BSShadowLight`.
 /// Meaning: a spot shadow light: one perspective shadow map (medium, render pass).
@@ -1093,7 +1155,8 @@ pub struct BSShadowFrustumLight {
     #[doc(hidden)]
     pub __focusShadowMaps: [u8; 960],
     /// +0x520 `undefined4`, base BSShadowLight, semantic; index of the light among the shadow lights processed this frame (0xff when unused) (medium)
-    pub frameIndex: u32,
+    #[doc(hidden)]
+    pub __frameIndex: [u8; 4],
     unknown_524: [u8; 4],
     /// +0x528 `class:BSTArray`, base BSShadowLight, semantic; objects inside the light's sphere/portal set, collected by UpdateLight, culled as casters by the map cull and released after the draw (medium)
     #[doc(hidden)]
@@ -1103,14 +1166,17 @@ pub struct BSShadowFrustumLight {
     pub __casterCandidateCount: [u8; 4],
     unknown_53C: [u8; 4],
     /// +0x540 `float`, base BSShadowLight, semantic; shadow depth bias scale (fShadowBiasScale; the sun uses 60) (high)
-    pub biasScale: f32,
+    #[doc(hidden)]
+    pub __biasScale: [u8; 4],
     /// +0x544 `u32`, base BSShadowLight, semantic; pixel rect of the light sphere on screen: left +0x544, right +0x548, top +0x54c, bottom +0x550 (medium)
-    pub screenRect: [u8; 16],
+    #[doc(hidden)]
+    pub __screenRect: [u8; 16],
     /// +0x554 `u32`, base BSShadowLight, semantic; index into g_ShadowSceneNode[] whose root a light without candidates culls (medium)
     #[doc(hidden)]
     pub __sceneIndex: [u8; 4],
     /// +0x558 `undefined1`, base BSShadowLight, semantic; whether this frame renders the focus shadow maps (high)
-    pub focusShadowsActive: u8,
+    #[doc(hidden)]
+    pub __focusShadowsActive: [u8; 1],
     unknown_559: [u8; 7],
     /// +0x560 `float`, semantic; tan(clamp(fov/2, 1 deg, 160 deg)); the map frustum's right and -left (high)
     #[doc(hidden)]
@@ -1119,11 +1185,14 @@ pub struct BSShadowFrustumLight {
     #[doc(hidden)]
     pub __tanHalfFovY: [u8; 4],
     /// +0x568 `float`, semantic; per-light float from the light parameters (+0xc), at least 1.0; the shadow-mask technique of BSUtilityShader (technique bit 0x400000) uploads it where omni lights upload the NiLight radius (low)
-    pub maskParam: f32,
+    #[doc(hidden)]
+    pub __maskParam: [u8; 4],
     /// +0x56C `float`, semantic; near plane of the map camera (light parameters +0x10) (high)
-    pub nearDistance: f32,
+    #[doc(hidden)]
+    pub __nearDistance: [u8; 4],
     /// +0x570 `float`, semantic; far plane override; <= 0 uses the NiLight radius (+0x128) (high)
-    pub farDistance: f32,
+    #[doc(hidden)]
+    pub __farDistance: [u8; 4],
     unknown_574: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -1151,18 +1220,18 @@ const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, field_138) == 
 const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, shadowMapCount) == 0x140);
 const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, shadowMaps) == 0x148);
 const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, __focusShadowMaps) == 0x160);
-const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, frameIndex) == 0x520);
+const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, __frameIndex) == 0x520);
 const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, __casterCandidates) == 0x528);
 const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, __casterCandidateCount) == 0x538);
-const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, biasScale) == 0x540);
-const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, screenRect) == 0x544);
+const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, __biasScale) == 0x540);
+const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, __screenRect) == 0x544);
 const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, __sceneIndex) == 0x554);
-const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, focusShadowsActive) == 0x558);
+const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, __focusShadowsActive) == 0x558);
 const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, __tanHalfFovX) == 0x560);
 const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, __tanHalfFovY) == 0x564);
-const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, maskParam) == 0x568);
-const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, nearDistance) == 0x56C);
-const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, farDistance) == 0x570);
+const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, __maskParam) == 0x568);
+const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, __nearDistance) == 0x56C);
+const _: () = assert!(core::mem::offset_of!(BSShadowFrustumLight, __farDistance) == 0x570);
 
 /// `BSShadowLight`: size 0x560 (exact, medium); primary base `BSLight`.
 /// Meaning: a light that renders shadow maps: an array of shadow map records (one per cascade or hemisphere) plus four focus-shadow records (high, render pass).
@@ -1232,7 +1301,8 @@ pub struct BSShadowLight {
     /// +0x160 `undefined1`, semantic; ShadowMapData[4]: the actor-focused shadow maps (iNumFocusShadow), cameras aimed at the actors the frame selected (high)
     pub focusShadowMaps: [u8; 960],
     /// +0x520 `undefined4`, semantic; index of the light among the shadow lights processed this frame (0xff when unused) (medium)
-    pub frameIndex: u32,
+    #[doc(hidden)]
+    pub __frameIndex: [u8; 4],
     unknown_524: [u8; 4],
     /// +0x528 `class:BSTArray`, semantic; objects inside the light's sphere/portal set, collected by UpdateLight, culled as casters by the map cull and released after the draw (medium)
     #[doc(hidden)]
@@ -1242,14 +1312,17 @@ pub struct BSShadowLight {
     pub __casterCandidateCount: [u8; 4],
     unknown_53C: [u8; 4],
     /// +0x540 `float`, ctor store, semantic, runtime; shadow depth bias scale (fShadowBiasScale; the sun uses 60) (high)
-    pub biasScale: f32,
+    #[doc(hidden)]
+    pub __biasScale: [u8; 4],
     /// +0x544 `u32`, semantic; pixel rect of the light sphere on screen: left +0x544, right +0x548, top +0x54c, bottom +0x550 (medium)
-    pub screenRect: [u8; 16],
+    #[doc(hidden)]
+    pub __screenRect: [u8; 16],
     /// +0x554 `u32`, semantic; index into g_ShadowSceneNode[] whose root a light without candidates culls (medium)
     #[doc(hidden)]
     pub __sceneIndex: [u8; 4],
     /// +0x558 `undefined1`, ctor store, semantic, runtime; whether this frame renders the focus shadow maps (high)
-    pub focusShadowsActive: u8,
+    #[doc(hidden)]
+    pub __focusShadowsActive: [u8; 1],
     unknown_559: [u8; 7],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -1277,13 +1350,13 @@ const _: () = assert!(core::mem::offset_of!(BSShadowLight, field_138) == 0x138);
 const _: () = assert!(core::mem::offset_of!(BSShadowLight, shadowMapCount) == 0x140);
 const _: () = assert!(core::mem::offset_of!(BSShadowLight, shadowMaps) == 0x148);
 const _: () = assert!(core::mem::offset_of!(BSShadowLight, focusShadowMaps) == 0x160);
-const _: () = assert!(core::mem::offset_of!(BSShadowLight, frameIndex) == 0x520);
+const _: () = assert!(core::mem::offset_of!(BSShadowLight, __frameIndex) == 0x520);
 const _: () = assert!(core::mem::offset_of!(BSShadowLight, __casterCandidates) == 0x528);
 const _: () = assert!(core::mem::offset_of!(BSShadowLight, __casterCandidateCount) == 0x538);
-const _: () = assert!(core::mem::offset_of!(BSShadowLight, biasScale) == 0x540);
-const _: () = assert!(core::mem::offset_of!(BSShadowLight, screenRect) == 0x544);
+const _: () = assert!(core::mem::offset_of!(BSShadowLight, __biasScale) == 0x540);
+const _: () = assert!(core::mem::offset_of!(BSShadowLight, __screenRect) == 0x544);
 const _: () = assert!(core::mem::offset_of!(BSShadowLight, __sceneIndex) == 0x554);
-const _: () = assert!(core::mem::offset_of!(BSShadowLight, focusShadowsActive) == 0x558);
+const _: () = assert!(core::mem::offset_of!(BSShadowLight, __focusShadowsActive) == 0x558);
 
 /// `BSShadowParabolicLight`: size 0x560 (exact, medium); primary base `BSShadowLight`.
 /// Meaning: a point shadow light: one or two parabolic hemisphere maps (medium, render pass).
@@ -1354,7 +1427,8 @@ pub struct BSShadowParabolicLight {
     #[doc(hidden)]
     pub __focusShadowMaps: [u8; 960],
     /// +0x520 `undefined4`, base BSShadowLight, semantic; index of the light among the shadow lights processed this frame (0xff when unused) (medium)
-    pub frameIndex: u32,
+    #[doc(hidden)]
+    pub __frameIndex: [u8; 4],
     unknown_524: [u8; 4],
     /// +0x528 `class:BSTArray`, base BSShadowLight, semantic; objects inside the light's sphere/portal set, collected by UpdateLight, culled as casters by the map cull and released after the draw (medium)
     #[doc(hidden)]
@@ -1364,14 +1438,17 @@ pub struct BSShadowParabolicLight {
     pub __casterCandidateCount: [u8; 4],
     unknown_53C: [u8; 4],
     /// +0x540 `float`, base BSShadowLight, semantic; shadow depth bias scale (fShadowBiasScale; the sun uses 60) (high)
-    pub biasScale: f32,
+    #[doc(hidden)]
+    pub __biasScale: [u8; 4],
     /// +0x544 `u32`, base BSShadowLight, semantic; pixel rect of the light sphere on screen: left +0x544, right +0x548, top +0x54c, bottom +0x550 (medium)
-    pub screenRect: [u8; 16],
+    #[doc(hidden)]
+    pub __screenRect: [u8; 16],
     /// +0x554 `u32`, base BSShadowLight, semantic; index into g_ShadowSceneNode[] whose root a light without candidates culls (medium)
     #[doc(hidden)]
     pub __sceneIndex: [u8; 4],
     /// +0x558 `undefined1`, base BSShadowLight, semantic; whether this frame renders the focus shadow maps (high)
-    pub focusShadowsActive: u8,
+    #[doc(hidden)]
+    pub __focusShadowsActive: [u8; 1],
     unknown_559: [u8; 7],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -1399,13 +1476,13 @@ const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, field_138) =
 const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, shadowMapCount) == 0x140);
 const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, shadowMaps) == 0x148);
 const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, __focusShadowMaps) == 0x160);
-const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, frameIndex) == 0x520);
+const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, __frameIndex) == 0x520);
 const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, __casterCandidates) == 0x528);
 const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, __casterCandidateCount) == 0x538);
-const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, biasScale) == 0x540);
-const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, screenRect) == 0x544);
+const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, __biasScale) == 0x540);
+const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, __screenRect) == 0x544);
 const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, __sceneIndex) == 0x554);
-const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, focusShadowsActive) == 0x558);
+const _: () = assert!(core::mem::offset_of!(BSShadowParabolicLight, __focusShadowsActive) == 0x558);
 
 /// `BSTriShape`: size 0x160 (exact, low); primary base `BSGeometry`.
 /// Meaning: triangle geometry with its own vertex and index data (high, render pass).
@@ -1448,47 +1525,64 @@ pub struct BSTriShape {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `float`, base BSGeometry
-    pub field_110: f32,
+    #[doc(hidden)]
+    pub __field_110: [u8; 4],
     /// +0x114 `float`, base BSGeometry
-    pub field_114: f32,
+    #[doc(hidden)]
+    pub __field_114: [u8; 4],
     /// +0x118 `float`, base BSGeometry
-    pub field_118: f32,
+    #[doc(hidden)]
+    pub __field_118: [u8; 4],
     /// +0x11C `undefined4`, base BSGeometry
-    pub field_11C: u32,
+    #[doc(hidden)]
+    pub __field_11C: [u8; 4],
     /// +0x120 `ptr:NiAlphaProperty`, base BSGeometry, semantic; alpha property; bit 0 of its +0x30 flags (blending) keeps a geometry out of the shadow passes (medium)
-    pub alphaProperty: *mut crate::NiAlphaProperty,
+    #[doc(hidden)]
+    pub __alphaProperty: [u8; 8],
     /// +0x128 `ptr:BSShaderProperty`, base BSGeometry, semantic; shader property that produces the geometry's render passes (medium)
-    pub shaderProperty: *mut crate::BSShaderProperty,
+    #[doc(hidden)]
+    pub __shaderProperty: [u8; 8],
     /// +0x130 `ptr:NiSkinInstance`, base BSGeometry, semantic; skin instance of a skinned geometry, null otherwise (high)
-    pub skinInstance: *mut crate::NiSkinInstance,
+    #[doc(hidden)]
+    pub __skinInstance: [u8; 8],
     /// +0x138 `undefined8`, base BSGeometry
-    pub field_138: u64,
+    #[doc(hidden)]
+    pub __field_138: [u8; 8],
     /// +0x140 `undefined8`, base BSGeometry
-    pub field_140: u64,
+    #[doc(hidden)]
+    pub __field_140: [u8; 8],
     /// +0x148 `u64`, base BSGeometry, semantic; vertex descriptor, the layout of NiSkinPartition::Partition.vertexDesc (VertexDescriptorNibble offsets, attribute bits in its flag rows) (high)
-    pub vertexDesc: u64,
+    #[doc(hidden)]
+    pub __vertexDesc: [u8; 8],
     /// +0x150 `undefined1`, base BSGeometry, semantic; geometry type byte (3 for BSTriShape) (high)
-    pub type_: u8,
+    #[doc(hidden)]
+    pub __type_: [u8; 1],
     unknown_151: [u8; 7],
     /// +0x158 `u16`, semantic; triangle count (high)
-    pub triangleCount: u16,
+    #[doc(hidden)]
+    pub __triangleCount: [u8; 2],
     /// +0x15A `u16`, semantic; vertex count (high)
-    pub vertexCount: u16,
+    #[doc(hidden)]
+    pub __vertexCount: [u8; 2],
     unknown_15C: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -1508,25 +1602,25 @@ const _: () = assert!(core::mem::offset_of!(BSTriShape, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(BSTriShape, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(BSTriShape, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(BSTriShape, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(BSTriShape, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(BSTriShape, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, field_110) == 0x110);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, field_114) == 0x114);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, field_118) == 0x118);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, field_11C) == 0x11C);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, alphaProperty) == 0x120);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, shaderProperty) == 0x128);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, skinInstance) == 0x130);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, field_138) == 0x138);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, field_140) == 0x140);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, vertexDesc) == 0x148);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, type_) == 0x150);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, triangleCount) == 0x158);
-const _: () = assert!(core::mem::offset_of!(BSTriShape, vertexCount) == 0x15A);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __field_110) == 0x110);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __field_114) == 0x114);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __field_118) == 0x118);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __field_11C) == 0x11C);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __alphaProperty) == 0x120);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __shaderProperty) == 0x128);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __skinInstance) == 0x130);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __field_138) == 0x138);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __field_140) == 0x140);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __vertexDesc) == 0x148);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __type_) == 0x150);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __triangleCount) == 0x158);
+const _: () = assert!(core::mem::offset_of!(BSTriShape, __vertexCount) == 0x15A);
 
 /// `NiAVObject`: size 0x110 (exact, medium); primary base `NiObjectNET`.
 /// Meaning: scene graph object: parent, transforms, bound and the flag word every culling process tests (medium, render pass).
@@ -1568,16 +1662,20 @@ pub struct NiAVObject {
     /// +0xE4 `class:NiBound`, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, ctor store, semantic, runtime; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
@@ -1600,11 +1698,11 @@ const _: () = assert!(core::mem::offset_of!(NiAVObject, local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(NiAVObject, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(NiAVObject, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(NiAVObject, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(NiAVObject, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(NiAVObject, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(NiAVObject, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(NiAVObject, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(NiAVObject, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(NiAVObject, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(NiAVObject, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(NiAVObject, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(NiAVObject, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(NiAVObject, __flags2) == 0x109);
 
 /// `NiNode`: size 0x128 (exact, high); primary base `NiAVObject`.
@@ -1648,21 +1746,27 @@ pub struct NiNode {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
-    pub previousWorldFrame: u32,
+    #[doc(hidden)]
+    pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `undefined1`, member ctor NiTObjectArray<NiPointer<NiAVObject>_>, semantic, runtime; NiTObjectArray<NiPointer<NiAVObject>>: vtable +0x110, data +0x118, capacity u16 +0x120, slots in use u16 +0x122, non-null count u16 +0x124, grow step u16 +0x126 (high)
-    pub children: [u8; 24],
+    #[doc(hidden)]
+    pub __children: [u8; 24],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -1681,13 +1785,13 @@ const _: () = assert!(core::mem::offset_of!(NiNode, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(NiNode, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(NiNode, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(NiNode, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(NiNode, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(NiNode, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(NiNode, fadeAmount) == 0x100);
-const _: () = assert!(core::mem::offset_of!(NiNode, previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(NiNode, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(NiNode, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(NiNode, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(NiNode, __fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(NiNode, __previousWorldFrame) == 0x104);
+const _: () = assert!(core::mem::offset_of!(NiNode, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(NiNode, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(NiNode, children) == 0x110);
+const _: () = assert!(core::mem::offset_of!(NiNode, __children) == 0x110);
 
 /// `NiSkinInstance`: size 0x88 (exact, high); primary base `NiObject`.
 /// Meaning: per-geometry skinning state: bone pointers and the once-per-frame bone matrix palette (high, render pass).
@@ -1727,7 +1831,8 @@ pub struct NiSkinInstance {
     /// +0x58 `undefined8`, semantic; unknown, zeroed by both ctors (low)
     pub field58: u64,
     /// +0x60 `undefined1`, semantic; serialises palette builds (the skin can be drawn from several threads) (high)
-    pub paletteLock: [u8; 40],
+    #[doc(hidden)]
+    pub __paletteLock: [u8; 40],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -1746,7 +1851,7 @@ const _: () = assert!(core::mem::offset_of!(NiSkinInstance, paletteCapacity) == 
 const _: () = assert!(core::mem::offset_of!(NiSkinInstance, palette) == 0x48);
 const _: () = assert!(core::mem::offset_of!(NiSkinInstance, previousPalette) == 0x50);
 const _: () = assert!(core::mem::offset_of!(NiSkinInstance, field58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(NiSkinInstance, paletteLock) == 0x60);
+const _: () = assert!(core::mem::offset_of!(NiSkinInstance, __paletteLock) == 0x60);
 
 /// `ShaderPropertyLightData`: size 0x28 (exact).
 /// Meaning: the light record BSShaderProperty+0x70 points at (medium, render pass).
@@ -1774,10 +1879,12 @@ pub struct ShadowMapData {
     /// +0x40 `ptr:NiCamera`, semantic; the map's camera (the cascade or hemisphere view) (high)
     pub camera: *mut crate::NiCamera,
     /// +0x48 `ptr:BSShaderAccumulator`, semantic; the accumulator the map's casters are gathered into (high)
-    pub accumulator: *mut crate::BSShaderAccumulator,
+    #[doc(hidden)]
+    pub __accumulator: [u8; 8],
     unknown_50: [u8; 4],
     /// +0x54 `undefined4`, semantic; depth-stencil target id while the map renders (2 cascades, 3 the low-resolution pre-pass, 4 focus and local maps), -1 when unassigned (high)
-    pub depthTarget: u32,
+    #[doc(hidden)]
+    pub __depthTarget: [u8; 4],
     /// +0x58 `undefined4`, semantic; array slice of the depth target (the cascade index for target 2, a slot from the free mask for target 4) (high)
     #[doc(hidden)]
     pub __slice: [u8; 4],
@@ -1792,7 +1899,8 @@ pub struct ShadowMapData {
     #[doc(hidden)]
     pub __texelScale: [u8; 4],
     /// +0xD0 `undefined1`, semantic; u32 left, right, top, bottom of the map in pixels (high)
-    pub viewport: [u8; 16],
+    #[doc(hidden)]
+    pub __viewport: [u8; 16],
     /// +0xE0 `ptr:BSCullingProcess`, semantic; per-map culling process (0x301f8) (high)
     #[doc(hidden)]
     pub __culler: [u8; 8],
@@ -1806,13 +1914,13 @@ pub struct ShadowMapData {
 const _: () = assert!(size_of::<ShadowMapData>() == 0xF0);
 const _: () = assert!(core::mem::offset_of!(ShadowMapData, __worldToShadow) == 0x0);
 const _: () = assert!(core::mem::offset_of!(ShadowMapData, camera) == 0x40);
-const _: () = assert!(core::mem::offset_of!(ShadowMapData, accumulator) == 0x48);
-const _: () = assert!(core::mem::offset_of!(ShadowMapData, depthTarget) == 0x54);
+const _: () = assert!(core::mem::offset_of!(ShadowMapData, __accumulator) == 0x48);
+const _: () = assert!(core::mem::offset_of!(ShadowMapData, __depthTarget) == 0x54);
 const _: () = assert!(core::mem::offset_of!(ShadowMapData, __slice) == 0x58);
 const _: () = assert!(core::mem::offset_of!(ShadowMapData, __splitNearPlane) == 0x5C);
 const _: () = assert!(core::mem::offset_of!(ShadowMapData, __splitFarPlane) == 0x6C);
 const _: () = assert!(core::mem::offset_of!(ShadowMapData, __texelScale) == 0xCC);
-const _: () = assert!(core::mem::offset_of!(ShadowMapData, viewport) == 0xD0);
+const _: () = assert!(core::mem::offset_of!(ShadowMapData, __viewport) == 0xD0);
 const _: () = assert!(core::mem::offset_of!(ShadowMapData, __culler) == 0xE0);
 const _: () = assert!(core::mem::offset_of!(ShadowMapData, __clearBeforeRender) == 0xE8);
 
@@ -1858,34 +1966,43 @@ pub struct ShadowSceneNode {
     /// +0xE4 `class:NiBound`, base NiAVObject, semantic; bounding sphere: centre +0xe4, radius +0xf0 (high); retyped undefined1 -> class:NiBound: meaning: centre +0xe4, radius +0xf0; NiCamera::UpdateWorldBound 0xef1950 writes the centre; BSGeometry::UpdateWorldBound uses NiTransform::ApplyToBound 0xefcf20
     pub worldBound: crate::NiBound,
     /// +0xF4 `undefined4`, base NiAVObject, semantic; flag word: bit 0 hidden (no culling process visits the object), bit 11 skip the frustum test, bit 12 skipped unless the culler allows it (+0x11e; bit 20 then skips it outright), bit 26 set when a culler last accepted it; see the flag rows (high)
-    pub flags: u32,
+    #[doc(hidden)]
+    pub __flags: [u8; 4],
     /// +0xF8 `undefined8`, base NiAVObject, semantic; zeroed by the ctor; not read in this track's bodies (low)
-    pub unknownF8: u64,
+    #[doc(hidden)]
+    pub __unknownF8: [u8; 8],
     /// +0x100 `float`, base NiAVObject, semantic; multiplicative fade, 1.0 by default; BSFadeNode skips its subtree when it is 0 (medium)
-    pub fadeAmount: f32,
+    #[doc(hidden)]
+    pub __fadeAmount: [u8; 4],
     /// +0x104 `undefined4`, base NiAVObject, semantic; g_RenderFrameCounter at the last previousWorld snapshot (high)
     #[doc(hidden)]
     pub __previousWorldFrame: [u8; 4],
     /// +0x108 `undefined1`, base NiAVObject, semantic; zeroed by the ctor (low)
-    pub unknown108: u8,
+    #[doc(hidden)]
+    pub __unknown108: [u8; 1],
     /// +0x109 `undefined1`, base NiAVObject, semantic; second flag byte: bit 6 forces a previousWorld reset on the next UpdateWorldData; bit 0 switches the BSFadeNode fade path; bit 1 set by InitFadeNodeFields (medium)
     #[doc(hidden)]
     pub __flags2: [u8; 1],
     unknown_10A: [u8; 6],
     /// +0x110 `undefined1`, base NiNode, semantic; NiTObjectArray<NiPointer<NiAVObject>>: vtable +0x110, data +0x118, capacity u16 +0x120, slots in use u16 +0x122, non-null count u16 +0x124, grow step u16 +0x126 (high)
-    pub children: [u8; 24],
+    #[doc(hidden)]
+    pub __children: [u8; 24],
     unknown_128: [u8; 8],
     /// +0x130 `class:BSTArray`, semantic, runtime; BSTArray<NiPointer<BSLight>> of the active lights that cast no shadow (high)
-    pub lights: crate::BSTArray,
+    #[doc(hidden)]
+    pub __lights: [u8; 24],
     /// +0x148 `class:BSTArray`, semantic, runtime; BSTArray<NiPointer<BSShadowLight>> of the active shadow-casting lights other than the sun (high)
-    pub shadowLights: crate::BSTArray,
+    #[doc(hidden)]
+    pub __shadowLights: [u8; 24],
     /// +0x160 `class:BSTArray`, semantic; BSLights to add: ProcessQueues files each into lights or shadowLights by slot 3 (merging with an entry for the same NiLight) and runs UpdateLight (high)
     #[doc(hidden)]
     pub __pendingLightAdds: [u8; 24],
     /// +0x178 `class:BSTArray`, semantic; BSLights to take out of lights/shadowLights (high)
-    pub pendingLightRemovals: crate::BSTArray,
+    #[doc(hidden)]
+    pub __pendingLightRemovals: [u8; 24],
     /// +0x190 `class:BSTArray`, semantic; lights queued for UpdateLight; ProcessQueues empties it (medium)
-    pub pendingLightUpdates: crate::BSTArray,
+    #[doc(hidden)]
+    pub __pendingLightUpdates: [u8; 24],
     /// +0x1A8 `undefined8`, semantic; BSSpinLock guarding the three light queues at +0x160/+0x178/+0x190 (high)
     #[doc(hidden)]
     pub __lightQueueLock: [u8; 8],
@@ -1902,27 +2019,36 @@ pub struct ShadowSceneNode {
     #[doc(hidden)]
     pub __geometryQueueLock: [u8; 8],
     /// +0x200 `ptr:BSLight`, ctor store, semantic, runtime; the sun as a plain BSLight over the scene's NiDirectionalLight (high)
-    pub sunLight: *mut crate::BSLight,
+    #[doc(hidden)]
+    pub __sunLight: [u8; 8],
     /// +0x208 `undefined8`, ctor store
-    pub field_208: u64,
+    #[doc(hidden)]
+    pub __field_208: [u8; 8],
     /// +0x210 `ptr:BSShadowDirectionalLight`, ctor store, semantic, runtime; the sun's cascaded shadow light; the frame's shadow step updates and culls it first (high)
-    pub sunShadowLight: *mut crate::BSShadowDirectionalLight,
+    #[doc(hidden)]
+    pub __sunShadowLight: [u8; 8],
     /// +0x218 `undefined1`, semantic; this node's index in g_ShadowSceneNode; the destructor clears that entry (high)
-    pub sceneIndex: u8,
+    #[doc(hidden)]
+    pub __sceneIndex: [u8; 1],
     /// +0x219 `undefined1`, ctor store
-    pub field_219: u8,
+    #[doc(hidden)]
+    pub __field_219: [u8; 1],
     /// +0x21A `undefined2`, ctor store
-    pub field_21A: u16,
+    #[doc(hidden)]
+    pub __field_21A: [u8; 2],
     unknown_21C: [u8; 4],
     /// +0x220 `ptr:BSFogProperty`, semantic; fog property shared by the scene (high)
-    pub fogProperty: *mut crate::BSFogProperty,
+    #[doc(hidden)]
+    pub __fogProperty: [u8; 8],
     /// +0x228 `ptr:BSPortalGraph`, ctor store, semantic, runtime; portal graph of the loaded interior, null outdoors before a cell attaches it; UpdateLight copies it into the BSLight at +0x120 (medium)
-    pub portalGraph: *mut crate::BSPortalGraph,
+    #[doc(hidden)]
+    pub __portalGraph: [u8; 8],
     /// +0x230 `class:BSTArray`, semantic; shadow lights to render this frame, one entry per map slot (iNumSplits + 8 entries) (medium)
     #[doc(hidden)]
     pub __frameShadowLights: [u8; 24],
     /// +0x248 `undefined4`, semantic; bit per frameShadowLights slot whose light sphere contains the camera (low)
-    pub cameraInsideLightMask: u32,
+    #[doc(hidden)]
+    pub __cameraInsideLightMask: [u8; 4],
     unknown_24C: [u8; 128],
     /// +0x2CC `undefined8`, ctor store
     #[doc(hidden)]
@@ -1934,22 +2060,27 @@ pub struct ShadowSceneNode {
     #[doc(hidden)]
     pub __field_2DC: [u8; 8],
     /// +0x2E4 `undefined4`, ctor store
-    pub field_2E4: u32,
+    #[doc(hidden)]
+    pub __field_2E4: [u8; 4],
     /// +0x2E8 `float`, ctor store (widths [4, 8])
     #[doc(hidden)]
     pub __field_2E8: [u8; 4],
     /// +0x2EC `float`, ctor store
-    pub field_2EC: f32,
+    #[doc(hidden)]
+    pub __field_2EC: [u8; 4],
     /// +0x2F0 `float`, ctor store (widths [4, 8])
     #[doc(hidden)]
     pub __field_2F0: [u8; 4],
     /// +0x2F4 `class:NiPoint3`, ctor store, semantic, runtime; the camera position of the frame, written by the world draw prelude from the camera node's world translation (high); retyped undefined1 -> class:NiPoint3: 0x656d10 copies camera +0xa0..+0xa8 (world translate)
-    pub eyePosition: crate::NiPoint3,
+    #[doc(hidden)]
+    pub __eyePosition: [u8; 12],
     /// +0x300 `undefined1`, semantic; set by the first ProcessQueues; removal requests are ignored before it (medium)
-    pub queuesProcessed: u8,
+    #[doc(hidden)]
+    pub __queuesProcessed: [u8; 1],
     unknown_301: [u8; 3],
     /// +0x304 `undefined4`, ctor store
-    pub field_304: u32,
+    #[doc(hidden)]
+    pub __field_304: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -1968,43 +2099,43 @@ const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __local) == 0x48);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, world) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, previousWorld) == 0xB0);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, worldBound) == 0xE4);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, flags) == 0xF4);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, unknownF8) == 0xF8);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, fadeAmount) == 0x100);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __flags) == 0xF4);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __unknownF8) == 0xF8);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __fadeAmount) == 0x100);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __previousWorldFrame) == 0x104);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, unknown108) == 0x108);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __unknown108) == 0x108);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __flags2) == 0x109);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, children) == 0x110);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, lights) == 0x130);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, shadowLights) == 0x148);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __children) == 0x110);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __lights) == 0x130);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __shadowLights) == 0x148);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __pendingLightAdds) == 0x160);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, pendingLightRemovals) == 0x178);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, pendingLightUpdates) == 0x190);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __pendingLightRemovals) == 0x178);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __pendingLightUpdates) == 0x190);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __lightQueueLock) == 0x1A8);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __pendingGeometryDetach) == 0x1B0);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __pendingGeometryRelight) == 0x1C8);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __pendingGeometryRelightActive) == 0x1E0);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __geometryQueueLock) == 0x1F8);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, sunLight) == 0x200);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, field_208) == 0x208);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, sunShadowLight) == 0x210);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, sceneIndex) == 0x218);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, field_219) == 0x219);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, field_21A) == 0x21A);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, fogProperty) == 0x220);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, portalGraph) == 0x228);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __sunLight) == 0x200);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __field_208) == 0x208);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __sunShadowLight) == 0x210);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __sceneIndex) == 0x218);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __field_219) == 0x219);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __field_21A) == 0x21A);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __fogProperty) == 0x220);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __portalGraph) == 0x228);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __frameShadowLights) == 0x230);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, cameraInsideLightMask) == 0x248);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __cameraInsideLightMask) == 0x248);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __field_2CC) == 0x2CC);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __field_2D4) == 0x2D4);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __field_2DC) == 0x2DC);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, field_2E4) == 0x2E4);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __field_2E4) == 0x2E4);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __field_2E8) == 0x2E8);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, field_2EC) == 0x2EC);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __field_2EC) == 0x2EC);
 const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __field_2F0) == 0x2F0);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, eyePosition) == 0x2F4);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, queuesProcessed) == 0x300);
-const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, field_304) == 0x304);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __eyePosition) == 0x2F4);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __queuesProcessed) == 0x300);
+const _: () = assert!(core::mem::offset_of!(ShadowSceneNode, __field_304) == 0x304);
 
 /// index of a player camera state: PlayerCamera+0xb8 + 8 * id holds the state object and the state stores its id; values from data/camerastates.json (render pass).
 #[repr(u32)]
@@ -2039,24 +2170,45 @@ pub enum CameraState {
 }
 
 impl CameraState {
+    /// The number the running game has for this value, `None` where it has no such value.
+    #[inline]
     #[must_use]
-    pub const fn from_u32(value: u32) -> Option<Self> {
-        match value {
-            0 => Some(Self::FirstPerson),
-            1 => Some(Self::AutoVanity),
-            2 => Some(Self::VATS),
-            3 => Some(Self::Free),
-            4 => Some(Self::IronSights),
-            5 => Some(Self::Furniture),
-            6 => Some(Self::PlayerCameraTransition),
-            7 => Some(Self::TweenMenu),
-            8 => Some(Self::ThirdPersonAlt),
-            9 => Some(Self::ThirdPerson),
-            10 => Some(Self::Horse),
-            11 => Some(Self::Bleedout),
-            12 => Some(Self::Dragon),
-            _ => None,
+    pub fn to_engine(self) -> Option<u32> {
+        match self {
+            Self::FirstPerson => { record!(7, 0, 0, "CameraState.FirstPerson"); engine_value!("CameraState.FirstPerson", 0, u32) }
+            Self::AutoVanity => { record!(7, 0, 0, "CameraState.AutoVanity"); engine_value!("CameraState.AutoVanity", 1, u32) }
+            Self::VATS => { record!(7, 0, 0, "CameraState.VATS"); engine_value!("CameraState.VATS", 2, u32) }
+            Self::Free => { record!(7, 0, 0, "CameraState.Free"); engine_value!("CameraState.Free", 3, u32) }
+            Self::IronSights => { record!(7, 0, 0, "CameraState.IronSights"); engine_value!("CameraState.IronSights", 4, u32) }
+            Self::Furniture => { record!(7, 0, 0, "CameraState.Furniture"); engine_value!("CameraState.Furniture", 5, u32) }
+            Self::PlayerCameraTransition => { record!(7, 0, 0, "CameraState.PlayerCameraTransition"); engine_value!("CameraState.PlayerCameraTransition", 6, u32) }
+            Self::TweenMenu => { record!(7, 0, 0, "CameraState.TweenMenu"); engine_value!("CameraState.TweenMenu", 7, u32) }
+            Self::ThirdPersonAlt => { record!(7, 0, 0, "CameraState.ThirdPersonAlt"); engine_value!("CameraState.ThirdPersonAlt", 8, u32) }
+            Self::ThirdPerson => { record!(7, 0, 0, "CameraState.ThirdPerson"); engine_value!("CameraState.ThirdPerson", 9, u32) }
+            Self::Horse => { record!(7, 0, 0, "CameraState.Horse"); engine_value!("CameraState.Horse", 10, u32) }
+            Self::Bleedout => { record!(7, 0, 0, "CameraState.Bleedout"); engine_value!("CameraState.Bleedout", 11, u32) }
+            Self::Dragon => { record!(7, 0, 0, "CameraState.Dragon"); engine_value!("CameraState.Dragon", 12, u32) }
         }
+    }
+
+    /// The value a number of the running game means, `None` for a number it does not name.
+    #[must_use]
+    pub fn from_engine(raw: u32) -> Option<Self> {
+        record!(7, 0, 0, "CameraState.*");
+        if engine_value!("CameraState.FirstPerson", 0, u32) == Some(raw) { return Some(Self::FirstPerson); }
+        if engine_value!("CameraState.AutoVanity", 1, u32) == Some(raw) { return Some(Self::AutoVanity); }
+        if engine_value!("CameraState.VATS", 2, u32) == Some(raw) { return Some(Self::VATS); }
+        if engine_value!("CameraState.Free", 3, u32) == Some(raw) { return Some(Self::Free); }
+        if engine_value!("CameraState.IronSights", 4, u32) == Some(raw) { return Some(Self::IronSights); }
+        if engine_value!("CameraState.Furniture", 5, u32) == Some(raw) { return Some(Self::Furniture); }
+        if engine_value!("CameraState.PlayerCameraTransition", 6, u32) == Some(raw) { return Some(Self::PlayerCameraTransition); }
+        if engine_value!("CameraState.TweenMenu", 7, u32) == Some(raw) { return Some(Self::TweenMenu); }
+        if engine_value!("CameraState.ThirdPersonAlt", 8, u32) == Some(raw) { return Some(Self::ThirdPersonAlt); }
+        if engine_value!("CameraState.ThirdPerson", 9, u32) == Some(raw) { return Some(Self::ThirdPerson); }
+        if engine_value!("CameraState.Horse", 10, u32) == Some(raw) { return Some(Self::Horse); }
+        if engine_value!("CameraState.Bleedout", 11, u32) == Some(raw) { return Some(Self::Bleedout); }
+        if engine_value!("CameraState.Dragon", 12, u32) == Some(raw) { return Some(Self::Dragon); }
+        None
     }
 }
 

@@ -238,6 +238,26 @@ impl crate::ButtonEvent {
     pub fn set_field_C(&mut self, value: u32) { unsafe { Self::__member_field_C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_C_ptr(&self) -> *mut u32 { Self::__member_field_C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_heldDownSecs(this: *const Self) -> *mut f32 { unsafe { member!(this, "ButtonEvent.heldDownSecs", 0x2C, f32) } }
+    /// `ButtonEvent::heldDownSecs`, at +0x2C on 1.7.104.
+    #[inline]
+    pub fn heldDownSecs(&self) -> f32 { unsafe { Self::__member_heldDownSecs(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_heldDownSecs(&mut self, value: f32) { unsafe { Self::__member_heldDownSecs(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn heldDownSecs_ptr(&self) -> *mut f32 { Self::__member_heldDownSecs(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_value(this: *const Self) -> *mut f32 { unsafe { member!(this, "ButtonEvent.value", 0x28, f32) } }
+    /// `ButtonEvent::value`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn value(&self) -> f32 { unsafe { Self::__member_value(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_value(&mut self, value: f32) { unsafe { Self::__member_value(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn value_ptr(&self) -> *mut f32 { Self::__member_value(core::ptr::from_ref(self)) }
 }
 
 impl crate::EventSourceHolder_Input {
@@ -358,7 +378,7 @@ impl crate::EventSourceHolder_Input {
     ///
     /// Semantic field, events pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn gamepad_handler(&self) -> Option<&crate::BSPCGamepadDeviceHandler> { unsafe { { self.gamepadHandler }.as_ref() } }
+    pub fn gamepad_handler(&self) -> Option<&crate::BSPCGamepadDeviceHandler> { unsafe { Self::__member_gamepadHandler(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
     /// `EventSourceHolder_Input::mouse` at +0x68: device slot 1
     ///
     /// Semantic field, events pass, high; `None` while the pointer is null.
@@ -409,6 +429,16 @@ impl crate::EventSourceHolder_Input {
     pub fn set_gamepadEnablePending(&mut self, value: u8) { unsafe { Self::__member_gamepadEnablePending(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn gamepadEnablePending_ptr(&self) -> *mut u8 { Self::__member_gamepadEnablePending(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_gamepadHandler(this: *const Self) -> *mut *mut crate::BSPCGamepadDeviceHandler { unsafe { member!(this, "EventSourceHolder_Input.gamepadHandler", 0x70, *mut crate::BSPCGamepadDeviceHandler) } }
+    /// `EventSourceHolder_Input::gamepadHandler`, at +0x70 on 1.7.104.
+    #[inline]
+    pub fn gamepadHandler(&self) -> *mut crate::BSPCGamepadDeviceHandler { unsafe { Self::__member_gamepadHandler(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_gamepadHandler(&mut self, value: *mut crate::BSPCGamepadDeviceHandler) { unsafe { Self::__member_gamepadHandler(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn gamepadHandler_ptr(&self) -> *mut *mut crate::BSPCGamepadDeviceHandler { Self::__member_gamepadHandler(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_remoteGamepadPending(this: *const Self) -> *mut u8 { unsafe { member!(this, "EventSourceHolder_Input.remoteGamepadPending", 0xF0, u8) } }
@@ -583,12 +613,42 @@ impl crate::EventSourceHolder_MenuOpenClose {
     pub fn render_menu_stack(&self) { unsafe { function!(82084, (*const Self))(core::ptr::from_ref(self)) } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_closingAllMenus(this: *const Self) -> *mut u8 { unsafe { member!(this, "EventSourceHolder_MenuOpenClose.closingAllMenus", 0x1C1, u8) } }
+    /// `EventSourceHolder_MenuOpenClose::closingAllMenus`, at +0x1C1 on 1.7.104.
+    #[inline]
+    pub fn closingAllMenus(&self) -> u8 { unsafe { Self::__member_closingAllMenus(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_closingAllMenus(&mut self, value: u8) { unsafe { Self::__member_closingAllMenus(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn closingAllMenus_ptr(&self) -> *mut u8 { Self::__member_closingAllMenus(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_lock(this: *const Self) -> *mut crate::BSSpinLock { unsafe { member!(this, "EventSourceHolder_MenuOpenClose.lock", 0x158, crate::BSSpinLock) } }
     /// `EventSourceHolder_MenuOpenClose::lock`, at +0x158 on 1.7.104.
     #[inline]
     pub fn lock(&self) -> &crate::BSSpinLock { unsafe { &*Self::__member_lock(core::ptr::from_ref(self)) } }
     #[inline]
     pub fn lock_ptr(&self) -> *mut crate::BSSpinLock { Self::__member_lock(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_menusVisible(this: *const Self) -> *mut u8 { unsafe { member!(this, "EventSourceHolder_MenuOpenClose.menusVisible", 0x1C0, u8) } }
+    /// `EventSourceHolder_MenuOpenClose::menusVisible`, at +0x1C0 on 1.7.104.
+    #[inline]
+    pub fn menusVisible(&self) -> u8 { unsafe { Self::__member_menusVisible(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_menusVisible(&mut self, value: u8) { unsafe { Self::__member_menusVisible(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn menusVisible_ptr(&self) -> *mut u8 { Self::__member_menusVisible(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_modalMenuOpen(this: *const Self) -> *mut u8 { unsafe { member!(this, "EventSourceHolder_MenuOpenClose.modalMenuOpen", 0x17C, u8) } }
+    /// `EventSourceHolder_MenuOpenClose::modalMenuOpen`, at +0x17C on 1.7.104.
+    #[inline]
+    pub fn modalMenuOpen(&self) -> u8 { unsafe { Self::__member_modalMenuOpen(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_modalMenuOpen(&mut self, value: u8) { unsafe { Self::__member_modalMenuOpen(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn modalMenuOpen_ptr(&self) -> *mut u8 { Self::__member_modalMenuOpen(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_numMenus20000(this: *const Self) -> *mut u32 { unsafe { member!(this, "EventSourceHolder_MenuOpenClose.numMenus20000", 0x178, u32) } }

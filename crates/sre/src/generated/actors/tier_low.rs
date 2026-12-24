@@ -31,14 +31,14 @@ impl crate::Actor {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn attach_weapon3_d(&self, param_1: *mut u64, param_2: u8, param_3: c_char) -> u64 { unsafe { virtual_function!(self, 180, (*const Self, *mut u64, u8, c_char) -> u64)(core::ptr::from_ref(self), param_1, param_2, param_3) } }
+    pub unsafe fn attach_weapon3_d(&self, param_1: *mut u64, param_2: u8, param_3: c_char) -> u64 { unsafe { virtual_function!(self, "Actor", 0x0, 180, (*const Self, *mut u64, u8, c_char) -> u64)(core::ptr::from_ref(self), param_1, param_2, param_3) } }
     /// `Actor::GetLookOriginAndDirection`, vtable slot 194, through the object's vtable (decompiler signature, tier low; ledger semantic evidence, name high; id 37479, rva 0x6874c0).
     /// `undefined GetLookOriginAndDirection(Actor * this, undefined4 * param_1, float * param_2)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn get_look_origin_and_direction(&self, param_1: *mut u32, param_2: *mut f32) -> u64 { unsafe { virtual_function!(self, 194, (*const Self, *mut u32, *mut f32) -> u64)(core::ptr::from_ref(self), param_1, param_2) } }
+    pub unsafe fn get_look_origin_and_direction(&self, param_1: *mut u32, param_2: *mut f32) -> u64 { unsafe { virtual_function!(self, "Actor", 0x0, 194, (*const Self, *mut u32, *mut f32) -> u64)(core::ptr::from_ref(self), param_1, param_2) } }
     /// `Actor::PrepareAnimationUpdate`, vtable slot 121, through the object's vtable (decompiler signature, tier low; ledger semantic evidence, name high; id 38054, rva 0x6b6300).
     /// `undefined PrepareAnimationUpdate(Actor * this, longlong param_1)`
     ///
@@ -740,14 +740,14 @@ impl crate::TESObjectREFR {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn disable(&self, param_1: u64, param_2: u64, param_3: u64) -> u64 { unsafe { virtual_function!(self, 137, (*const Self, u64, u64, u64) -> u64)(core::ptr::from_ref(self), param_1, param_2, param_3) } }
+    pub unsafe fn disable(&self, param_1: u64, param_2: u64, param_3: u64) -> u64 { unsafe { virtual_function!(self, "TESObjectREFR", 0x0, 137, (*const Self, u64, u64, u64) -> u64)(core::ptr::from_ref(self), param_1, param_2, param_3) } }
     /// `TESObjectREFR::Update3DCollision`, vtable slot 133, through the object's vtable (decompiler signature, tier low; ledger semantic evidence, name medium; id 19794, rva 0x2f10d0).
     /// `undefined Update3DCollision(TESObjectREFR * this, byte param_1)`
     ///
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn update3_d_collision(&self, param_1: u8) -> u64 { unsafe { virtual_function!(self, 133, (*const Self, u8) -> u64)(core::ptr::from_ref(self), param_1) } }
+    pub unsafe fn update3_d_collision(&self, param_1: u8) -> u64 { unsafe { virtual_function!(self, "TESObjectREFR", 0x0, 133, (*const Self, u8) -> u64)(core::ptr::from_ref(self), param_1) } }
     /// `TESObjectREFR::BSTEventSink_BSAnimationGraphEvent_vfunc_1` (decompiler signature, tier low; ledger rtti evidence, name medium; id 20102, rva 0x2fcb80).
     /// `undefined8 BSTEventSink_BSAnimationGraphEvent_vfunc_1(TESObjectREFR * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
     ///

@@ -87,32 +87,42 @@ pub struct BSGamepadDevice {
     #[doc(hidden)]
     pub __vftable: *const crate::raw::vtables::BSGamepadDevice_vtable,
     /// +0x8 `undefined4`, ctor store
-    pub field_8: u32,
+    #[doc(hidden)]
+    pub __field_8: [u8; 4],
     unknown_C: [u8; 16],
     /// +0x1C `undefined8`, ctor store
-    pub field_1C: u64,
+    #[doc(hidden)]
+    pub __field_1C: [u8; 8],
     /// +0x24 `undefined4`, ctor store
-    pub field_24: u32,
+    #[doc(hidden)]
+    pub __field_24: [u8; 4],
     /// +0x28 `undefined8`, ctor store
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     unknown_30: [u8; 8],
     /// +0x38 `undefined8`, ctor store
-    pub field_38: u64,
+    #[doc(hidden)]
+    pub __field_38: [u8; 8],
     unknown_40: [u8; 12],
     /// +0x4C `undefined8`, ctor store
-    pub field_4C: u64,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 8],
     /// +0x54 `undefined4`, ctor store
-    pub field_54: u32,
+    #[doc(hidden)]
+    pub __field_54: [u8; 4],
     /// +0x58 `undefined8`, ctor store
-    pub field_58: u64,
+    #[doc(hidden)]
+    pub __field_58: [u8; 8],
     unknown_60: [u8; 8],
     /// +0x68 `undefined8`, ctor store
-    pub field_68: u64,
+    #[doc(hidden)]
+    pub __field_68: [u8; 8],
     /// +0x70 `class:BSTEventSource`, semantic; RTTI base BSTEventSource<BSGamepadEvent> (medium)
     #[doc(hidden)]
     pub __source_BSGamepadEvent: [u8; 88],
     /// +0xC8 `undefined4`, semantic; XInput user index (PlayStation: pad handle), -1 when none (high)
-    pub userIndex: u32,
+    #[doc(hidden)]
+    pub __userIndex: [u8; 4],
     /// +0xCC `undefined1`, semantic; set by the detector (high)
     #[doc(hidden)]
     pub __connected: [u8; 1],
@@ -122,17 +132,17 @@ pub struct BSGamepadDevice {
 }
 const _: () = assert!(size_of::<BSGamepadDevice>() == 0xD0);
 const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, field_8) == 0x8);
-const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, field_1C) == 0x1C);
-const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, field_24) == 0x24);
-const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, field_68) == 0x68);
+const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, __field_8) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, __field_1C) == 0x1C);
+const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, __field_24) == 0x24);
+const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, __field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, __field_68) == 0x68);
 const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, __source_BSGamepadEvent) == 0x70);
-const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, userIndex) == 0xC8);
+const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, __userIndex) == 0xC8);
 const _: () = assert!(core::mem::offset_of!(BSGamepadDevice, __connected) == 0xCC);
 
 /// `BSInputDevice`: size 0x70 (exact, high); primary base `BSIInputDevice`.
@@ -145,7 +155,8 @@ pub struct BSInputDevice {
     #[doc(hidden)]
     pub __vftable: *const crate::raw::vtables::BSInputDevice_vtable,
     /// +0x8 `undefined4`, semantic; INPUT_DEVICE written into InputEvent.device (high)
-    pub deviceType: u32,
+    #[doc(hidden)]
+    pub __deviceType: [u8; 4],
     unknown_C: [u8; 12],
     /// +0x18 `undefined1`, semantic; id -> KeyDefinition* from the definition file (+0x1c capacity, +0x28 end sentinel, +0x38 entries of 0x18: u32 key, value, next) (high)
     #[doc(hidden)]
@@ -158,7 +169,7 @@ pub struct BSInputDevice {
 }
 const _: () = assert!(size_of::<BSInputDevice>() == 0x70);
 const _: () = assert!(core::mem::offset_of!(BSInputDevice, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BSInputDevice, deviceType) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BSInputDevice, __deviceType) == 0x8);
 const _: () = assert!(core::mem::offset_of!(BSInputDevice, __idToKey) == 0x18);
 const _: () = assert!(core::mem::offset_of!(BSInputDevice, __nameToId) == 0x48);
 
@@ -173,41 +184,50 @@ pub struct BSKeyboardDevice {
     #[doc(hidden)]
     pub __vftable: *const crate::raw::vtables::BSKeyboardDevice_vtable,
     /// +0x8 `undefined4`, ctor store
-    pub field_8: u32,
-    pub unknown_C: [u8; 16],
+    #[doc(hidden)]
+    pub __field_8: [u8; 4],
+    unknown_C: [u8; 16],
     /// +0x1C `undefined8`, ctor store
-    pub field_1C: u64,
+    #[doc(hidden)]
+    pub __field_1C: [u8; 8],
     /// +0x24 `undefined4`, ctor store
-    pub field_24: u32,
+    #[doc(hidden)]
+    pub __field_24: [u8; 4],
     /// +0x28 `undefined8`, ctor store
-    pub field_28: u64,
-    pub unknown_30: [u8; 8],
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
+    unknown_30: [u8; 8],
     /// +0x38 `undefined8`, ctor store
-    pub field_38: u64,
-    pub unknown_40: [u8; 12],
+    #[doc(hidden)]
+    pub __field_38: [u8; 8],
+    unknown_40: [u8; 12],
     /// +0x4C `undefined8`, ctor store
-    pub field_4C: u64,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 8],
     /// +0x54 `undefined4`, ctor store
-    pub field_54: u32,
+    #[doc(hidden)]
+    pub __field_54: [u8; 4],
     /// +0x58 `undefined8`, ctor store
-    pub field_58: u64,
-    pub unknown_60: [u8; 8],
+    #[doc(hidden)]
+    pub __field_58: [u8; 8],
+    unknown_60: [u8; 8],
     /// +0x68 `undefined8`, ctor store
-    pub field_68: u64,
+    #[doc(hidden)]
+    pub __field_68: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<BSKeyboardDevice>() == 0x70);
 const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, field_8) == 0x8);
-const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, field_1C) == 0x1C);
-const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, field_24) == 0x24);
-const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, field_68) == 0x68);
+const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, __field_8) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, __field_1C) == 0x1C);
+const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, __field_24) == 0x24);
+const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, __field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BSKeyboardDevice, __field_68) == 0x68);
 
 /// `BSMouseDevice`: size 0x70 (exact, medium); primary base `BSInputDevice`.
 /// Meaning: mouse base: device id 1 and sMouseDefinitionFile ('Interface/Controls/PC/Mouse.txt') (medium, input pass).
@@ -220,59 +240,69 @@ pub struct BSMouseDevice {
     #[doc(hidden)]
     pub __vftable: *const crate::raw::vtables::BSMouseDevice_vtable,
     /// +0x8 `undefined4`, ctor store
-    pub field_8: u32,
-    pub unknown_C: [u8; 16],
+    #[doc(hidden)]
+    pub __field_8: [u8; 4],
+    unknown_C: [u8; 16],
     /// +0x1C `undefined8`, ctor store
-    pub field_1C: u64,
+    #[doc(hidden)]
+    pub __field_1C: [u8; 8],
     /// +0x24 `undefined4`, ctor store
-    pub field_24: u32,
+    #[doc(hidden)]
+    pub __field_24: [u8; 4],
     /// +0x28 `undefined8`, ctor store
-    pub field_28: u64,
-    pub unknown_30: [u8; 8],
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
+    unknown_30: [u8; 8],
     /// +0x38 `undefined8`, ctor store
-    pub field_38: u64,
-    pub unknown_40: [u8; 12],
+    #[doc(hidden)]
+    pub __field_38: [u8; 8],
+    unknown_40: [u8; 12],
     /// +0x4C `undefined8`, ctor store
-    pub field_4C: u64,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 8],
     /// +0x54 `undefined4`, ctor store
-    pub field_54: u32,
+    #[doc(hidden)]
+    pub __field_54: [u8; 4],
     /// +0x58 `undefined8`, ctor store
-    pub field_58: u64,
-    pub unknown_60: [u8; 8],
+    #[doc(hidden)]
+    pub __field_58: [u8; 8],
+    unknown_60: [u8; 8],
     /// +0x68 `undefined8`, ctor store
-    pub field_68: u64,
+    #[doc(hidden)]
+    pub __field_68: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<BSMouseDevice>() == 0x70);
 const _: () = assert!(core::mem::offset_of!(BSMouseDevice, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BSMouseDevice, field_8) == 0x8);
-const _: () = assert!(core::mem::offset_of!(BSMouseDevice, field_1C) == 0x1C);
-const _: () = assert!(core::mem::offset_of!(BSMouseDevice, field_24) == 0x24);
-const _: () = assert!(core::mem::offset_of!(BSMouseDevice, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(BSMouseDevice, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BSMouseDevice, field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(BSMouseDevice, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(BSMouseDevice, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(BSMouseDevice, field_68) == 0x68);
+const _: () = assert!(core::mem::offset_of!(BSMouseDevice, __field_8) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BSMouseDevice, __field_1C) == 0x1C);
+const _: () = assert!(core::mem::offset_of!(BSMouseDevice, __field_24) == 0x24);
+const _: () = assert!(core::mem::offset_of!(BSMouseDevice, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(BSMouseDevice, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(BSMouseDevice, __field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(BSMouseDevice, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(BSMouseDevice, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BSMouseDevice, __field_68) == 0x68);
 
 /// `BSPCGamepadDeviceHandler`: size 0x10 (exact, medium); primary base `BSIInputDevice`.
 /// Meaning: device slot 2: forwards every slot to the current pad and detects one when none (high, input pass).
 /// Evidence: runtime: 0x10 at 1 allocation sites.
 /// Bases: `BSIInputDevice`@0x0.
-#[repr(C)]
+#[repr(C, align(8))]
 pub struct BSPCGamepadDeviceHandler {
     /// +0x0 `vtbl:BSPCGamepadDeviceHandler:0`, rtti
     #[doc(hidden)]
     pub __vftable: *const crate::raw::vtables::BSPCGamepadDeviceHandler_vtable,
     /// +0x8 `ptr:BSGamepadDevice`, semantic; the pad (BSWin32GamepadDevice or BSPCOrbisGamepadDevice) or null (high)
-    pub device: *mut crate::BSGamepadDevice,
+    #[doc(hidden)]
+    pub __device: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<BSPCGamepadDeviceHandler>() == 0x10);
 const _: () = assert!(core::mem::offset_of!(BSPCGamepadDeviceHandler, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BSPCGamepadDeviceHandler, device) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BSPCGamepadDeviceHandler, __device) == 0x8);
 
 /// `BSPCOrbisGamepadDevice`: size 0x1F8 (exact, medium); primary base `BSPCGamepadDeviceDelegate`.
 /// Meaning: PlayStation pad on PC: same event scheme with its own button masks (medium, input pass).
@@ -285,32 +315,42 @@ pub struct BSPCOrbisGamepadDevice {
     #[doc(hidden)]
     pub __vftable: *const crate::raw::vtables::BSPCOrbisGamepadDevice_vtable,
     /// +0x8 `undefined4`, base BSGamepadDevice
-    pub field_8: u32,
+    #[doc(hidden)]
+    pub __field_8: [u8; 4],
     unknown_C: [u8; 16],
     /// +0x1C `undefined8`, base BSGamepadDevice
-    pub field_1C: u64,
+    #[doc(hidden)]
+    pub __field_1C: [u8; 8],
     /// +0x24 `undefined4`, base BSGamepadDevice
-    pub field_24: u32,
+    #[doc(hidden)]
+    pub __field_24: [u8; 4],
     /// +0x28 `undefined8`, base BSGamepadDevice
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     unknown_30: [u8; 8],
     /// +0x38 `undefined8`, base BSGamepadDevice
-    pub field_38: u64,
+    #[doc(hidden)]
+    pub __field_38: [u8; 8],
     unknown_40: [u8; 12],
     /// +0x4C `undefined8`, base BSGamepadDevice
-    pub field_4C: u64,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 8],
     /// +0x54 `undefined4`, base BSGamepadDevice
-    pub field_54: u32,
+    #[doc(hidden)]
+    pub __field_54: [u8; 4],
     /// +0x58 `undefined8`, base BSGamepadDevice
-    pub field_58: u64,
+    #[doc(hidden)]
+    pub __field_58: [u8; 8],
     unknown_60: [u8; 8],
     /// +0x68 `undefined8`, base BSGamepadDevice
-    pub field_68: u64,
+    #[doc(hidden)]
+    pub __field_68: [u8; 8],
     /// +0x70 `class:BSTEventSource`, base BSGamepadDevice, semantic; RTTI base BSTEventSource<BSGamepadEvent> (medium)
     #[doc(hidden)]
     pub __source_BSGamepadEvent: [u8; 88],
     /// +0xC8 `undefined4`, base BSGamepadDevice, semantic; XInput user index (PlayStation: pad handle), -1 when none (high)
-    pub userIndex: u32,
+    #[doc(hidden)]
+    pub __userIndex: [u8; 4],
     /// +0xCC `undefined1`, base BSGamepadDevice, semantic; set by the detector (high)
     #[doc(hidden)]
     pub __connected: [u8; 1],
@@ -320,17 +360,17 @@ pub struct BSPCOrbisGamepadDevice {
 }
 const _: () = assert!(size_of::<BSPCOrbisGamepadDevice>() == 0x1F8);
 const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, field_8) == 0x8);
-const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, field_1C) == 0x1C);
-const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, field_24) == 0x24);
-const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, field_68) == 0x68);
+const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, __field_8) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, __field_1C) == 0x1C);
+const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, __field_24) == 0x24);
+const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, __field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, __field_68) == 0x68);
 const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, __source_BSGamepadEvent) == 0x70);
-const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, userIndex) == 0xC8);
+const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, __userIndex) == 0xC8);
 const _: () = assert!(core::mem::offset_of!(BSPCOrbisGamepadDevice, __connected) == 0xCC);
 
 /// `BSWin32GamepadDevice`: size 0x128 (exact, high); primary base `BSPCGamepadDeviceDelegate`.
@@ -344,32 +384,42 @@ pub struct BSWin32GamepadDevice {
     #[doc(hidden)]
     pub __vftable: *const crate::raw::vtables::BSWin32GamepadDevice_vtable,
     /// +0x8 `undefined4`, base BSGamepadDevice
-    pub field_8: u32,
+    #[doc(hidden)]
+    pub __field_8: [u8; 4],
     unknown_C: [u8; 16],
     /// +0x1C `undefined8`, base BSGamepadDevice
-    pub field_1C: u64,
+    #[doc(hidden)]
+    pub __field_1C: [u8; 8],
     /// +0x24 `undefined4`, base BSGamepadDevice
-    pub field_24: u32,
+    #[doc(hidden)]
+    pub __field_24: [u8; 4],
     /// +0x28 `undefined8`, base BSGamepadDevice
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     unknown_30: [u8; 8],
     /// +0x38 `undefined8`, base BSGamepadDevice
-    pub field_38: u64,
+    #[doc(hidden)]
+    pub __field_38: [u8; 8],
     unknown_40: [u8; 12],
     /// +0x4C `undefined8`, base BSGamepadDevice
-    pub field_4C: u64,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 8],
     /// +0x54 `undefined4`, base BSGamepadDevice
-    pub field_54: u32,
+    #[doc(hidden)]
+    pub __field_54: [u8; 4],
     /// +0x58 `undefined8`, base BSGamepadDevice
-    pub field_58: u64,
+    #[doc(hidden)]
+    pub __field_58: [u8; 8],
     unknown_60: [u8; 8],
     /// +0x68 `undefined8`, base BSGamepadDevice
-    pub field_68: u64,
+    #[doc(hidden)]
+    pub __field_68: [u8; 8],
     /// +0x70 `class:BSTEventSource`, base BSGamepadDevice, semantic; RTTI base BSTEventSource<BSGamepadEvent> (medium)
     #[doc(hidden)]
     pub __source_BSGamepadEvent: [u8; 88],
     /// +0xC8 `undefined4`, base BSGamepadDevice, semantic; XInput user index (PlayStation: pad handle), -1 when none (high)
-    pub userIndex: u32,
+    #[doc(hidden)]
+    pub __userIndex: [u8; 4],
     /// +0xCC `undefined1`, base BSGamepadDevice, semantic; set by the detector (high)
     #[doc(hidden)]
     pub __connected: [u8; 1],
@@ -397,17 +447,17 @@ pub struct BSWin32GamepadDevice {
 }
 const _: () = assert!(size_of::<BSWin32GamepadDevice>() == 0x128);
 const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, field_8) == 0x8);
-const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, field_1C) == 0x1C);
-const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, field_24) == 0x24);
-const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, field_68) == 0x68);
+const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __field_8) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __field_1C) == 0x1C);
+const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __field_24) == 0x24);
+const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __field_68) == 0x68);
 const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __source_BSGamepadEvent) == 0x70);
-const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, userIndex) == 0xC8);
+const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __userIndex) == 0xC8);
 const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __connected) == 0xCC);
 const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __prevState) == 0xD8);
 const _: () = assert!(core::mem::offset_of!(BSWin32GamepadDevice, __xinputState) == 0x100);
@@ -427,29 +477,39 @@ pub struct BSWin32KeyboardDevice {
     #[doc(hidden)]
     pub __vftable: *const crate::raw::vtables::BSWin32KeyboardDevice_vtable,
     /// +0x8 `undefined4`, base BSKeyboardDevice
-    pub field_8: u32,
+    #[doc(hidden)]
+    pub __field_8: [u8; 4],
     unknown_C: [u8; 16],
     /// +0x1C `undefined8`, base BSKeyboardDevice
-    pub field_1C: u64,
+    #[doc(hidden)]
+    pub __field_1C: [u8; 8],
     /// +0x24 `undefined4`, base BSKeyboardDevice
-    pub field_24: u32,
+    #[doc(hidden)]
+    pub __field_24: [u8; 4],
     /// +0x28 `undefined8`, base BSKeyboardDevice
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     unknown_30: [u8; 8],
     /// +0x38 `undefined8`, base BSKeyboardDevice
-    pub field_38: u64,
+    #[doc(hidden)]
+    pub __field_38: [u8; 8],
     unknown_40: [u8; 12],
     /// +0x4C `undefined8`, base BSKeyboardDevice
-    pub field_4C: u64,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 8],
     /// +0x54 `undefined4`, base BSKeyboardDevice
-    pub field_54: u32,
+    #[doc(hidden)]
+    pub __field_54: [u8; 4],
     /// +0x58 `undefined8`, base BSKeyboardDevice
-    pub field_58: u64,
+    #[doc(hidden)]
+    pub __field_58: [u8; 8],
     unknown_60: [u8; 8],
     /// +0x68 `undefined8`, base BSKeyboardDevice
-    pub field_68: u64,
+    #[doc(hidden)]
+    pub __field_68: [u8; 8],
     /// +0x70 `undefined8`, semantic; IDirectInputDevice8* (keyboard) (high)
-    pub diDevice: u64,
+    #[doc(hidden)]
+    pub __diDevice: [u8; 8],
     /// +0x78 `undefined1`, semantic; 10 DIDEVICEOBJECTDATA (0x18): +0 dwOfs = scan code, +4 dwData (0x80 = down) (high)
     #[doc(hidden)]
     pub __bufferedData: [u8; 240],
@@ -457,29 +517,31 @@ pub struct BSWin32KeyboardDevice {
     #[doc(hidden)]
     pub __prevKeyState: [u8; 256],
     /// +0x268 `undefined1`, semantic, runtime; current state per scan code (0x80 = down) (medium)
-    pub keyState: [u8; 256],
+    #[doc(hidden)]
+    pub __keyState: [u8; 256],
     /// +0x368 `undefined1`, semantic; Caps Lock toggle for character translation (high)
-    pub capsLockOn: u8,
+    #[doc(hidden)]
+    pub __capsLockOn: [u8; 1],
     unknown_369: [u8; 7],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<BSWin32KeyboardDevice>() == 0x370);
 const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, field_8) == 0x8);
-const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, field_1C) == 0x1C);
-const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, field_24) == 0x24);
-const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, field_68) == 0x68);
-const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, diDevice) == 0x70);
+const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __field_8) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __field_1C) == 0x1C);
+const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __field_24) == 0x24);
+const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __field_68) == 0x68);
+const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __diDevice) == 0x70);
 const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __bufferedData) == 0x78);
 const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __prevKeyState) == 0x168);
-const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, keyState) == 0x268);
-const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, capsLockOn) == 0x368);
+const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __keyState) == 0x268);
+const _: () = assert!(core::mem::offset_of!(BSWin32KeyboardDevice, __capsLockOn) == 0x368);
 
 /// `BSWin32MouseDevice`: size 0xB8 (exact, medium); primary base `BSMouseDevice`.
 /// Meaning: DirectInput8 mouse: DIMOUSESTATE2 per frame, ButtonEvents for 8 buttons and the wheel, one MouseMoveEvent (high, input pass).
@@ -492,34 +554,46 @@ pub struct BSWin32MouseDevice {
     #[doc(hidden)]
     pub __vftable: *const crate::raw::vtables::BSWin32MouseDevice_vtable,
     /// +0x8 `undefined4`, base BSMouseDevice
-    pub field_8: u32,
+    #[doc(hidden)]
+    pub __field_8: [u8; 4],
     unknown_C: [u8; 16],
     /// +0x1C `undefined8`, base BSMouseDevice
-    pub field_1C: u64,
+    #[doc(hidden)]
+    pub __field_1C: [u8; 8],
     /// +0x24 `undefined4`, base BSMouseDevice
-    pub field_24: u32,
+    #[doc(hidden)]
+    pub __field_24: [u8; 4],
     /// +0x28 `undefined8`, base BSMouseDevice
-    pub field_28: u64,
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
     unknown_30: [u8; 8],
     /// +0x38 `undefined8`, base BSMouseDevice
-    pub field_38: u64,
+    #[doc(hidden)]
+    pub __field_38: [u8; 8],
     unknown_40: [u8; 12],
     /// +0x4C `undefined8`, base BSMouseDevice
-    pub field_4C: u64,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 8],
     /// +0x54 `undefined4`, base BSMouseDevice
-    pub field_54: u32,
+    #[doc(hidden)]
+    pub __field_54: [u8; 4],
     /// +0x58 `undefined8`, base BSMouseDevice
-    pub field_58: u64,
+    #[doc(hidden)]
+    pub __field_58: [u8; 8],
     unknown_60: [u8; 8],
     /// +0x68 `undefined8`, base BSMouseDevice
-    pub field_68: u64,
+    #[doc(hidden)]
+    pub __field_68: [u8; 8],
     /// +0x70 `undefined1`, semantic; bBackgroundMouse:Controls at creation (non-exclusive) (high)
-    pub backgroundMouse: u8,
+    #[doc(hidden)]
+    pub __backgroundMouse: [u8; 1],
     unknown_71: [u8; 7],
     /// +0x78 `undefined8`, semantic; IDirectInputDevice8* (mouse) (high)
-    pub diDevice: u64,
+    #[doc(hidden)]
+    pub __diDevice: [u8; 8],
     /// +0x80 `undefined1`, semantic; previous DIMOUSESTATE2: +0x80 dx, +0x84 dy, +0x88 wheel, +0x8c..+0x93 buttons (high)
-    pub prevState: [u8; 20],
+    #[doc(hidden)]
+    pub __prevState: [u8; 20],
     /// +0x94 `undefined1`, semantic; current DIMOUSESTATE2: +0x94 dx, +0x98 dy, +0x9c wheel, +0xa0..+0xa7 buttons (high)
     #[doc(hidden)]
     pub __state: [u8; 20],
@@ -536,18 +610,18 @@ pub struct BSWin32MouseDevice {
 }
 const _: () = assert!(size_of::<BSWin32MouseDevice>() == 0xB8);
 const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, field_8) == 0x8);
-const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, field_1C) == 0x1C);
-const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, field_24) == 0x24);
-const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, field_68) == 0x68);
-const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, backgroundMouse) == 0x70);
-const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, diDevice) == 0x78);
-const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, prevState) == 0x80);
+const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __field_8) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __field_1C) == 0x1C);
+const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __field_24) == 0x24);
+const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __field_68) == 0x68);
+const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __backgroundMouse) == 0x70);
+const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __diDevice) == 0x78);
+const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __prevState) == 0x80);
 const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __state) == 0x94);
 const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __reinitializing) == 0xA8);
 const _: () = assert!(core::mem::offset_of!(BSWin32MouseDevice, __lock) == 0xAC);
@@ -563,41 +637,50 @@ pub struct BSWin32VirtualKeyboardDevice {
     #[doc(hidden)]
     pub __vftable: *const crate::raw::vtables::BSWin32VirtualKeyboardDevice_vtable,
     /// +0x8 `undefined4`, base BSKeyboardDevice
-    pub field_8: u32,
-    pub unknown_C: [u8; 16],
+    #[doc(hidden)]
+    pub __field_8: [u8; 4],
+    unknown_C: [u8; 16],
     /// +0x1C `undefined8`, base BSKeyboardDevice
-    pub field_1C: u64,
+    #[doc(hidden)]
+    pub __field_1C: [u8; 8],
     /// +0x24 `undefined4`, base BSKeyboardDevice
-    pub field_24: u32,
+    #[doc(hidden)]
+    pub __field_24: [u8; 4],
     /// +0x28 `undefined8`, base BSKeyboardDevice
-    pub field_28: u64,
-    pub unknown_30: [u8; 8],
+    #[doc(hidden)]
+    pub __field_28: [u8; 8],
+    unknown_30: [u8; 8],
     /// +0x38 `undefined8`, base BSKeyboardDevice
-    pub field_38: u64,
-    pub unknown_40: [u8; 12],
+    #[doc(hidden)]
+    pub __field_38: [u8; 8],
+    unknown_40: [u8; 12],
     /// +0x4C `undefined8`, base BSKeyboardDevice
-    pub field_4C: u64,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 8],
     /// +0x54 `undefined4`, base BSKeyboardDevice
-    pub field_54: u32,
+    #[doc(hidden)]
+    pub __field_54: [u8; 4],
     /// +0x58 `undefined8`, base BSKeyboardDevice
-    pub field_58: u64,
-    pub unknown_60: [u8; 8],
+    #[doc(hidden)]
+    pub __field_58: [u8; 8],
+    unknown_60: [u8; 8],
     /// +0x68 `undefined8`, base BSKeyboardDevice
-    pub field_68: u64,
+    #[doc(hidden)]
+    pub __field_68: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<BSWin32VirtualKeyboardDevice>() == 0x70);
 const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, field_8) == 0x8);
-const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, field_1C) == 0x1C);
-const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, field_24) == 0x24);
-const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, field_68) == 0x68);
+const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, __field_8) == 0x8);
+const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, __field_1C) == 0x1C);
+const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, __field_24) == 0x24);
+const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, __field_28) == 0x28);
+const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, __field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, __field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BSWin32VirtualKeyboardDevice, __field_68) == 0x68);
 
 /// `CharEvent`: size 0x20 (exact, high); primary base `InputEvent`.
 /// Meaning: a translated character from the keyboard (high, input pass).
@@ -1166,17 +1249,19 @@ pub struct MouseMoveEvent {
     pub __idCode: [u8; 4],
     unknown_24: [u8; 4],
     /// +0x28 `undefined4`, semantic; int lX (high)
-    pub dx: u32,
+    #[doc(hidden)]
+    pub __dx: [u8; 4],
     /// +0x2C `undefined4`, semantic; int lY (high)
-    pub dy: u32,
+    #[doc(hidden)]
+    pub __dy: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<MouseMoveEvent>() == 0x30);
 const _: () = assert!(core::mem::offset_of!(MouseMoveEvent, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(MouseMoveEvent, __idCode) == 0x20);
-const _: () = assert!(core::mem::offset_of!(MouseMoveEvent, dx) == 0x28);
-const _: () = assert!(core::mem::offset_of!(MouseMoveEvent, dy) == 0x2C);
+const _: () = assert!(core::mem::offset_of!(MouseMoveEvent, __dx) == 0x28);
+const _: () = assert!(core::mem::offset_of!(MouseMoveEvent, __dy) == 0x2C);
 
 /// `MovementHandler`: size 0x10 (exact, medium); primary base `PlayerInputHandler`.
 /// Meaning: user events Forward, Back, Strafe Left, Strafe Right (buttons, slot 6 0x7b37c0) and Move (thumbstick, slot 4 0x7b38c0) -> moveInput (high, input pass).
@@ -1309,10 +1394,12 @@ pub struct PlayerControls {
     /// +0x1D0 `ptr:TogglePOVHandler`, semantic, runtime; Toggle POV, held-state (0x20, vtable 0x1935568) (high)
     pub togglePOVHandler: *mut crate::TogglePOVHandler,
     /// +0x1D8 `undefined1`, semantic; in dialogue, the cursor position near the screen edge drives lookInput (keyboard/mouse only) (medium)
-    pub dialogueCursorLook: u8,
+    #[doc(hidden)]
+    pub __dialogueCursorLook: [u8; 1],
     unknown_1D9: [u8; 3],
     /// +0x1DC `undefined4`, ctor store
-    pub field_1DC: u32,
+    #[doc(hidden)]
+    pub __field_1DC: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -1353,8 +1440,8 @@ const _: () = assert!(core::mem::offset_of!(PlayerControls, attackBlockHandler) 
 const _: () = assert!(core::mem::offset_of!(PlayerControls, runHandler) == 0x1C0);
 const _: () = assert!(core::mem::offset_of!(PlayerControls, sneakHandler) == 0x1C8);
 const _: () = assert!(core::mem::offset_of!(PlayerControls, togglePOVHandler) == 0x1D0);
-const _: () = assert!(core::mem::offset_of!(PlayerControls, dialogueCursorLook) == 0x1D8);
-const _: () = assert!(core::mem::offset_of!(PlayerControls, field_1DC) == 0x1DC);
+const _: () = assert!(core::mem::offset_of!(PlayerControls, __dialogueCursorLook) == 0x1D8);
+const _: () = assert!(core::mem::offset_of!(PlayerControls, __field_1DC) == 0x1DC);
 
 /// `QuickSaveLoadHandler`: size 0x10 (exact, medium); primary base `MenuEventHandler`.
 /// Meaning: MenuControls handler for Quicksave, Quickload, NewSave: on press with no pausing menu queues save request 0xf0000200 (quicksave, if allowed) or 0xd0000400 (quickload) (high, input pass).
@@ -1758,27 +1845,30 @@ const _: () = assert!(core::mem::offset_of!(SprintHandler, __vftable) == 0x0);
 /// Meaning: stick position (high, input pass).
 /// Evidence: input pass (semantic): ctor 0x972660: device 2, type 3; AddThumbstickEvent 0xcfb510; size: pool stride 0x30.
 /// Bases: `IDEvent`@0x0, `InputEvent`@0x0.
-#[repr(C)]
+#[repr(C, align(8))]
 pub struct ThumbstickEvent {
     /// +0x0 `vtbl:ThumbstickEvent:0`, rtti
     #[doc(hidden)]
     pub __vftable: *const crate::raw::vtables::ThumbstickEvent_vtable,
-    pub unknown_8: [u8; 24],
+    unknown_8: [u8; 24],
     /// +0x20 `undefined4`, semantic; 0xb left, 0xc right (high)
-    pub idCode: u32,
-    pub unknown_24: [u8; 4],
+    #[doc(hidden)]
+    pub __idCode: [u8; 4],
+    unknown_24: [u8; 4],
     /// +0x28 `float`, semantic (high)
-    pub x: f32,
+    #[doc(hidden)]
+    pub __x: [u8; 4],
     /// +0x2C `float`, semantic (high)
-    pub y: f32,
+    #[doc(hidden)]
+    pub __y: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<ThumbstickEvent>() == 0x30);
 const _: () = assert!(core::mem::offset_of!(ThumbstickEvent, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(ThumbstickEvent, idCode) == 0x20);
-const _: () = assert!(core::mem::offset_of!(ThumbstickEvent, x) == 0x28);
-const _: () = assert!(core::mem::offset_of!(ThumbstickEvent, y) == 0x2C);
+const _: () = assert!(core::mem::offset_of!(ThumbstickEvent, __idCode) == 0x20);
+const _: () = assert!(core::mem::offset_of!(ThumbstickEvent, __x) == 0x28);
+const _: () = assert!(core::mem::offset_of!(ThumbstickEvent, __y) == 0x2C);
 
 /// `TogglePOVHandler`: size 0x20 (exact, medium); primary base `HeldStateHandler`.
 /// Meaning: user event Toggle POV (slot 6 0x7b3bc0); held-state (high, input pass).
@@ -1805,7 +1895,8 @@ pub struct TogglePOVHandler {
     #[doc(hidden)]
     pub __pad_12: [u8; 6],
     /// +0x18 `undefined1`, semantic; Toggle POV pressed and not yet released (high)
-    pub pressed: u8,
+    #[doc(hidden)]
+    pub __pressed: [u8; 1],
     /// +0x19 `undefined1`, semantic; tail padding after pressed (+0x18) to 0x20 (high)
     #[doc(hidden)]
     pub __pad_19: [u8; 7],
@@ -1819,7 +1910,7 @@ const _: () = assert!(core::mem::offset_of!(TogglePOVHandler, __pad_9) == 0x9);
 const _: () = assert!(core::mem::offset_of!(TogglePOVHandler, __heldStateActive) == 0x10);
 const _: () = assert!(core::mem::offset_of!(TogglePOVHandler, __releasePending) == 0x11);
 const _: () = assert!(core::mem::offset_of!(TogglePOVHandler, __pad_12) == 0x12);
-const _: () = assert!(core::mem::offset_of!(TogglePOVHandler, pressed) == 0x18);
+const _: () = assert!(core::mem::offset_of!(TogglePOVHandler, __pressed) == 0x18);
 const _: () = assert!(core::mem::offset_of!(TogglePOVHandler, __pad_19) == 0x19);
 
 /// `ToggleRunHandler`: size 0x10 (exact, medium); primary base `PlayerInputHandler`.
@@ -1894,15 +1985,16 @@ const _: () = assert!(core::mem::offset_of!(UserEventMapping, __groupFlags) == 0
 /// Evidence: table of the user event BSFixedStrings; offsets in enum UserEventNameOffsets. g_UserEventNames 0x32048d0 points at it; ControlMap ctor 0xceeaa0 calls 0xd04050(0x1432757a0) when g_UserEventNames is null; every handler's CanProcess compares event->userEvent with *(g_UserEventNames + off); size: static at 0x32757a0 (ID_410238), next symbol 0x3275ae0; the ctor 0xd04050's last store is +0x338.
 #[repr(C)]
 pub struct UserEventNames {
-    pub unknown_0: [u8; 8],
+    unknown_0: [u8; 8],
     /// +0x8 `undefined1`, semantic; 102 BSFixedString slots +0x8..+0x338 (+0x318 is a zero qword); see enum (high)
-    pub names: [u8; 816],
-    pub unknown_338: [u8; 8],
+    #[doc(hidden)]
+    pub __names: [u8; 816],
+    unknown_338: [u8; 8],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<UserEventNames>() == 0x340);
-const _: () = assert!(core::mem::offset_of!(UserEventNames, names) == 0x8);
+const _: () = assert!(core::mem::offset_of!(UserEventNames, __names) == 0x8);
 
 /// values in data/inputeventtypes.json (input pass).
 #[repr(u32)]

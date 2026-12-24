@@ -158,7 +158,7 @@ unsafe extern "C" fn render_detour(ui: *mut sre::EventSourceHolder_MenuOpenClose
     let mut names: Vec<&str> = menus.iter().map(|m| m.0.as_str()).filter(|n| *n != "?").collect();
     names.sort_unstable();
     let key = names.join("+");
-    let sample = Sample { menus, pauses: ui.numPausesGame, modal: ui.modalMenuOpen != 0, allowing_save: ui.numMenusAllowingSave, thread: format!("{:?}", std::thread::current().id()) };
+    let sample = Sample { menus, pauses: ui.numPausesGame, modal: ui.modalMenuOpen() != 0, allowing_save: ui.numMenusAllowingSave, thread: format!("{:?}", std::thread::current().id()) };
     let hud_only = key == "HUDMenu";
     SAMPLES.lock().unwrap().insert(key, sample);
     if hud_only && PROBE_PENDING.swap(false, Ordering::Relaxed) {
@@ -254,8 +254,8 @@ fn singleton() -> Result<String, String> {
     let ui = ui()?;
     let menus = open_menus(ui);
     check(menus.iter().any(|(name, depth, flags)| name == "HUDMenu" && *depth == 2 && flags & 0x40 != 0), &format!("no open HUDMenu at depth 2 in [{}]", describe(&menus)))?;
-    check(ui.menusVisible != 0 && ui.closingAllMenus == 0, "menusVisible or closingAllMenus is off")?;
-    Ok(format!("stack [{}], numPausesGame {}, modal {}, allowing save {}, inventory menus {}", describe(&menus), { ui.numPausesGame }, ui.modalMenuOpen != 0, { ui.numMenusAllowingSave }, { ui.numInventoryMenus }))
+    check(ui.menusVisible() != 0 && ui.closingAllMenus() == 0, "menusVisible or closingAllMenus is off")?;
+    Ok(format!("stack [{}], numPausesGame {}, modal {}, allowing save {}, inventory menus {}", describe(&menus), { ui.numPausesGame }, ui.modalMenuOpen() != 0, { ui.numMenusAllowingSave }, { ui.numInventoryMenus }))
 }
 
 fn table() -> Result<String, String> {

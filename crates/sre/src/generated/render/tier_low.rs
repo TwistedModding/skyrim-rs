@@ -55,7 +55,7 @@ impl crate::BSGeometry {
     /// # Safety
     /// The decompiler's prototype: nothing checks the arguments or the result.
     #[inline]
-    pub unsafe fn on_visible(&self, param_1: *mut i64, param_2: u64) -> u64 { unsafe { virtual_function!(self, 52, (*const Self, *mut i64, u64) -> u64)(core::ptr::from_ref(self), param_1, param_2) } }
+    pub unsafe fn on_visible(&self, param_1: *mut i64, param_2: u64) -> u64 { unsafe { virtual_function!(self, "BSGeometry", 0x0, 52, (*const Self, *mut i64, u64) -> u64)(core::ptr::from_ref(self), param_1, param_2) } }
     /// `BSGeometry::ctor` (decompiler signature, tier low; ledger layout_inference evidence, name high; id 70918, rva 0xefc4b0).
     /// `BSGeometry * ctor(BSGeometry * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
     ///

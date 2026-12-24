@@ -1505,14 +1505,16 @@ pub struct ExtraMagicCaster {
     pub __field_28: [u8; 4],
     unknown_2C: [u8; 4],
     /// +0x30 `undefined4`, base MagicCaster
-    pub field_30: u32,
+    #[doc(hidden)]
+    pub __field_30: [u8; 4],
     unknown_34: [u8; 4],
     /// +0x38 `undefined8`, base MagicCaster
     pub field_38: u64,
     /// +0x40 `undefined4`, base MagicCaster
     pub field_40: u32,
     /// +0x44 `undefined4`, base MagicCaster
-    pub field_44: u32,
+    #[doc(hidden)]
+    pub __field_44: [u8; 4],
     /// +0x48 `undefined4`, base MagicCaster
     pub field_48: u32,
     /// +0x4C `undefined8`, base MagicCaster
@@ -1526,10 +1528,10 @@ const _: () = assert!(size_of::<ExtraMagicCaster>() == 0x58);
 const _: () = assert!(core::mem::offset_of!(ExtraMagicCaster, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(ExtraMagicCaster, __vftable_10) == 0x10);
 const _: () = assert!(core::mem::offset_of!(ExtraMagicCaster, __field_28) == 0x28);
-const _: () = assert!(core::mem::offset_of!(ExtraMagicCaster, field_30) == 0x30);
+const _: () = assert!(core::mem::offset_of!(ExtraMagicCaster, __field_30) == 0x30);
 const _: () = assert!(core::mem::offset_of!(ExtraMagicCaster, field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(ExtraMagicCaster, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(ExtraMagicCaster, field_44) == 0x44);
+const _: () = assert!(core::mem::offset_of!(ExtraMagicCaster, __field_44) == 0x44);
 const _: () = assert!(core::mem::offset_of!(ExtraMagicCaster, field_48) == 0x48);
 const _: () = assert!(core::mem::offset_of!(ExtraMagicCaster, field_4C) == 0x4C);
 const _: () = assert!(core::mem::offset_of!(ExtraMagicCaster, field_54) == 0x54);

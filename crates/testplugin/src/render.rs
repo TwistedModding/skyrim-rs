@@ -19,7 +19,7 @@ use sre::{CameraState, NiAVObject, NiNode, PlayerCamera, PlayerCharacter, Shadow
 use crate::{Test, check};
 
 fn is_hidden(node: &NiAVObject) -> bool {
-    node.flags & HIDDEN != 0
+    node.flags() & HIDDEN != 0
 }
 
 fn class_name<T>(object: &T) -> &'static str {
@@ -28,7 +28,7 @@ fn class_name<T>(object: &T) -> &'static str {
 
 /// `[left, right, top, bottom]` in pixels.
 fn viewport(map: &ShadowMapData) -> [u32; 4] {
-    core::array::from_fn(|i| u32::from_le_bytes(map.viewport[i * 4..i * 4 + 4].try_into().unwrap()))
+    core::array::from_fn(|i| u32::from_le_bytes(map.viewport()[i * 4..i * 4 + 4].try_into().unwrap()))
 }
 
 /// The third-person root, `loadedData->node3D`.
@@ -144,7 +144,7 @@ fn world() -> Result<&'static ShadowSceneNode, String> {
 
 fn scene() -> Result<String, String> {
     let w = world()?;
-    let scene_index = w.sceneIndex;
+    let scene_index = w.sceneIndex();
     check(scene_index == 0, &format!("sceneIndex {scene_index} on the world node"))?;
     let node_class = skyrim::class_of(w).ok_or("the scene node's vtable is not in the ledger")?;
     check(node_class.id == sre::id!(vtables::ShadowSceneNode_vtable::ID), &format!("the world node is a {}", node_class.class))?;
@@ -153,8 +153,8 @@ fn scene() -> Result<String, String> {
     check(lights.iter().all(Option::is_some) && shadow.iter().all(Option::is_some), "a null entry in the light lists")?;
     check(lights.iter().flatten().all(|l| !l.is_shadow_light()), "a shadow light in `lights`")?;
     check(shadow.iter().flatten().all(|l| l.is_shadow_light()), "a plain light in `shadowLights`")?;
-    let others: Vec<String> = (1..4).map(|i| shadow_scene_node(i).map_or("null".to_owned(), |n| format!("{n:p} index {}", { n.sceneIndex }))).collect();
-    let eye = unsafe { (&raw const w.eyePosition).read_unaligned() };
+    let others: Vec<String> = (1..4).map(|i| shadow_scene_node(i).map_or("null".to_owned(), |n| format!("{n:p} index {}", { n.sceneIndex() }))).collect();
+    let eye = w.eyePosition();
     Ok(format!("world at {w:p}, {} lights, {} shadow lights, eye ({:.1}, {:.1}, {:.1}), slots 1-3: {}", lights.len(), shadow.len(), eye.x, eye.y, eye.z, others.join(", ")))
 }
 
@@ -171,21 +171,21 @@ fn sun() -> Result<String, String> {
     let maps = sun.shadow_maps();
     check(maps.len() == 2, &format!("{} shadow map records", maps.len()))?;
     let cams = [maps[0].camera, maps[1].camera];
-    let bias = sun.biasScale;
+    let bias = sun.biasScale();
     if frame_counter() == FRAME_AT_LOAD.load(Ordering::Relaxed) {
         return Ok(format!("sun {} at {sun:p} before the first frame: maps {}, biasScale {bias}, cascade cameras {:p} {:p}", class.class, maps.len(), cams[0], cams[1]));
     }
     check(maps.iter().all(|m| viewport(m) == [0, 4096, 4096, 0]), &format!("viewports {:?} {:?}", viewport(&maps[0]), viewport(&maps[1])))?;
     check(!cams[0].is_null() && !cams[1].is_null() && cams[0] != cams[1], &format!("cascade cameras {:p} {:p}", cams[0], cams[1]))?;
-    check(maps[0].accumulator != maps[1].accumulator, "the two cascades share an accumulator")?;
+    check(unsafe { maps[0].accumulator_ptr().read() != maps[1].accumulator_ptr().read() }, "the two cascades share an accumulator")?;
     let light_camera = sun.light_camera().ok_or("lightCamera is null")?;
     check(skyrim::class_of(light_camera).is_some_and(|c| c.id == sre::id!(vtables::NiCamera_vtable::ID)), "lightCamera is not a NiCamera")?;
-    let d = floats::<3>(&sun.lightDirection);
+    let d = floats::<3>(&sun.lightDirection());
     let len = (d[0] * d[0] + d[1] * d[1] + d[2] * d[2]).sqrt();
     check((len - 1.0).abs() < 0.01, &format!("lightDirection {d:?} has length {len}"))?;
     let sun_light = w.sun_light().ok_or("sunLight is null")?;
     let focus = sun.focus_shadow_maps();
-    let target = |m: &ShadowMapData| (m.depthTarget != u32::MAX).then_some(m.depthTarget);
+    let target = |m: &ShadowMapData| (m.depthTarget() != u32::MAX).then_some(m.depthTarget());
     Ok(format!(
         "sun {} at {sun:p}: maps {} (viewport {:?}, targets {:?}/{:?}), focus active {}, biasScale {bias}, direction ({:.3}, {:.3}, {:.3}), lightCamera {light_camera:p}, focus cameras {}, sunLight {} shadow={}",
         class.class,
@@ -193,7 +193,7 @@ fn sun() -> Result<String, String> {
         viewport(&maps[0]),
         target(&maps[0]),
         target(&maps[1]),
-        { sun.focusShadowsActive } != 0,
+        { sun.focusShadowsActive() } != 0,
         d[0],
         d[1],
         d[2],
@@ -219,7 +219,7 @@ fn roots() -> Result<String, String> {
     check(std::ptr::eq(get3d, expected), "Get3D does not follow IsThirdPerson")?;
     let describe = |r: &NiNode| {
         let kids: Vec<String> = r.children().iter().map(|c| c.map_or("null".to_owned(), |c| class_name(c).to_owned())).collect();
-        format!("{r:p} flags {:#x} children [{}]", r.flags, kids.join(", "))
+        format!("{r:p} flags {:#x} children [{}]", r.flags(), kids.join(", "))
     };
     Ok(format!("third {} | first {} | Get3D follows IsThirdPerson={}", describe(third), describe(first), p.is_third_person()))
 }
@@ -234,17 +234,17 @@ fn view() -> Result<String, String> {
     check(p.viewFlags() & 1 == u8::from(third_person), "IsThirdPerson disagrees with viewFlags bit 0")?;
     if third_person {
         check(matches!(state, Some(CameraState::ThirdPerson | CameraState::ThirdPersonAlt | CameraState::AutoVanity)), &format!("third person with camera state {state:?}"))?;
-        check(!is_hidden(third) && is_hidden(first), &format!("third person with root flags third {:#x} first {:#x}", third.flags, first.flags))?;
+        check(!is_hidden(third) && is_hidden(first), &format!("third person with root flags third {:#x} first {:#x}", third.flags(), first.flags()))?;
     } else {
         check(state == Some(CameraState::FirstPerson), &format!("first person with camera state {state:?}"))?;
-        check(is_hidden(third), &format!("first person with the third-person root visible ({:#x})", third.flags))?;
+        check(is_hidden(third), &format!("first person with the third-person root visible ({:#x})", third.flags()))?;
     }
     Ok(format!(
         "third_person={third_person} state={state:?} currentState {:p} cameraRoot {:p}, flags third {:#x} first {:#x}",
         camera.currentState,
         camera.camera_root().map_or(std::ptr::null(), core::ptr::from_ref),
-        third.flags,
-        first.flags
+        third.flags(),
+        first.flags()
     ))
 }
 
@@ -306,7 +306,7 @@ fn casters() -> Result<String, String> {
 fn lights() -> Result<String, String> {
     let w = world()?;
     let sun = w.sun_shadow_light().ok_or("sunShadowLight is null")?;
-    let portal_graph = w.portalGraph;
+    let portal_graph = w.portalGraph();
     let described: Vec<String> = w
         .shadow_lights()
         .iter()
@@ -316,7 +316,7 @@ fn lights() -> Result<String, String> {
             format!("{} maps {} pos ({:.0}, {:.0}, {:.0})", class_name(*l), l.shadow_maps().len(), pos[0], pos[1], pos[2])
         })
         .collect();
-    Ok(format!("{} lights, {} shadow lights [{}], sun focus active {}, portal graph {portal_graph:p}", skyrim::render::ShadowSceneNodeExt::lights(w).len(), w.shadow_lights().len(), described.join("; "), { sun.focusShadowsActive } != 0))
+    Ok(format!("{} lights, {} shadow lights [{}], sun focus active {}, portal graph {portal_graph:p}", skyrim::render::ShadowSceneNodeExt::lights(w).len(), w.shadow_lights().len(), described.join("; "), { sun.focusShadowsActive() } != 0))
 }
 
 fn switches() -> Result<String, String> {

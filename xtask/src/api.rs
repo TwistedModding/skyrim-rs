@@ -1032,6 +1032,10 @@ fn fields(inp: &Inputs, ctx: &Ctx, entries: &mut Vec<Entry>) {
     }
 }
 
+/// Members the `skyrim` crate gives a method of the same name, which reads them as what they hold: an accessor's name
+/// would hide it, so theirs ends in `_raw`.
+const READ_BY_THE_SAFE_LAYER: [(&str, &str); 3] = [("NiNode", "children"), ("BSFlattenedBoneTree", "bones"), ("ShadowSceneNode", "lights")];
+
 /// What takes the place of a member that is not identical on every runtime: a hidden pointer function
 /// holding the one read of the profile, and over it the value or a reference to it, a setter, a pointer.
 fn accessors(ctx: &Ctx, entries: &mut Vec<Entry>) {
@@ -1046,13 +1050,15 @@ fn accessors(ctx: &Ctx, entries: &mut Vec<Entry>) {
             let at = format!("Self::__member_{name}");
             let key = format!("{}.{}", class.name, field.f.name);
             push(name.clone(), format!("__member_{name}"), format!("    #[doc(hidden)]\n    #[inline]\n    pub fn @NAME@(this: *const Self) -> *mut {ty} {{ unsafe {{ member!(this, {key:?}, {:#X}, {ty}) }} }}\n", field.f.off));
+            let shadows = |&(owner, member): &(&str, &str)| member == field.f.name && (class.name == owner || class.bases.iter().any(|b| b.0 == owner));
+            let value = if READ_BY_THE_SAFE_LAYER.iter().any(shadows) { format!("{name}_raw") } else { name.clone() };
             let head = format!("    /// `{}::{}`, at +{:#X} on 1.7.104.\n    #[inline]\n", class.name, field.f.name, field.f.off);
             if let EmitTy::Embed(target) = &field.ty {
                 if field.f.off.is_multiple_of(ctx.classes[target.as_str()].align) {
-                    push(name.clone(), name.clone(), format!("{head}    pub fn @NAME@(&self) -> &{ty} {{ unsafe {{ &*{at}(core::ptr::from_ref(self)) }} }}\n"));
+                    push(name.clone(), value, format!("{head}    pub fn @NAME@(&self) -> &{ty} {{ unsafe {{ &*{at}(core::ptr::from_ref(self)) }} }}\n"));
                 }
             } else {
-                push(name.clone(), name.clone(), format!("{head}    pub fn @NAME@(&self) -> {ty} {{ unsafe {{ {at}(core::ptr::from_ref(self)).read_unaligned() }} }}\n"));
+                push(name.clone(), value, format!("{head}    pub fn @NAME@(&self) -> {ty} {{ unsafe {{ {at}(core::ptr::from_ref(self)).read_unaligned() }} }}\n"));
                 push(name.clone(), format!("set_{name}"), format!("    #[inline]\n    pub fn @NAME@(&mut self, value: {ty}) {{ unsafe {{ {at}(core::ptr::from_mut(self).cast_const()).write_unaligned(value) }} }}\n"));
             }
             push(name.clone(), format!("{name}_ptr"), format!("    #[inline]\n    pub fn @NAME@(&self) -> *mut {ty} {{ {at}(core::ptr::from_ref(self)) }}\n"));

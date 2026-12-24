@@ -191,25 +191,25 @@ impl core::ops::Deref for crate::LocalMapCamera__DefaultState {
 impl core::ops::Deref for crate::MapCamera {
     type Target = crate::TESCamera;
     #[inline]
-    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
+    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("MapCamera:TESCamera", 0x0)).cast() } }
 }
 /// `MapCameraStates::Exit` is laid out from its primary base `TESCameraState`, so its methods and fields are reachable through it.
 impl core::ops::Deref for crate::MapCameraStates__Exit {
     type Target = crate::TESCameraState;
     #[inline]
-    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
+    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("MapCameraStates::Exit:TESCameraState", 0x0)).cast() } }
 }
 /// `MapCameraStates::Transition` is laid out from its primary base `TransitionState`, so its methods and fields are reachable through it.
 impl core::ops::Deref for crate::MapCameraStates__Transition {
     type Target = crate::TransitionState;
     #[inline]
-    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
+    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("MapCameraStates::Transition:TransitionState", 0x0)).cast() } }
 }
 /// `MapCameraStates::World` is laid out from its primary base `TESCameraState`, so its methods and fields are reachable through it.
 impl core::ops::Deref for crate::MapCameraStates__World {
     type Target = crate::TESCameraState;
     #[inline]
-    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
+    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("MapCameraStates::World:TESCameraState", 0x0)).cast() } }
 }
 /// `ModelReferenceEffect` is laid out from its primary base `ReferenceEffect`, so its methods and fields are reachable through it.
 impl core::ops::Deref for crate::ModelReferenceEffect {
@@ -263,7 +263,7 @@ impl core::ops::Deref for crate::PlayerCameraTransitionState {
 impl core::ops::Deref for crate::RaceSexCamera {
     type Target = crate::TESCamera;
     #[inline]
-    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
+    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("RaceSexCamera:TESCamera", 0x0)).cast() } }
 }
 /// `RaceSexMenu` is laid out from its primary base `IMenu`, so its methods and fields are reachable through it.
 impl core::ops::Deref for crate::RaceSexMenu {
@@ -359,7 +359,7 @@ impl core::ops::Deref for crate::ThirdPersonState {
 impl core::ops::Deref for crate::TransitionState {
     type Target = crate::TESCameraState;
     #[inline]
-    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).cast() } }
+    fn deref(&self) -> &Self::Target { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("TransitionState:TESCameraState", 0x0)).cast() } }
 }
 /// `TweenMenuCameraState` is laid out from its primary base `TESCameraState`, so its methods and fields are reachable through it.
 impl core::ops::Deref for crate::TweenMenuCameraState {
@@ -482,6 +482,26 @@ impl crate::ActorMagicCaster {
     pub fn set_field_18(&mut self, value: u32) { unsafe { Self::__member_field_18(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_18_ptr(&self) -> *mut u32 { Self::__member_field_18(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_20(this: *const Self) -> *mut u32 { unsafe { member!(this, "ActorMagicCaster.field_20", 0x20, u32) } }
+    /// `ActorMagicCaster::field_20`, at +0x20 on 1.7.104.
+    #[inline]
+    pub fn field_20(&self) -> u32 { unsafe { Self::__member_field_20(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_20(&mut self, value: u32) { unsafe { Self::__member_field_20(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_20_ptr(&self) -> *mut u32 { Self::__member_field_20(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_34(this: *const Self) -> *mut u32 { unsafe { member!(this, "ActorMagicCaster.field_34", 0x34, u32) } }
+    /// `ActorMagicCaster::field_34`, at +0x34 on 1.7.104.
+    #[inline]
+    pub fn field_34(&self) -> u32 { unsafe { Self::__member_field_34(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_34(&mut self, value: u32) { unsafe { Self::__member_field_34(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_34_ptr(&self) -> *mut u32 { Self::__member_field_34(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_field_58(this: *const Self) -> *mut u64 { unsafe { member!(this, "ActorMagicCaster.field_58", 0x58, u64) } }
@@ -1299,7 +1319,37 @@ impl crate::BSFlattenedBoneTree {
     ///
     /// Semantic field, camera pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn bones(&self) -> Option<&crate::FlatBone> { unsafe { { self.bones }.as_ref() } }
+    pub fn bones(&self) -> Option<&crate::FlatBone> { unsafe { Self::__member_bones(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_boneCount(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSFlattenedBoneTree.boneCount", 0x128, u32) } }
+    /// `BSFlattenedBoneTree::boneCount`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn boneCount(&self) -> u32 { unsafe { Self::__member_boneCount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_boneCount(&mut self, value: u32) { unsafe { Self::__member_boneCount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn boneCount_ptr(&self) -> *mut u32 { Self::__member_boneCount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_bones(this: *const Self) -> *mut *mut crate::FlatBone { unsafe { member!(this, "BSFlattenedBoneTree.bones", 0x130, *mut crate::FlatBone) } }
+    /// `BSFlattenedBoneTree::bones`, at +0x130 on 1.7.104.
+    #[inline]
+    pub fn bones_raw(&self) -> *mut crate::FlatBone { unsafe { Self::__member_bones(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_bones(&mut self, value: *mut crate::FlatBone) { unsafe { Self::__member_bones(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn bones_ptr(&self) -> *mut *mut crate::FlatBone { Self::__member_bones(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_children(this: *const Self) -> *mut [u8; 24] { unsafe { member!(this, "BSFlattenedBoneTree.children", 0x110, [u8; 24]) } }
+    /// `BSFlattenedBoneTree::children`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn children_raw(&self) -> [u8; 24] { unsafe { Self::__member_children(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_children(&mut self, value: [u8; 24]) { unsafe { Self::__member_children(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn children_ptr(&self) -> *mut [u8; 24] { Self::__member_children(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_extraDataCapacity(this: *const Self) -> *mut u16 { unsafe { member!(this, "BSFlattenedBoneTree.extraDataCapacity", 0x2A, u16) } }
@@ -1310,6 +1360,26 @@ impl crate::BSFlattenedBoneTree {
     pub fn set_extraDataCapacity(&mut self, value: u16) { unsafe { Self::__member_extraDataCapacity(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "BSFlattenedBoneTree.fadeAmount", 0x100, f32) } }
+    /// `BSFlattenedBoneTree::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "BSFlattenedBoneTree.flags", 0xF4, u32) } }
+    /// `BSFlattenedBoneTree::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSFlattenedBoneTree.flags2", 0x109, u8) } }
@@ -1348,6 +1418,26 @@ impl crate::BSFlattenedBoneTree {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "BSFlattenedBoneTree.unknown108", 0x108, u8) } }
+    /// `BSFlattenedBoneTree::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "BSFlattenedBoneTree.unknownF8", 0xF8, u64) } }
+    /// `BSFlattenedBoneTree::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
 }
 
 impl crate::BSFrustumFOVController {
@@ -1499,7 +1589,7 @@ impl crate::BeamProjectile {
     /// Semantic, camera pass, high; called through the object's vtable.
     /// `void (BeamProjectile* this, float delta)`
     #[inline]
-    pub fn update_impl(&self, delta: f32) { unsafe { virtual_function!(self, 171, (*const Self, f32))(core::ptr::from_ref(self), delta) } }
+    pub fn update_impl(&self, delta: f32) { unsafe { virtual_function!(self, "BeamProjectile", 0x0, 171, (*const Self, f32))(core::ptr::from_ref(self), delta) } }
     #[doc(hidden)]
     #[inline]
     pub fn __member___vftable_1E0(this: *const Self) -> *mut *const crate::raw::vtables::BeamProjectile_vtable_1E0 { unsafe { member!(this, "BeamProjectile.__vftable_1E0", 0x1E0, *const crate::raw::vtables::BeamProjectile_vtable_1E0) } }
@@ -2710,6 +2800,16 @@ impl crate::CrosshairPickData {
     pub unsafe fn dtor(&self) { unsafe { function!(26126, (*const Self))(core::ptr::from_ref(self)) } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_actorHandle(this: *const Self) -> *mut u32 { unsafe { member!(this, "CrosshairPickData.actorHandle", 0x8, u32) } }
+    /// `CrosshairPickData::actorHandle`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn actorHandle(&self) -> u32 { unsafe { Self::__member_actorHandle(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_actorHandle(&mut self, value: u32) { unsafe { Self::__member_actorHandle(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn actorHandle_ptr(&self) -> *mut u32 { Self::__member_actorHandle(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_collisionGroup(this: *const Self) -> *mut u32 { unsafe { member!(this, "CrosshairPickData.collisionGroup", 0x30, u32) } }
     /// `CrosshairPickData::collisionGroup`, at +0x30 on 1.7.104.
     #[inline]
@@ -2778,7 +2878,7 @@ impl crate::DragonCameraState {
     /// # Safety
     /// It constructs or destroys an object in place.
     #[inline]
-    pub unsafe fn ctor(&self, camera: *mut crate::PlayerCamera, id: crate::CameraState) -> *mut Self { unsafe { function!(33107, (*const Self, *mut crate::PlayerCamera, crate::CameraState) -> *mut Self)(core::ptr::from_ref(self), camera, id) } }
+    pub unsafe fn ctor(&self, camera: *mut crate::PlayerCamera, id: crate::CameraState) -> *mut Self { unsafe { function!(33107, (*const Self, *mut crate::PlayerCamera, u32) -> *mut Self)(core::ptr::from_ref(self), camera, id.to_engine().expect("this value does not exist on this runtime")) } }
     /// `DragonCameraState::cam3Node` at +0x30: 'Camera3rd [Cam3]' node of the target's third-person 3D
     ///
     /// Semantic field, frame pass, high; `None` while the pointer is null.
@@ -3306,7 +3406,7 @@ impl crate::FlameProjectile {
     /// Semantic, camera pass, high; called through the object's vtable.
     /// `void (FlameProjectile* this, float delta)`
     #[inline]
-    pub fn update_impl(&self, delta: f32) { unsafe { virtual_function!(self, 171, (*const Self, f32))(core::ptr::from_ref(self), delta) } }
+    pub fn update_impl(&self, delta: f32) { unsafe { virtual_function!(self, "FlameProjectile", 0x0, 171, (*const Self, f32))(core::ptr::from_ref(self), delta) } }
     #[doc(hidden)]
     #[inline]
     pub fn __member_field_100(this: *const Self) -> *mut f32 { unsafe { member!(this, "FlameProjectile.field_100", 0x100, f32) } }
@@ -4052,7 +4152,7 @@ impl crate::HorseCameraState {
     /// # Safety
     /// It constructs or destroys an object in place.
     #[inline]
-    pub unsafe fn ctor(&self, camera: *mut crate::PlayerCamera, id: crate::CameraState) -> *mut Self { unsafe { function!(50759, (*const Self, *mut crate::PlayerCamera, crate::CameraState) -> *mut Self)(core::ptr::from_ref(self), camera, id) } }
+    pub unsafe fn ctor(&self, camera: *mut crate::PlayerCamera, id: crate::CameraState) -> *mut Self { unsafe { function!(50759, (*const Self, *mut crate::PlayerCamera, u32) -> *mut Self)(core::ptr::from_ref(self), camera, id.to_engine().expect("this value does not exist on this runtime")) } }
     /// `HorseCameraState::cam3Node` at +0x30: 'Camera3rd [Cam3]' node of the target's third-person 3D
     ///
     /// Semantic field, frame pass, high; `None` while the pointer is null.
@@ -4185,7 +4285,7 @@ impl crate::IMapCameraCallbacks {
     /// # Safety
     /// It constructs or destroys an object in place.
     #[inline]
-    pub unsafe fn destroy(&self, flags: u32) -> *mut Self { unsafe { virtual_function!(self, 2, (*const Self, u32) -> *mut Self)(core::ptr::from_ref(self), flags) } }
+    pub unsafe fn destroy(&self, flags: u32) -> *mut Self { unsafe { virtual_function!(self, "IMapCameraCallbacks", 0x0, 2, (*const Self, u32) -> *mut Self)(core::ptr::from_ref(self), flags) } }
     /// `IMapCameraCallbacks::dtor`: resets the vtable
     ///
     /// Semantic, camera pass, high; ledger layout_inference evidence, name high; id 53027, rva 0x9971d0.
@@ -4216,6 +4316,16 @@ impl crate::IMapCameraCallbacks {
     /// `void (IMapCameraCallbacks* this)`
     #[inline]
     pub fn on_world_state_begin(&self) { unsafe { function!(53036, (*const Self))(core::ptr::from_ref(self)) } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::IMapCameraCallbacks_vtable { unsafe { member!(this, "IMapCameraCallbacks.__vftable", 0x0, *const crate::raw::vtables::IMapCameraCallbacks_vtable) } }
+    /// `IMapCameraCallbacks::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::IMapCameraCallbacks_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::IMapCameraCallbacks_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::IMapCameraCallbacks_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
 }
 
 impl crate::IronSightsState {
@@ -4517,7 +4627,7 @@ impl crate::MapCamera {
     /// May be null: `root`.
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn enter(&self, root: Option<&crate::NiNode>, position: &crate::NiPoint3) { unsafe { virtual_function!(self, 3, (*const Self, *const crate::NiNode, *const crate::NiPoint3))(core::ptr::from_ref(self), root.map_or(core::ptr::null(), core::ptr::from_ref), core::ptr::from_ref(position)) } }
+    pub fn enter(&self, root: Option<&crate::NiNode>, position: &crate::NiPoint3) { unsafe { virtual_function!(self, "MapCamera", 0x0, 3, (*const Self, *const crate::NiNode, *const crate::NiPoint3))(core::ptr::from_ref(self), root.map_or(core::ptr::null(), core::ptr::from_ref), core::ptr::from_ref(position)) } }
     /// `MapCamera::HideOrRestorePlayer3D`: restore false: save the player's first-person 3D hidden bit to +0x88 and hide it; restore true: set the bit back from +0x88
     ///
     /// Semantic, camera pass, high; ledger semantic evidence, name high; id 53019, rva 0x996b00.
@@ -4573,27 +4683,113 @@ impl crate::MapCamera {
     ///
     /// Semantic field, camera pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn callbacks(&self) -> Option<&crate::IMapCameraCallbacks> { unsafe { { self.callbacks }.as_ref() } }
+    pub fn callbacks(&self) -> Option<&crate::IMapCameraCallbacks> { unsafe { Self::__member_callbacks(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
     /// `MapCamera::cameraRoot` at +0x20: the camera's scene graph node (refcounted)
     ///
     /// Semantic field, camera pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn camera_root(&self) -> Option<&crate::NiNode> { unsafe { { self.cameraRoot }.as_ref() } }
+    pub fn camera_root(&self) -> Option<&crate::NiNode> { unsafe { Self::__member_cameraRoot(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
     /// `MapCamera::exitState` at +0x78: Exit state (id 1)
     ///
     /// Semantic field, camera pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn exit_state(&self) -> Option<&crate::MapCameraStates__Exit> { unsafe { { self.exitState }.as_ref() } }
+    pub fn exit_state(&self) -> Option<&crate::MapCameraStates__Exit> { unsafe { Self::__member_exitState(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
     /// `MapCamera::transitionState` at +0x80: Transition state (id 2)
     ///
     /// Semantic field, camera pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn transition_state(&self) -> Option<&crate::MapCameraStates__Transition> { unsafe { { self.transitionState }.as_ref() } }
+    pub fn transition_state(&self) -> Option<&crate::MapCameraStates__Transition> { unsafe { Self::__member_transitionState(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
     /// `MapCamera::worldSpace` at +0x50: worldspace the map shows
     ///
     /// Semantic field, camera pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn world_space(&self) -> Option<&crate::TESWorldSpace> { unsafe { { self.worldSpace }.as_ref() } }
+    pub fn world_space(&self) -> Option<&crate::TESWorldSpace> { unsafe { Self::__member_worldSpace(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::MapCamera_vtable { unsafe { member!(this, "MapCamera.__vftable", 0x0, *const crate::raw::vtables::MapCamera_vtable) } }
+    /// `MapCamera::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::MapCamera_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::MapCamera_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::MapCamera_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_callbacks(this: *const Self) -> *mut *mut crate::IMapCameraCallbacks { unsafe { member!(this, "MapCamera.callbacks", 0x58, *mut crate::IMapCameraCallbacks) } }
+    /// `MapCamera::callbacks`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn callbacks_field(&self) -> *mut crate::IMapCameraCallbacks { unsafe { Self::__member_callbacks(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_callbacks(&mut self, value: *mut crate::IMapCameraCallbacks) { unsafe { Self::__member_callbacks(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn callbacks_ptr(&self) -> *mut *mut crate::IMapCameraCallbacks { Self::__member_callbacks(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_cameraRoot(this: *const Self) -> *mut *mut crate::NiNode { unsafe { member!(this, "MapCamera.cameraRoot", 0x20, *mut crate::NiNode) } }
+    /// `MapCamera::cameraRoot`, at +0x20 on 1.7.104.
+    #[inline]
+    pub fn cameraRoot(&self) -> *mut crate::NiNode { unsafe { Self::__member_cameraRoot(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_cameraRoot(&mut self, value: *mut crate::NiNode) { unsafe { Self::__member_cameraRoot(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn cameraRoot_ptr(&self) -> *mut *mut crate::NiNode { Self::__member_cameraRoot(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_currentState(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "MapCamera.currentState", 0x28, *mut c_void) } }
+    /// `MapCamera::currentState`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn currentState(&self) -> *mut c_void { unsafe { Self::__member_currentState(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_currentState(&mut self, value: *mut c_void) { unsafe { Self::__member_currentState(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn currentState_ptr(&self) -> *mut *mut c_void { Self::__member_currentState(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_enabled(this: *const Self) -> *mut u8 { unsafe { member!(this, "MapCamera.enabled", 0x30, u8) } }
+    /// `MapCamera::enabled`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn enabled(&self) -> u8 { unsafe { Self::__member_enabled(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_enabled(&mut self, value: u8) { unsafe { Self::__member_enabled(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn enabled_ptr(&self) -> *mut u8 { Self::__member_enabled(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_entryPosition(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "MapCamera.entryPosition", 0x40, crate::NiPoint3) } }
+    /// `MapCamera::entryPosition`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn entryPosition(&self) -> &crate::NiPoint3 { unsafe { &*Self::__member_entryPosition(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn entryPosition_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_entryPosition(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_exitState(this: *const Self) -> *mut *mut crate::MapCameraStates__Exit { unsafe { member!(this, "MapCamera.exitState", 0x78, *mut crate::MapCameraStates__Exit) } }
+    /// `MapCamera::exitState`, at +0x78 on 1.7.104.
+    #[inline]
+    pub fn exitState(&self) -> *mut crate::MapCameraStates__Exit { unsafe { Self::__member_exitState(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_exitState(&mut self, value: *mut crate::MapCameraStates__Exit) { unsafe { Self::__member_exitState(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn exitState_ptr(&self) -> *mut *mut crate::MapCameraStates__Exit { Self::__member_exitState(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut crate::NiPoint2 { unsafe { member!(this, "MapCamera.field_38", 0x38, crate::NiPoint2) } }
+    /// `MapCamera::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> &crate::NiPoint2 { unsafe { &*Self::__member_field_38(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut crate::NiPoint2 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_frameDelta(this: *const Self) -> *mut f32 { unsafe { member!(this, "MapCamera.frameDelta", 0x4C, f32) } }
+    /// `MapCamera::frameDelta`, at +0x4C on 1.7.104.
+    #[inline]
+    pub fn frameDelta(&self) -> f32 { unsafe { Self::__member_frameDelta(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_frameDelta(&mut self, value: f32) { unsafe { Self::__member_frameDelta(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn frameDelta_ptr(&self) -> *mut f32 { Self::__member_frameDelta(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_padding31(this: *const Self) -> *mut [u8; 7] { unsafe { member!(this, "MapCamera.padding31", 0x31, [u8; 7]) } }
@@ -4626,6 +4822,62 @@ impl crate::MapCamera {
     pub fn padding89_ptr(&self) -> *mut [u8; 7] { Self::__member_padding89(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_rotationInput(this: *const Self) -> *mut crate::NiPoint2 { unsafe { member!(this, "MapCamera.rotationInput", 0x8, crate::NiPoint2) } }
+    /// `MapCamera::rotationInput`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn rotationInput(&self) -> &crate::NiPoint2 { unsafe { &*Self::__member_rotationInput(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn rotationInput_ptr(&self) -> *mut crate::NiPoint2 { Self::__member_rotationInput(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_savedPlayer3DHidden(this: *const Self) -> *mut u8 { unsafe { member!(this, "MapCamera.savedPlayer3DHidden", 0x88, u8) } }
+    /// `MapCamera::savedPlayer3DHidden`, at +0x88 on 1.7.104.
+    #[inline]
+    pub fn savedPlayer3DHidden(&self) -> u8 { unsafe { Self::__member_savedPlayer3DHidden(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_savedPlayer3DHidden(&mut self, value: u8) { unsafe { Self::__member_savedPlayer3DHidden(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn savedPlayer3DHidden_ptr(&self) -> *mut u8 { Self::__member_savedPlayer3DHidden(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_transitionState(this: *const Self) -> *mut *mut crate::MapCameraStates__Transition { unsafe { member!(this, "MapCamera.transitionState", 0x80, *mut crate::MapCameraStates__Transition) } }
+    /// `MapCamera::transitionState`, at +0x80 on 1.7.104.
+    #[inline]
+    pub fn transitionState(&self) -> *mut crate::MapCameraStates__Transition { unsafe { Self::__member_transitionState(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_transitionState(&mut self, value: *mut crate::MapCameraStates__Transition) { unsafe { Self::__member_transitionState(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn transitionState_ptr(&self) -> *mut *mut crate::MapCameraStates__Transition { Self::__member_transitionState(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_translationInput(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "MapCamera.translationInput", 0x10, crate::NiPoint3) } }
+    /// `MapCamera::translationInput`, at +0x10 on 1.7.104.
+    #[inline]
+    pub fn translationInput(&self) -> &crate::NiPoint3 { unsafe { &*Self::__member_translationInput(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn translationInput_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_translationInput(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_worldSpace(this: *const Self) -> *mut *mut crate::TESWorldSpace { unsafe { member!(this, "MapCamera.worldSpace", 0x50, *mut crate::TESWorldSpace) } }
+    /// `MapCamera::worldSpace`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn worldSpace(&self) -> *mut crate::TESWorldSpace { unsafe { Self::__member_worldSpace(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_worldSpace(&mut self, value: *mut crate::TESWorldSpace) { unsafe { Self::__member_worldSpace(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn worldSpace_ptr(&self) -> *mut *mut crate::TESWorldSpace { Self::__member_worldSpace(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_worldStateIndex(this: *const Self) -> *mut u32 { unsafe { member!(this, "MapCamera.worldStateIndex", 0x60, u32) } }
+    /// `MapCamera::worldStateIndex`, at +0x60 on 1.7.104.
+    #[inline]
+    pub fn worldStateIndex(&self) -> u32 { unsafe { Self::__member_worldStateIndex(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_worldStateIndex(&mut self, value: u32) { unsafe { Self::__member_worldStateIndex(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn worldStateIndex_ptr(&self) -> *mut u32 { Self::__member_worldStateIndex(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_worldStates(this: *const Self) -> *mut [u8; 16] { unsafe { member!(this, "MapCamera.worldStates", 0x68, [u8; 16]) } }
     /// `MapCamera::worldStates`, at +0x68 on 1.7.104.
     #[inline]
@@ -4634,6 +4886,16 @@ impl crate::MapCamera {
     pub fn set_worldStates(&mut self, value: [u8; 16]) { unsafe { Self::__member_worldStates(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn worldStates_ptr(&self) -> *mut [u8; 16] { Self::__member_worldStates(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_zoomInput(this: *const Self) -> *mut f32 { unsafe { member!(this, "MapCamera.zoomInput", 0x1C, f32) } }
+    /// `MapCamera::zoomInput`, at +0x1C on 1.7.104.
+    #[inline]
+    pub fn zoomInput(&self) -> f32 { unsafe { Self::__member_zoomInput(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_zoomInput(&mut self, value: f32) { unsafe { Self::__member_zoomInput(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn zoomInput_ptr(&self) -> *mut f32 { Self::__member_zoomInput(core::ptr::from_ref(self)) }
 }
 
 impl crate::MapCameraStates__Exit {
@@ -4641,7 +4903,27 @@ impl crate::MapCameraStates__Exit {
     ///
     /// Semantic field, camera pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn camera(&self) -> Option<&crate::TESCamera> { unsafe { { self.camera }.as_ref() } }
+    pub fn camera(&self) -> Option<&crate::TESCamera> { unsafe { Self::__member_camera(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::MapCameraStates__Exit_vtable { unsafe { member!(this, "MapCameraStates::Exit.__vftable", 0x0, *const crate::raw::vtables::MapCameraStates__Exit_vtable) } }
+    /// `MapCameraStates::Exit::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::MapCameraStates__Exit_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::MapCameraStates__Exit_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::MapCameraStates__Exit_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_camera(this: *const Self) -> *mut *mut crate::TESCamera { unsafe { member!(this, "MapCameraStates::Exit.camera", 0x10, *mut crate::TESCamera) } }
+    /// `MapCameraStates::Exit::camera`, at +0x10 on 1.7.104.
+    #[inline]
+    pub fn camera_field(&self) -> *mut crate::TESCamera { unsafe { Self::__member_camera(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_camera(&mut self, value: *mut crate::TESCamera) { unsafe { Self::__member_camera(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn camera_ptr(&self) -> *mut *mut crate::TESCamera { Self::__member_camera(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_id(this: *const Self) -> *mut u32 { unsafe { member!(this, "MapCameraStates::Exit.id", 0x18, u32) } }
@@ -4694,7 +4976,17 @@ impl crate::MapCameraStates__Transition {
     ///
     /// Semantic field, camera pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn target_state(&self) -> Option<&crate::TESCameraState> { unsafe { { self.targetState }.as_ref() } }
+    pub fn target_state(&self) -> Option<&crate::TESCameraState> { unsafe { Self::__member_targetState(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::MapCameraStates__Transition_vtable { unsafe { member!(this, "MapCameraStates::Transition.__vftable", 0x0, *const crate::raw::vtables::MapCameraStates__Transition_vtable) } }
+    /// `MapCameraStates::Transition::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::MapCameraStates__Transition_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::MapCameraStates__Transition_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::MapCameraStates__Transition_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_camera(this: *const Self) -> *mut *mut crate::TESCamera { unsafe { member!(this, "MapCameraStates::Transition.camera", 0x10, *mut crate::TESCamera) } }
@@ -4739,6 +5031,16 @@ impl crate::MapCameraStates__Transition {
     pub fn fromRotation(&self) -> &crate::NiQuaternion { unsafe { &*Self::__member_fromRotation(core::ptr::from_ref(self)) } }
     #[inline]
     pub fn fromRotation_ptr(&self) -> *mut crate::NiQuaternion { Self::__member_fromRotation(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_heightEventFired(this: *const Self) -> *mut u8 { unsafe { member!(this, "MapCameraStates::Transition.heightEventFired", 0x7C, u8) } }
+    /// `MapCameraStates::Transition::heightEventFired`, at +0x7C on 1.7.104.
+    #[inline]
+    pub fn heightEventFired(&self) -> u8 { unsafe { Self::__member_heightEventFired(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_heightEventFired(&mut self, value: u8) { unsafe { Self::__member_heightEventFired(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn heightEventFired_ptr(&self) -> *mut u8 { Self::__member_heightEventFired(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_id(this: *const Self) -> *mut u32 { unsafe { member!(this, "MapCameraStates::Transition.id", 0x18, u32) } }
@@ -4831,6 +5133,16 @@ impl crate::MapCameraStates__Transition {
     pub fn startTimeMs_ptr(&self) -> *mut u32 { Self::__member_startTimeMs(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_targetState(this: *const Self) -> *mut *mut crate::TESCameraState { unsafe { member!(this, "MapCameraStates::Transition.targetState", 0x70, *mut crate::TESCameraState) } }
+    /// `MapCameraStates::Transition::targetState`, at +0x70 on 1.7.104.
+    #[inline]
+    pub fn targetState(&self) -> *mut crate::TESCameraState { unsafe { Self::__member_targetState(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_targetState(&mut self, value: *mut crate::TESCameraState) { unsafe { Self::__member_targetState(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn targetState_ptr(&self) -> *mut *mut crate::TESCameraState { Self::__member_targetState(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_toPosition(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "MapCameraStates::Transition.toPosition", 0x4C, crate::NiPoint3) } }
     /// `MapCameraStates::Transition::toPosition`, at +0x4C on 1.7.104.
     #[inline]
@@ -4904,7 +5216,45 @@ impl crate::MapCameraStates__World {
     ///
     /// Semantic field, camera pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn camera(&self) -> Option<&crate::TESCamera> { unsafe { { self.camera }.as_ref() } }
+    pub fn camera(&self) -> Option<&crate::TESCamera> { unsafe { Self::__member_camera(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::MapCameraStates__World_vtable { unsafe { member!(this, "MapCameraStates::World.__vftable", 0x0, *const crate::raw::vtables::MapCameraStates__World_vtable) } }
+    /// `MapCameraStates::World::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::MapCameraStates__World_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::MapCameraStates__World_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::MapCameraStates__World_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_basePosition(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "MapCameraStates::World.basePosition", 0x20, crate::NiPoint3) } }
+    /// `MapCameraStates::World::basePosition`, at +0x20 on 1.7.104.
+    #[inline]
+    pub fn basePosition(&self) -> &crate::NiPoint3 { unsafe { &*Self::__member_basePosition(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn basePosition_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_basePosition(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_boundsPolygon(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "MapCameraStates::World.boundsPolygon", 0x68, *mut c_void) } }
+    /// `MapCameraStates::World::boundsPolygon`, at +0x68 on 1.7.104.
+    #[inline]
+    pub fn boundsPolygon(&self) -> *mut c_void { unsafe { Self::__member_boundsPolygon(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_boundsPolygon(&mut self, value: *mut c_void) { unsafe { Self::__member_boundsPolygon(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn boundsPolygon_ptr(&self) -> *mut *mut c_void { Self::__member_boundsPolygon(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_camera(this: *const Self) -> *mut *mut crate::TESCamera { unsafe { member!(this, "MapCameraStates::World.camera", 0x10, *mut crate::TESCamera) } }
+    /// `MapCameraStates::World::camera`, at +0x10 on 1.7.104.
+    #[inline]
+    pub fn camera_field(&self) -> *mut crate::TESCamera { unsafe { Self::__member_camera(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_camera(&mut self, value: *mut crate::TESCamera) { unsafe { Self::__member_camera(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn camera_ptr(&self) -> *mut *mut crate::TESCamera { Self::__member_camera(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_field_5c(this: *const Self) -> *mut f32 { unsafe { member!(this, "MapCameraStates::World.field_5c", 0x5C, f32) } }
@@ -4923,6 +5273,26 @@ impl crate::MapCameraStates__World {
     pub fn heightOffset(&self) -> &crate::NiPoint3 { unsafe { &*Self::__member_heightOffset(core::ptr::from_ref(self)) } }
     #[inline]
     pub fn heightOffset_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_heightOffset(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_id(this: *const Self) -> *mut u32 { unsafe { member!(this, "MapCameraStates::World.id", 0x18, u32) } }
+    /// `MapCameraStates::World::id`, at +0x18 on 1.7.104.
+    #[inline]
+    pub fn id(&self) -> u32 { unsafe { Self::__member_id(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_id(&mut self, value: u32) { unsafe { Self::__member_id(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn id_ptr(&self) -> *mut u32 { Self::__member_id(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_notifyOnBegin(this: *const Self) -> *mut u8 { unsafe { member!(this, "MapCameraStates::World.notifyOnBegin", 0x70, u8) } }
+    /// `MapCameraStates::World::notifyOnBegin`, at +0x70 on 1.7.104.
+    #[inline]
+    pub fn notifyOnBegin(&self) -> u8 { unsafe { Self::__member_notifyOnBegin(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_notifyOnBegin(&mut self, value: u8) { unsafe { Self::__member_notifyOnBegin(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn notifyOnBegin_ptr(&self) -> *mut u8 { Self::__member_notifyOnBegin(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_padding0C(this: *const Self) -> *mut u32 { unsafe { member!(this, "MapCameraStates::World.padding0C", 0xC, u32) } }
@@ -4973,6 +5343,26 @@ impl crate::MapCameraStates__World {
     pub fn panOffset_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_panOffset(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_pitch(this: *const Self) -> *mut f32 { unsafe { member!(this, "MapCameraStates::World.pitch", 0x54, f32) } }
+    /// `MapCameraStates::World::pitch`, at +0x54 on 1.7.104.
+    #[inline]
+    pub fn pitch(&self) -> f32 { unsafe { Self::__member_pitch(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_pitch(&mut self, value: f32) { unsafe { Self::__member_pitch(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn pitch_ptr(&self) -> *mut f32 { Self::__member_pitch(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_refCount(this: *const Self) -> *mut u32 { unsafe { member!(this, "MapCameraStates::World.refCount", 0x8, u32) } }
+    /// `MapCameraStates::World::refCount`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn refCount(&self) -> u32 { unsafe { Self::__member_refCount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_refCount(&mut self, value: u32) { unsafe { Self::__member_refCount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn refCount_ptr(&self) -> *mut u32 { Self::__member_refCount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_terrainHeight(this: *const Self) -> *mut f32 { unsafe { member!(this, "MapCameraStates::World.terrainHeight", 0x60, f32) } }
     /// `MapCameraStates::World::terrainHeight`, at +0x60 on 1.7.104.
     #[inline]
@@ -4981,6 +5371,16 @@ impl crate::MapCameraStates__World {
     pub fn set_terrainHeight(&mut self, value: f32) { unsafe { Self::__member_terrainHeight(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn terrainHeight_ptr(&self) -> *mut f32 { Self::__member_terrainHeight(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_yaw(this: *const Self) -> *mut f32 { unsafe { member!(this, "MapCameraStates::World.yaw", 0x50, f32) } }
+    /// `MapCameraStates::World::yaw`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn yaw(&self) -> f32 { unsafe { Self::__member_yaw(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_yaw(&mut self, value: f32) { unsafe { Self::__member_yaw(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn yaw_ptr(&self) -> *mut f32 { Self::__member_yaw(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_zoom(this: *const Self) -> *mut f32 { unsafe { member!(this, "MapCameraStates::World.zoom", 0x58, f32) } }
@@ -5077,25 +5477,25 @@ impl crate::MovementControllerNPC {
     /// Semantic, camera pass, high; called through the object's vtable.
     /// `bool (MovementControllerNPC* this)`
     #[inline]
-    pub fn is_ai_driven(&self) -> bool { unsafe { virtual_function!(self, 14, (*const Self) -> bool)(core::ptr::from_ref(self)) } }
+    pub fn is_ai_driven(&self) -> bool { unsafe { virtual_function!(self, "MovementControllerNPC", 0x0, 14, (*const Self) -> bool)(core::ptr::from_ref(self)) } }
     /// `MovementControllerNPC::IsControlsDriven`, vtable slot 15: controlsDriven
     ///
     /// Semantic, camera pass, high; called through the object's vtable.
     /// `bool (MovementControllerNPC* this)`
     #[inline]
-    pub fn is_controls_driven(&self) -> bool { unsafe { virtual_function!(self, 15, (*const Self) -> bool)(core::ptr::from_ref(self)) } }
+    pub fn is_controls_driven(&self) -> bool { unsafe { virtual_function!(self, "MovementControllerNPC", 0x0, 15, (*const Self) -> bool)(core::ptr::from_ref(self)) } }
     /// `MovementControllerNPC::SetAIDriven`, vtable slot 12: controlsDriven = 0; if it changed: the IMovementSetGoal interface (slot 3 lookup with the name 0x3350980) gets its slot 3, then the motion-driven sub-object's slot 4 when its slot 6 is true
     ///
     /// Semantic, camera pass, high; called through the object's vtable.
     /// `void (MovementControllerNPC* this)`
     #[inline]
-    pub fn set_ai_driven(&self) { unsafe { virtual_function!(self, 12, (*const Self))(core::ptr::from_ref(self)) } }
+    pub fn set_ai_driven(&self) { unsafe { virtual_function!(self, "MovementControllerNPC", 0x0, 12, (*const Self))(core::ptr::from_ref(self)) } }
     /// `MovementControllerNPC::SetControlsDriven`, vtable slot 13: controlsDriven = 1; same notifications as slot 12
     ///
     /// Semantic, camera pass, high; called through the object's vtable.
     /// `void (MovementControllerNPC* this)`
     #[inline]
-    pub fn set_controls_driven(&self) { unsafe { virtual_function!(self, 13, (*const Self))(core::ptr::from_ref(self)) } }
+    pub fn set_controls_driven(&self) { unsafe { virtual_function!(self, "MovementControllerNPC", 0x0, 13, (*const Self))(core::ptr::from_ref(self)) } }
     /// `MovementControllerNPC::IMovementMotionDrivenControl_IsMotionDriven`: slot 6 of the +0x128 sub-object: mode (this+0x98 = controller+0x1c0) in {1,2,3,7,8,10..14}
     ///
     /// Semantic, camera pass, high; ledger semantic evidence, name high; id 41706, rva 0x7968b0.
@@ -5160,6 +5560,22 @@ impl crate::NiLight {
     pub unsafe fn ctor(&self) -> *mut Self { unsafe { function!(70565, (*const Self) -> *mut Self)(core::ptr::from_ref(self)) } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_ambient(this: *const Self) -> *mut crate::NiColor { unsafe { member!(this, "NiLight.ambient", 0x110, crate::NiColor) } }
+    /// `NiLight::ambient`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn ambient(&self) -> &crate::NiColor { unsafe { &*Self::__member_ambient(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn ambient_ptr(&self) -> *mut crate::NiColor { Self::__member_ambient(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_diffuse(this: *const Self) -> *mut crate::NiColor { unsafe { member!(this, "NiLight.diffuse", 0x11C, crate::NiColor) } }
+    /// `NiLight::diffuse`, at +0x11C on 1.7.104.
+    #[inline]
+    pub fn diffuse(&self) -> &crate::NiColor { unsafe { &*Self::__member_diffuse(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn diffuse_ptr(&self) -> *mut crate::NiColor { Self::__member_diffuse(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_extraDataCapacity(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiLight.extraDataCapacity", 0x2A, u16) } }
     /// `NiLight::extraDataCapacity`, at +0x2A on 1.7.104.
     #[inline]
@@ -5168,6 +5584,46 @@ impl crate::NiLight {
     pub fn set_extraDataCapacity(&mut self, value: u16) { unsafe { Self::__member_extraDataCapacity(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fade(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiLight.fade", 0x134, f32) } }
+    /// `NiLight::fade`, at +0x134 on 1.7.104.
+    #[inline]
+    pub fn fade(&self) -> f32 { unsafe { Self::__member_fade(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fade(&mut self, value: f32) { unsafe { Self::__member_fade(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fade_ptr(&self) -> *mut f32 { Self::__member_fade(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiLight.fadeAmount", 0x100, f32) } }
+    /// `NiLight::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_138(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiLight.field_138", 0x138, u64) } }
+    /// `NiLight::field_138`, at +0x138 on 1.7.104.
+    #[inline]
+    pub fn field_138(&self) -> u64 { unsafe { Self::__member_field_138(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_138(&mut self, value: u64) { unsafe { Self::__member_field_138(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_138_ptr(&self) -> *mut u64 { Self::__member_field_138(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiLight.flags", 0xF4, u32) } }
+    /// `NiLight::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiLight.flags2", 0x109, u8) } }
@@ -5196,6 +5652,34 @@ impl crate::NiLight {
     pub fn set_previousWorldFrame(&mut self, value: u32) { unsafe { Self::__member_previousWorldFrame(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn previousWorldFrame_ptr(&self) -> *mut u32 { Self::__member_previousWorldFrame(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_radius(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "NiLight.radius", 0x128, crate::NiPoint3) } }
+    /// `NiLight::radius`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn radius(&self) -> &crate::NiPoint3 { unsafe { &*Self::__member_radius(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn radius_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_radius(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiLight.unknown108", 0x108, u8) } }
+    /// `NiLight::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiLight.unknownF8", 0xF8, u64) } }
+    /// `NiLight::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
 }
 
 impl crate::NiPointLight {
@@ -5210,6 +5694,32 @@ impl crate::NiPointLight {
     pub unsafe fn ctor(&self) -> *mut Self { unsafe { function!(70967, (*const Self) -> *mut Self)(core::ptr::from_ref(self)) } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_ambient(this: *const Self) -> *mut crate::NiColor { unsafe { member!(this, "NiPointLight.ambient", 0x110, crate::NiColor) } }
+    /// `NiPointLight::ambient`, at +0x110 on 1.7.104.
+    #[inline]
+    pub fn ambient(&self) -> &crate::NiColor { unsafe { &*Self::__member_ambient(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn ambient_ptr(&self) -> *mut crate::NiColor { Self::__member_ambient(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_constantAttenuation(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiPointLight.constantAttenuation", 0x140, f32) } }
+    /// `NiPointLight::constantAttenuation`, at +0x140 on 1.7.104.
+    #[inline]
+    pub fn constantAttenuation(&self) -> f32 { unsafe { Self::__member_constantAttenuation(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_constantAttenuation(&mut self, value: f32) { unsafe { Self::__member_constantAttenuation(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn constantAttenuation_ptr(&self) -> *mut f32 { Self::__member_constantAttenuation(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_diffuse(this: *const Self) -> *mut crate::NiColor { unsafe { member!(this, "NiPointLight.diffuse", 0x11C, crate::NiColor) } }
+    /// `NiPointLight::diffuse`, at +0x11C on 1.7.104.
+    #[inline]
+    pub fn diffuse(&self) -> &crate::NiColor { unsafe { &*Self::__member_diffuse(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn diffuse_ptr(&self) -> *mut crate::NiColor { Self::__member_diffuse(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_extraDataCapacity(this: *const Self) -> *mut u16 { unsafe { member!(this, "NiPointLight.extraDataCapacity", 0x2A, u16) } }
     /// `NiPointLight::extraDataCapacity`, at +0x2A on 1.7.104.
     #[inline]
@@ -5220,6 +5730,46 @@ impl crate::NiPointLight {
     pub fn extraDataCapacity_ptr(&self) -> *mut u16 { Self::__member_extraDataCapacity(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_fade(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiPointLight.fade", 0x134, f32) } }
+    /// `NiPointLight::fade`, at +0x134 on 1.7.104.
+    #[inline]
+    pub fn fade(&self) -> f32 { unsafe { Self::__member_fade(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fade(&mut self, value: f32) { unsafe { Self::__member_fade(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fade_ptr(&self) -> *mut f32 { Self::__member_fade(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadeAmount(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiPointLight.fadeAmount", 0x100, f32) } }
+    /// `NiPointLight::fadeAmount`, at +0x100 on 1.7.104.
+    #[inline]
+    pub fn fadeAmount(&self) -> f32 { unsafe { Self::__member_fadeAmount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadeAmount(&mut self, value: f32) { unsafe { Self::__member_fadeAmount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadeAmount_ptr(&self) -> *mut f32 { Self::__member_fadeAmount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_138(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiPointLight.field_138", 0x138, u64) } }
+    /// `NiPointLight::field_138`, at +0x138 on 1.7.104.
+    #[inline]
+    pub fn field_138(&self) -> u64 { unsafe { Self::__member_field_138(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_138(&mut self, value: u64) { unsafe { Self::__member_field_138(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_138_ptr(&self) -> *mut u64 { Self::__member_field_138(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_flags(this: *const Self) -> *mut u32 { unsafe { member!(this, "NiPointLight.flags", 0xF4, u32) } }
+    /// `NiPointLight::flags`, at +0xF4 on 1.7.104.
+    #[inline]
+    pub fn flags(&self) -> u32 { unsafe { Self::__member_flags(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_flags(&mut self, value: u32) { unsafe { Self::__member_flags(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn flags_ptr(&self) -> *mut u32 { Self::__member_flags(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_flags2(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiPointLight.flags2", 0x109, u8) } }
     /// `NiPointLight::flags2`, at +0x109 on 1.7.104.
     #[inline]
@@ -5228,6 +5778,16 @@ impl crate::NiPointLight {
     pub fn set_flags2(&mut self, value: u8) { unsafe { Self::__member_flags2(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn flags2_ptr(&self) -> *mut u8 { Self::__member_flags2(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_linearAttenuation(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiPointLight.linearAttenuation", 0x144, f32) } }
+    /// `NiPointLight::linearAttenuation`, at +0x144 on 1.7.104.
+    #[inline]
+    pub fn linearAttenuation(&self) -> f32 { unsafe { Self::__member_linearAttenuation(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_linearAttenuation(&mut self, value: f32) { unsafe { Self::__member_linearAttenuation(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn linearAttenuation_ptr(&self) -> *mut f32 { Self::__member_linearAttenuation(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_local(this: *const Self) -> *mut crate::NiTransform { unsafe { member!(this, "NiPointLight.local", 0x48, crate::NiTransform) } }
@@ -5256,6 +5816,34 @@ impl crate::NiPointLight {
     pub fn set_quadraticAttenuation(&mut self, value: f32) { unsafe { Self::__member_quadraticAttenuation(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn quadraticAttenuation_ptr(&self) -> *mut f32 { Self::__member_quadraticAttenuation(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_radius(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "NiPointLight.radius", 0x128, crate::NiPoint3) } }
+    /// `NiPointLight::radius`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn radius(&self) -> &crate::NiPoint3 { unsafe { &*Self::__member_radius(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn radius_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_radius(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknown108(this: *const Self) -> *mut u8 { unsafe { member!(this, "NiPointLight.unknown108", 0x108, u8) } }
+    /// `NiPointLight::unknown108`, at +0x108 on 1.7.104.
+    #[inline]
+    pub fn unknown108(&self) -> u8 { unsafe { Self::__member_unknown108(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknown108(&mut self, value: u8) { unsafe { Self::__member_unknown108(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknown108_ptr(&self) -> *mut u8 { Self::__member_unknown108(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_unknownF8(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiPointLight.unknownF8", 0xF8, u64) } }
+    /// `NiPointLight::unknownF8`, at +0xF8 on 1.7.104.
+    #[inline]
+    pub fn unknownF8(&self) -> u64 { unsafe { Self::__member_unknownF8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_unknownF8(&mut self, value: u64) { unsafe { Self::__member_unknownF8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn unknownF8_ptr(&self) -> *mut u64 { Self::__member_unknownF8(core::ptr::from_ref(self)) }
 }
 
 impl crate::OwnedCameraEffectController {
@@ -5636,7 +6224,7 @@ impl crate::PlayerCamera {
     /// `TESCameraState* (PlayerCamera* this, CameraState id)`
     /// Retyped: id u32 -> CameraState: PushState: SetState(cameraStates[id]) (PlayerCamera+0xb8 + 8*id).
     #[inline]
-    pub fn push_state(&self, id: crate::CameraState) -> Option<&'static crate::TESCameraState> { unsafe { function!(50880, (*const Self, crate::CameraState) -> Option<&'static crate::TESCameraState>)(core::ptr::from_ref(self), id) } }
+    pub fn push_state(&self, id: crate::CameraState) -> Option<&'static crate::TESCameraState> { unsafe { function!(50880, (*const Self, u32) -> Option<&'static crate::TESCameraState>)(core::ptr::from_ref(self), id.to_engine().expect("this value does not exist on this runtime")) } }
     /// `PlayerCamera::PushThirdPersonForAIDriven`: unless id > 8: ResetZoom(state 9, 0, 1), push state 9, +0x165 = 1
     ///
     /// Semantic, camera pass, high; ledger semantic evidence, name high; id 50827, rva 0x8fa1e0.
@@ -5834,7 +6422,7 @@ impl crate::PlayerCamera {
     ///
     /// Semantic field, frame pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn camera_caster(&self) -> Option<&crate::CameraCasterHolder> { unsafe { { self.cameraCaster }.as_ref() } }
+    pub fn camera_caster(&self) -> Option<&crate::CameraCasterHolder> { unsafe { Self::__member_cameraCaster(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
     /// `PlayerCamera::cameraRoot` at +0x20: the camera root every player state writes
     ///
     /// Semantic field, frame pass, high; `None` while the pointer is null.
@@ -5850,6 +6438,94 @@ impl crate::PlayerCamera {
     pub fn set_allowFreeRotation(&mut self, value: u8) { unsafe { Self::__member_allowFreeRotation(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn allowFreeRotation_ptr(&self) -> *mut u8 { Self::__member_allowFreeRotation(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_autoVanityAllowed(this: *const Self) -> *mut u8 { unsafe { member!(this, "PlayerCamera.autoVanityAllowed", 0x160, u8) } }
+    /// `PlayerCamera::autoVanityAllowed`, at +0x160 on 1.7.104.
+    #[inline]
+    pub fn autoVanityAllowed(&self) -> u8 { unsafe { Self::__member_autoVanityAllowed(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_autoVanityAllowed(&mut self, value: u8) { unsafe { Self::__member_autoVanityAllowed(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn autoVanityAllowed_ptr(&self) -> *mut u8 { Self::__member_autoVanityAllowed(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_bowZoomActive(this: *const Self) -> *mut u8 { unsafe { member!(this, "PlayerCamera.bowZoomActive", 0x161, u8) } }
+    /// `PlayerCamera::bowZoomActive`, at +0x161 on 1.7.104.
+    #[inline]
+    pub fn bowZoomActive(&self) -> u8 { unsafe { Self::__member_bowZoomActive(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_bowZoomActive(&mut self, value: u8) { unsafe { Self::__member_bowZoomActive(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn bowZoomActive_ptr(&self) -> *mut u8 { Self::__member_bowZoomActive(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_cachedPosition(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "PlayerCamera.cachedPosition", 0x144, crate::NiPoint3) } }
+    /// `PlayerCamera::cachedPosition`, at +0x144 on 1.7.104.
+    #[inline]
+    pub fn cachedPosition(&self) -> &crate::NiPoint3 { unsafe { &*Self::__member_cachedPosition(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn cachedPosition_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_cachedPosition(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_cachedPositionValid(this: *const Self) -> *mut u8 { unsafe { member!(this, "PlayerCamera.cachedPositionValid", 0x163, u8) } }
+    /// `PlayerCamera::cachedPositionValid`, at +0x163 on 1.7.104.
+    #[inline]
+    pub fn cachedPositionValid(&self) -> u8 { unsafe { Self::__member_cachedPositionValid(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_cachedPositionValid(&mut self, value: u8) { unsafe { Self::__member_cachedPositionValid(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn cachedPositionValid_ptr(&self) -> *mut u8 { Self::__member_cachedPositionValid(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_cameraCaster(this: *const Self) -> *mut *mut crate::CameraCasterHolder { unsafe { member!(this, "PlayerCamera.cameraCaster", 0x120, *mut crate::CameraCasterHolder) } }
+    /// `PlayerCamera::cameraCaster`, at +0x120 on 1.7.104.
+    #[inline]
+    pub fn cameraCaster(&self) -> *mut crate::CameraCasterHolder { unsafe { Self::__member_cameraCaster(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_cameraCaster(&mut self, value: *mut crate::CameraCasterHolder) { unsafe { Self::__member_cameraCaster(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn cameraCaster_ptr(&self) -> *mut *mut crate::CameraCasterHolder { Self::__member_cameraCaster(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_cameraStates(this: *const Self) -> *mut [u8; 104] { unsafe { member!(this, "PlayerCamera.cameraStates", 0xB8, [u8; 104]) } }
+    /// `PlayerCamera::cameraStates`, at +0xB8 on 1.7.104.
+    #[inline]
+    pub fn cameraStates(&self) -> [u8; 104] { unsafe { Self::__member_cameraStates(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_cameraStates(&mut self, value: [u8; 104]) { unsafe { Self::__member_cameraStates(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn cameraStates_ptr(&self) -> *mut [u8; 104] { Self::__member_cameraStates(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_fadedActorHandle(this: *const Self) -> *mut u32 { unsafe { member!(this, "PlayerCamera.fadedActorHandle", 0x130, u32) } }
+    /// `PlayerCamera::fadedActorHandle`, at +0x130 on 1.7.104.
+    #[inline]
+    pub fn fadedActorHandle(&self) -> u32 { unsafe { Self::__member_fadedActorHandle(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_fadedActorHandle(&mut self, value: u32) { unsafe { Self::__member_fadedActorHandle(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn fadedActorHandle_ptr(&self) -> *mut u32 { Self::__member_fadedActorHandle(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_firstPersonFOV(this: *const Self) -> *mut f32 { unsafe { member!(this, "PlayerCamera.firstPersonFOV", 0x140, f32) } }
+    /// `PlayerCamera::firstPersonFOV`, at +0x140 on 1.7.104.
+    #[inline]
+    pub fn firstPersonFOV(&self) -> f32 { unsafe { Self::__member_firstPersonFOV(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_firstPersonFOV(&mut self, value: f32) { unsafe { Self::__member_firstPersonFOV(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn firstPersonFOV_ptr(&self) -> *mut f32 { Self::__member_firstPersonFOV(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_idleTimer(this: *const Self) -> *mut f32 { unsafe { member!(this, "PlayerCamera.idleTimer", 0x150, f32) } }
+    /// `PlayerCamera::idleTimer`, at +0x150 on 1.7.104.
+    #[inline]
+    pub fn idleTimer(&self) -> f32 { unsafe { Self::__member_idleTimer(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_idleTimer(&mut self, value: f32) { unsafe { Self::__member_idleTimer(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn idleTimer_ptr(&self) -> *mut f32 { Self::__member_idleTimer(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_pad_166(this: *const Self) -> *mut [u8; 2] { unsafe { member!(this, "PlayerCamera.pad_166", 0x166, [u8; 2]) } }
@@ -5892,6 +6568,16 @@ impl crate::PlayerCamera {
     pub fn pad_b4_ptr(&self) -> *mut [u8; 4] { Self::__member_pad_b4(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_pitchZeroActive(this: *const Self) -> *mut u8 { unsafe { member!(this, "PlayerCamera.pitchZeroActive", 0x164, u8) } }
+    /// `PlayerCamera::pitchZeroActive`, at +0x164 on 1.7.104.
+    #[inline]
+    pub fn pitchZeroActive(&self) -> u8 { unsafe { Self::__member_pitchZeroActive(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_pitchZeroActive(&mut self, value: u8) { unsafe { Self::__member_pitchZeroActive(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn pitchZeroActive_ptr(&self) -> *mut u8 { Self::__member_pitchZeroActive(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_pitchZeroStart(this: *const Self) -> *mut f32 { unsafe { member!(this, "PlayerCamera.pitchZeroStart", 0x15C, f32) } }
     /// `PlayerCamera::pitchZeroStart`, at +0x15C on 1.7.104.
     #[inline]
@@ -5902,12 +6588,42 @@ impl crate::PlayerCamera {
     pub fn pitchZeroStart_ptr(&self) -> *mut f32 { Self::__member_pitchZeroStart(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_pitchZeroTimer(this: *const Self) -> *mut f32 { unsafe { member!(this, "PlayerCamera.pitchZeroTimer", 0x158, f32) } }
+    /// `PlayerCamera::pitchZeroTimer`, at +0x158 on 1.7.104.
+    #[inline]
+    pub fn pitchZeroTimer(&self) -> f32 { unsafe { Self::__member_pitchZeroTimer(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_pitchZeroTimer(&mut self, value: f32) { unsafe { Self::__member_pitchZeroTimer(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn pitchZeroTimer_ptr(&self) -> *mut f32 { Self::__member_pitchZeroTimer(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_popOnAIDrivenEnd(this: *const Self) -> *mut u8 { unsafe { member!(this, "PlayerCamera.popOnAIDrivenEnd", 0x165, u8) } }
+    /// `PlayerCamera::popOnAIDrivenEnd`, at +0x165 on 1.7.104.
+    #[inline]
+    pub fn popOnAIDrivenEnd(&self) -> u8 { unsafe { Self::__member_popOnAIDrivenEnd(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_popOnAIDrivenEnd(&mut self, value: u8) { unsafe { Self::__member_popOnAIDrivenEnd(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn popOnAIDrivenEnd_ptr(&self) -> *mut u8 { Self::__member_popOnAIDrivenEnd(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_positionLock(this: *const Self) -> *mut crate::BSSpinLock { unsafe { member!(this, "PlayerCamera.positionLock", 0x134, crate::BSSpinLock) } }
     /// `PlayerCamera::positionLock`, at +0x134 on 1.7.104.
     #[inline]
     pub fn positionLock(&self) -> &crate::BSSpinLock { unsafe { &*Self::__member_positionLock(core::ptr::from_ref(self)) } }
     #[inline]
     pub fn positionLock_ptr(&self) -> *mut crate::BSSpinLock { Self::__member_positionLock(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_rigidBody(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "PlayerCamera.rigidBody", 0x128, *mut c_void) } }
+    /// `PlayerCamera::rigidBody`, at +0x128 on 1.7.104.
+    #[inline]
+    pub fn rigidBody(&self) -> *mut c_void { unsafe { Self::__member_rigidBody(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_rigidBody(&mut self, value: *mut c_void) { unsafe { Self::__member_rigidBody(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn rigidBody_ptr(&self) -> *mut *mut c_void { Self::__member_rigidBody(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_singletonBase(this: *const Self) -> *mut u8 { unsafe { member!(this, "PlayerCamera.singletonBase", 0x38, u8) } }
@@ -5918,6 +6634,36 @@ impl crate::PlayerCamera {
     pub fn set_singletonBase(&mut self, value: u8) { unsafe { Self::__member_singletonBase(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn singletonBase_ptr(&self) -> *mut u8 { Self::__member_singletonBase(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_stateStackCount(this: *const Self) -> *mut u32 { unsafe { member!(this, "PlayerCamera.stateStackCount", 0xB0, u32) } }
+    /// `PlayerCamera::stateStackCount`, at +0xB0 on 1.7.104.
+    #[inline]
+    pub fn stateStackCount(&self) -> u32 { unsafe { Self::__member_stateStackCount(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_stateStackCount(&mut self, value: u32) { unsafe { Self::__member_stateStackCount(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn stateStackCount_ptr(&self) -> *mut u32 { Self::__member_stateStackCount(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_worldFOV(this: *const Self) -> *mut f32 { unsafe { member!(this, "PlayerCamera.worldFOV", 0x13C, f32) } }
+    /// `PlayerCamera::worldFOV`, at +0x13C on 1.7.104.
+    #[inline]
+    pub fn worldFOV(&self) -> f32 { unsafe { Self::__member_worldFOV(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_worldFOV(&mut self, value: f32) { unsafe { Self::__member_worldFOV(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn worldFOV_ptr(&self) -> *mut f32 { Self::__member_worldFOV(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_yaw(this: *const Self) -> *mut f32 { unsafe { member!(this, "PlayerCamera.yaw", 0x154, f32) } }
+    /// `PlayerCamera::yaw`, at +0x154 on 1.7.104.
+    #[inline]
+    pub fn yaw(&self) -> f32 { unsafe { Self::__member_yaw(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_yaw(&mut self, value: f32) { unsafe { Self::__member_yaw(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn yaw_ptr(&self) -> *mut f32 { Self::__member_yaw(core::ptr::from_ref(self)) }
 }
 
 impl crate::PlayerCameraTransitionState {
@@ -6158,7 +6904,47 @@ impl crate::RaceSexCamera {
     ///
     /// Semantic field, camera pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn camera_root(&self) -> Option<&crate::NiNode> { unsafe { { self.cameraRoot }.as_ref() } }
+    pub fn camera_root(&self) -> Option<&crate::NiNode> { unsafe { Self::__member_cameraRoot(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::RaceSexCamera_vtable { unsafe { member!(this, "RaceSexCamera.__vftable", 0x0, *const crate::raw::vtables::RaceSexCamera_vtable) } }
+    /// `RaceSexCamera::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::RaceSexCamera_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::RaceSexCamera_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::RaceSexCamera_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_cameraRoot(this: *const Self) -> *mut *mut crate::NiNode { unsafe { member!(this, "RaceSexCamera.cameraRoot", 0x20, *mut crate::NiNode) } }
+    /// `RaceSexCamera::cameraRoot`, at +0x20 on 1.7.104.
+    #[inline]
+    pub fn cameraRoot(&self) -> *mut crate::NiNode { unsafe { Self::__member_cameraRoot(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_cameraRoot(&mut self, value: *mut crate::NiNode) { unsafe { Self::__member_cameraRoot(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn cameraRoot_ptr(&self) -> *mut *mut crate::NiNode { Self::__member_cameraRoot(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_currentState(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "RaceSexCamera.currentState", 0x28, *mut c_void) } }
+    /// `RaceSexCamera::currentState`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn currentState(&self) -> *mut c_void { unsafe { Self::__member_currentState(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_currentState(&mut self, value: *mut c_void) { unsafe { Self::__member_currentState(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn currentState_ptr(&self) -> *mut *mut c_void { Self::__member_currentState(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_enabled(this: *const Self) -> *mut u8 { unsafe { member!(this, "RaceSexCamera.enabled", 0x30, u8) } }
+    /// `RaceSexCamera::enabled`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn enabled(&self) -> u8 { unsafe { Self::__member_enabled(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_enabled(&mut self, value: u8) { unsafe { Self::__member_enabled(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn enabled_ptr(&self) -> *mut u8 { Self::__member_enabled(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_initialPosition(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "RaceSexCamera.initialPosition", 0x38, crate::NiPoint3) } }
@@ -6195,12 +6981,38 @@ impl crate::RaceSexCamera {
     pub fn set_padding54(&mut self, value: u32) { unsafe { Self::__member_padding54(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn padding54_ptr(&self) -> *mut u32 { Self::__member_padding54(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_rotationInput(this: *const Self) -> *mut crate::NiPoint2 { unsafe { member!(this, "RaceSexCamera.rotationInput", 0x8, crate::NiPoint2) } }
+    /// `RaceSexCamera::rotationInput`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn rotationInput(&self) -> &crate::NiPoint2 { unsafe { &*Self::__member_rotationInput(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn rotationInput_ptr(&self) -> *mut crate::NiPoint2 { Self::__member_rotationInput(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_translationInput(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "RaceSexCamera.translationInput", 0x10, crate::NiPoint3) } }
+    /// `RaceSexCamera::translationInput`, at +0x10 on 1.7.104.
+    #[inline]
+    pub fn translationInput(&self) -> &crate::NiPoint3 { unsafe { &*Self::__member_translationInput(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn translationInput_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_translationInput(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_zoomInput(this: *const Self) -> *mut f32 { unsafe { member!(this, "RaceSexCamera.zoomInput", 0x1C, f32) } }
+    /// `RaceSexCamera::zoomInput`, at +0x1C on 1.7.104.
+    #[inline]
+    pub fn zoomInput(&self) -> f32 { unsafe { Self::__member_zoomInput(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_zoomInput(&mut self, value: f32) { unsafe { Self::__member_zoomInput(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn zoomInput_ptr(&self) -> *mut f32 { Self::__member_zoomInput(core::ptr::from_ref(self)) }
 }
 
 impl crate::RaceSexMenu {
     /// The `MenuEventHandler` base at +0x30.
     #[inline]
-    pub fn as_menu_event_handler(&self) -> &crate::MenuEventHandler { unsafe { &*core::ptr::from_ref(self).byte_add(0x30).cast() } }
+    pub fn as_menu_event_handler(&self) -> &crate::MenuEventHandler { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("RaceSexMenu:MenuEventHandler", 0x30)).cast() } }
     /// `RaceSexMenu::ProcessMessage`: IMenu slot 4: name entry/confirm boxes, and on the update path applies a queued camera zoom (pending from/to pose pointers 0x3258478/0x3258480 and duration 0x3258488, set by StartCloseFadeOut and by its own appearance-refresh path) to g_RaceMenuCameraInterp, refreshes the player's appearance, updates the player and its 3D, then calls RaceSexCamera slot 2
     ///
     /// Semantic, camera pass, high; ledger semantic evidence, name high; id 52345, rva 0x968010.
@@ -6243,6 +7055,16 @@ impl crate::RaceSexMenu {
     pub unsafe fn zoom_pc_callback(args: *const c_void) { unsafe { function!(52348, (*const c_void))(args) } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member___vftable_30(this: *const Self) -> *mut *const crate::raw::vtables::RaceSexMenu_vtable_30 { unsafe { member!(this, "RaceSexMenu.__vftable_30", 0x30, *const crate::raw::vtables::RaceSexMenu_vtable_30) } }
+    /// `RaceSexMenu::__vftable_30`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn __vftable_30(&self) -> *const crate::raw::vtables::RaceSexMenu_vtable_30 { unsafe { Self::__member___vftable_30(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable_30(&mut self, value: *const crate::raw::vtables::RaceSexMenu_vtable_30) { unsafe { Self::__member___vftable_30(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_30_ptr(&self) -> *mut *const crate::raw::vtables::RaceSexMenu_vtable_30 { Self::__member___vftable_30(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_field_11(this: *const Self) -> *mut u8 { unsafe { member!(this, "RaceSexMenu.field_11", 0x11, u8) } }
     /// `RaceSexMenu::field_11`, at +0x11 on 1.7.104.
     #[inline]
@@ -6283,6 +7105,76 @@ impl crate::RaceSexMenu {
     pub fn field_128_ptr(&self) -> *mut u32 { Self::__member_field_128(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_field_180(this: *const Self) -> *mut u32 { unsafe { member!(this, "RaceSexMenu.field_180", 0x180, u32) } }
+    /// `RaceSexMenu::field_180`, at +0x180 on 1.7.104.
+    #[inline]
+    pub fn field_180(&self) -> u32 { unsafe { Self::__member_field_180(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_180(&mut self, value: u32) { unsafe { Self::__member_field_180(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_180_ptr(&self) -> *mut u32 { Self::__member_field_180(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_188(this: *const Self) -> *mut u64 { unsafe { member!(this, "RaceSexMenu.field_188", 0x188, u64) } }
+    /// `RaceSexMenu::field_188`, at +0x188 on 1.7.104.
+    #[inline]
+    pub fn field_188(&self) -> u64 { unsafe { Self::__member_field_188(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_188(&mut self, value: u64) { unsafe { Self::__member_field_188(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_188_ptr(&self) -> *mut u64 { Self::__member_field_188(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_198(this: *const Self) -> *mut u32 { unsafe { member!(this, "RaceSexMenu.field_198", 0x198, u32) } }
+    /// `RaceSexMenu::field_198`, at +0x198 on 1.7.104.
+    #[inline]
+    pub fn field_198(&self) -> u32 { unsafe { Self::__member_field_198(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_198(&mut self, value: u32) { unsafe { Self::__member_field_198(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_198_ptr(&self) -> *mut u32 { Self::__member_field_198(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_19C(this: *const Self) -> *mut u16 { unsafe { member!(this, "RaceSexMenu.field_19C", 0x19C, u16) } }
+    /// `RaceSexMenu::field_19C`, at +0x19C on 1.7.104.
+    #[inline]
+    pub fn field_19C(&self) -> u16 { unsafe { Self::__member_field_19C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_19C(&mut self, value: u16) { unsafe { Self::__member_field_19C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_19C_ptr(&self) -> *mut u16 { Self::__member_field_19C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_19E(this: *const Self) -> *mut u8 { unsafe { member!(this, "RaceSexMenu.field_19E", 0x19E, u8) } }
+    /// `RaceSexMenu::field_19E`, at +0x19E on 1.7.104.
+    #[inline]
+    pub fn field_19E(&self) -> u8 { unsafe { Self::__member_field_19E(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_19E(&mut self, value: u8) { unsafe { Self::__member_field_19E(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_19E_ptr(&self) -> *mut u8 { Self::__member_field_19E(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1A0(this: *const Self) -> *mut u8 { unsafe { member!(this, "RaceSexMenu.field_1A0", 0x1A0, u8) } }
+    /// `RaceSexMenu::field_1A0`, at +0x1A0 on 1.7.104.
+    #[inline]
+    pub fn field_1A0(&self) -> u8 { unsafe { Self::__member_field_1A0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1A0(&mut self, value: u8) { unsafe { Self::__member_field_1A0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1A0_ptr(&self) -> *mut u8 { Self::__member_field_1A0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1A1(this: *const Self) -> *mut u8 { unsafe { member!(this, "RaceSexMenu.field_1A1", 0x1A1, u8) } }
+    /// `RaceSexMenu::field_1A1`, at +0x1A1 on 1.7.104.
+    #[inline]
+    pub fn field_1A1(&self) -> u8 { unsafe { Self::__member_field_1A1(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1A1(&mut self, value: u8) { unsafe { Self::__member_field_1A1(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1A1_ptr(&self) -> *mut u8 { Self::__member_field_1A1(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_field_BC(this: *const Self) -> *mut u32 { unsafe { member!(this, "RaceSexMenu.field_BC", 0xBC, u32) } }
     /// `RaceSexMenu::field_BC`, at +0xBC on 1.7.104.
     #[inline]
@@ -6293,6 +7185,26 @@ impl crate::RaceSexMenu {
     pub fn field_BC_ptr(&self) -> *mut u32 { Self::__member_field_BC(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_lookInputActive(this: *const Self) -> *mut u8 { unsafe { member!(this, "RaceSexMenu.lookInputActive", 0x1A2, u8) } }
+    /// `RaceSexMenu::lookInputActive`, at +0x1A2 on 1.7.104.
+    #[inline]
+    pub fn lookInputActive(&self) -> u8 { unsafe { Self::__member_lookInputActive(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_lookInputActive(&mut self, value: u8) { unsafe { Self::__member_lookInputActive(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn lookInputActive_ptr(&self) -> *mut u8 { Self::__member_lookInputActive(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_m_RaceSexCamera_E8(this: *const Self) -> *mut u64 { unsafe { member!(this, "RaceSexMenu.m_RaceSexCamera_E8", 0xE8, u64) } }
+    /// `RaceSexMenu::m_RaceSexCamera_E8`, at +0xE8 on 1.7.104.
+    #[inline]
+    pub fn m_RaceSexCamera_E8(&self) -> u64 { unsafe { Self::__member_m_RaceSexCamera_E8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_m_RaceSexCamera_E8(&mut self, value: u64) { unsafe { Self::__member_m_RaceSexCamera_E8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn m_RaceSexCamera_E8_ptr(&self) -> *mut u64 { Self::__member_m_RaceSexCamera_E8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_mouseLookDrag(this: *const Self) -> *mut u8 { unsafe { member!(this, "RaceSexMenu.mouseLookDrag", 0x1A5, u8) } }
     /// `RaceSexMenu::mouseLookDrag`, at +0x1A5 on 1.7.104.
     #[inline]
@@ -6301,6 +7213,26 @@ impl crate::RaceSexMenu {
     pub fn set_mouseLookDrag(&mut self, value: u8) { unsafe { Self::__member_mouseLookDrag(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn mouseLookDrag_ptr(&self) -> *mut u8 { Self::__member_mouseLookDrag(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_savedLookAtOnGain(this: *const Self) -> *mut f32 { unsafe { member!(this, "RaceSexMenu.savedLookAtOnGain", 0x190, f32) } }
+    /// `RaceSexMenu::savedLookAtOnGain`, at +0x190 on 1.7.104.
+    #[inline]
+    pub fn savedLookAtOnGain(&self) -> f32 { unsafe { Self::__member_savedLookAtOnGain(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_savedLookAtOnGain(&mut self, value: f32) { unsafe { Self::__member_savedLookAtOnGain(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn savedLookAtOnGain_ptr(&self) -> *mut f32 { Self::__member_savedLookAtOnGain(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_screenWidth(this: *const Self) -> *mut f32 { unsafe { member!(this, "RaceSexMenu.screenWidth", 0x194, f32) } }
+    /// `RaceSexMenu::screenWidth`, at +0x194 on 1.7.104.
+    #[inline]
+    pub fn screenWidth(&self) -> f32 { unsafe { Self::__member_screenWidth(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_screenWidth(&mut self, value: f32) { unsafe { Self::__member_screenWidth(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn screenWidth_ptr(&self) -> *mut f32 { Self::__member_screenWidth(core::ptr::from_ref(self)) }
 }
 
 impl crate::ReferenceEffect {
@@ -6383,7 +7315,7 @@ impl crate::ShaderReferenceEffect {
 impl crate::StatsMenu {
     /// The `MenuEventHandler` base at +0x30.
     #[inline]
-    pub fn as_menu_event_handler(&self) -> &crate::MenuEventHandler { unsafe { &*core::ptr::from_ref(self).byte_add(0x30).cast() } }
+    pub fn as_menu_event_handler(&self) -> &crate::MenuEventHandler { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("StatsMenu:MenuEventHandler", 0x30)).cast() } }
     /// `StatsMenu::BuildPerkTreeNode`: creates the 3D star and line nodes for one perk tree node (StatsNode, LineNode, fStatsStar*Increment, fStatsLineScale) and recurses to children
     ///
     /// Semantic, camera pass, medium; ledger semantic evidence, name medium; id 52593, rva 0x9824d0.
@@ -6426,6 +7358,16 @@ impl crate::StatsMenu {
     /// Semantic field, camera pass, high; `None` while the pointer is null.
     #[inline]
     pub fn camera(&self) -> Option<&crate::NiCamera> { unsafe { { self.camera }.as_ref() } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable_30(this: *const Self) -> *mut *const crate::raw::vtables::StatsMenu_vtable_30 { unsafe { member!(this, "StatsMenu.__vftable_30", 0x30, *const crate::raw::vtables::StatsMenu_vtable_30) } }
+    /// `StatsMenu::__vftable_30`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn __vftable_30(&self) -> *const crate::raw::vtables::StatsMenu_vtable_30 { unsafe { Self::__member___vftable_30(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable_30(&mut self, value: *const crate::raw::vtables::StatsMenu_vtable_30) { unsafe { Self::__member___vftable_30(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_30_ptr(&self) -> *mut *const crate::raw::vtables::StatsMenu_vtable_30 { Self::__member___vftable_30(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_field_100(this: *const Self) -> *mut u64 { unsafe { member!(this, "StatsMenu.field_100", 0x100, u64) } }
@@ -6678,6 +7620,26 @@ impl crate::StatsMenu {
     pub fn field_1B0_ptr(&self) -> *mut u64 { Self::__member_field_1B0(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_field_1BC(this: *const Self) -> *mut u8 { unsafe { member!(this, "StatsMenu.field_1BC", 0x1BC, u8) } }
+    /// `StatsMenu::field_1BC`, at +0x1BC on 1.7.104.
+    #[inline]
+    pub fn field_1BC(&self) -> u8 { unsafe { Self::__member_field_1BC(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1BC(&mut self, value: u8) { unsafe { Self::__member_field_1BC(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1BC_ptr(&self) -> *mut u8 { Self::__member_field_1BC(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1C0(this: *const Self) -> *mut u32 { unsafe { member!(this, "StatsMenu.field_1C0", 0x1C0, u32) } }
+    /// `StatsMenu::field_1C0`, at +0x1C0 on 1.7.104.
+    #[inline]
+    pub fn field_1C0(&self) -> u32 { unsafe { Self::__member_field_1C0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1C0(&mut self, value: u32) { unsafe { Self::__member_field_1C0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1C0_ptr(&self) -> *mut u32 { Self::__member_field_1C0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_field_1C8(this: *const Self) -> *mut u64 { unsafe { member!(this, "StatsMenu.field_1C8", 0x1C8, u64) } }
     /// `StatsMenu::field_1C8`, at +0x1C8 on 1.7.104.
     #[inline]
@@ -6688,6 +7650,46 @@ impl crate::StatsMenu {
     pub fn field_1C8_ptr(&self) -> *mut u64 { Self::__member_field_1C8(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_field_1D0(this: *const Self) -> *mut u32 { unsafe { member!(this, "StatsMenu.field_1D0", 0x1D0, u32) } }
+    /// `StatsMenu::field_1D0`, at +0x1D0 on 1.7.104.
+    #[inline]
+    pub fn field_1D0(&self) -> u32 { unsafe { Self::__member_field_1D0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1D0(&mut self, value: u32) { unsafe { Self::__member_field_1D0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1D0_ptr(&self) -> *mut u32 { Self::__member_field_1D0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1D4(this: *const Self) -> *mut f32 { unsafe { member!(this, "StatsMenu.field_1D4", 0x1D4, f32) } }
+    /// `StatsMenu::field_1D4`, at +0x1D4 on 1.7.104.
+    #[inline]
+    pub fn field_1D4(&self) -> f32 { unsafe { Self::__member_field_1D4(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1D4(&mut self, value: f32) { unsafe { Self::__member_field_1D4(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1D4_ptr(&self) -> *mut f32 { Self::__member_field_1D4(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1D8(this: *const Self) -> *mut f32 { unsafe { member!(this, "StatsMenu.field_1D8", 0x1D8, f32) } }
+    /// `StatsMenu::field_1D8`, at +0x1D8 on 1.7.104.
+    #[inline]
+    pub fn field_1D8(&self) -> f32 { unsafe { Self::__member_field_1D8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1D8(&mut self, value: f32) { unsafe { Self::__member_field_1D8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1D8_ptr(&self) -> *mut f32 { Self::__member_field_1D8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1DC(this: *const Self) -> *mut f32 { unsafe { member!(this, "StatsMenu.field_1DC", 0x1DC, f32) } }
+    /// `StatsMenu::field_1DC`, at +0x1DC on 1.7.104.
+    #[inline]
+    pub fn field_1DC(&self) -> f32 { unsafe { Self::__member_field_1DC(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1DC(&mut self, value: f32) { unsafe { Self::__member_field_1DC(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1DC_ptr(&self) -> *mut f32 { Self::__member_field_1DC(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_field_1E0(this: *const Self) -> *mut u64 { unsafe { member!(this, "StatsMenu.field_1E0", 0x1E0, u64) } }
     /// `StatsMenu::field_1E0`, at +0x1E0 on 1.7.104.
     #[inline]
@@ -6696,6 +7698,76 @@ impl crate::StatsMenu {
     pub fn set_field_1E0(&mut self, value: u64) { unsafe { Self::__member_field_1E0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_1E0_ptr(&self) -> *mut u64 { Self::__member_field_1E0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1E8(this: *const Self) -> *mut u32 { unsafe { member!(this, "StatsMenu.field_1E8", 0x1E8, u32) } }
+    /// `StatsMenu::field_1E8`, at +0x1E8 on 1.7.104.
+    #[inline]
+    pub fn field_1E8(&self) -> u32 { unsafe { Self::__member_field_1E8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1E8(&mut self, value: u32) { unsafe { Self::__member_field_1E8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1E8_ptr(&self) -> *mut u32 { Self::__member_field_1E8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1EC(this: *const Self) -> *mut f32 { unsafe { member!(this, "StatsMenu.field_1EC", 0x1EC, f32) } }
+    /// `StatsMenu::field_1EC`, at +0x1EC on 1.7.104.
+    #[inline]
+    pub fn field_1EC(&self) -> f32 { unsafe { Self::__member_field_1EC(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1EC(&mut self, value: f32) { unsafe { Self::__member_field_1EC(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1EC_ptr(&self) -> *mut f32 { Self::__member_field_1EC(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1F0(this: *const Self) -> *mut f32 { unsafe { member!(this, "StatsMenu.field_1F0", 0x1F0, f32) } }
+    /// `StatsMenu::field_1F0`, at +0x1F0 on 1.7.104.
+    #[inline]
+    pub fn field_1F0(&self) -> f32 { unsafe { Self::__member_field_1F0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1F0(&mut self, value: f32) { unsafe { Self::__member_field_1F0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1F0_ptr(&self) -> *mut f32 { Self::__member_field_1F0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1F4(this: *const Self) -> *mut f32 { unsafe { member!(this, "StatsMenu.field_1F4", 0x1F4, f32) } }
+    /// `StatsMenu::field_1F4`, at +0x1F4 on 1.7.104.
+    #[inline]
+    pub fn field_1F4(&self) -> f32 { unsafe { Self::__member_field_1F4(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1F4(&mut self, value: f32) { unsafe { Self::__member_field_1F4(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1F4_ptr(&self) -> *mut f32 { Self::__member_field_1F4(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1F8(this: *const Self) -> *mut f32 { unsafe { member!(this, "StatsMenu.field_1F8", 0x1F8, f32) } }
+    /// `StatsMenu::field_1F8`, at +0x1F8 on 1.7.104.
+    #[inline]
+    pub fn field_1F8(&self) -> f32 { unsafe { Self::__member_field_1F8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1F8(&mut self, value: f32) { unsafe { Self::__member_field_1F8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1F8_ptr(&self) -> *mut f32 { Self::__member_field_1F8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_1FC(this: *const Self) -> *mut f32 { unsafe { member!(this, "StatsMenu.field_1FC", 0x1FC, f32) } }
+    /// `StatsMenu::field_1FC`, at +0x1FC on 1.7.104.
+    #[inline]
+    pub fn field_1FC(&self) -> f32 { unsafe { Self::__member_field_1FC(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_1FC(&mut self, value: f32) { unsafe { Self::__member_field_1FC(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_1FC_ptr(&self) -> *mut f32 { Self::__member_field_1FC(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_200(this: *const Self) -> *mut f32 { unsafe { member!(this, "StatsMenu.field_200", 0x200, f32) } }
+    /// `StatsMenu::field_200`, at +0x200 on 1.7.104.
+    #[inline]
+    pub fn field_200(&self) -> f32 { unsafe { Self::__member_field_200(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_200(&mut self, value: f32) { unsafe { Self::__member_field_200(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_200_ptr(&self) -> *mut f32 { Self::__member_field_200(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_field_204(this: *const Self) -> *mut f32 { unsafe { member!(this, "StatsMenu.field_204", 0x204, f32) } }
@@ -6838,6 +7910,156 @@ impl crate::StatsMenu {
     pub fn field_27C_ptr(&self) -> *mut u64 { Self::__member_field_27C(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_field_288(this: *const Self) -> *mut u64 { unsafe { member!(this, "StatsMenu.field_288", 0x288, u64) } }
+    /// `StatsMenu::field_288`, at +0x288 on 1.7.104.
+    #[inline]
+    pub fn field_288(&self) -> u64 { unsafe { Self::__member_field_288(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_288(&mut self, value: u64) { unsafe { Self::__member_field_288(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_288_ptr(&self) -> *mut u64 { Self::__member_field_288(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_290(this: *const Self) -> *mut u64 { unsafe { member!(this, "StatsMenu.field_290", 0x290, u64) } }
+    /// `StatsMenu::field_290`, at +0x290 on 1.7.104.
+    #[inline]
+    pub fn field_290(&self) -> u64 { unsafe { Self::__member_field_290(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_290(&mut self, value: u64) { unsafe { Self::__member_field_290(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_290_ptr(&self) -> *mut u64 { Self::__member_field_290(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_298(this: *const Self) -> *mut u64 { unsafe { member!(this, "StatsMenu.field_298", 0x298, u64) } }
+    /// `StatsMenu::field_298`, at +0x298 on 1.7.104.
+    #[inline]
+    pub fn field_298(&self) -> u64 { unsafe { Self::__member_field_298(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_298(&mut self, value: u64) { unsafe { Self::__member_field_298(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_298_ptr(&self) -> *mut u64 { Self::__member_field_298(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_2A0(this: *const Self) -> *mut u64 { unsafe { member!(this, "StatsMenu.field_2A0", 0x2A0, u64) } }
+    /// `StatsMenu::field_2A0`, at +0x2A0 on 1.7.104.
+    #[inline]
+    pub fn field_2A0(&self) -> u64 { unsafe { Self::__member_field_2A0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_2A0(&mut self, value: u64) { unsafe { Self::__member_field_2A0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_2A0_ptr(&self) -> *mut u64 { Self::__member_field_2A0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_2A8(this: *const Self) -> *mut u64 { unsafe { member!(this, "StatsMenu.field_2A8", 0x2A8, u64) } }
+    /// `StatsMenu::field_2A8`, at +0x2A8 on 1.7.104.
+    #[inline]
+    pub fn field_2A8(&self) -> u64 { unsafe { Self::__member_field_2A8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_2A8(&mut self, value: u64) { unsafe { Self::__member_field_2A8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_2A8_ptr(&self) -> *mut u64 { Self::__member_field_2A8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_2B0(this: *const Self) -> *mut u64 { unsafe { member!(this, "StatsMenu.field_2B0", 0x2B0, u64) } }
+    /// `StatsMenu::field_2B0`, at +0x2B0 on 1.7.104.
+    #[inline]
+    pub fn field_2B0(&self) -> u64 { unsafe { Self::__member_field_2B0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_2B0(&mut self, value: u64) { unsafe { Self::__member_field_2B0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_2B0_ptr(&self) -> *mut u64 { Self::__member_field_2B0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_2B8(this: *const Self) -> *mut u64 { unsafe { member!(this, "StatsMenu.field_2B8", 0x2B8, u64) } }
+    /// `StatsMenu::field_2B8`, at +0x2B8 on 1.7.104.
+    #[inline]
+    pub fn field_2B8(&self) -> u64 { unsafe { Self::__member_field_2B8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_2B8(&mut self, value: u64) { unsafe { Self::__member_field_2B8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_2B8_ptr(&self) -> *mut u64 { Self::__member_field_2B8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_2D0(this: *const Self) -> *mut u32 { unsafe { member!(this, "StatsMenu.field_2D0", 0x2D0, u32) } }
+    /// `StatsMenu::field_2D0`, at +0x2D0 on 1.7.104.
+    #[inline]
+    pub fn field_2D0(&self) -> u32 { unsafe { Self::__member_field_2D0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_2D0(&mut self, value: u32) { unsafe { Self::__member_field_2D0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_2D0_ptr(&self) -> *mut u32 { Self::__member_field_2D0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_2F0(this: *const Self) -> *mut u64 { unsafe { member!(this, "StatsMenu.field_2F0", 0x2F0, u64) } }
+    /// `StatsMenu::field_2F0`, at +0x2F0 on 1.7.104.
+    #[inline]
+    pub fn field_2F0(&self) -> u64 { unsafe { Self::__member_field_2F0(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_2F0(&mut self, value: u64) { unsafe { Self::__member_field_2F0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_2F0_ptr(&self) -> *mut u64 { Self::__member_field_2F0(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_2F8(this: *const Self) -> *mut u64 { unsafe { member!(this, "StatsMenu.field_2F8", 0x2F8, u64) } }
+    /// `StatsMenu::field_2F8`, at +0x2F8 on 1.7.104.
+    #[inline]
+    pub fn field_2F8(&self) -> u64 { unsafe { Self::__member_field_2F8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_2F8(&mut self, value: u64) { unsafe { Self::__member_field_2F8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_2F8_ptr(&self) -> *mut u64 { Self::__member_field_2F8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_300(this: *const Self) -> *mut u32 { unsafe { member!(this, "StatsMenu.field_300", 0x300, u32) } }
+    /// `StatsMenu::field_300`, at +0x300 on 1.7.104.
+    #[inline]
+    pub fn field_300(&self) -> u32 { unsafe { Self::__member_field_300(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_300(&mut self, value: u32) { unsafe { Self::__member_field_300(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_300_ptr(&self) -> *mut u32 { Self::__member_field_300(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_310(this: *const Self) -> *mut u32 { unsafe { member!(this, "StatsMenu.field_310", 0x310, u32) } }
+    /// `StatsMenu::field_310`, at +0x310 on 1.7.104.
+    #[inline]
+    pub fn field_310(&self) -> u32 { unsafe { Self::__member_field_310(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_310(&mut self, value: u32) { unsafe { Self::__member_field_310(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_310_ptr(&self) -> *mut u32 { Self::__member_field_310(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_314(this: *const Self) -> *mut f32 { unsafe { member!(this, "StatsMenu.field_314", 0x314, f32) } }
+    /// `StatsMenu::field_314`, at +0x314 on 1.7.104.
+    #[inline]
+    pub fn field_314(&self) -> f32 { unsafe { Self::__member_field_314(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_314(&mut self, value: f32) { unsafe { Self::__member_field_314(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_314_ptr(&self) -> *mut f32 { Self::__member_field_314(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_318(this: *const Self) -> *mut f32 { unsafe { member!(this, "StatsMenu.field_318", 0x318, f32) } }
+    /// `StatsMenu::field_318`, at +0x318 on 1.7.104.
+    #[inline]
+    pub fn field_318(&self) -> f32 { unsafe { Self::__member_field_318(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_318(&mut self, value: f32) { unsafe { Self::__member_field_318(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_318_ptr(&self) -> *mut f32 { Self::__member_field_318(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_31C(this: *const Self) -> *mut u64 { unsafe { member!(this, "StatsMenu.field_31C", 0x31C, u64) } }
+    /// `StatsMenu::field_31C`, at +0x31C on 1.7.104.
+    #[inline]
+    pub fn field_31C(&self) -> u64 { unsafe { Self::__member_field_31C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_31C(&mut self, value: u64) { unsafe { Self::__member_field_31C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_31C_ptr(&self) -> *mut u64 { Self::__member_field_31C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_field_324(this: *const Self) -> *mut u16 { unsafe { member!(this, "StatsMenu.field_324", 0x324, u16) } }
     /// `StatsMenu::field_324`, at +0x324 on 1.7.104.
     #[inline]
@@ -6936,6 +8158,16 @@ impl crate::StatsMenu {
     pub fn set_field_F8(&mut self, value: u64) { unsafe { Self::__member_field_F8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_F8_ptr(&self) -> *mut u64 { Self::__member_field_F8(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_sequenceState(this: *const Self) -> *mut u32 { unsafe { member!(this, "StatsMenu.sequenceState", 0x1B8, u32) } }
+    /// `StatsMenu::sequenceState`, at +0x1B8 on 1.7.104.
+    #[inline]
+    pub fn sequenceState(&self) -> u32 { unsafe { Self::__member_sequenceState(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_sequenceState(&mut self, value: u32) { unsafe { Self::__member_sequenceState(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn sequenceState_ptr(&self) -> *mut u32 { Self::__member_sequenceState(core::ptr::from_ref(self)) }
 }
 
 impl crate::StealthMeter {
@@ -7176,35 +8408,35 @@ impl crate::TESCameraState {
     /// `void (TESCameraState* this, NiQuaternion* out)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn get_rotation(&self, out: &mut crate::NiQuaternion) { unsafe { virtual_function!(self, 4, (*const Self, *mut crate::NiQuaternion))(core::ptr::from_ref(self), core::ptr::from_mut(out)) } }
+    pub fn get_rotation(&self, out: &mut crate::NiQuaternion) { unsafe { virtual_function!(self, "TESCameraState", 0x0, 4, (*const Self, *mut crate::NiQuaternion))(core::ptr::from_ref(self), core::ptr::from_mut(out)) } }
     /// `TESCameraState::GetTranslation`, vtable slot 5: the state's camera position (base: the zero point 0x331c458)
     ///
     /// Semantic, frame pass, high; called through the object's vtable.
     /// `void (TESCameraState* this, NiPoint3* out)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn get_translation(&self, out: &mut crate::NiPoint3) { unsafe { virtual_function!(self, 5, (*const Self, *mut crate::NiPoint3))(core::ptr::from_ref(self), core::ptr::from_mut(out)) } }
+    pub fn get_translation(&self, out: &mut crate::NiPoint3) { unsafe { virtual_function!(self, "TESCameraState", 0x0, 5, (*const Self, *mut crate::NiPoint3))(core::ptr::from_ref(self), core::ptr::from_mut(out)) } }
     /// `TESCameraState::LoadGame`, vtable slot 7: base: does nothing
     ///
     /// Semantic, frame pass, high; called through the object's vtable.
     /// `void (TESCameraState* this, BGSLoadFormBuffer* buffer)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn load_game(&self, buffer: &crate::BGSLoadFormBuffer) { unsafe { virtual_function!(self, 7, (*const Self, *const crate::BGSLoadFormBuffer))(core::ptr::from_ref(self), core::ptr::from_ref(buffer)) } }
+    pub fn load_game(&self, buffer: &crate::BGSLoadFormBuffer) { unsafe { virtual_function!(self, "TESCameraState", 0x0, 7, (*const Self, *const crate::BGSLoadFormBuffer))(core::ptr::from_ref(self), core::ptr::from_ref(buffer)) } }
     /// `TESCameraState::Revert`, vtable slot 8: base: does nothing
     ///
     /// Semantic, frame pass, high; called through the object's vtable.
     /// `void (TESCameraState* this, BGSLoadFormBuffer* buffer)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn revert(&self, buffer: &crate::BGSLoadFormBuffer) { unsafe { virtual_function!(self, 8, (*const Self, *const crate::BGSLoadFormBuffer))(core::ptr::from_ref(self), core::ptr::from_ref(buffer)) } }
+    pub fn revert(&self, buffer: &crate::BGSLoadFormBuffer) { unsafe { virtual_function!(self, "TESCameraState", 0x0, 8, (*const Self, *const crate::BGSLoadFormBuffer))(core::ptr::from_ref(self), core::ptr::from_ref(buffer)) } }
     /// `TESCameraState::SaveGame`, vtable slot 6: base: does nothing
     ///
     /// Semantic, frame pass, high; called through the object's vtable.
     /// `void (TESCameraState* this, BGSSaveFormBuffer* buffer)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn save_game(&self, buffer: &crate::BGSSaveFormBuffer) { unsafe { virtual_function!(self, 6, (*const Self, *const crate::BGSSaveFormBuffer))(core::ptr::from_ref(self), core::ptr::from_ref(buffer)) } }
+    pub fn save_game(&self, buffer: &crate::BGSSaveFormBuffer) { unsafe { virtual_function!(self, "TESCameraState", 0x0, 6, (*const Self, *const crate::BGSSaveFormBuffer))(core::ptr::from_ref(self), core::ptr::from_ref(buffer)) } }
     /// `TESCameraState::Update`, vtable slot 3: per-frame update: computes the pose, writes it to camera->cameraRoot's local transform and updates the node; may return the next state in *next (base: clears *next)
     ///
     /// Semantic, frame pass, high; called through the object's vtable.
@@ -7213,7 +8445,7 @@ impl crate::TESCameraState {
     /// # Safety
     /// `next` must point to what the engine expects.
     #[inline]
-    pub unsafe fn update(&self, next: *mut c_void) { unsafe { virtual_function!(self, 3, (*const Self, *mut c_void))(core::ptr::from_ref(self), next) } }
+    pub unsafe fn update(&self, next: *mut c_void) { unsafe { virtual_function!(self, "TESCameraState", 0x0, 3, (*const Self, *mut c_void))(core::ptr::from_ref(self), next) } }
     /// `TESCameraState::camera` at +0x10: owning camera
     ///
     /// Semantic field, frame pass, high; `None` while the pointer is null.
@@ -8430,32 +9662,32 @@ impl crate::ThirdPersonState {
     /// Semantic, frame pass, high; called through the object's vtable.
     /// `bool (ThirdPersonState* this)`
     #[inline]
-    pub fn is_free_look_active(&self) -> bool { unsafe { virtual_function!(self, 12, (*const Self) -> bool)(core::ptr::from_ref(self)) } }
+    pub fn is_free_look_active(&self) -> bool { unsafe { virtual_function!(self, "ThirdPersonState", 0x0, 12, (*const Self) -> bool)(core::ptr::from_ref(self)) } }
     /// `ThirdPersonState::ProcessLookInput`, vtable slot 15: free rotation integration (fFreeRotationSpeed, real delta) and the pitch zoom offset
     ///
     /// Semantic, frame pass, high; called through the object's vtable.
     /// `void (ThirdPersonState* this, NiPoint2* look)`
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
-    pub fn process_look_input(&self, look: &mut crate::NiPoint2) { unsafe { virtual_function!(self, 15, (*const Self, *mut crate::NiPoint2))(core::ptr::from_ref(self), core::ptr::from_mut(look)) } }
+    pub fn process_look_input(&self, look: &mut crate::NiPoint2) { unsafe { virtual_function!(self, "ThirdPersonState", 0x0, 15, (*const Self, *mut crate::NiPoint2))(core::ptr::from_ref(self), core::ptr::from_mut(look)) } }
     /// `ThirdPersonState::ResetOffsets`, vtable slot 10: empty in the base; Horse/Dragon set current and target offsets to their mount values
     ///
     /// Semantic, frame pass, high; called through the object's vtable.
     /// `void (ThirdPersonState* this)`
     #[inline]
-    pub fn reset_offsets(&self) { unsafe { virtual_function!(self, 10, (*const Self))(core::ptr::from_ref(self)) } }
+    pub fn reset_offsets(&self) { unsafe { virtual_function!(self, "ThirdPersonState", 0x0, 10, (*const Self))(core::ptr::from_ref(self)) } }
     /// `ThirdPersonState::SetCombatOffsets`, vtable slot 11: targetOffset from fOverShoulderCombatPosX/AddY/PosZ or fOverShoulderPosX/0/PosZ
     ///
     /// Semantic, frame pass, high; called through the object's vtable.
     /// `void (ThirdPersonState* this, bool combat)`
     #[inline]
-    pub fn set_combat_offsets(&self, combat: bool) { unsafe { virtual_function!(self, 11, (*const Self, bool))(core::ptr::from_ref(self), combat) } }
+    pub fn set_combat_offsets(&self, combat: bool) { unsafe { virtual_function!(self, "ThirdPersonState", 0x0, 11, (*const Self, bool))(core::ptr::from_ref(self), combat) } }
     /// `ThirdPersonState::SetFreeRotationMode`, vtable slot 13: free rotation on only while allowed and the target stands still
     ///
     /// Semantic, frame pass, high; called through the object's vtable.
     /// `void (ThirdPersonState* this, bool allow)`
     #[inline]
-    pub fn set_free_rotation_mode(&self, allow: bool) { unsafe { virtual_function!(self, 13, (*const Self, bool))(core::ptr::from_ref(self), allow) } }
+    pub fn set_free_rotation_mode(&self, allow: bool) { unsafe { virtual_function!(self, "ThirdPersonState", 0x0, 13, (*const Self, bool))(core::ptr::from_ref(self), allow) } }
     /// `ThirdPersonState::SetTargetHandle`, vtable slot 9: empty in the base; Horse/Dragon store their mount
     ///
     /// Semantic, frame pass, high; called through the object's vtable.
@@ -8464,13 +9696,13 @@ impl crate::ThirdPersonState {
     /// # Safety
     /// `handle` must point to what the engine expects.
     #[inline]
-    pub unsafe fn set_target_handle(&self, handle: *mut c_void) { unsafe { virtual_function!(self, 9, (*const Self, *mut c_void))(core::ptr::from_ref(self), handle) } }
+    pub unsafe fn set_target_handle(&self, handle: *mut c_void) { unsafe { virtual_function!(self, "ThirdPersonState", 0x0, 9, (*const Self, *mut c_void))(core::ptr::from_ref(self), handle) } }
     /// `ThirdPersonState::UpdateRotation`, vtable slot 14: targetYaw from the target heading; with +0xe1 and free look adds freeRotation; rotation = Euler(pitch, 0, currentYaw)
     ///
     /// Semantic, frame pass, high; called through the object's vtable.
     /// `void (ThirdPersonState* this)`
     #[inline]
-    pub fn update_rotation(&self) { unsafe { virtual_function!(self, 14, (*const Self))(core::ptr::from_ref(self)) } }
+    pub fn update_rotation(&self) { unsafe { virtual_function!(self, "ThirdPersonState", 0x0, 14, (*const Self))(core::ptr::from_ref(self)) } }
     /// `ThirdPersonState::ApplyAnimatedNode`: animatedBlend (+0xcc) += 2 * g_FrameDelta * animatedBlendRate (+0xd0), clamped to [0,1]; with an animatedNode and blend > 0 copies its local rotation (+0x48 -> quaternion +0xb0) and translation (+0x6c -> +0xc0); position += rotation * (blend * translation); rotation = rotation * slerp(identity, animatedRotation, blend)
     ///
     /// Semantic, frame pass, high; ledger semantic evidence, name high; id 50921, rva 0x8fee70.
@@ -8516,7 +9748,7 @@ impl crate::ThirdPersonState {
     /// # Safety
     /// It constructs or destroys an object in place.
     #[inline]
-    pub unsafe fn ctor(&self, camera: *mut crate::PlayerCamera, id: crate::CameraState) -> *mut Self { unsafe { function!(50893, (*const Self, *mut crate::PlayerCamera, crate::CameraState) -> *mut Self)(core::ptr::from_ref(self), camera, id) } }
+    pub unsafe fn ctor(&self, camera: *mut crate::PlayerCamera, id: crate::CameraState) -> *mut Self { unsafe { function!(50893, (*const Self, *mut crate::PlayerCamera, u32) -> *mut Self)(core::ptr::from_ref(self), camera, id.to_engine().expect("this value does not exist on this runtime")) } }
     /// `ThirdPersonState::dtor`: destructor body: vtables to ThirdPersonState's, releases animatedNodeName (BSFixedString) and animatedNode (NiPointer), then handler vtable = PlayerInputHandler::vftable, vtable = TESCameraState::vftable
     ///
     /// Semantic, camera pass, high; ledger layout_inference evidence, name high; id 33122, rva 0x55d3d0.
@@ -8650,12 +9882,50 @@ impl crate::TransitionState {
     ///
     /// Semantic field, camera pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn camera(&self) -> Option<&crate::TESCamera> { unsafe { { self.camera }.as_ref() } }
+    pub fn camera(&self) -> Option<&crate::TESCamera> { unsafe { Self::__member_camera(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
     /// `TransitionState::targetState` at +0x70: BSTSmartPointer to the state the transition ends in
     ///
     /// Semantic field, camera pass, high; `None` while the pointer is null.
     #[inline]
-    pub fn target_state(&self) -> Option<&crate::TESCameraState> { unsafe { { self.targetState }.as_ref() } }
+    pub fn target_state(&self) -> Option<&crate::TESCameraState> { unsafe { Self::__member_targetState(core::ptr::from_ref(self)).read_unaligned().as_ref() } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::TransitionState_vtable { unsafe { member!(this, "TransitionState.__vftable", 0x0, *const crate::raw::vtables::TransitionState_vtable) } }
+    /// `TransitionState::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::TransitionState_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::TransitionState_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::TransitionState_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_camera(this: *const Self) -> *mut *mut crate::TESCamera { unsafe { member!(this, "TransitionState.camera", 0x10, *mut crate::TESCamera) } }
+    /// `TransitionState::camera`, at +0x10 on 1.7.104.
+    #[inline]
+    pub fn camera_field(&self) -> *mut crate::TESCamera { unsafe { Self::__member_camera(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_camera(&mut self, value: *mut crate::TESCamera) { unsafe { Self::__member_camera(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn camera_ptr(&self) -> *mut *mut crate::TESCamera { Self::__member_camera(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_currentPosition(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "TransitionState.currentPosition", 0x60, crate::NiPoint3) } }
+    /// `TransitionState::currentPosition`, at +0x60 on 1.7.104.
+    #[inline]
+    pub fn currentPosition(&self) -> &crate::NiPoint3 { unsafe { &*Self::__member_currentPosition(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn currentPosition_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_currentPosition(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_durationMs(this: *const Self) -> *mut f32 { unsafe { member!(this, "TransitionState.durationMs", 0x5C, f32) } }
+    /// `TransitionState::durationMs`, at +0x5C on 1.7.104.
+    #[inline]
+    pub fn durationMs(&self) -> f32 { unsafe { Self::__member_durationMs(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_durationMs(&mut self, value: f32) { unsafe { Self::__member_durationMs(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn durationMs_ptr(&self) -> *mut f32 { Self::__member_durationMs(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_fromPosition(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "TransitionState.fromPosition", 0x40, crate::NiPoint3) } }
@@ -8734,12 +10004,30 @@ impl crate::TransitionState {
     pub fn startTimeMs_ptr(&self) -> *mut u32 { Self::__member_startTimeMs(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_targetState(this: *const Self) -> *mut *mut crate::TESCameraState { unsafe { member!(this, "TransitionState.targetState", 0x70, *mut crate::TESCameraState) } }
+    /// `TransitionState::targetState`, at +0x70 on 1.7.104.
+    #[inline]
+    pub fn targetState(&self) -> *mut crate::TESCameraState { unsafe { Self::__member_targetState(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_targetState(&mut self, value: *mut crate::TESCameraState) { unsafe { Self::__member_targetState(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn targetState_ptr(&self) -> *mut *mut crate::TESCameraState { Self::__member_targetState(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_toPosition(this: *const Self) -> *mut crate::NiPoint3 { unsafe { member!(this, "TransitionState.toPosition", 0x4C, crate::NiPoint3) } }
     /// `TransitionState::toPosition`, at +0x4C on 1.7.104.
     #[inline]
     pub fn toPosition(&self) -> &crate::NiPoint3 { unsafe { &*Self::__member_toPosition(core::ptr::from_ref(self)) } }
     #[inline]
     pub fn toPosition_ptr(&self) -> *mut crate::NiPoint3 { Self::__member_toPosition(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_toRotation(this: *const Self) -> *mut crate::NiQuaternion { unsafe { member!(this, "TransitionState.toRotation", 0x30, crate::NiQuaternion) } }
+    /// `TransitionState::toRotation`, at +0x30 on 1.7.104.
+    #[inline]
+    pub fn toRotation(&self) -> &crate::NiQuaternion { unsafe { &*Self::__member_toRotation(core::ptr::from_ref(self)) } }
+    #[inline]
+    pub fn toRotation_ptr(&self) -> *mut crate::NiQuaternion { Self::__member_toRotation(core::ptr::from_ref(self)) }
 }
 
 impl crate::TweenMenuCameraState {
@@ -8770,7 +10058,7 @@ impl crate::TweenMenuCameraState {
     /// # Safety
     /// It constructs or destroys an object in place.
     #[inline]
-    pub unsafe fn ctor(&self, camera: *mut crate::PlayerCamera, id: crate::CameraState) -> *mut Self { unsafe { function!(50922, (*const Self, *mut crate::PlayerCamera, crate::CameraState) -> *mut Self)(core::ptr::from_ref(self), camera, id) } }
+    pub unsafe fn ctor(&self, camera: *mut crate::PlayerCamera, id: crate::CameraState) -> *mut Self { unsafe { function!(50922, (*const Self, *mut crate::PlayerCamera, u32) -> *mut Self)(core::ptr::from_ref(self), camera, id.to_engine().expect("this value does not exist on this runtime")) } }
     /// `TweenMenuCameraState::camera` at +0x10: owning camera
     ///
     /// Semantic field, frame pass, high; `None` while the pointer is null.
@@ -8832,6 +10120,46 @@ impl crate::UICursor {
     pub fn set_bounds(&mut self, value: [u8; 16]) { unsafe { Self::__member_bounds(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn bounds_ptr(&self) -> *mut [u8; 16] { Self::__member_bounds(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_speedScale(this: *const Self) -> *mut f32 { unsafe { member!(this, "UICursor.speedScale", 0x1C, f32) } }
+    /// `UICursor::speedScale`, at +0x1C on 1.7.104.
+    #[inline]
+    pub fn speedScale(&self) -> f32 { unsafe { Self::__member_speedScale(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_speedScale(&mut self, value: f32) { unsafe { Self::__member_speedScale(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn speedScale_ptr(&self) -> *mut f32 { Self::__member_speedScale(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_speedScale2(this: *const Self) -> *mut f32 { unsafe { member!(this, "UICursor.speedScale2", 0x28, f32) } }
+    /// `UICursor::speedScale2`, at +0x28 on 1.7.104.
+    #[inline]
+    pub fn speedScale2(&self) -> f32 { unsafe { Self::__member_speedScale2(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_speedScale2(&mut self, value: f32) { unsafe { Self::__member_speedScale2(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn speedScale2_ptr(&self) -> *mut f32 { Self::__member_speedScale2(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_x(this: *const Self) -> *mut f32 { unsafe { member!(this, "UICursor.x", 0x4, f32) } }
+    /// `UICursor::x`, at +0x4 on 1.7.104.
+    #[inline]
+    pub fn x(&self) -> f32 { unsafe { Self::__member_x(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_x(&mut self, value: f32) { unsafe { Self::__member_x(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn x_ptr(&self) -> *mut f32 { Self::__member_x(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_y(this: *const Self) -> *mut f32 { unsafe { member!(this, "UICursor.y", 0x8, f32) } }
+    /// `UICursor::y`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn y(&self) -> f32 { unsafe { Self::__member_y(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_y(&mut self, value: f32) { unsafe { Self::__member_y(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn y_ptr(&self) -> *mut f32 { Self::__member_y(core::ptr::from_ref(self)) }
 }
 
 impl crate::VATSCameraState {
@@ -8856,7 +10184,7 @@ impl crate::VATSCameraState {
     /// # Safety
     /// It constructs or destroys an object in place.
     #[inline]
-    pub unsafe fn ctor(&self, camera: *mut crate::TESCamera, id: crate::CameraState) -> *mut Self { unsafe { function!(50933, (*const Self, *mut crate::TESCamera, crate::CameraState) -> *mut Self)(core::ptr::from_ref(self), camera, id) } }
+    pub unsafe fn ctor(&self, camera: *mut crate::TESCamera, id: crate::CameraState) -> *mut Self { unsafe { function!(50933, (*const Self, *mut crate::TESCamera, u32) -> *mut Self)(core::ptr::from_ref(self), camera, id.to_engine().expect("this value does not exist on this runtime")) } }
     /// `VATSCameraState::camera` at +0x10: TESCameraState base: owning camera (PlayerCamera)
     ///
     /// Semantic field, frame pass, high; `None` while the pointer is null.

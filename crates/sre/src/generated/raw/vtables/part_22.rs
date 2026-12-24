@@ -7,6 +7,782 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `hkxMaterialShader::vftable` at 0x1a156e8, id 234825 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxMaterialShader_vtable {
+    /// `hkxMaterialShader::vdtor` at 0xc48b60 (slot_propagation, medium); signature (low): `hkxMaterialShader * vdtor(hkxMaterialShader * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxMaterialShader_vtable {
+    pub const ID: u64 = 234825;
+}
+
+/// `hkxMaterialShaderSet::vftable` at 0x1a1b590, id 235736 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxMaterialShaderSet_vtable {
+    /// `hkxMaterialShaderSet::vdtor` at 0xca3680 (slot_propagation, medium); signature (low): `hkxMaterialShaderSet * vdtor(hkxMaterialShaderSet * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxMaterialShaderSet_vtable {
+    pub const ID: u64 = 235736;
+}
+
+/// `hkxMesh::vftable` at 0x1a1b5d0, id 235740 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxMesh_vtable {
+    /// `hkxMesh::vdtor` at 0xca4660 (slot_propagation, medium); signature (low): `hkxMesh * vdtor(hkxMesh * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxMesh_vtable {
+    pub const ID: u64 = 235740;
+}
+
+/// `hkxMesh::UserChannelInfo::vftable` at 0x1a15ad0, id 234873 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxMesh__UserChannelInfo_vtable {
+    /// `hkxMesh::UserChannelInfo::vdtor` at 0xc482c0 (slot_propagation, medium); signature (low): `UserChannelInfo * vdtor(UserChannelInfo * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxMesh__UserChannelInfo_vtable {
+    pub const ID: u64 = 234873;
+}
+
+/// `hkxMeshSection::vftable` at 0x1a15ab0, id 234871 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxMeshSection_vtable {
+    /// `hkxMeshSection::vdtor` at 0xc48be0 (slot_propagation, medium); signature (low): `hkxMeshSection * vdtor(hkxMeshSection * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxMeshSection_vtable {
+    pub const ID: u64 = 234871;
+}
+
+/// `hkxNode::vftable` at 0x1a15528, id 234801 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxNode_vtable {
+    /// `hkxNode::vdtor` at 0xc48c60 (slot_propagation, medium); signature (low): `hkxNode * vdtor(hkxNode * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxNode_vtable {
+    pub const ID: u64 = 234801;
+}
+
+/// `hkxNodeSelectionSet::vftable` at 0x1a15c68, id 234892 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxNodeSelectionSet_vtable {
+    /// `hkxNodeSelectionSet::vdtor` at 0xc48ce0 (slot_propagation, medium); signature (low): `hkxNodeSelectionSet * vdtor(hkxNodeSelectionSet * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxNodeSelectionSet_vtable {
+    pub const ID: u64 = 234892;
+}
+
+/// `hkxScene::vftable` at 0x1a15ca8, id 234896 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxScene_vtable {
+    /// `hkxScene::vdtor` at 0xc48d60 (slot_propagation, medium); signature (low): `hkxScene * vdtor(hkxScene * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxScene_vtable {
+    pub const ID: u64 = 234896;
+}
+
+/// `hkxSkinBinding::vftable` at 0x1a15c88, id 234894 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxSkinBinding_vtable {
+    /// `hkxSkinBinding::vdtor` at 0xc48de0 (slot_propagation, medium); signature (low): `hkxSkinBinding * vdtor(hkxSkinBinding * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxSkinBinding_vtable {
+    pub const ID: u64 = 234894;
+}
+
+/// `hkxSparselyAnimatedBool::vftable` at 0x1a15258, id 234765 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxSparselyAnimatedBool_vtable {
+    /// `hkxSparselyAnimatedBool::vdtor` at 0xc48e60 (slot_propagation, medium); signature (low): `hkxSparselyAnimatedBool * vdtor(hkxSparselyAnimatedBool * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxSparselyAnimatedBool_vtable {
+    pub const ID: u64 = 234765;
+}
+
+/// `hkxSparselyAnimatedEnum::vftable` at 0x1a152b8, id 234771 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxSparselyAnimatedEnum_vtable {
+    /// `hkxSparselyAnimatedEnum::vdtor` at 0xc48ee0 (slot_propagation, medium); signature (low): `hkxSparselyAnimatedEnum * vdtor(hkxSparselyAnimatedEnum * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxSparselyAnimatedEnum_vtable {
+    pub const ID: u64 = 234771;
+}
+
+/// `hkxSparselyAnimatedInt::vftable` at 0x1a15278, id 234767 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxSparselyAnimatedInt_vtable {
+    /// `hkxSparselyAnimatedInt::vdtor` at 0xc48f80 (slot_propagation, medium); signature (low): `hkxSparselyAnimatedInt * vdtor(hkxSparselyAnimatedInt * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxSparselyAnimatedInt_vtable {
+    pub const ID: u64 = 234767;
+}
+
+/// `hkxSparselyAnimatedString::vftable` at 0x1a152d8, id 234773 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxSparselyAnimatedString_vtable {
+    /// `hkxSparselyAnimatedString::vdtor` at 0xc49000 (slot_propagation, medium); signature (low): `hkxSparselyAnimatedString * vdtor(hkxSparselyAnimatedString * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxSparselyAnimatedString_vtable {
+    pub const ID: u64 = 234773;
+}
+
+/// `hkxTextureFile::vftable` at 0x1a15798, id 234834 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxTextureFile_vtable {
+    /// `hkxTextureFile::vdtor` at 0xc49080 (layout_inference, medium); signature (low): `hkxTextureFile * vdtor(hkxTextureFile * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxTextureFile_vtable {
+    pub const ID: u64 = 234834;
+}
+
+/// `hkxTextureInplace::vftable` at 0x1a157d8, id 234838 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxTextureInplace_vtable {
+    /// `hkxTextureInplace::vdtor` at 0xc49120 (slot_propagation, medium); signature (low): `hkxTextureInplace * vdtor(hkxTextureInplace * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxTextureInplace_vtable {
+    pub const ID: u64 = 234838;
+}
+
+/// `hkxTriangleSelectionChannel::vftable` at 0x1a15880, id 234846 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxTriangleSelectionChannel_vtable {
+    /// `hkxTriangleSelectionChannel::vdtor` at 0xc491a0 (layout_inference, medium); signature (low): `hkxTriangleSelectionChannel * vdtor(hkxTriangleSelectionChannel * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxTriangleSelectionChannel_vtable {
+    pub const ID: u64 = 234846;
+}
+
+/// `hkxVertexBuffer::vftable` at 0x1a1b5b0, id 235738 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxVertexBuffer_vtable {
+    /// `hkxVertexBuffer::vdtor` at 0xca4150 (slot_propagation, medium); signature (low): `hkxVertexBuffer * vdtor(hkxVertexBuffer * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxVertexBuffer_vtable {
+    pub const ID: u64 = 235738;
+}
+
+/// `hkxVertexFloatDataChannel::vftable` at 0x1a158e0, id 234850 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxVertexFloatDataChannel_vtable {
+    /// `hkxVertexFloatDataChannel::vdtor` at 0xc49270 (layout_inference, medium); signature (low): `hkxVertexFloatDataChannel * vdtor(hkxVertexFloatDataChannel * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxVertexFloatDataChannel_vtable {
+    pub const ID: u64 = 234850;
+}
+
+/// `hkxVertexIntDataChannel::vftable` at 0x1a15940, id 234854 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxVertexIntDataChannel_vtable {
+    /// `hkxVertexIntDataChannel::vdtor` at 0xc49340 (layout_inference, medium); signature (low): `hkxVertexIntDataChannel * vdtor(hkxVertexIntDataChannel * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxVertexIntDataChannel_vtable {
+    pub const ID: u64 = 234854;
+}
+
+/// `hkxVertexSelectionChannel::vftable` at 0x1a15998, id 234858 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxVertexSelectionChannel_vtable {
+    /// `hkxVertexSelectionChannel::vdtor` at 0xc49410 (layout_inference, medium); signature (low): `hkxVertexSelectionChannel * vdtor(hkxVertexSelectionChannel * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxVertexSelectionChannel_vtable {
+    pub const ID: u64 = 234858;
+}
+
+/// `hkxVertexVectorDataChannel::vftable` at 0x1a159f8, id 234862 (rtti, high); 3 slots.
+#[repr(C)]
+pub struct hkxVertexVectorDataChannel_vtable {
+    /// `hkxVertexVectorDataChannel::vdtor` at 0xc494e0 (layout_inference, medium); signature (low): `hkxVertexVectorDataChannel * vdtor(hkxVertexVectorDataChannel * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `hkReferencedObject::vfunc_1` at 0xaa2c30 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
+    pub slot_1: *const c_void,
+    /// `hkReferencedObject::vfunc_2` at 0xaa2c40 (rtti, medium); signature (low): `undefined vfunc_2(hkReferencedObject * this, undefined8 param_1, undefined * param_2)`
+    pub slot_2: *const c_void,
+}
+impl hkxVertexVectorDataChannel_vtable {
+    pub const ID: u64 = 234862;
+}
+
+/// `noCreationsDownloadedCallback::vftable` at 0x19050c8, id 507017 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct noCreationsDownloadedCallback_vtable {
+    /// `noCreationsDownloadedCallback::vdtor` at 0x607290 (layout_inference, medium); signature (low): `noCreationsDownloadedCallback * vdtor(noCreationsDownloadedCallback * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `noCreationsDownloadedCallback::vfunc_1` at 0x606ec0 (rtti, high); signature (low): `undefined vfunc_1(noCreationsDownloadedCallback * this, undefined8 param_1, undefined8 param_2, ulonglong param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+}
+impl noCreationsDownloadedCallback_vtable {
+    pub const ID: u64 = 507017;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_011e18ed6303dee988fa3bd3cbcd3f6c>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vftable` at 0x1adeb00, id 536996 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_011e18ed6303dee988fa3bd3cbcd3f6c_void_BSPlatform__BNetResult_uns_dbdcb9fd46a6_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_011e18ed6303dee988fa3bd3cbcd3f6c>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_0` at 0x12c2670 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_011e18ed6303dee988fa3bd3cbcd3f6c>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_011e18ed6303dee988fa3bd3cbcd3f6c>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_1` at 0x12c3640 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_011e18ed6303dee988fa3bd3cbcd3f6c>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_011e18ed6303dee988fa3bd3cbcd3f6c>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_2` at 0x12c3330 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_011e18ed6303dee988fa3bd3cbcd3f6c>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, int * param_1, longlong * param_2, longlong * param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_011e18ed6303dee988fa3bd3cbcd3f6c>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_3` at 0x12c3a60 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_011e18ed6303dee988fa3bd3cbcd3f6c>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_4` at 0x12c2a90 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_011e18ed6303dee988fa3bd3cbcd3f6c>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_011e18ed6303dee988fa3bd3cbcd3f6c>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_5` at 0x12c3510 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_011e18ed6303dee988fa3bd3cbcd3f6c>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * vfunc_5(_Func_impl_no_alloc<<lambda_011e18ed6303dee988fa3bd3cbcd3f6c>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_011e18ed6303dee988fa3bd3cbcd3f6c_void_BSPlatform__BNetResult_uns_dbdcb9fd46a6_vtable {
+    pub const ID: u64 = 536996;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_02b6bb394f6fb3644a63315e6f3f7efd>,void,bool>::vftable` at 0x1904be8, id 536570 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_02b6bb394f6fb3644a63315e6f3f7efd_void_bool_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_02b6bb394f6fb3644a63315e6f3f7efd>,void,bool>::vfunc_0` at 0x605410 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_02b6bb394f6fb3644a63315e6f3f7efd>,void,bool> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_02b6bb394f6fb3644a63315e6f3f7efd>,void,bool>::vfunc_1` at 0x6055f0 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_02b6bb394f6fb3644a63315e6f3f7efd>,void,bool> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_02b6bb394f6fb3644a63315e6f3f7efd>,void,bool>::vfunc_2` at 0x605550 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_02b6bb394f6fb3644a63315e6f3f7efd>,void,bool> * this, char * param_1)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_02b6bb394f6fb3644a63315e6f3f7efd>,void,bool>::vfunc_3` at 0x605610 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_02b6bb394f6fb3644a63315e6f3f7efd>,void,bool>::vfunc_4` at 0x6054d0 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_02b6bb394f6fb3644a63315e6f3f7efd>,void,bool> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_02b6bb394f6fb3644a63315e6f3f7efd>,void,bool>::vfunc_5` at 0x6055d0 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_02b6bb394f6fb3644a63315e6f3f7efd>,void,bool> * vfunc_5(_Func_impl_no_alloc<<lambda_02b6bb394f6fb3644a63315e6f3f7efd>,void,bool> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_02b6bb394f6fb3644a63315e6f3f7efd_void_bool_vtable {
+    pub const ID: u64 = 536570;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_036154eed72d9c42e5223ffe217c5027>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSUserContent_const&___ptr64>::vftable` at 0x190de08, id 465352 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_036154eed72d9c42e5223ffe217c5027_void_BSPlatform__BNetResult_uns_d73b15857d44_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_036154eed72d9c42e5223ffe217c5027>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSUserContent_const&___ptr64>::vfunc_0` at 0x64aea0 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_036154eed72d9c42e5223ffe217c5027>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSUserContent_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_036154eed72d9c42e5223ffe217c5027>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSUserContent_const&___ptr64>::vfunc_1` at 0x64afb0 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_036154eed72d9c42e5223ffe217c5027>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSUserContent_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_036154eed72d9c42e5223ffe217c5027>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSUserContent_const&___ptr64>::vfunc_2` at 0x64aef0 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_036154eed72d9c42e5223ffe217c5027>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSUserContent_const&___ptr64> * this, int * param_1, undefined8 param_2, longlong param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_036154eed72d9c42e5223ffe217c5027>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSUserContent_const&___ptr64>::vfunc_3` at 0x64b0c0 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_036154eed72d9c42e5223ffe217c5027>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSUserContent_const&___ptr64>::vfunc_4` at 0x64aed0 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_036154eed72d9c42e5223ffe217c5027>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSUserContent_const&___ptr64> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_036154eed72d9c42e5223ffe217c5027>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSUserContent_const&___ptr64>::vfunc_5` at 0x64af90 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_036154eed72d9c42e5223ffe217c5027>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSUserContent_const&___ptr64> * vfunc_5(_Func_impl_no_alloc<<lambda_036154eed72d9c42e5223ffe217c5027>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSUserContent_const&___ptr64> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_036154eed72d9c42e5223ffe217c5027_void_BSPlatform__BNetResult_uns_d73b15857d44_vtable {
+    pub const ID: u64 = 465352;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_03d3a8b15f925bd903d7b06efad3fb55>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vftable` at 0x19b3668, id 507020 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_03d3a8b15f925bd903d7b06efad3fb55_void_BSPlatform__BNetResult_uns_f35a0e419fe4_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_03d3a8b15f925bd903d7b06efad3fb55>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_0` at 0xa6c5c0 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_03d3a8b15f925bd903d7b06efad3fb55>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_03d3a8b15f925bd903d7b06efad3fb55>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_1` at 0xa6c980 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_03d3a8b15f925bd903d7b06efad3fb55>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_03d3a8b15f925bd903d7b06efad3fb55>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_2` at 0xa6c770 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_03d3a8b15f925bd903d7b06efad3fb55>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined4 * param_1, undefined8 * param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_03d3a8b15f925bd903d7b06efad3fb55>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_3` at 0xa6ca20 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_03d3a8b15f925bd903d7b06efad3fb55>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_4` at 0xa6c6e0 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_03d3a8b15f925bd903d7b06efad3fb55>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_03d3a8b15f925bd903d7b06efad3fb55>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_5` at 0xa6c950 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_03d3a8b15f925bd903d7b06efad3fb55>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * vfunc_5(_Func_impl_no_alloc<<lambda_03d3a8b15f925bd903d7b06efad3fb55>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_03d3a8b15f925bd903d7b06efad3fb55_void_BSPlatform__BNetResult_uns_f35a0e419fe4_vtable {
+    pub const ID: u64 = 507020;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_04bc9a1c79420d36ffe38d26cfb5a23d>,void,BSPlatform::BNetResult,unsigned___int64>::vftable` at 0x1ad49a0, id 466222 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_04bc9a1c79420d36ffe38d26cfb5a23d_void_BSPlatform__BNetResult_unsigned___int64_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_04bc9a1c79420d36ffe38d26cfb5a23d>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_0` at 0x129b320 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_04bc9a1c79420d36ffe38d26cfb5a23d>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_04bc9a1c79420d36ffe38d26cfb5a23d>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_1` at 0x129b400 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_04bc9a1c79420d36ffe38d26cfb5a23d>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_04bc9a1c79420d36ffe38d26cfb5a23d>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_2` at 0x129b3c0 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_04bc9a1c79420d36ffe38d26cfb5a23d>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined4 * param_1)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_04bc9a1c79420d36ffe38d26cfb5a23d>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_3` at 0x129b440 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_04bc9a1c79420d36ffe38d26cfb5a23d>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_4` at 0x129b360 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_04bc9a1c79420d36ffe38d26cfb5a23d>,void,BSPlatform::BNetResult,unsigned___int64> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_04bc9a1c79420d36ffe38d26cfb5a23d>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_5` at 0x129b3e0 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_04bc9a1c79420d36ffe38d26cfb5a23d>,void,BSPlatform::BNetResult,unsigned___int64> * vfunc_5(_Func_impl_no_alloc<<lambda_04bc9a1c79420d36ffe38d26cfb5a23d>,void,BSPlatform::BNetResult,unsigned___int64> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_04bc9a1c79420d36ffe38d26cfb5a23d_void_BSPlatform__BNetResult_unsigned___int64_vtable {
+    pub const ID: u64 = 466222;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_04f36db2968287a0c0d9e7d195a436aa>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vftable` at 0x1adeb70, id 466838 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_04f36db2968287a0c0d9e7d195a436aa_void_BSPlatform__BNetResult_uns_f163962b4da6_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_04f36db2968287a0c0d9e7d195a436aa>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_0` at 0x12c26b0 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_04f36db2968287a0c0d9e7d195a436aa>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_04f36db2968287a0c0d9e7d195a436aa>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_1` at 0x12c3680 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_04f36db2968287a0c0d9e7d195a436aa>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_04f36db2968287a0c0d9e7d195a436aa>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_2` at 0x12c3340 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_04f36db2968287a0c0d9e7d195a436aa>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, int * param_1, undefined8 param_2, longlong * param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_04f36db2968287a0c0d9e7d195a436aa>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_3` at 0x12c3a70 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_04f36db2968287a0c0d9e7d195a436aa>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_4` at 0x12c2b10 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_04f36db2968287a0c0d9e7d195a436aa>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_04f36db2968287a0c0d9e7d195a436aa>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_5` at 0x12c3520 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_04f36db2968287a0c0d9e7d195a436aa>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * vfunc_5(_Func_impl_no_alloc<<lambda_04f36db2968287a0c0d9e7d195a436aa>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_04f36db2968287a0c0d9e7d195a436aa_void_BSPlatform__BNetResult_uns_f163962b4da6_vtable {
+    pub const ID: u64 = 466838;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_06ccc8604b61f2cd09364280ed33d423>,void,BSPlatform::BNetResult,unsigned___int64>::vftable` at 0x1ae0060, id 466917 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_06ccc8604b61f2cd09364280ed33d423_void_BSPlatform__BNetResult_unsigned___int64_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_06ccc8604b61f2cd09364280ed33d423>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_0` at 0x12cbbe0 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_06ccc8604b61f2cd09364280ed33d423>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_06ccc8604b61f2cd09364280ed33d423>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_1` at 0x12cbff0 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_06ccc8604b61f2cd09364280ed33d423>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_06ccc8604b61f2cd09364280ed33d423>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_2` at 0x12cbe50 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_06ccc8604b61f2cd09364280ed33d423>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined4 * param_1)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_06ccc8604b61f2cd09364280ed33d423>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_3` at 0x12cc0f0 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_06ccc8604b61f2cd09364280ed33d423>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_4` at 0x12cbce0 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_06ccc8604b61f2cd09364280ed33d423>,void,BSPlatform::BNetResult,unsigned___int64> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_06ccc8604b61f2cd09364280ed33d423>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_5` at 0x12cbf70 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_06ccc8604b61f2cd09364280ed33d423>,void,BSPlatform::BNetResult,unsigned___int64> * vfunc_5(_Func_impl_no_alloc<<lambda_06ccc8604b61f2cd09364280ed33d423>,void,BSPlatform::BNetResult,unsigned___int64> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_06ccc8604b61f2cd09364280ed33d423_void_BSPlatform__BNetResult_unsigned___int64_vtable {
+    pub const ID: u64 = 466917;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_0953dfb8f7118e3584490d219265f7c4>,void,BSPlatform::BNetResult,std::shared_ptr<unsigned_char>_>::vftable` at 0x1ad1a18, id 466025 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_0953dfb8f7118e3584490d219265f7c4_void_BSPlatform__BNetResult_std_98165b05daf8_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_0953dfb8f7118e3584490d219265f7c4>,void,BSPlatform::BNetResult,std::shared_ptr<unsigned_char>_>::vfunc_0` at 0x1285240 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_0953dfb8f7118e3584490d219265f7c4>,void,BSPlatform::BNetResult,std::shared_ptr<unsigned_char>_> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0953dfb8f7118e3584490d219265f7c4>,void,BSPlatform::BNetResult,std::shared_ptr<unsigned_char>_>::vfunc_1` at 0x12856e0 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_0953dfb8f7118e3584490d219265f7c4>,void,BSPlatform::BNetResult,std::shared_ptr<unsigned_char>_> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0953dfb8f7118e3584490d219265f7c4>,void,BSPlatform::BNetResult,std::shared_ptr<unsigned_char>_>::vfunc_2` at 0x1285470 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_0953dfb8f7118e3584490d219265f7c4>,void,BSPlatform::BNetResult,std::shared_ptr<unsigned_char>_> * this, uint * param_1, undefined8 * param_2)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0953dfb8f7118e3584490d219265f7c4>,void,BSPlatform::BNetResult,std::shared_ptr<unsigned_char>_>::vfunc_3` at 0x12859e0 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0953dfb8f7118e3584490d219265f7c4>,void,BSPlatform::BNetResult,std::shared_ptr<unsigned_char>_>::vfunc_4` at 0x12852c0 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_0953dfb8f7118e3584490d219265f7c4>,void,BSPlatform::BNetResult,std::shared_ptr<unsigned_char>_> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0953dfb8f7118e3584490d219265f7c4>,void,BSPlatform::BNetResult,std::shared_ptr<unsigned_char>_>::vfunc_5` at 0x1285650 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_0953dfb8f7118e3584490d219265f7c4>,void,BSPlatform::BNetResult,std::shared_ptr<unsigned_char>_> * vfunc_5(_Func_impl_no_alloc<<lambda_0953dfb8f7118e3584490d219265f7c4>,void,BSPlatform::BNetResult,std::shared_ptr<unsigned_char>_> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_0953dfb8f7118e3584490d219265f7c4_void_BSPlatform__BNetResult_std_98165b05daf8_vtable {
+    pub const ID: u64 = 466025;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_0a603243aa86bc7d99aec086fc12477d>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vftable` at 0x1aefa58, id 467993 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_0a603243aa86bc7d99aec086fc12477d_void_BSPlatform__BNetResult_uns_c005a53dd154_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_0a603243aa86bc7d99aec086fc12477d>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_0` at 0x133bba0 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_0a603243aa86bc7d99aec086fc12477d>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0a603243aa86bc7d99aec086fc12477d>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_1` at 0x133c3e0 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_0a603243aa86bc7d99aec086fc12477d>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0a603243aa86bc7d99aec086fc12477d>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_2` at 0x133bff0 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_0a603243aa86bc7d99aec086fc12477d>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, int * param_1, undefined8 param_2, longlong * param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0a603243aa86bc7d99aec086fc12477d>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_3` at 0x133c530 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0a603243aa86bc7d99aec086fc12477d>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_4` at 0x133bc80 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_0a603243aa86bc7d99aec086fc12477d>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0a603243aa86bc7d99aec086fc12477d>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_5` at 0x133c360 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_0a603243aa86bc7d99aec086fc12477d>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * vfunc_5(_Func_impl_no_alloc<<lambda_0a603243aa86bc7d99aec086fc12477d>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_0a603243aa86bc7d99aec086fc12477d_void_BSPlatform__BNetResult_uns_c005a53dd154_vtable {
+    pub const ID: u64 = 467993;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_0c648407e70a9229a1b3ce9d97bcca04>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vftable` at 0x1adec50, id 537004 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_0c648407e70a9229a1b3ce9d97bcca04_void_BSPlatform__BNetResult_uns_9473059ef2f8_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_0c648407e70a9229a1b3ce9d97bcca04>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_0` at 0x12c26d0 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_0c648407e70a9229a1b3ce9d97bcca04>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0c648407e70a9229a1b3ce9d97bcca04>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_1` at 0x12c36a0 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_0c648407e70a9229a1b3ce9d97bcca04>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0c648407e70a9229a1b3ce9d97bcca04>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_2` at 0x12c3360 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_0c648407e70a9229a1b3ce9d97bcca04>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, int * param_1, longlong * param_2, longlong * param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0c648407e70a9229a1b3ce9d97bcca04>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_3` at 0x12c3a80 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0c648407e70a9229a1b3ce9d97bcca04>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_4` at 0x12c2b20 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_0c648407e70a9229a1b3ce9d97bcca04>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0c648407e70a9229a1b3ce9d97bcca04>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_5` at 0x12c3530 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_0c648407e70a9229a1b3ce9d97bcca04>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * vfunc_5(_Func_impl_no_alloc<<lambda_0c648407e70a9229a1b3ce9d97bcca04>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_0c648407e70a9229a1b3ce9d97bcca04_void_BSPlatform__BNetResult_uns_9473059ef2f8_vtable {
+    pub const ID: u64 = 537004;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_0d571499518f8715e82f53b46306a92d>,void,BSPlatform::BNetResult,unsigned___int64>::vftable` at 0x1ad49d8, id 466224 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_0d571499518f8715e82f53b46306a92d_void_BSPlatform__BNetResult_unsigned___int64_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_0d571499518f8715e82f53b46306a92d>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_0` at 0x129b340 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_0d571499518f8715e82f53b46306a92d>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0d571499518f8715e82f53b46306a92d>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_1` at 0x129b420 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_0d571499518f8715e82f53b46306a92d>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0d571499518f8715e82f53b46306a92d>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_2` at 0x129b3d0 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_0d571499518f8715e82f53b46306a92d>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined4 * param_1)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0d571499518f8715e82f53b46306a92d>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_3` at 0x129b450 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0d571499518f8715e82f53b46306a92d>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_4` at 0x129b370 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_0d571499518f8715e82f53b46306a92d>,void,BSPlatform::BNetResult,unsigned___int64> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0d571499518f8715e82f53b46306a92d>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_5` at 0x129b3f0 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_0d571499518f8715e82f53b46306a92d>,void,BSPlatform::BNetResult,unsigned___int64> * vfunc_5(_Func_impl_no_alloc<<lambda_0d571499518f8715e82f53b46306a92d>,void,BSPlatform::BNetResult,unsigned___int64> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_0d571499518f8715e82f53b46306a92d_void_BSPlatform__BNetResult_unsigned___int64_vtable {
+    pub const ID: u64 = 466224;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_0e231cd8cf900bd09dcd943935073dd3>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSContentId>::vftable` at 0x1adffb8, id 466912 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_0e231cd8cf900bd09dcd943935073dd3_void_BSPlatform__BNetResult_uns_ab304cd14f93_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_0e231cd8cf900bd09dcd943935073dd3>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSContentId>::vfunc_0` at 0x12cbc00 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_0e231cd8cf900bd09dcd943935073dd3>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSContentId> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0e231cd8cf900bd09dcd943935073dd3>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSContentId>::vfunc_1` at 0x12cc010 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_0e231cd8cf900bd09dcd943935073dd3>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSContentId> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0e231cd8cf900bd09dcd943935073dd3>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSContentId>::vfunc_2` at 0x12cbe60 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_0e231cd8cf900bd09dcd943935073dd3>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSContentId> * this, uint * param_1, undefined8 param_2, undefined4 * param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0e231cd8cf900bd09dcd943935073dd3>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSContentId>::vfunc_3` at 0x12cc100 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0e231cd8cf900bd09dcd943935073dd3>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSContentId>::vfunc_4` at 0x12cbcf0 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_0e231cd8cf900bd09dcd943935073dd3>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSContentId> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_0e231cd8cf900bd09dcd943935073dd3>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSContentId>::vfunc_5` at 0x12cbf80 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_0e231cd8cf900bd09dcd943935073dd3>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSContentId> * vfunc_5(_Func_impl_no_alloc<<lambda_0e231cd8cf900bd09dcd943935073dd3>,void,BSPlatform::BNetResult,unsigned___int64,BSPlatform::BSContentId> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_0e231cd8cf900bd09dcd943935073dd3_void_BSPlatform__BNetResult_uns_ab304cd14f93_vtable {
+    pub const ID: u64 = 466912;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_1459e3345bd16f8390f2a6d7e256b9ad>,void,BSPlatform::BNetResult,unsigned___int64>::vftable` at 0x1ad84a0, id 466607 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_1459e3345bd16f8390f2a6d7e256b9ad_void_BSPlatform__BNetResult_unsigned___int64_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_1459e3345bd16f8390f2a6d7e256b9ad>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_0` at 0x12b12e0 (rtti, high); signature (low): `undefined vfunc_0(_Func_impl_no_alloc<<lambda_1459e3345bd16f8390f2a6d7e256b9ad>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_1459e3345bd16f8390f2a6d7e256b9ad>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_1` at 0x12b1900 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_1459e3345bd16f8390f2a6d7e256b9ad>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_1459e3345bd16f8390f2a6d7e256b9ad>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_2` at 0x12b1650 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_1459e3345bd16f8390f2a6d7e256b9ad>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined8 param_1, ulonglong param_2)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_1459e3345bd16f8390f2a6d7e256b9ad>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_3` at 0x12b1b20 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_1459e3345bd16f8390f2a6d7e256b9ad>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_4` at 0x12b14d0 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_1459e3345bd16f8390f2a6d7e256b9ad>,void,BSPlatform::BNetResult,unsigned___int64> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_1459e3345bd16f8390f2a6d7e256b9ad>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_5` at 0x12b1800 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_1459e3345bd16f8390f2a6d7e256b9ad>,void,BSPlatform::BNetResult,unsigned___int64> * vfunc_5(_Func_impl_no_alloc<<lambda_1459e3345bd16f8390f2a6d7e256b9ad>,void,BSPlatform::BNetResult,unsigned___int64> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_1459e3345bd16f8390f2a6d7e256b9ad_void_BSPlatform__BNetResult_unsigned___int64_vtable {
+    pub const ID: u64 = 466607;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_22f0981d1513a8d820276f9cffe90da2>,void>::vftable` at 0x18f3850, id 465037 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_22f0981d1513a8d820276f9cffe90da2_void_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_22f0981d1513a8d820276f9cffe90da2>,void>::vfunc_0` at 0x5addd0 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_22f0981d1513a8d820276f9cffe90da2>,void> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_22f0981d1513a8d820276f9cffe90da2>,void>::vfunc_1` at 0x5ae5a0 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_22f0981d1513a8d820276f9cffe90da2>,void> * this, undefined8 * param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_22f0981d1513a8d820276f9cffe90da2>,void>::vfunc_2` at 0x5ae1f0 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_22f0981d1513a8d820276f9cffe90da2>,void> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_22f0981d1513a8d820276f9cffe90da2>,void>::vfunc_3` at 0x5ae6e0 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_22f0981d1513a8d820276f9cffe90da2>,void>::vfunc_4` at 0x5ae030 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_22f0981d1513a8d820276f9cffe90da2>,void> * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_22f0981d1513a8d820276f9cffe90da2>,void>::vfunc_5` at 0x5ae530 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_22f0981d1513a8d820276f9cffe90da2>,void> * vfunc_5(_Func_impl_no_alloc<<lambda_22f0981d1513a8d820276f9cffe90da2>,void> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_22f0981d1513a8d820276f9cffe90da2_void_vtable {
+    pub const ID: u64 = 465037;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_23d324676b0d8e2ba7635d310c5354c1>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vftable` at 0x1ade860, id 466814 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_23d324676b0d8e2ba7635d310c5354c1_void_BSPlatform__BNetResult_uns_ced6255ae264_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_23d324676b0d8e2ba7635d310c5354c1>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_0` at 0x12c2710 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_23d324676b0d8e2ba7635d310c5354c1>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_23d324676b0d8e2ba7635d310c5354c1>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_1` at 0x12c36e0 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_23d324676b0d8e2ba7635d310c5354c1>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_23d324676b0d8e2ba7635d310c5354c1>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_2` at 0x12c3370 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_23d324676b0d8e2ba7635d310c5354c1>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, int * param_1, longlong * param_2, longlong * param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_23d324676b0d8e2ba7635d310c5354c1>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_3` at 0x12c3a90 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_23d324676b0d8e2ba7635d310c5354c1>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_4` at 0x12c2ba0 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_23d324676b0d8e2ba7635d310c5354c1>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_23d324676b0d8e2ba7635d310c5354c1>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_5` at 0x12c3540 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_23d324676b0d8e2ba7635d310c5354c1>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * vfunc_5(_Func_impl_no_alloc<<lambda_23d324676b0d8e2ba7635d310c5354c1>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContent,BSTArrayHeapAllocator>_const&___ptr64> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_23d324676b0d8e2ba7635d310c5354c1_void_BSPlatform__BNetResult_uns_ced6255ae264_vtable {
+    pub const ID: u64 = 466814;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_24101325cc54bf1cb4d42a0539f4477f>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContentCollection,BSTArrayHeapAllocator>_const&___ptr64>::vftable` at 0x1aefbe0, id 468007 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_24101325cc54bf1cb4d42a0539f4477f_void_BSPlatform__BNetResult_uns_7fd5f3ffaba9_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_24101325cc54bf1cb4d42a0539f4477f>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContentCollection,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_0` at 0x133bbc0 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_24101325cc54bf1cb4d42a0539f4477f>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContentCollection,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_24101325cc54bf1cb4d42a0539f4477f>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContentCollection,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_1` at 0x133c400 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_24101325cc54bf1cb4d42a0539f4477f>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContentCollection,BSTArrayHeapAllocator>_const&___ptr64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_24101325cc54bf1cb4d42a0539f4477f>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContentCollection,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_2` at 0x133c040 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_24101325cc54bf1cb4d42a0539f4477f>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContentCollection,BSTArrayHeapAllocator>_const&___ptr64> * this, int * param_1, undefined8 param_2, ulonglong * param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_24101325cc54bf1cb4d42a0539f4477f>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContentCollection,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_3` at 0x133c540 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_24101325cc54bf1cb4d42a0539f4477f>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContentCollection,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_4` at 0x133bc90 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_24101325cc54bf1cb4d42a0539f4477f>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContentCollection,BSTArrayHeapAllocator>_const&___ptr64> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_24101325cc54bf1cb4d42a0539f4477f>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContentCollection,BSTArrayHeapAllocator>_const&___ptr64>::vfunc_5` at 0x133c370 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_24101325cc54bf1cb4d42a0539f4477f>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContentCollection,BSTArrayHeapAllocator>_const&___ptr64> * vfunc_5(_Func_impl_no_alloc<<lambda_24101325cc54bf1cb4d42a0539f4477f>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<BSPlatform::BSUserContentCollection,BSTArrayHeapAllocator>_const&___ptr64> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_24101325cc54bf1cb4d42a0539f4477f_void_BSPlatform__BNetResult_uns_7fd5f3ffaba9_vtable {
+    pub const ID: u64 = 468007;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_251388fb3230f29c41fffc8873556525>,void,BSPlatform::BNetResult,unsigned___int64>::vftable` at 0x1adff10, id 466906 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_251388fb3230f29c41fffc8873556525_void_BSPlatform__BNetResult_unsigned___int64_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_251388fb3230f29c41fffc8873556525>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_0` at 0x12cbc20 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_251388fb3230f29c41fffc8873556525>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_251388fb3230f29c41fffc8873556525>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_1` at 0x12cc030 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_251388fb3230f29c41fffc8873556525>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_251388fb3230f29c41fffc8873556525>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_2` at 0x12cbf10 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_251388fb3230f29c41fffc8873556525>,void,BSPlatform::BNetResult,unsigned___int64> * this, undefined4 * param_1)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_251388fb3230f29c41fffc8873556525>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_3` at 0x12cc110 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_251388fb3230f29c41fffc8873556525>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_4` at 0x12cbd00 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_251388fb3230f29c41fffc8873556525>,void,BSPlatform::BNetResult,unsigned___int64> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_251388fb3230f29c41fffc8873556525>,void,BSPlatform::BNetResult,unsigned___int64>::vfunc_5` at 0x12cbf90 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_251388fb3230f29c41fffc8873556525>,void,BSPlatform::BNetResult,unsigned___int64> * vfunc_5(_Func_impl_no_alloc<<lambda_251388fb3230f29c41fffc8873556525>,void,BSPlatform::BNetResult,unsigned___int64> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_251388fb3230f29c41fffc8873556525_void_BSPlatform__BNetResult_unsigned___int64_vtable {
+    pub const ID: u64 = 466906;
+}
+
+/// `std::_Func_impl_no_alloc<<lambda_25dd7bd36f4ce5cbdf46332e97a46139>,void,BSPlatform::BNetResult,unsigned___int64,bool>::vftable` at 0x1acd750, id 465931 (rtti, high); 6 slots.
+#[repr(C)]
+pub struct std___Func_impl_no_alloc_lambda_25dd7bd36f4ce5cbdf46332e97a46139_void_BSPlatform__BNetResult_unsigned___int64_bool_vtable {
+    /// `std::_Func_impl_no_alloc<<lambda_25dd7bd36f4ce5cbdf46332e97a46139>,void,BSPlatform::BNetResult,unsigned___int64,bool>::vfunc_0` at 0x125a850 (rtti, high); signature (low): `undefined8 * vfunc_0(_Func_impl_no_alloc<<lambda_25dd7bd36f4ce5cbdf46332e97a46139>,void,BSPlatform::BNetResult,unsigned___int64,bool> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_25dd7bd36f4ce5cbdf46332e97a46139>,void,BSPlatform::BNetResult,unsigned___int64,bool>::vfunc_1` at 0x125aa70 (rtti, high); signature (low): `undefined8 * vfunc_1(_Func_impl_no_alloc<<lambda_25dd7bd36f4ce5cbdf46332e97a46139>,void,BSPlatform::BNetResult,unsigned___int64,bool> * this, undefined8 * param_1)`
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_25dd7bd36f4ce5cbdf46332e97a46139>,void,BSPlatform::BNetResult,unsigned___int64,bool>::vfunc_2` at 0x125a960 (rtti, high); signature (low): `undefined vfunc_2(_Func_impl_no_alloc<<lambda_25dd7bd36f4ce5cbdf46332e97a46139>,void,BSPlatform::BNetResult,unsigned___int64,bool> * this, undefined4 * param_1, undefined8 param_2, undefined1 * param_3)`
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_25dd7bd36f4ce5cbdf46332e97a46139>,void,BSPlatform::BNetResult,unsigned___int64,bool>::vfunc_3` at 0x125ab10 (rtti, high); signature (low): `TypeDescriptor * vfunc_3(void)`
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_25dd7bd36f4ce5cbdf46332e97a46139>,void,BSPlatform::BNetResult,unsigned___int64,bool>::vfunc_4` at 0x125a8f0 (rtti, high); signature (low): `undefined vfunc_4(_Func_impl_no_alloc<<lambda_25dd7bd36f4ce5cbdf46332e97a46139>,void,BSPlatform::BNetResult,unsigned___int64,bool> * this, char param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
+    /// `std::_Func_impl_no_alloc<<lambda_25dd7bd36f4ce5cbdf46332e97a46139>,void,BSPlatform::BNetResult,unsigned___int64,bool>::vfunc_5` at 0x125aa00 (rtti, high); signature (high): `_Func_impl_no_alloc<<lambda_25dd7bd36f4ce5cbdf46332e97a46139>,void,BSPlatform::BNetResult,unsigned___int64,bool> * vfunc_5(_Func_impl_no_alloc<<lambda_25dd7bd36f4ce5cbdf46332e97a46139>,void,BSPlatform::BNetResult,unsigned___int64,bool> * this)`
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
+}
+impl std___Func_impl_no_alloc_lambda_25dd7bd36f4ce5cbdf46332e97a46139_void_BSPlatform__BNetResult_unsigned___int64_bool_vtable {
+    pub const ID: u64 = 465931;
+}
+
 /// `std::_Func_impl_no_alloc<<lambda_272eb9f99de14b04e8a95a64d1179f9a>,void,BSPlatform::BNetResult,unsigned___int64,BSTArray<unsigned___int64,BSTArrayHeapAllocator>_const&___ptr64>::vftable` at 0x1aefba8, id 468005 (rtti, high); 6 slots.
 #[repr(C)]
 pub struct std___Func_impl_no_alloc_lambda_272eb9f99de14b04e8a95a64d1179f9a_void_BSPlatform__BNetResult_uns_11410d8afff0_vtable {

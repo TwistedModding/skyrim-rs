@@ -22,7 +22,7 @@ pub const CANONICAL: &str = "1.7.104";
 
 /// The runtimes that decide plain versus accessor. 1.7.99 stays out: it has no install and every
 /// layout unverified, so it would turn every field into an accessor, and it gets no profile.
-pub const SUPPORTED: [&str; 7] = ["1.5.97", "1.6.353", "1.6.640", "1.6.659", "1.6.1170", "1.6.1179", CANONICAL];
+pub const SUPPORTED: [&str; 8] = ["1.4.15", "1.5.97", "1.6.353", "1.6.640", "1.6.659", "1.6.1170", "1.6.1179", CANONICAL];
 
 /// Managed patches' bytes on each runtime, which the difference files do not give.
 const SITE_PATCHES: &str = include_str!("../site-patches.txt");
@@ -380,6 +380,19 @@ pub fn read(re_dir: &Path) -> Result<(Vec<Runtime>, Hashes), Box<dyn Error>> {
         runtimes.push(runtime);
     }
     Ok((runtimes, hashes))
+}
+
+/// The Address Library files the RE repository made itself, for a runtime nobody publishes one for,
+/// keyed by where the workspace keeps them; their hashes join `hashes`.
+pub fn libraries(re_dir: &Path, runtimes: &[Runtime], hashes: &mut Hashes) -> Vec<(String, Vec<u8>)> {
+    let mut found = Vec::new();
+    for runtime in runtimes {
+        let rel = format!("export/versions/{}", runtime.address_library);
+        let Ok(bytes) = fs::read(re_dir.join(&rel)) else { continue };
+        hashes.push((rel, format!("{:x}", Sha256::digest(&bytes))));
+        found.push((format!("{PROFILE_DIR}/{}", runtime.address_library), bytes));
+    }
+    found
 }
 
 fn parse(bytes: &[u8]) -> Result<Runtime, Box<dyn Error>> {

@@ -7,6 +7,827 @@
 
 use core::ffi::{c_char, c_void};
 
+/// `NiSpotLight::vftable` at 0x1a4e6d8, id 237444 (rtti, high); 53 slots.
+#[repr(C)]
+pub struct NiSpotLight_vtable {
+    /// `NiSpotLight::vdtor` at 0xf16610 (slot_propagation, medium); signature (low): `NiSpotLight * vdtor(NiSpotLight * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `NiSpotLight::vfunc_2` at 0xf16650 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiSpotLight::vfunc_23` at 0xf16000 (rtti, high); signature (low): `NiPointLight * vfunc_23(NiSpotLight * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `NiSpotLight::vfunc_24` at 0xf161b0 (rtti, high); signature (low): `undefined vfunc_24(NiSpotLight * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `NiSpotLight::vfunc_25` at 0xf16280 (rtti, high); signature (untiered): `undefined vfunc_25(NiSpotLight * this, longlong param_1)`
+    pub slot_25: *const c_void,
+    /// `NiSpotLight::vfunc_26` at 0xf16290 (rtti, high); signature (untiered): `undefined1 vfunc_26(NiSpotLight * this, undefined8 param_1)`
+    pub slot_26: *const c_void,
+    /// `NiSpotLight::vfunc_27` at 0xf162a0 (rtti, high); signature (low): `undefined vfunc_27(NiSpotLight * this, longlong * param_1)`
+    pub slot_27: *const c_void,
+    /// `NiSpotLight::vfunc_28` at 0xf16370 (rtti, high); signature (low): `undefined8 vfunc_28(NiSpotLight * this, longlong param_1)`
+    pub slot_28: *const c_void,
+    /// `NiAVObject::vfunc_29` at 0xee0f70 (rtti, medium); signature (low): `undefined vfunc_29(NiAVObject * this, undefined8 param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObjectNET::PostLinkObject` at 0xeeb800 (semantic, low); signature (high): `undefined PostLinkObject(NiObjectNET * this)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
+    pub slot_37: *const c_void,
+    /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
+    /// `NiAVObject::Slot39Recursive` at 0xee1300 (semantic, low); signature (low): `undefined Slot39Recursive(void)`
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
+    /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
+    /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
+    /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
+    /// `NiAVObject::SetSelectiveUpdateFlags` at 0xee0a60 (semantic, medium); signature (low): `undefined SetSelectiveUpdateFlags(NiAVObject * this, char * param_1, byte param_2, byte * param_3)`
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
+    /// `NiAVObject::UpdateDownwardPass` at 0xee0b30 (semantic, high); signature (low): `undefined UpdateDownwardPass(NiAVObject * this, longlong param_1)`
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
+    /// `NiAVObject::UpdateSelectedDownwardPass` at 0xee0bb0 (semantic, high); signature (low): `undefined UpdateSelectedDownwardPass(NiAVObject * this, longlong param_1)`
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
+    /// `NiAVObject::UpdateRigidDownwardPass` at 0xee0c90 (semantic, high); signature (low): `undefined UpdateRigidDownwardPass(NiAVObject * this, longlong param_1)`
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
+    /// `NiAVObject::UpdateWorldBound` at 0xee1320 (semantic, high); signature (low): `undefined UpdateWorldBound(void)`
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
+    /// `NiSpotLight::vfunc_48` at 0xf16500 (rtti, high); signature (low): `undefined vfunc_48(NiSpotLight * this, longlong param_1)`
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
+    /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
+    /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
+    /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
+    /// `NiAVObject::vfunc_52` at 0xee0f60 (rtti, medium); signature (low): `undefined vfunc_52(void)`
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
+}
+impl NiSpotLight_vtable {
+    pub const ID: u64 = 237444;
+}
+
+/// `NiStandardAllocator::vftable` at 0x1a415c0, id 236882 (rtti, high); 10 slots.
+#[repr(C)]
+pub struct NiStandardAllocator_vtable {
+    /// `NiStandardAllocator::vdtor` at 0xeaea50 (layout_inference, medium); signature (low): `NiStandardAllocator * vdtor(NiStandardAllocator * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiStandardAllocator::vfunc_1` at 0xeaf760 (rtti, high); signature (low): `undefined1 * vfunc_1(NiStandardAllocator * this, ulonglong * param_1, longlong * param_2, int param_3, char param_4)`
+    pub slot_1: *const c_void,
+    /// `NiStandardAllocator::vfunc_2` at 0xeaf820 (rtti, high); signature (low): `undefined vfunc_2(NiStandardAllocator * this, longlong param_1, int param_2, ulonglong param_3)`
+    pub slot_2: *const c_void,
+    /// `NiStandardAllocator::vfunc_3` at 0xeaf890 (rtti, high); signature (low): `undefined1 * vfunc_3(NiStandardAllocator * this, longlong param_1, ulonglong * param_2, longlong * param_3, int param_4, char param_5, ulonglong param_6, undefined8 param_7, undefined4 param_8, undefined8 param_9)`
+    pub slot_3: *const c_void,
+    /// `NiStandardAllocator::vfunc_4` at 0xeafa60 (rtti, high); signature (low): `void * vfunc_4(NiStandardAllocator * this, ulonglong * param_1, byte * param_2, undefined8 param_3)`
+    pub slot_4: *const c_void,
+    /// `NiStandardAllocator::vfunc_5` at 0xeafb10 (rtti, high); signature (low): `undefined vfunc_5(NiStandardAllocator * this, void * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_5: *const c_void,
+    /// `NiStandardAllocator::vfunc_6` at 0xeafb80 (rtti, high); signature (low): `void * vfunc_6(NiStandardAllocator * this, void * param_1, size_t * param_2, byte * param_3, int param_4)`
+    pub slot_6: *const c_void,
+    /// `NiStandardAllocator::vfunc_7` at 0xeafc50 (rtti, high); signature (low): `undefined vfunc_7(NiStandardAllocator * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_7: *const c_void,
+    /// `NiStandardAllocator::vfunc_8` at 0xeafcd0 (rtti, high); signature (low): `undefined vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiStandardAllocator::vfunc_9` at 0xeafd30 (rtti, high); signature (low): `undefined1 vfunc_9(void)`
+    pub slot_9: *const c_void,
+}
+impl NiStandardAllocator_vtable {
+    pub const ID: u64 = 236882;
+}
+
+/// `NiStream::vftable` at 0x1a47188, id 237126 (rtti, high); 24 slots.
+#[repr(C)]
+pub struct NiStream_vtable {
+    /// `NiStream::vfunc_0` at 0xee9550 (rtti, high); signature (low): `NiStream * vfunc_0(NiStream * this, ulonglong param_1, longlong param_2, undefined * param_3)`
+    pub slot_0: *const c_void,
+    /// `NiStream::vfunc_1` at 0xee4300 (rtti, medium); signature (low): `ulonglong vfunc_1(NiStream * this, longlong * param_1)`
+    pub slot_1: *const c_void,
+    /// `NiStream::vfunc_2` at 0xee4230 (rtti, medium); signature (low): `undefined1 vfunc_2(NiStream * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_2: *const c_void,
+    /// `NiStream::vfunc_3` at 0xee4030 (rtti, medium); signature (low): `undefined1 vfunc_3(NiStream * this, char * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_3: *const c_void,
+    /// `NiStream::vfunc_4` at 0xee4350 (rtti, medium); signature (low): `undefined vfunc_4(NiStream * this, undefined8 param_1)`
+    pub slot_4: *const c_void,
+    /// `NiStream::vfunc_5` at 0xee4280 (rtti, medium); signature (low): `undefined1 vfunc_5(NiStream * this, undefined8 * param_1, undefined4 * param_2)`
+    pub slot_5: *const c_void,
+    /// `NiStream::vfunc_6` at 0xee4140 (rtti, medium); signature (low): `ulonglong vfunc_6(NiStream * this, char * param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_6: *const c_void,
+    /// `NiStream::vfunc_7` at 0xee4710 (rtti, medium); signature (low): `undefined vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiStream::vfunc_8` at 0xee4c80 (rtti, medium); signature (low): `undefined8 vfunc_8(NiStream * this, longlong * param_1, ulonglong param_2, ulonglong param_3)`
+    pub slot_8: *const c_void,
+    /// `NiStream::vfunc_9` at 0xee4da0 (rtti, medium); signature (low): `undefined8 vfunc_9(NiStream * this, longlong * param_1, undefined8 param_2, ulonglong param_3)`
+    pub slot_9: *const c_void,
+    /// `NiStream::vfunc_10` at 0xee4f80 (rtti, medium); signature (low): `undefined vfunc_10(NiStream * this, longlong * param_1)`
+    pub slot_10: *const c_void,
+    /// `NiStream::vfunc_11` at 0xee5060 (rtti, medium); signature (low): `undefined4 vfunc_11(NiStream * this, longlong param_1)`
+    pub slot_11: *const c_void,
+    /// `NiStream::vfunc_12` at 0x19e930 (rtti, medium); signature (high): `undefined vfunc_12(NiStream * this)`
+    pub slot_12: *const c_void,
+    /// `NiStream::vfunc_13` at 0xee5ab0 (rtti, medium); signature (high): `undefined8 vfunc_13(NiStream * this)`
+    pub slot_13: *const c_void,
+    /// `NiStream::vfunc_14` at 0xee5ed0 (rtti, medium); signature (high): `undefined vfunc_14(NiStream * this)`
+    pub slot_14: *const c_void,
+    /// `NiStream::vfunc_15` at 0xee6190 (rtti, medium); signature (high): `undefined8 vfunc_15(NiStream * this)`
+    pub slot_15: *const c_void,
+    /// `NiStream::vfunc_16` at 0xee6670 (rtti, medium); signature (high): `undefined8 vfunc_16(NiStream * this)`
+    pub slot_16: *const c_void,
+    /// `NiStream::vfunc_17` at 0xee69c0 (rtti, medium); signature (high): `undefined vfunc_17(NiStream * this)`
+    pub slot_17: *const c_void,
+    /// `NiStream::vfunc_18` at 0xee6a20 (rtti, medium); signature (high): `undefined vfunc_18(NiStream * this)`
+    pub slot_18: *const c_void,
+    /// `NiStream::vfunc_19` at 0xee6bc0 (rtti, medium); signature (high): `undefined vfunc_19(NiStream * this)`
+    pub slot_19: *const c_void,
+    /// `NiStream::vfunc_20` at 0xee6c40 (rtti, medium); signature (high): `undefined8 vfunc_20(NiStream * this)`
+    pub slot_20: *const c_void,
+    /// `NiStream::vfunc_21` at 0xee6e40 (rtti, medium); signature (high): `ulonglong vfunc_21(NiStream * this)`
+    pub slot_21: *const c_void,
+    /// `NiStream::vfunc_22` at 0xee6ec0 (rtti, medium); signature (low): `undefined8 vfunc_22(NiStream * this, int param_1)`
+    pub slot_22: *const c_void,
+    /// `NiStream::vfunc_23` at 0xee6f60 (rtti, medium); signature (high): `undefined8 vfunc_23(NiStream * this)`
+    pub slot_23: *const c_void,
+}
+impl NiStream_vtable {
+    pub const ID: u64 = 237126;
+}
+
+/// `NiStream::BackgroundLoadProcedure::vftable` at 0x1a47090, id 237108 (rtti, high); 2 slots.
+#[repr(C)]
+pub struct NiStream__BackgroundLoadProcedure_vtable {
+    /// `NiStream::BackgroundLoadProcedure::vdtor` at 0xee9510 (slot_propagation, medium); signature (low): `BackgroundLoadProcedure * vdtor(BackgroundLoadProcedure * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiStream::BackgroundLoadProcedure::vfunc_1` at 0xee4720 (rtti, high); signature (high): `undefined8 vfunc_1(BackgroundLoadProcedure * this)`
+    pub slot_1: *const c_void,
+}
+impl NiStream__BackgroundLoadProcedure_vtable {
+    pub const ID: u64 = 237108;
+}
+
+/// `NiStringExtraData::vftable` at 0x1a49908, id 237234 (rtti, high); 39 slots.
+#[repr(C)]
+pub struct NiStringExtraData_vtable {
+    /// `NiStringExtraData::vdtor` at 0xef73d0 (layout_inference, medium); signature (low): `NiStringExtraData * vdtor(NiStringExtraData * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `NiStringExtraData::vfunc_2` at 0xef7420 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiStringExtraData::vfunc_23` at 0xef6fb0 (rtti, high); signature (low): `NiExtraData * vfunc_23(NiStringExtraData * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `NiStringExtraData::vfunc_24` at 0xef70e0 (rtti, high); signature (low): `undefined vfunc_24(NiStringExtraData * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `NiStringExtraData::vfunc_25` at 0xef7120 (rtti, high); signature (untiered): `undefined vfunc_25(void)`
+    pub slot_25: *const c_void,
+    /// `NiStringExtraData::vfunc_26` at 0xef7130 (rtti, high); signature (low): `undefined1 vfunc_26(NiStringExtraData * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `NiStringExtraData::vfunc_27` at 0xef7180 (rtti, high); signature (low): `undefined vfunc_27(NiStringExtraData * this, longlong param_1)`
+    pub slot_27: *const c_void,
+    /// `NiStringExtraData::vfunc_28` at 0xef71c0 (rtti, high); signature (low): `ulonglong vfunc_28(NiStringExtraData * this, longlong param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `NiExtraData::IsStreamable` at 0xef9b60 (semantic, medium); signature (low): `undefined1 IsStreamable(void)`
+    pub slot_37: *const c_void,
+    /// `NiExtraData::Slot38ReturnsTrue` at 0xef9b70 (semantic, low); signature (low): `undefined1 Slot38ReturnsTrue(void)`
+    pub slot_38: *const c_void,
+}
+impl NiStringExtraData_vtable {
+    pub const ID: u64 = 237234;
+}
+
+/// `NiStringPalette::vftable` at 0x1a5bac0, id 237790 (rtti, high); 37 slots.
+#[repr(C)]
+pub struct NiStringPalette_vtable {
+    /// `NiStringPalette::vdtor` at 0xf88720 (layout_inference, medium); signature (low): `NiStringPalette * vdtor(NiStringPalette * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `NiStringPalette::vfunc_2` at 0xf88780 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiAVObject::CreateClone` at 0xedc740 (semantic, high); signature (untiered): `NiObject * CreateClone(NiAVObject * this)`
+    pub slot_23: *const c_void,
+    /// `NiStringPalette::vfunc_24` at 0xf88360 (rtti, high); signature (low): `undefined vfunc_24(NiStringPalette * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `NiStringPalette::vfunc_25` at 0xf88440 (rtti, high); signature (untiered): `undefined vfunc_25(void)`
+    pub slot_25: *const c_void,
+    /// `NiStringPalette::vfunc_26` at 0xf88450 (rtti, high); signature (untiered): `undefined vfunc_26(NiStringPalette * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `NiStringPalette::vfunc_27` at 0xf88460 (rtti, high); signature (low): `undefined vfunc_27(NiStringPalette * this, longlong param_1)`
+    pub slot_27: *const c_void,
+    /// `NiStringPalette::vfunc_28` at 0xf88530 (rtti, high); signature (low): `ulonglong vfunc_28(NiStringPalette * this, longlong * param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+}
+impl NiStringPalette_vtable {
+    pub const ID: u64 = 237790;
+}
+
+/// `NiStringsExtraData::vftable` at 0x1a483a0, id 237188 (rtti, high); 39 slots.
+#[repr(C)]
+pub struct NiStringsExtraData_vtable {
+    /// `NiStringsExtraData::vdtor` at 0xeeee30 (layout_inference, medium); signature (low): `NiStringsExtraData * vdtor(NiStringsExtraData * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `NiStringsExtraData::vfunc_2` at 0xeeeec0 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiStringsExtraData::vfunc_23` at 0xeee4f0 (rtti, high); signature (low): `NiExtraData * vfunc_23(NiStringsExtraData * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `NiStringsExtraData::vfunc_24` at 0xeee790 (rtti, high); signature (low): `undefined vfunc_24(NiStringsExtraData * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `NiStringsExtraData::vfunc_25` at 0xeee850 (rtti, high); signature (untiered): `undefined vfunc_25(void)`
+    pub slot_25: *const c_void,
+    /// `NiStringsExtraData::vfunc_26` at 0xeee860 (rtti, high); signature (untiered): `undefined8 vfunc_26(NiStringsExtraData * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `NiStringsExtraData::vfunc_27` at 0xeee870 (rtti, high); signature (low): `undefined vfunc_27(NiStringsExtraData * this, longlong param_1)`
+    pub slot_27: *const c_void,
+    /// `NiStringsExtraData::vfunc_28` at 0xeee910 (rtti, high); signature (low): `undefined8 vfunc_28(NiStringsExtraData * this, longlong param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `NiExtraData::IsStreamable` at 0xef9b60 (semantic, medium); signature (low): `undefined1 IsStreamable(void)`
+    pub slot_37: *const c_void,
+    /// `NiExtraData::Slot38ReturnsTrue` at 0xef9b70 (semantic, low); signature (low): `undefined1 Slot38ReturnsTrue(void)`
+    pub slot_38: *const c_void,
+}
+impl NiStringsExtraData_vtable {
+    pub const ID: u64 = 237188;
+}
+
+/// `NiSwitchNode::vftable` at 0x1a480c8, id 237185 (rtti, high); 62 slots.
+#[repr(C)]
+pub struct NiSwitchNode_vtable {
+    /// `NiSwitchNode::vdtor` at 0xeee310 (slot_propagation, medium); signature (low): `NiSwitchNode * vdtor(NiSwitchNode * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `NiSwitchNode::vfunc_2` at 0xeee370 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiNode::AsNode` at 0x1b4d10 (semantic, high); signature (high): `NiNode * AsNode(NiNode * this)`
+    pub slot_3: *const c_void,
+    /// `NiSwitchNode::vfunc_4` at 0xeee380 (rtti, high); signature (high): `NiSwitchNode * vfunc_4(NiSwitchNode * this)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiSwitchNode::vfunc_23` at 0xeed250 (rtti, high); signature (low): `longlong * vfunc_23(NiSwitchNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `NiSwitchNode::vfunc_24` at 0xeed3c0 (rtti, high); signature (low): `undefined vfunc_24(NiSwitchNode * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `NiSwitchNode::vfunc_25` at 0xeed470 (rtti, high); signature (untiered): `undefined vfunc_25(NiSwitchNode * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_25: *const c_void,
+    /// `NiSwitchNode::vfunc_26` at 0xeed480 (rtti, high); signature (untiered): `undefined1 vfunc_26(NiSwitchNode * this, undefined8 param_1)`
+    pub slot_26: *const c_void,
+    /// `NiSwitchNode::vfunc_27` at 0xeed490 (rtti, high); signature (low): `undefined vfunc_27(NiSwitchNode * this, longlong * param_1)`
+    pub slot_27: *const c_void,
+    /// `NiSwitchNode::vfunc_28` at 0xeed530 (rtti, high); signature (low): `ulonglong vfunc_28(NiSwitchNode * this, longlong param_1)`
+    pub slot_28: *const c_void,
+    /// `NiNode::vfunc_29` at 0xee2f60 (rtti, medium); signature (low): `undefined vfunc_29(NiNode * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObjectNET::PostLinkObject` at 0xeeb800 (semantic, low); signature (high): `undefined PostLinkObject(NiObjectNET * this)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `NiSwitchNode::vfunc_37` at 0xeedb90 (rtti, high); signature (low): `undefined vfunc_37(NiSwitchNode * this, longlong param_1)`
+    pub slot_37: *const c_void,
+    /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
+    /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
+    /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
+    /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
+    /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
+    /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
+    /// `NiSwitchNode::vfunc_44` at 0xeedc40 (rtti, high); signature (low): `undefined vfunc_44(NiSwitchNode * this, undefined4 * param_1, uint param_2)`
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
+    /// `NiSwitchNode::vfunc_45` at 0xeedda0 (rtti, high); signature (low): `undefined vfunc_45(NiSwitchNode * this, undefined4 * param_1, uint param_2)`
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
+    /// `NiSwitchNode::vfunc_46` at 0xeedf20 (rtti, high); signature (low): `undefined vfunc_46(NiSwitchNode * this, undefined4 * param_1, uint param_2)`
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
+    /// `NiSwitchNode::vfunc_47` at 0xeee080 (rtti, high); signature (high): `undefined vfunc_47(NiSwitchNode * this)`
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
+    /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
+    /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
+    /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
+    /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
+    /// `NiSwitchNode::vfunc_52` at 0xeee100 (rtti, high); signature (low): `undefined vfunc_52(NiSwitchNode * this, longlong * param_1)`
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
+    /// `NiSwitchNode::vfunc_53` at 0xeed6e0 (rtti, high); signature (low): `undefined vfunc_53(NiSwitchNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
+    /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
+    /// `NiSwitchNode::vfunc_55` at 0xeed7d0 (rtti, high); signature (low): `undefined vfunc_55(NiSwitchNode * this, longlong * param_1, longlong * param_2)`
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
+    /// `NiSwitchNode::vfunc_56` at 0xeed780 (rtti, high); signature (low): `undefined vfunc_56(NiSwitchNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
+    /// `NiSwitchNode::vfunc_57` at 0xeed960 (rtti, high); signature (low): `undefined vfunc_57(NiSwitchNode * this, uint param_1, longlong * param_2)`
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
+    /// `NiSwitchNode::vfunc_58` at 0xeed910 (rtti, high); signature (low): `undefined vfunc_58(NiSwitchNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
+    /// `NiSwitchNode::vfunc_59` at 0xeedae0 (rtti, high); signature (low): `undefined vfunc_59(NiSwitchNode * this, uint param_1, longlong * param_2, longlong * param_3)`
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
+    /// `NiSwitchNode::vfunc_60` at 0xeeda90 (rtti, high); signature (high): `undefined vfunc_60(NiSwitchNode * this)`
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
+    /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
+}
+impl NiSwitchNode_vtable {
+    pub const ID: u64 = 237185;
+}
+
+/// `NiSwitchStringExtraData::vftable` at 0x1a4e950, id 237446 (rtti, high); 39 slots.
+#[repr(C)]
+pub struct NiSwitchStringExtraData_vtable {
+    /// `NiSwitchStringExtraData::vdtor` at 0xf16fb0 (layout_inference, medium); signature (low): `NiSwitchStringExtraData * vdtor(NiSwitchStringExtraData * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+    /// `NiRefObject::vfunc_1` at 0xeebf20 (rtti, medium); signature (high): `undefined vfunc_1(NiRefObject * this)`
+    pub slot_1: *const c_void,
+    /// `NiSwitchStringExtraData::vfunc_2` at 0xf17040 (rtti, high); signature (low): `TypeNode * vfunc_2(void)`
+    pub slot_2: *const c_void,
+    /// `NiObject::vfunc_3` at 0x20bec0 (rtti, medium); signature (low): `undefined8 vfunc_3(void)`
+    pub slot_3: *const c_void,
+    /// `NiObject::vfunc_4` at 0x1b4d50 (rtti, medium); signature (low): `undefined8 vfunc_4(void)`
+    pub slot_4: *const c_void,
+    /// `NiObject::vfunc_5` at 0x1b4ca0 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
+    pub slot_5: *const c_void,
+    /// `NiObject::vfunc_6` at 0x1b4cd0 (rtti, medium); signature (low): `undefined8 vfunc_6(void)`
+    pub slot_6: *const c_void,
+    /// `NiObject::vfunc_7` at 0x1b4cb0 (rtti, medium); signature (low): `undefined8 vfunc_7(void)`
+    pub slot_7: *const c_void,
+    /// `NiObject::vfunc_8` at 0x1b4d70 (rtti, medium); signature (low): `undefined8 vfunc_8(void)`
+    pub slot_8: *const c_void,
+    /// `NiObject::vfunc_9` at 0x1b4d60 (rtti, medium); signature (low): `undefined8 vfunc_9(void)`
+    pub slot_9: *const c_void,
+    /// `NiObject::vfunc_10` at 0x1b4d30 (rtti, medium); signature (low): `undefined8 vfunc_10(void)`
+    pub slot_10: *const c_void,
+    /// `NiObject::vfunc_11` at 0x1b4d40 (rtti, medium); signature (low): `undefined8 vfunc_11(void)`
+    pub slot_11: *const c_void,
+    /// `NiObject::vfunc_12` at 0x1b4c90 (rtti, medium); signature (low): `undefined8 vfunc_12(void)`
+    pub slot_12: *const c_void,
+    /// `NiObject::vfunc_13` at 0x1b4ce0 (rtti, medium); signature (low): `undefined8 vfunc_13(void)`
+    pub slot_13: *const c_void,
+    /// `NiObject::vfunc_14` at 0x1b4cf0 (rtti, medium); signature (low): `undefined8 vfunc_14(void)`
+    pub slot_14: *const c_void,
+    /// `NiObject::vfunc_15` at 0x1b4d00 (rtti, medium); signature (low): `undefined8 vfunc_15(void)`
+    pub slot_15: *const c_void,
+    /// `NiObject::vfunc_16` at 0x1b4d20 (rtti, medium); signature (low): `undefined8 vfunc_16(void)`
+    pub slot_16: *const c_void,
+    /// `NiObject::vfunc_17` at 0x1b4cc0 (rtti, medium); signature (low): `undefined8 vfunc_17(void)`
+    pub slot_17: *const c_void,
+    /// `NiObject::vfunc_18` at 0x1b4c70 (rtti, medium); signature (low): `undefined8 vfunc_18(void)`
+    pub slot_18: *const c_void,
+    /// `NiObject::vfunc_19` at 0x1b4c50 (rtti, medium); signature (low): `undefined8 vfunc_19(void)`
+    pub slot_19: *const c_void,
+    /// `NiObject::vfunc_20` at 0x1b4c40 (rtti, medium); signature (low): `undefined8 vfunc_20(void)`
+    pub slot_20: *const c_void,
+    /// `NiObject::vfunc_21` at 0x1b4c80 (rtti, medium); signature (low): `undefined8 vfunc_21(void)`
+    pub slot_21: *const c_void,
+    /// `NiObject::vfunc_22` at 0x1b4c60 (rtti, medium); signature (low): `undefined8 vfunc_22(void)`
+    pub slot_22: *const c_void,
+    /// `NiSwitchStringExtraData::vfunc_23` at 0xf16660 (rtti, high); signature (low): `NiExtraData * vfunc_23(NiSwitchStringExtraData * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_23: *const c_void,
+    /// `NiSwitchStringExtraData::vfunc_24` at 0xf16930 (rtti, high); signature (low): `undefined vfunc_24(NiSwitchStringExtraData * this, longlong param_1)`
+    pub slot_24: *const c_void,
+    /// `NiSwitchStringExtraData::vfunc_25` at 0xf16a10 (rtti, high); signature (untiered): `undefined vfunc_25(void)`
+    pub slot_25: *const c_void,
+    /// `NiSwitchStringExtraData::vfunc_26` at 0xf16a20 (rtti, high); signature (untiered): `undefined8 vfunc_26(NiSwitchStringExtraData * this, longlong * param_1)`
+    pub slot_26: *const c_void,
+    /// `NiSwitchStringExtraData::vfunc_27` at 0xf16a30 (rtti, high); signature (low): `undefined vfunc_27(NiSwitchStringExtraData * this, longlong param_1)`
+    pub slot_27: *const c_void,
+    /// `NiSwitchStringExtraData::vfunc_28` at 0xf16b00 (rtti, high); signature (low): `ulonglong vfunc_28(NiSwitchStringExtraData * this, longlong param_1)`
+    pub slot_28: *const c_void,
+    /// `NiObject::vfunc_29` at 0xedca00 (rtti, medium); signature (low): `undefined vfunc_29(NiObject * this, longlong param_1)`
+    pub slot_29: *const c_void,
+    /// `NiObject::vfunc_30` at 0xedcb50 (rtti, medium); signature (low): `undefined vfunc_30(void)`
+    pub slot_30: *const c_void,
+    /// `NiObject::vfunc_31` at 0xedcb60 (rtti, medium); signature (low): `undefined1 vfunc_31(void)`
+    pub slot_31: *const c_void,
+    /// `NiObject::vfunc_32` at 0xedcb70 (rtti, medium); signature (high): `undefined vfunc_32(NiObject * this)`
+    pub slot_32: *const c_void,
+    /// `NiObject::vfunc_33` at 0xedcb80 (rtti, medium); signature (low): `undefined8 vfunc_33(void)`
+    pub slot_33: *const c_void,
+    /// `NiObject::vfunc_34` at 0xedcb90 (rtti, medium); signature (low): `undefined8 vfunc_34(void)`
+    pub slot_34: *const c_void,
+    /// `NiObject::vfunc_35` at 0xedcba0 (rtti, medium); signature (low): `undefined vfunc_35(void)`
+    pub slot_35: *const c_void,
+    /// `NiObject::vfunc_36` at 0xedcbb0 (rtti, medium); signature (low): `undefined8 vfunc_36(void)`
+    pub slot_36: *const c_void,
+    /// `NiExtraData::IsStreamable` at 0xef9b60 (semantic, medium); signature (low): `undefined1 IsStreamable(void)`
+    pub slot_37: *const c_void,
+    /// `NiExtraData::Slot38ReturnsTrue` at 0xef9b70 (semantic, low); signature (low): `undefined1 Slot38ReturnsTrue(void)`
+    pub slot_38: *const c_void,
+}
+impl NiSwitchStringExtraData_vtable {
+    pub const ID: u64 = 237446;
+}
+
+/// `NiTArray<BGSAddonNode*___ptr64,NiTMallocInterface<BGSAddonNode*___ptr64>_>::vftable` at 0x17f5d88, id 187466 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct NiTArray_BGSAddonNode____ptr64_NiTMallocInterface_BGSAddonNode____ptr64___vtable {
+    /// `NiTArray<BGSAddonNode*___ptr64,NiTMallocInterface<BGSAddonNode*___ptr64>_>::vdtor` at 0x1c6ff0 (layout_inference, medium); signature (low): `NiTArray<BGSAddonNode*___ptr64,NiTMallocInterface<BGSAddonNode*___ptr64>_> * vdtor(NiTArray<BGSAddonNode*___ptr64,NiTMallocInterface<BGSAddonNode*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+}
+impl NiTArray_BGSAddonNode____ptr64_NiTMallocInterface_BGSAddonNode____ptr64___vtable {
+    pub const ID: u64 = 187466;
+}
+
+/// `NiTArray<BGSCameraPath*___ptr64,NiTMallocInterface<BGSCameraPath*___ptr64>_>::vftable` at 0x182cf58, id 190460 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct NiTArray_BGSCameraPath____ptr64_NiTMallocInterface_BGSCameraPath____ptr64___vtable {
+    /// `NiTArray<BGSCameraPath*___ptr64,NiTMallocInterface<BGSCameraPath*___ptr64>_>::vdtor` at 0x3184a0 (layout_inference, medium); signature (low): `NiTArray<BGSCameraPath*___ptr64,NiTMallocInterface<BGSCameraPath*___ptr64>_> * vdtor(NiTArray<BGSCameraPath*___ptr64,NiTMallocInterface<BGSCameraPath*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+}
+impl NiTArray_BGSCameraPath____ptr64_NiTMallocInterface_BGSCameraPath____ptr64___vtable {
+    pub const ID: u64 = 190460;
+}
+
+/// `NiTArray<BSAnimNoteListener::BSAnimReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteListener::BSAnimReceiverType*___ptr64>_>::vftable` at 0x1a55828, id 237675 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct NiTArray_BSAnimNoteListener__BSAnimReceiverType____ptr64_NiTMallocInterface_BSAnimNoteListener___4e46c9b8682f_vtable {
+    /// `NiTArray<BSAnimNoteListener::BSAnimReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteListener::BSAnimReceiverType*___ptr64>_>::vdtor` at 0xf6a6f0 (layout_inference, medium); signature (low): `NiTArray<BSAnimNoteListener::BSAnimReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteListener::BSAnimReceiverType*___ptr64>_> * vdtor(NiTArray<BSAnimNoteListener::BSAnimReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteListener::BSAnimReceiverType*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+}
+impl NiTArray_BSAnimNoteListener__BSAnimReceiverType____ptr64_NiTMallocInterface_BSAnimNoteListener___4e46c9b8682f_vtable {
+    pub const ID: u64 = 237675;
+}
+
+/// `NiTArray<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64>_>::vftable` at 0x1803408, id 188386 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct NiTArray_BSAnimNoteReceiver__BSAnimNoteReceiverType____ptr64_NiTMallocInterface_BSAnimNoteReceiv_05209fee2a29_vtable {
+    /// `NiTArray<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64>_>::vdtor` at 0x221420 (layout_inference, medium); signature (low): `NiTArray<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64>_> * vdtor(NiTArray<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64,NiTMallocInterface<BSAnimNoteReceiver::BSAnimNoteReceiverType*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+}
+impl NiTArray_BSAnimNoteReceiver__BSAnimNoteReceiverType____ptr64_NiTMallocInterface_BSAnimNoteReceiv_05209fee2a29_vtable {
+    pub const ID: u64 = 188386;
+}
+
+/// `NiTArray<BSGraphics::TextureFilterMode,NiTMallocInterface<BSGraphics::TextureFilterMode>_>::vftable` at 0x1b40a18, id 254772 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct NiTArray_BSGraphics__TextureFilterMode_NiTMallocInterface_BSGraphics__TextureFilterMode___vtable {
+    /// `NiTArray<BSGraphics::TextureFilterMode,NiTMallocInterface<BSGraphics::TextureFilterMode>_>::vdtor` at 0x152b430 (layout_inference, medium); signature (low): `NiTArray<BSGraphics::TextureFilterMode,NiTMallocInterface<BSGraphics::TextureFilterMode>_> * vdtor(NiTArray<BSGraphics::TextureFilterMode,NiTMallocInterface<BSGraphics::TextureFilterMode>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+}
+impl NiTArray_BSGraphics__TextureFilterMode_NiTMallocInterface_BSGraphics__TextureFilterMode___vtable {
+    pub const ID: u64 = 254772;
+}
+
+/// `NiTArray<CombatGroup*___ptr64,NiTMallocInterface<CombatGroup*___ptr64>_>::vftable` at 0x1953fd0, id 211983 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct NiTArray_CombatGroup____ptr64_NiTMallocInterface_CombatGroup____ptr64___vtable {
+    /// `NiTArray<CombatGroup*___ptr64,NiTMallocInterface<CombatGroup*___ptr64>_>::vdtor` at 0x8549c0 (layout_inference, medium); signature (low): `NiTArray<CombatGroup*___ptr64,NiTMallocInterface<CombatGroup*___ptr64>_> * vdtor(NiTArray<CombatGroup*___ptr64,NiTMallocInterface<CombatGroup*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+}
+impl NiTArray_CombatGroup____ptr64_NiTMallocInterface_CombatGroup____ptr64___vtable {
+    pub const ID: u64 = 211983;
+}
+
+/// `NiTArray<ImageSpaceEffect*___ptr64,NiTMallocInterface<ImageSpaceEffect*___ptr64>_>::vftable` at 0x1b32938, id 253080 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct NiTArray_ImageSpaceEffect____ptr64_NiTMallocInterface_ImageSpaceEffect____ptr64___vtable {
+    /// `NiTArray<ImageSpaceEffect*___ptr64,NiTMallocInterface<ImageSpaceEffect*___ptr64>_>::vdtor` at 0x1507c20 (layout_inference, medium); signature (low): `NiTArray<ImageSpaceEffect*___ptr64,NiTMallocInterface<ImageSpaceEffect*___ptr64>_> * vdtor(NiTArray<ImageSpaceEffect*___ptr64,NiTMallocInterface<ImageSpaceEffect*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+}
+impl NiTArray_ImageSpaceEffect____ptr64_NiTMallocInterface_ImageSpaceEffect____ptr64___vtable {
+    pub const ID: u64 = 253080;
+}
+
+/// `NiTArray<ImageSpaceEffect::EffectInput*___ptr64,NiTMallocInterface<ImageSpaceEffect::EffectInput*___ptr64>_>::vftable` at 0x1b48800, id 255179 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct NiTArray_ImageSpaceEffect__EffectInput____ptr64_NiTMallocInterface_ImageSpaceEffect__EffectInput____ptr64___vtable {
+    /// `NiTArray<ImageSpaceEffect::EffectInput*___ptr64,NiTMallocInterface<ImageSpaceEffect::EffectInput*___ptr64>_>::vdtor` at 0x1554af0 (layout_inference, medium); signature (low): `NiTArray<ImageSpaceEffect::EffectInput*___ptr64,NiTMallocInterface<ImageSpaceEffect::EffectInput*___ptr64>_> * vdtor(NiTArray<ImageSpaceEffect::EffectInput*___ptr64,NiTMallocInterface<ImageSpaceEffect::EffectInput*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+}
+impl NiTArray_ImageSpaceEffect__EffectInput____ptr64_NiTMallocInterface_ImageSpaceEffect__EffectInput____ptr64___vtable {
+    pub const ID: u64 = 255179;
+}
+
+/// `NiTArray<ImageSpaceEffectParam*___ptr64,NiTMallocInterface<ImageSpaceEffectParam*___ptr64>_>::vftable` at 0x1b487c0, id 255171 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct NiTArray_ImageSpaceEffectParam____ptr64_NiTMallocInterface_ImageSpaceEffectParam____ptr64___vtable {
+    /// `NiTArray<ImageSpaceEffectParam*___ptr64,NiTMallocInterface<ImageSpaceEffectParam*___ptr64>_>::vdtor` at 0x1554b40 (layout_inference, medium); signature (low): `NiTArray<ImageSpaceEffectParam*___ptr64,NiTMallocInterface<ImageSpaceEffectParam*___ptr64>_> * vdtor(NiTArray<ImageSpaceEffectParam*___ptr64,NiTMallocInterface<ImageSpaceEffectParam*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+}
+impl NiTArray_ImageSpaceEffectParam____ptr64_NiTMallocInterface_ImageSpaceEffectParam____ptr64___vtable {
+    pub const ID: u64 = 255171;
+}
+
+/// `NiTArray<ImageSpaceTexture*___ptr64,NiTMallocInterface<ImageSpaceTexture*___ptr64>_>::vftable` at 0x1b487e0, id 255175 (rtti, high); 1 slots.
+#[repr(C)]
+pub struct NiTArray_ImageSpaceTexture____ptr64_NiTMallocInterface_ImageSpaceTexture____ptr64___vtable {
+    /// `NiTArray<ImageSpaceTexture*___ptr64,NiTMallocInterface<ImageSpaceTexture*___ptr64>_>::vdtor` at 0x1554b90 (layout_inference, medium); signature (low): `NiTArray<ImageSpaceTexture*___ptr64,NiTMallocInterface<ImageSpaceTexture*___ptr64>_> * vdtor(NiTArray<ImageSpaceTexture*___ptr64,NiTMallocInterface<ImageSpaceTexture*___ptr64>_> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
+    pub slot_0: *const c_void,
+}
+impl NiTArray_ImageSpaceTexture____ptr64_NiTMallocInterface_ImageSpaceTexture____ptr64___vtable {
+    pub const ID: u64 = 255175;
+}
+
 /// `NiTArray<NiAVObject*___ptr64,NiTMallocInterface<NiAVObject*___ptr64>_>::vftable` at 0x18d7550, id 204122 (rtti, high); 1 slots.
 #[repr(C)]
 pub struct NiTArray_NiAVObject____ptr64_NiTMallocInterface_NiAVObject____ptr64___vtable {
@@ -2693,47 +3514,68 @@ pub struct NiTriBasedGeom_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiGeometry::vfunc_39` at 0xf0cb90 (rtti, medium); signature (low): `undefined vfunc_39(NiGeometry * this, longlong * param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiGeometry::vfunc_43` at 0xf0ba20 (rtti, medium); signature (low): `undefined vfunc_43(NiGeometry * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiGeometry::vfunc_44` at 0xf0b010 (rtti, medium); signature (low): `undefined vfunc_44(NiGeometry * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiGeometry::vfunc_45` at 0xf0b050 (rtti, medium); signature (low): `undefined vfunc_45(NiGeometry * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiGeometry::vfunc_46` at 0xf0b090 (rtti, medium); signature (low): `undefined vfunc_46(NiGeometry * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiGeometry::vfunc_47` at 0xf0c600 (rtti, medium); signature (high): `undefined vfunc_47(NiGeometry * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiAVObject::vfunc_52` at 0xee0f60 (rtti, medium); signature (low): `undefined vfunc_52(void)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiGeometry::vfunc_53` at 0xf0cbe0 (rtti, medium); signature (low): `undefined8 vfunc_53(void)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiTriBasedGeom::vfunc_54` at 0xf1f3f0 (rtti, medium); signature (high): `undefined2 vfunc_54(NiTriBasedGeom * this)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiTriBasedGeom::vfunc_55` at 0xf1f3e0 (rtti, medium); signature (untiered): `undefined vfunc_55(NiTriBasedGeom * this, longlong * param_1)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiGeometry::vfunc_56` at 0xf0b1e0 (rtti, medium); signature (low): `undefined vfunc_56(NiGeometry * this, float * param_1, float * param_2, char param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiGeometry::vfunc_57` at 0xf0b7d0 (rtti, medium); signature (high): `undefined vfunc_57(NiGeometry * this)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiGeometry::vfunc_58` at 0xf0b7f0 (rtti, medium); signature (high): `undefined vfunc_58(NiGeometry * this)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
 }
 impl NiTriBasedGeom_vtable {
     pub const ID: u64 = 237482;
@@ -2919,49 +3761,71 @@ pub struct NiTriShape_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiGeometry::vfunc_39` at 0xf0cb90 (rtti, medium); signature (low): `undefined vfunc_39(NiGeometry * this, longlong * param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiGeometry::vfunc_43` at 0xf0ba20 (rtti, medium); signature (low): `undefined vfunc_43(NiGeometry * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiGeometry::vfunc_44` at 0xf0b010 (rtti, medium); signature (low): `undefined vfunc_44(NiGeometry * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiGeometry::vfunc_45` at 0xf0b050 (rtti, medium); signature (low): `undefined vfunc_45(NiGeometry * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiGeometry::vfunc_46` at 0xf0b090 (rtti, medium); signature (low): `undefined vfunc_46(NiGeometry * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiGeometry::vfunc_47` at 0xf0c600 (rtti, medium); signature (high): `undefined vfunc_47(NiGeometry * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiAVObject::vfunc_52` at 0xee0f60 (rtti, medium); signature (low): `undefined vfunc_52(void)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiGeometry::vfunc_53` at 0xf0cbe0 (rtti, medium); signature (low): `undefined8 vfunc_53(void)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiTriBasedGeom::vfunc_54` at 0xf1f3f0 (rtti, medium); signature (high): `undefined2 vfunc_54(NiTriBasedGeom * this)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiTriBasedGeom::vfunc_55` at 0xf1f3e0 (rtti, medium); signature (untiered): `undefined vfunc_55(NiTriBasedGeom * this, longlong * param_1)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiGeometry::vfunc_56` at 0xf0b1e0 (rtti, medium); signature (low): `undefined vfunc_56(NiGeometry * this, float * param_1, float * param_2, char param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiGeometry::vfunc_57` at 0xf0b7d0 (rtti, medium); signature (high): `undefined vfunc_57(NiGeometry * this)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiGeometry::vfunc_58` at 0xf0b7f0 (rtti, medium); signature (high): `undefined vfunc_58(NiGeometry * this)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiTriShape::vfunc_59` at 0xf183e0 (rtti, medium); signature (untiered): `undefined vfunc_59(longlong param_1, longlong * param_2, longlong param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
 }
 impl NiTriShape_vtable {
     pub const ID: u64 = 237451;
@@ -3147,47 +4011,68 @@ pub struct NiTriStrips_vtable {
     /// `NiAVObject::UpdateControllers` at 0xee09b0 (semantic, high); signature (low): `undefined UpdateControllers(NiAVObject * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiAVObject::AcceptVisitor` at 0xee0a00 (semantic, medium); signature (low): `undefined AcceptVisitor(NiAVObject * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiGeometry::vfunc_39` at 0xf0cb90 (rtti, medium); signature (low): `undefined vfunc_39(NiGeometry * this, longlong * param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiAVObject::GetObjectByName` at 0xee0a40 (semantic, high); signature (low): `NiAVObject * GetObjectByName(NiAVObject * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiGeometry::vfunc_43` at 0xf0ba20 (rtti, medium); signature (low): `undefined vfunc_43(NiGeometry * this, char * param_1, byte param_2, byte * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiGeometry::vfunc_44` at 0xf0b010 (rtti, medium); signature (low): `undefined vfunc_44(NiGeometry * this, longlong param_1)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiGeometry::vfunc_45` at 0xf0b050 (rtti, medium); signature (low): `undefined vfunc_45(NiGeometry * this, longlong param_1)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiGeometry::vfunc_46` at 0xf0b090 (rtti, medium); signature (low): `undefined vfunc_46(NiGeometry * this, longlong param_1)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiGeometry::vfunc_47` at 0xf0c600 (rtti, medium); signature (high): `undefined vfunc_47(NiGeometry * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiAVObject::UpdateTransformsAndBound` at 0xee0e50 (semantic, medium); signature (high): `undefined UpdateTransformsAndBound(NiAVObject * this)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiAVObject::vfunc_52` at 0xee0f60 (rtti, medium); signature (low): `undefined vfunc_52(void)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiGeometry::vfunc_53` at 0xf0cbe0 (rtti, medium); signature (low): `undefined8 vfunc_53(void)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiTriBasedGeom::vfunc_54` at 0xf1f3f0 (rtti, medium); signature (high): `undefined2 vfunc_54(NiTriBasedGeom * this)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiTriBasedGeom::vfunc_55` at 0xf1f3e0 (rtti, medium); signature (untiered): `undefined vfunc_55(NiTriBasedGeom * this, longlong * param_1)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiGeometry::vfunc_56` at 0xf0b1e0 (rtti, medium); signature (low): `undefined vfunc_56(NiGeometry * this, float * param_1, float * param_2, char param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiGeometry::vfunc_57` at 0xf0b7d0 (rtti, medium); signature (high): `undefined vfunc_57(NiGeometry * this)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiGeometry::vfunc_58` at 0xf0b7f0 (rtti, medium); signature (high): `undefined vfunc_58(NiGeometry * this)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
 }
 impl NiTriStrips_vtable {
     pub const ID: u64 = 237456;
@@ -3867,7 +4752,8 @@ pub struct NonActorMagicCaster_vtable_10 {
     /// `MagicCaster::vfunc_27` at 0x5cd990 (rtti, medium); signature (low): `undefined vfunc_27(MagicCaster * this, uint param_1, longlong * param_2)`
     pub slot_27: *const c_void,
     /// `MagicCaster::vfunc_28` at 0x5cee80 (rtti, medium); signature (low): `undefined vfunc_28(MagicCaster * this, longlong param_1, float param_2, char param_3)`
-    pub slot_28: *const c_void,
+    #[doc(hidden)]
+    pub __slot_28: *const c_void,
 }
 impl NonActorMagicCaster_vtable_10 {
     pub const ID: u64 = 206007;
@@ -5795,17 +6681,23 @@ pub struct PlayerCameraTransitionState_vtable {
     /// `TESCameraState::End` at 0x24a010 (semantic, high); signature (low): `undefined End(void)`
     pub slot_2: *const c_void,
     /// `PlayerCameraTransitionState::Update` at 0x8fcd50 (semantic, high); signature (low): `undefined Update(PlayerCameraTransitionState * this, longlong * param_1)`; `Update`: slerp rotation and lerp position by t, writes the root, *next = toState at t = 1 (high); semantic signature: `void (TESCameraState* this, BSTSmartPointer<TESCameraState>* next)`
-    pub slot_3: *const c_void,
+    #[doc(hidden)]
+    pub __slot_3: *const c_void,
     /// `PlayerCameraTransitionState::GetRotation` at 0x8fcc30 (semantic, high); signature (low): `undefined GetRotation(PlayerCameraTransitionState * this, float * param_1)`; `GetRotation`: cameraRoot world rotation (+0x7c) as a quaternion (high); semantic signature: `void (TESCameraState* this, NiQuaternion* out)`
-    pub slot_4: *const c_void,
+    #[doc(hidden)]
+    pub __slot_4: *const c_void,
     /// `PlayerCameraTransitionState::GetTranslation` at 0x8fccb0 (semantic, high); signature (low): `undefined GetTranslation(PlayerCameraTransitionState * this, undefined4 * param_1)`; `GetTranslation`: root world translation +0xa0 (high); semantic signature: `void (TESCameraState* this, NiPoint3* out)`
-    pub slot_5: *const c_void,
+    #[doc(hidden)]
+    pub __slot_5: *const c_void,
     /// `TESCameraState::SaveGame` at 0x24a080 (semantic, high); signature (low): `undefined SaveGame(void)`
-    pub slot_6: *const c_void,
+    #[doc(hidden)]
+    pub __slot_6: *const c_void,
     /// `TESCameraState::LoadGame` at 0x24a060 (semantic, high); signature (low): `undefined LoadGame(void)`
-    pub slot_7: *const c_void,
+    #[doc(hidden)]
+    pub __slot_7: *const c_void,
     /// `TESCameraState::Revert` at 0x24a070 (semantic, high); signature (low): `undefined Revert(void)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
 }
 impl PlayerCameraTransitionState_vtable {
     pub const ID: u64 = 214871;
@@ -5821,23 +6713,32 @@ impl PlayerCameraTransitionState_vtable {
     pub fn Begin(&self) -> Option<PlayerCameraTransitionState_vtable_Begin> {
         unsafe { core::mem::transmute::<*const c_void, Option<PlayerCameraTransitionState_vtable_Begin>>(self.slot_1) }
     }
-    pub const SLOT_Update: usize = 3;
+    /// The slot's index on the running game; 3 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Update() -> usize { slot_at!("PlayerCameraTransitionState", 0x0, 3) }
     /// Slot 3 as `PlayerCameraTransitionState_vtable_Update`, `None` when the slot is null.
     #[must_use]
     pub fn Update(&self) -> Option<PlayerCameraTransitionState_vtable_Update> {
-        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCameraTransitionState_vtable_Update>>(self.slot_3) }
+        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCameraTransitionState_vtable_Update>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("PlayerCameraTransitionState", 0x0, 3))) }
     }
-    pub const SLOT_GetRotation: usize = 4;
+    /// The slot's index on the running game; 4 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetRotation() -> usize { slot_at!("PlayerCameraTransitionState", 0x0, 4) }
     /// Slot 4 as `PlayerCameraTransitionState_vtable_GetRotation`, `None` when the slot is null.
     #[must_use]
     pub fn GetRotation(&self) -> Option<PlayerCameraTransitionState_vtable_GetRotation> {
-        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCameraTransitionState_vtable_GetRotation>>(self.slot_4) }
+        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCameraTransitionState_vtable_GetRotation>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("PlayerCameraTransitionState", 0x0, 4))) }
     }
-    pub const SLOT_GetTranslation: usize = 5;
+    /// The slot's index on the running game; 5 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetTranslation() -> usize { slot_at!("PlayerCameraTransitionState", 0x0, 5) }
     /// Slot 5 as `PlayerCameraTransitionState_vtable_GetTranslation`, `None` when the slot is null.
     #[must_use]
     pub fn GetTranslation(&self) -> Option<PlayerCameraTransitionState_vtable_GetTranslation> {
-        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCameraTransitionState_vtable_GetTranslation>>(self.slot_5) }
+        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCameraTransitionState_vtable_GetTranslation>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("PlayerCameraTransitionState", 0x0, 5))) }
     }
 }
 /// `PlayerCameraTransitionState::Destroy`, slot 0: scalar deleting destructor: releases toState (+0x30) and fromState (+0x28), vtable = TESCameraState::vftable, frees 0x40 (high).
@@ -6127,351 +7028,524 @@ pub struct PlayerCharacter_vtable {
     /// `Character::vfunc_129` at 0x73a770 (rtti, medium); signature (low): `undefined vfunc_129(Character * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
     pub slot_129: *const c_void,
     /// `PlayerCharacter::vfunc_130` at 0x748fe0 (rtti, high); signature (low): `undefined vfunc_130(PlayerCharacter * this, int param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_130: *const c_void,
+    #[doc(hidden)]
+    pub __slot_130: *const c_void,
     /// `TESObjectREFR::vfunc_131` at 0x2fbdc0 (rtti, medium); signature (low): `undefined vfunc_131(void)`
-    pub slot_131: *const c_void,
+    #[doc(hidden)]
+    pub __slot_131: *const c_void,
     /// `Actor::vfunc_132` at 0x686600 (rtti, medium); signature (low): `undefined vfunc_132(Actor * this, undefined8 param_1)`
-    pub slot_132: *const c_void,
+    #[doc(hidden)]
+    pub __slot_132: *const c_void,
     /// `Actor::vfunc_133` at 0x68f2e0 (rtti, medium); signature (low): `undefined vfunc_133(Actor * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_133: *const c_void,
+    #[doc(hidden)]
+    pub __slot_133: *const c_void,
     /// `PlayerCharacter::vfunc_134` at 0x748750 (rtti, high); signature (low): `undefined vfunc_134(PlayerCharacter * this, float * param_1)`
-    pub slot_134: *const c_void,
+    #[doc(hidden)]
+    pub __slot_134: *const c_void,
     /// `Actor::vfunc_135` at 0x687c90 (rtti, medium); signature (low): `undefined vfunc_135(Actor * this, char param_1)`
-    pub slot_135: *const c_void,
+    #[doc(hidden)]
+    pub __slot_135: *const c_void,
     /// `TESObjectREFR::vfunc_136` at 0x2fbdb0 (rtti, medium); signature (low): `undefined vfunc_136(void)`
-    pub slot_136: *const c_void,
+    #[doc(hidden)]
+    pub __slot_136: *const c_void,
     /// `Actor::vfunc_137` at 0x6754e0 (rtti, medium); signature (high): `undefined vfunc_137(Actor * this)`
-    pub slot_137: *const c_void,
+    #[doc(hidden)]
+    pub __slot_137: *const c_void,
     /// `Actor::vfunc_138` at 0x678950 (rtti, medium); signature (low): `undefined vfunc_138(Actor * this, ulonglong param_1, undefined8 param_2, longlong * param_3)`
-    pub slot_138: *const c_void,
+    #[doc(hidden)]
+    pub __slot_138: *const c_void,
     /// `Actor::vfunc_139` at 0x6921a0 (rtti, medium); signature (high): `longlong vfunc_139(Actor * this)`
-    pub slot_139: *const c_void,
+    #[doc(hidden)]
+    pub __slot_139: *const c_void,
     /// `Actor::SetMiddleHighProcessField150` at 0x692320 (semantic, high); signature (low): `undefined SetMiddleHighProcessField150(Actor * this, undefined8 param_1)`
-    pub slot_140: *const c_void,
+    #[doc(hidden)]
+    pub __slot_140: *const c_void,
     /// `PlayerCharacter::GetCurrent3DNoFallback` at 0x747b30 (semantic, high); signature (high): `undefined8 GetCurrent3DNoFallback(PlayerCharacter * this)`; `GetCurrent3DNoFallback`: like slot 112 but returns firstPersonRoot (even null) whenever IsThirdPerson is false (high); semantic signature: `NiAVObject* (PlayerCharacter* this)`
-    pub slot_141: *const c_void,
+    #[doc(hidden)]
+    pub __slot_141: *const c_void,
     /// `TESObjectREFR::vfunc_142` at 0x2fa320 (rtti, medium); signature (low): `undefined8 vfunc_142(void)`
-    pub slot_142: *const c_void,
+    #[doc(hidden)]
+    pub __slot_142: *const c_void,
     /// `TESObjectREFR::vfunc_143` at 0x2fa340 (rtti, medium); signature (low): `undefined8 vfunc_143(void)`
-    pub slot_143: *const c_void,
+    #[doc(hidden)]
+    pub __slot_143: *const c_void,
     /// `Actor::vfunc_144` at 0x677330 (rtti, medium); signature (low): `undefined1 vfunc_144(Actor * this, longlong param_1)`
-    pub slot_144: *const c_void,
+    #[doc(hidden)]
+    pub __slot_144: *const c_void,
     /// `Actor::vfunc_145` at 0x676110 (rtti, medium); signature (high): `undefined vfunc_145(Actor * this)`
-    pub slot_145: *const c_void,
+    #[doc(hidden)]
+    pub __slot_145: *const c_void,
     /// `Actor::vfunc_146` at 0x675bf0 (rtti, medium); signature (high): `undefined vfunc_146(Actor * this)`
-    pub slot_146: *const c_void,
+    #[doc(hidden)]
+    pub __slot_146: *const c_void,
     /// `Actor::vfunc_147` at 0x675d00 (rtti, medium); signature (low): `ulonglong vfunc_147(Actor * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_147: *const c_void,
+    #[doc(hidden)]
+    pub __slot_147: *const c_void,
     /// `TESObjectREFR::vfunc_148` at 0x2fbd90 (rtti, medium); signature (low): `undefined vfunc_148(void)`
-    pub slot_148: *const c_void,
+    #[doc(hidden)]
+    pub __slot_148: *const c_void,
     /// `Actor::vfunc_149` at 0x6761f0 (rtti, medium); signature (high): `undefined vfunc_149(Actor * this)`
-    pub slot_149: *const c_void,
+    #[doc(hidden)]
+    pub __slot_149: *const c_void,
     /// `Actor::vfunc_150` at 0x676140 (rtti, medium); signature (low): `undefined vfunc_150(Actor * this, TESObjectREFR * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_150: *const c_void,
+    #[doc(hidden)]
+    pub __slot_150: *const c_void,
     /// `TESObjectREFR::vfunc_151` at 0x2f3e40 (rtti, medium); signature (high): `undefined vfunc_151(TESObjectREFR * this)`
-    pub slot_151: *const c_void,
+    #[doc(hidden)]
+    pub __slot_151: *const c_void,
     /// `PlayerCharacter::SetParentCell` at 0x747d60 (semantic, high); signature (low): `undefined SetParentCell(PlayerCharacter * this, PlayerCharacter * param_1, TypeDescriptor * param_2, TypeDescriptor * param_3)`; `SetParentCell`: the player's cell change: BGSActorCellEvent leave/enter, location change event (TESActorLocationChangeEvent), Actor::SetParentCell, then the camera (PlayerCamera slot via vfunc_152_sub5), the sky climate (TESWorldSpace::GetClimate), grass enable (TESWorldSpace::IsNoGrass), border-region flag (high); semantic signature: `void (PlayerCharacter* this, TESObjectCELL* cell)`
-    pub slot_152: *const c_void,
+    #[doc(hidden)]
+    pub __slot_152: *const c_void,
     /// `Actor::IsDead` at 0x6879a0 (runtime, high); signature (low): `ulonglong IsDead(Actor * this, char param_1)`
-    pub slot_153: *const c_void,
+    #[doc(hidden)]
+    pub __slot_153: *const c_void,
     /// `TESObjectREFR::vfunc_154` at 0x2f5520 (rtti, medium); signature (low): `longlong vfunc_154(TESObjectREFR * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_154: *const c_void,
+    #[doc(hidden)]
+    pub __slot_154: *const c_void,
     /// `TESObjectREFR::vfunc_155` at 0x2f56b0 (rtti, medium); signature (high): `longlong vfunc_155(TESObjectREFR * this)`
-    pub slot_155: *const c_void,
+    #[doc(hidden)]
+    pub __slot_155: *const c_void,
     /// `PlayerCharacter::CheckWaterContact` at 0x7427f0 (semantic, medium); signature (low): `ulonglong CheckWaterContact(PlayerCharacter * this, longlong param_2, float param_3, undefined4 param_4)`; `CheckWaterContact`: water contact test of one collidable: for the camera layer (filter byte +0x2c & 0x7f == 0x24) it compares the camera body's bound top (and the camera target's position) with the water height and records 'camera under water' and the height in the water system (SetFieldB8AndSyncGlobal on ID_400450); other layers go to Actor slot 156 (medium); semantic signature: `bool (PlayerCharacter* this, const void* collidable, float waterHeight, float waterParam)`
-    pub slot_156: *const c_void,
+    #[doc(hidden)]
+    pub __slot_156: *const c_void,
     /// `Actor::vfunc_157` at 0x696d20 (rtti, medium); signature (low): `undefined8 vfunc_157(Actor * this, float param_1, float * param_2, undefined8 param_3)`
-    pub slot_157: *const c_void,
+    #[doc(hidden)]
+    pub __slot_157: *const c_void,
     /// `Actor::vfunc_158` at 0x6cc700 (rtti, medium); signature (high): `longlong vfunc_158(Actor * this)`
-    pub slot_158: *const c_void,
+    #[doc(hidden)]
+    pub __slot_158: *const c_void,
     /// `TESObjectREFR::vfunc_159` at 0x2f6280 (rtti, medium); signature (high): `longlong vfunc_159(TESObjectREFR * this)`
-    pub slot_159: *const c_void,
+    #[doc(hidden)]
+    pub __slot_159: *const c_void,
     /// `PlayerCharacter::GetProjectileLaunchAngles` at 0x778e20 (semantic, high); signature (low): `undefined GetProjectileLaunchAngles(PlayerCharacter * this, longlong param_1, float * param_2, uint * param_3, undefined8 param_4)`; `GetProjectileLaunchAngles`: launch angles for the player's projectile: first person (camera in cameraStates[0]) = heading from slot 164 and pitch = rotX - f1PArrowTiltUpAngle (f1PBoltTiltUpAngle for bolts), then slot 279 with launchPos; otherwise the node's world-rotation Euler angles with pitch - f3PArrowTiltUpAngle (high); semantic signature: `void (PlayerCharacter* this, NiAVObject* launchNode, float* outPitch, float* outHeading, NiPoint3* launchPos)`
-    pub slot_160: *const c_void,
+    #[doc(hidden)]
+    pub __slot_160: *const c_void,
     /// `Actor::vfunc_161` at 0x6afd40 (rtti, medium); signature (low): `undefined vfunc_161(Actor * this, undefined8 param_1, longlong param_2, undefined4 param_3, longlong param_4)`
-    pub slot_161: *const c_void,
+    #[doc(hidden)]
+    pub __slot_161: *const c_void,
     /// `PlayerCharacter::vfunc_162` at 0x75ea10 (rtti, high); signature (low): `undefined vfunc_162(PlayerCharacter * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_162: *const c_void,
+    #[doc(hidden)]
+    pub __slot_162: *const c_void,
     /// `PlayerCharacter::vfunc_163` at 0x756b10 (rtti, high); signature (low): `undefined vfunc_163(PlayerCharacter * this, longlong param_1, byte param_2, char param_3)`
-    pub slot_163: *const c_void,
+    #[doc(hidden)]
+    pub __slot_163: *const c_void,
     /// `PlayerCharacter::GetHeading` at 0x74c480 (semantic, medium); signature (high): `undefined GetHeading(PlayerCharacter * this)`; `GetHeading`: Actor::vfunc_164(this, 0) plus the float at +0x930, wrapped into [0, 2pi) (medium); semantic signature: `float (PlayerCharacter* this, bool unused)`
-    pub slot_164: *const c_void,
+    #[doc(hidden)]
+    pub __slot_164: *const c_void,
     /// `Actor::vfunc_165` at 0x675350 (rtti, medium); signature (low): `undefined vfunc_165(void)`
-    pub slot_165: *const c_void,
+    #[doc(hidden)]
+    pub __slot_165: *const c_void,
     /// `PlayerCharacter::RequestWeaponDrawn` at 0x7766b0 (semantic, high); signature (low): `undefined RequestWeaponDrawn(PlayerCharacter * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_166: *const c_void,
+    #[doc(hidden)]
+    pub __slot_166: *const c_void,
     /// `Actor::vfunc_167` at 0x676e30 (rtti, medium); signature (low): `undefined8 vfunc_167(Actor * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_167: *const c_void,
+    #[doc(hidden)]
+    pub __slot_167: *const c_void,
     /// `Actor::vfunc_168` at 0x676e90 (rtti, medium); signature (high): `undefined1 vfunc_168(Actor * this)`
-    pub slot_168: *const c_void,
+    #[doc(hidden)]
+    pub __slot_168: *const c_void,
     /// `Actor::vfunc_169` at 0x6770a0 (rtti, medium); signature (low): `undefined vfunc_169(Actor * this, float * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_169: *const c_void,
+    #[doc(hidden)]
+    pub __slot_169: *const c_void,
     /// `Actor::vfunc_170` at 0x677a60 (rtti, medium); signature (high): `undefined vfunc_170(Actor * this)`
-    pub slot_170: *const c_void,
+    #[doc(hidden)]
+    pub __slot_170: *const c_void,
     /// `PlayerCharacter::Resurrect` at 0x749a70 (semantic, high); signature (low): `undefined Resurrect(PlayerCharacter * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`; `Resurrect`: the player's resurrect: replaces the AIProcess (new 0x140-byte AIProcess::ctor), re-registers in the process lists, recreates or destroys the camera caster (PlayerCamera::CreateCameraCaster with the character controller's filter >> 16, else DestroyCameraCaster), then Actor::Resurrect(this, 0, 0) (high); semantic signature: `void (PlayerCharacter* this, bool resetState, bool has3D)`
-    pub slot_171: *const c_void,
+    #[doc(hidden)]
+    pub __slot_171: *const c_void,
     /// `Actor::vfunc_172` at 0x6d3050 (rtti, medium); signature (low): `char vfunc_172(Actor * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_172: *const c_void,
+    #[doc(hidden)]
+    pub __slot_172: *const c_void,
     /// `PlayerCharacter::Update` at 0x745200 (semantic, high); signature (low): `undefined Update(PlayerCharacter * this, float param_1, longlong * param_2, TypeDescriptor * param_3)`; `Update`: the player's per-frame actor update (high); semantic signature: `void (PlayerCharacter* this, float delta)`
-    pub slot_173: *const c_void,
+    #[doc(hidden)]
+    pub __slot_173: *const c_void,
     /// `Actor::vfunc_174` at 0x67bab0 (rtti, medium); signature (high): `undefined vfunc_174(Actor * this)`
-    pub slot_174: *const c_void,
+    #[doc(hidden)]
+    pub __slot_174: *const c_void,
     /// `PlayerCharacter::vfunc_175` at 0x774ce0 (rtti, high); signature (low): `undefined vfunc_175(void)`
-    pub slot_175: *const c_void,
+    #[doc(hidden)]
+    pub __slot_175: *const c_void,
     /// `PlayerCharacter::vfunc_176` at 0x76e8b0 (rtti, high); signature (low): `undefined vfunc_176(void)`
-    pub slot_176: *const c_void,
+    #[doc(hidden)]
+    pub __slot_176: *const c_void,
     /// `Actor::vfunc_177` at 0x67d4d0 (rtti, medium); signature (low): `undefined vfunc_177(Actor * this, float param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_177: *const c_void,
+    #[doc(hidden)]
+    pub __slot_177: *const c_void,
     /// `PlayerCharacter::vfunc_178` at 0x749070 (rtti, high); signature (low): `undefined vfunc_178(PlayerCharacter * this, char param_1)`
-    pub slot_178: *const c_void,
+    #[doc(hidden)]
+    pub __slot_178: *const c_void,
     /// `PlayerCharacter::vfunc_179` at 0x7731a0 (rtti, high); signature (high): `byte vfunc_179(PlayerCharacter * this)`
-    pub slot_179: *const c_void,
+    #[doc(hidden)]
+    pub __slot_179: *const c_void,
     /// `PlayerCharacter::vfunc_180` at 0x7490c0 (rtti, high); signature (low): `undefined vfunc_180(PlayerCharacter * this, ulonglong * param_1, byte param_2, char param_3)`
-    pub slot_180: *const c_void,
+    #[doc(hidden)]
+    pub __slot_180: *const c_void,
     /// `PlayerCharacter::vfunc_181` at 0x758e70 (rtti, high); signature (low): `undefined vfunc_181(PlayerCharacter * this, ulonglong param_1, char param_2, int param_3)`
-    pub slot_181: *const c_void,
+    #[doc(hidden)]
+    pub __slot_181: *const c_void,
     /// `PlayerCharacter::vfunc_182` at 0x758fb0 (rtti, high); signature (low): `int vfunc_182(PlayerCharacter * this, longlong param_1, char param_2, int param_3)`
-    pub slot_182: *const c_void,
+    #[doc(hidden)]
+    pub __slot_182: *const c_void,
     /// `PlayerCharacter::vfunc_183` at 0x759040 (rtti, high); signature (low): `undefined vfunc_183(PlayerCharacter * this, ulonglong param_1, char param_2, int param_3)`
-    pub slot_183: *const c_void,
+    #[doc(hidden)]
+    pub __slot_183: *const c_void,
     /// `PlayerCharacter::vfunc_184` at 0x7591a0 (rtti, high); signature (low): `int vfunc_184(PlayerCharacter * this, ulonglong param_1)`
-    pub slot_184: *const c_void,
+    #[doc(hidden)]
+    pub __slot_184: *const c_void,
     /// `PlayerCharacter::vfunc_185` at 0x759e50 (rtti, high); signature (low): `undefined vfunc_185(PlayerCharacter * this, longlong param_1, char param_2, undefined8 param_3)`
-    pub slot_185: *const c_void,
+    #[doc(hidden)]
+    pub __slot_185: *const c_void,
     /// `PlayerCharacter::vfunc_186` at 0x75a390 (rtti, high); signature (low): `undefined vfunc_186(PlayerCharacter * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_186: *const c_void,
+    #[doc(hidden)]
+    pub __slot_186: *const c_void,
     /// `PlayerCharacter::vfunc_187` at 0x75a660 (rtti, high); signature (low): `undefined vfunc_187(PlayerCharacter * this, longlong param_1, char param_2, char param_3)`
-    pub slot_187: *const c_void,
+    #[doc(hidden)]
+    pub __slot_187: *const c_void,
     /// `PlayerCharacter::vfunc_188` at 0x7423b0 (rtti, high); signature (high): `ulonglong vfunc_188(PlayerCharacter * this)`
-    pub slot_188: *const c_void,
+    #[doc(hidden)]
+    pub __slot_188: *const c_void,
     /// `PlayerCharacter::vfunc_189` at 0x772b00 (rtti, high); signature (low): `undefined vfunc_189(void)`
-    pub slot_189: *const c_void,
+    #[doc(hidden)]
+    pub __slot_189: *const c_void,
     /// `PlayerCharacter::vfunc_190` at 0x7423e0 (rtti, high); signature (high): `ulonglong vfunc_190(PlayerCharacter * this)`
-    pub slot_190: *const c_void,
+    #[doc(hidden)]
+    pub __slot_190: *const c_void,
     /// `PlayerCharacter::vfunc_191` at 0x7730f0 (rtti, high); signature (low): `undefined vfunc_191(void)`
-    pub slot_191: *const c_void,
+    #[doc(hidden)]
+    pub __slot_191: *const c_void,
     /// `PlayerCharacter::StartVampireFeed` at 0x742410 (semantic, high); signature (low): `undefined StartVampireFeed(PlayerCharacter * this, longlong * param_1, longlong param_2, undefined8 param_3)`; `StartVampireFeed`: starts the player's AI-driven vampire feed: builds package type 0x25 at the player, stores the target's furniture handle in the process (+0x208), copies the target's process feed data, runs a type 0x1b package on the target (slot 0x6f8) and pushes the camera to third person (PlayerCamera::PushThirdPersonForAIDriven) (high); semantic signature: `void (PlayerCharacter* this, Actor* target, TESObjectREFR* targetFurniture)`
-    pub slot_192: *const c_void,
+    #[doc(hidden)]
+    pub __slot_192: *const c_void,
     /// `PlayerCharacter::vfunc_193` at 0x742680 (rtti, high); signature (low): `undefined vfunc_193(PlayerCharacter * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_193: *const c_void,
+    #[doc(hidden)]
+    pub __slot_193: *const c_void,
     /// `PlayerCharacter::GetLookOriginAndDirection` at 0x74a530 (semantic, high); signature (low): `undefined GetLookOriginAndDirection(PlayerCharacter * this, float * param_1, float * param_2, char param_3)`
-    pub slot_194: *const c_void,
+    #[doc(hidden)]
+    pub __slot_194: *const c_void,
     /// `PlayerCharacter::vfunc_195` at 0x7481e0 (rtti, high); signature (low): `undefined vfunc_195(PlayerCharacter * this, char param_1, float param_2, undefined8 param_3)`
-    pub slot_195: *const c_void,
+    #[doc(hidden)]
+    pub __slot_195: *const c_void,
     /// `Character::vfunc_196` at 0x73ad70 (rtti, medium); signature (low): `undefined vfunc_196(Character * this, undefined1 param_1)`
-    pub slot_196: *const c_void,
+    #[doc(hidden)]
+    pub __slot_196: *const c_void,
     /// `Character::vfunc_197` at 0x73acf0 (rtti, medium); signature (high): `undefined1 vfunc_197(Character * this)`
-    pub slot_197: *const c_void,
+    #[doc(hidden)]
+    pub __slot_197: *const c_void,
     /// `PlayerCharacter::vfunc_198` at 0x76ac00 (rtti, high); signature (low): `undefined8 vfunc_198(void)`
-    pub slot_198: *const c_void,
+    #[doc(hidden)]
+    pub __slot_198: *const c_void,
     /// `Actor::vfunc_199` at 0x6bdd60 (rtti, medium); signature (low): `undefined4 vfunc_199(void)`
-    pub slot_199: *const c_void,
+    #[doc(hidden)]
+    pub __slot_199: *const c_void,
     /// `Actor::UpdateQuadrupedGroundPitch` at 0x689370 (semantic, low); signature (low): `longlong * UpdateQuadrupedGroundPitch(Actor * this, float param_1, float * param_2)`
-    pub slot_200: *const c_void,
+    #[doc(hidden)]
+    pub __slot_200: *const c_void,
     /// `PlayerCharacter::vfunc_201` at 0x749170 (rtti, high); signature (low): `undefined vfunc_201(PlayerCharacter * this, undefined8 param_1, undefined8 * param_2, undefined8 * param_3)`
-    pub slot_201: *const c_void,
+    #[doc(hidden)]
+    pub __slot_201: *const c_void,
     /// `Character::vfunc_202` at 0x739a10 (rtti, medium); signature (low): `undefined vfunc_202(Character * this, undefined8 param_1, byte * param_2, byte * param_3)`
-    pub slot_202: *const c_void,
+    #[doc(hidden)]
+    pub __slot_202: *const c_void,
     /// `PlayerCharacter::vfunc_203` at 0x746e00 (rtti, high); signature (low): `uint * vfunc_203(PlayerCharacter * this, uint * param_1, uint * param_2, longlong param_3, uint param_4, undefined8 param_5, undefined8 param_6)`
-    pub slot_203: *const c_void,
+    #[doc(hidden)]
+    pub __slot_203: *const c_void,
     /// `PlayerCharacter::vfunc_204` at 0x74c560 (rtti, high); signature (low): `undefined vfunc_204(PlayerCharacter * this, longlong * * * * param_1, uint param_2, byte param_3, char param_4)`
-    pub slot_204: *const c_void,
+    #[doc(hidden)]
+    pub __slot_204: *const c_void,
     /// `PlayerCharacter::vfunc_205` at 0x778bb0 (rtti, high); signature (low): `undefined vfunc_205(PlayerCharacter * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_205: *const c_void,
+    #[doc(hidden)]
+    pub __slot_205: *const c_void,
     /// `PlayerCharacter::vfunc_206` at 0x778c60 (rtti, high); signature (low): `undefined vfunc_206(PlayerCharacter * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_206: *const c_void,
+    #[doc(hidden)]
+    pub __slot_206: *const c_void,
     /// `PlayerCharacter::vfunc_207` at 0x7583e0 (rtti, high); signature (low): `ulonglong vfunc_207(PlayerCharacter * this, longlong param_1, undefined8 param_2, undefined8 * param_3)`
-    pub slot_207: *const c_void,
+    #[doc(hidden)]
+    pub __slot_207: *const c_void,
     /// `PlayerCharacter::vfunc_208` at 0x758450 (rtti, high); signature (low): `undefined vfunc_208(PlayerCharacter * this, longlong * param_1)`
-    pub slot_208: *const c_void,
+    #[doc(hidden)]
+    pub __slot_208: *const c_void,
     /// `PlayerCharacter::vfunc_209` at 0x776c80 (rtti, high); signature (low): `undefined1 vfunc_209(void)`
-    pub slot_209: *const c_void,
+    #[doc(hidden)]
+    pub __slot_209: *const c_void,
     /// `PlayerCharacter::vfunc_210` at 0x776c90 (rtti, high); signature (low): `uint vfunc_210(PlayerCharacter * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_210: *const c_void,
+    #[doc(hidden)]
+    pub __slot_210: *const c_void,
     /// `Actor::vfunc_211` at 0x6c8e80 (rtti, medium); signature (high): `byte vfunc_211(Actor * this)`
-    pub slot_211: *const c_void,
+    #[doc(hidden)]
+    pub __slot_211: *const c_void,
     /// `PlayerCharacter::vfunc_212` at 0x76acd0 (rtti, high); signature (high): `undefined8 vfunc_212(PlayerCharacter * this)`
-    pub slot_212: *const c_void,
+    #[doc(hidden)]
+    pub __slot_212: *const c_void,
     /// `PlayerCharacter::vfunc_213` at 0x772b10 (rtti, high); signature (low): `undefined vfunc_213(PlayerCharacter * this, undefined8 param_1)`
-    pub slot_213: *const c_void,
+    #[doc(hidden)]
+    pub __slot_213: *const c_void,
     /// `PlayerCharacter::vfunc_214` at 0x776c10 (rtti, high); signature (low): `bool vfunc_214(PlayerCharacter * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_214: *const c_void,
+    #[doc(hidden)]
+    pub __slot_214: *const c_void,
     /// `Character::vfunc_215` at 0x739f70 (rtti, medium); signature (low): `undefined8 vfunc_215(Character * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_215: *const c_void,
+    #[doc(hidden)]
+    pub __slot_215: *const c_void,
     /// `PlayerCharacter::vfunc_216` at 0x76aef0 (rtti, high); signature (low): `undefined1 vfunc_216(void)`
-    pub slot_216: *const c_void,
+    #[doc(hidden)]
+    pub __slot_216: *const c_void,
     /// `Actor::vfunc_217` at 0x68f1f0 (rtti, medium); signature (low): `undefined vfunc_217(Actor * this, undefined4 param_2)`
-    pub slot_217: *const c_void,
+    #[doc(hidden)]
+    pub __slot_217: *const c_void,
     /// `PlayerCharacter::vfunc_218` at 0x76abf0 (rtti, high); signature (low): `undefined vfunc_218(void)`
-    pub slot_218: *const c_void,
+    #[doc(hidden)]
+    pub __slot_218: *const c_void,
     /// `Actor::vfunc_219` at 0x68fb00 (rtti, medium); signature (low): `longlong * vfunc_219(Actor * this, longlong * param_1)`
-    pub slot_219: *const c_void,
+    #[doc(hidden)]
+    pub __slot_219: *const c_void,
     /// `PlayerCharacter::vfunc_220` at 0x76af00 (rtti, high); signature (low): `undefined vfunc_220(void)`
-    pub slot_220: *const c_void,
+    #[doc(hidden)]
+    pub __slot_220: *const c_void,
     /// `Actor::vfunc_221` at 0x690420 (rtti, medium); signature (low): `undefined vfunc_221(Actor * this, longlong param_1, undefined8 param_2, undefined8 param_3, char param_4, longlong param_5, longlong param_6, float param_7, float param_8)`
-    pub slot_221: *const c_void,
+    #[doc(hidden)]
+    pub __slot_221: *const c_void,
     /// `PlayerCharacter::vfunc_222` at 0x749990 (rtti, high); signature (low): `undefined vfunc_222(PlayerCharacter * this, undefined8 param_1, int * param_2, undefined8 param_3)`
-    pub slot_222: *const c_void,
+    #[doc(hidden)]
+    pub __slot_222: *const c_void,
     /// `Actor::vfunc_223` at 0x691590 (rtti, medium); signature (low): `undefined vfunc_223(Actor * this, longlong * param_1, char param_2, undefined8 param_3)`
-    pub slot_223: *const c_void,
+    #[doc(hidden)]
+    pub __slot_223: *const c_void,
     /// `PlayerCharacter::UpdateAlpha` at 0x746dc0 (semantic, high); signature (high): `undefined UpdateAlpha(PlayerCharacter * this)`; `UpdateAlpha`: Actor::UpdateAlpha, then re-applies slot 226 clamped below by fMagicPlayerMinimumInvisibility through slot 225 (high); semantic signature: `void (PlayerCharacter* this)`
-    pub slot_224: *const c_void,
+    #[doc(hidden)]
+    pub __slot_224: *const c_void,
     /// `Actor::SetAlpha` at 0x6d4510 (semantic, high); signature (low): `undefined SetAlpha(Actor * this, undefined4 param_2)`
-    pub slot_225: *const c_void,
+    #[doc(hidden)]
+    pub __slot_225: *const c_void,
     /// `Actor::GetAlphaMultiplier` at 0x6d45a0 (semantic, medium); signature (low): `undefined4 GetAlphaMultiplier(Actor * this)`
-    pub slot_226: *const c_void,
+    #[doc(hidden)]
+    pub __slot_226: *const c_void,
     /// `PlayerCharacter::IsInCombat` at 0x76b0c0 (slot_propagation, high); signature (high): `byte IsInCombat(PlayerCharacter * this)`
-    pub slot_227: *const c_void,
+    #[doc(hidden)]
+    pub __slot_227: *const c_void,
     /// `PlayerCharacter::vfunc_228` at 0x774cf0 (rtti, high); signature (low): `undefined vfunc_228(void)`
-    pub slot_228: *const c_void,
+    #[doc(hidden)]
+    pub __slot_228: *const c_void,
     /// `PlayerCharacter::vfunc_229` at 0x773240 (rtti, high); signature (untiered): `undefined vfunc_229(longlong * param_1)`
-    pub slot_229: *const c_void,
+    #[doc(hidden)]
+    pub __slot_229: *const c_void,
     /// `Character::vfunc_230` at 0x739470 (rtti, medium); signature (low): `undefined4 vfunc_230(Character * this)`
-    pub slot_230: *const c_void,
+    #[doc(hidden)]
+    pub __slot_230: *const c_void,
     /// `Character::vfunc_231` at 0x739750 (rtti, medium); signature (high): `float vfunc_231(Character * this)`
-    pub slot_231: *const c_void,
+    #[doc(hidden)]
+    pub __slot_231: *const c_void,
     /// `Character::vfunc_232` at 0x7397a0 (rtti, medium); signature (high): `int vfunc_232(Character * this)`
-    pub slot_232: *const c_void,
+    #[doc(hidden)]
+    pub __slot_232: *const c_void,
     /// `Actor::vfunc_233` at 0x6bdea0 (rtti, medium); signature (low): `undefined1 vfunc_233(void)`
-    pub slot_233: *const c_void,
+    #[doc(hidden)]
+    pub __slot_233: *const c_void,
     /// `Actor::vfunc_234` at 0x6bde60 (rtti, medium); signature (low): `undefined1 vfunc_234(void)`
-    pub slot_234: *const c_void,
+    #[doc(hidden)]
+    pub __slot_234: *const c_void,
     /// `Actor::vfunc_235` at 0x692650 (rtti, medium); signature (low): `undefined vfunc_235(Actor * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_235: *const c_void,
+    #[doc(hidden)]
+    pub __slot_235: *const c_void,
     /// `Actor::vfunc_236` at 0x692670 (rtti, medium); signature (high): `float vfunc_236(Actor * this)`
-    pub slot_236: *const c_void,
+    #[doc(hidden)]
+    pub __slot_236: *const c_void,
     /// `Actor::vfunc_237` at 0x6926b0 (rtti, medium); signature (high): `float vfunc_237(Actor * this)`
-    pub slot_237: *const c_void,
+    #[doc(hidden)]
+    pub __slot_237: *const c_void,
     /// `Actor::vfunc_238` at 0x6926f0 (rtti, medium); signature (low): `undefined vfunc_238(Actor * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_238: *const c_void,
+    #[doc(hidden)]
+    pub __slot_238: *const c_void,
     /// `PlayerCharacter::vfunc_239` at 0x75ac60 (rtti, high); signature (high): `undefined vfunc_239(PlayerCharacter * this)`
-    pub slot_239: *const c_void,
+    #[doc(hidden)]
+    pub __slot_239: *const c_void,
     /// `PlayerCharacter::vfunc_240` at 0x743e40 (rtti, high); signature (low): `undefined vfunc_240(void)`
-    pub slot_240: *const c_void,
+    #[doc(hidden)]
+    pub __slot_240: *const c_void,
     /// `Actor::vfunc_241` at 0x694850 (rtti, medium); signature (low): `undefined8 vfunc_241(Actor * this, undefined8 param_1, undefined8 param_2, uint * param_3)`
-    pub slot_241: *const c_void,
+    #[doc(hidden)]
+    pub __slot_241: *const c_void,
     /// `Actor::vfunc_242` at 0x6951a0 (rtti, medium); signature (low): `undefined8 vfunc_242(Actor * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_242: *const c_void,
+    #[doc(hidden)]
+    pub __slot_242: *const c_void,
     /// `Actor::vfunc_243` at 0x6959f0 (rtti, medium); signature (low): `undefined8 vfunc_243(Actor * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_243: *const c_void,
+    #[doc(hidden)]
+    pub __slot_243: *const c_void,
     /// `Actor::vfunc_244` at 0x696060 (rtti, medium); signature (low): `undefined8 vfunc_244(Actor * this, undefined8 param_1, undefined8 param_2, uint * param_3)`
-    pub slot_244: *const c_void,
+    #[doc(hidden)]
+    pub __slot_244: *const c_void,
     /// `PlayerCharacter::vfunc_245` at 0x74c520 (rtti, high); signature (high): `byte vfunc_245(PlayerCharacter * this)`
-    pub slot_245: *const c_void,
+    #[doc(hidden)]
+    pub __slot_245: *const c_void,
     /// `PlayerCharacter::vfunc_246` at 0x74c540 (rtti, high); signature (low): `undefined vfunc_246(PlayerCharacter * this, char param_1)`
-    pub slot_246: *const c_void,
+    #[doc(hidden)]
+    pub __slot_246: *const c_void,
     /// `PlayerCharacter::vfunc_247` at 0x7499e0 (rtti, high); signature (low): `undefined vfunc_247(PlayerCharacter * this, uint param_1, float param_2, longlong param_3, undefined4 param_4)`
-    pub slot_247: *const c_void,
+    #[doc(hidden)]
+    pub __slot_247: *const c_void,
     /// `Actor::vfunc_248` at 0x69c190 (rtti, medium); signature (low): `bool vfunc_248(Actor * this, float * param_1, float param_2, char param_3, char param_4)`
-    pub slot_248: *const c_void,
+    #[doc(hidden)]
+    pub __slot_248: *const c_void,
     /// `PlayerCharacter::vfunc_249` at 0x75ba60 (rtti, high); signature (low): `undefined vfunc_249(PlayerCharacter * this, longlong param_1)`
-    pub slot_249: *const c_void,
+    #[doc(hidden)]
+    pub __slot_249: *const c_void,
     /// `PlayerCharacter::vfunc_250` at 0x75bb00 (rtti, high); signature (low): `undefined vfunc_250(PlayerCharacter * this, undefined8 * param_1)`
-    pub slot_250: *const c_void,
+    #[doc(hidden)]
+    pub __slot_250: *const c_void,
     /// `PlayerCharacter::vfunc_251` at 0x75bb70 (rtti, high); signature (low): `undefined vfunc_251(PlayerCharacter * this, longlong param_1)`
-    pub slot_251: *const c_void,
+    #[doc(hidden)]
+    pub __slot_251: *const c_void,
     /// `PlayerCharacter::vfunc_252` at 0x75bc20 (rtti, high); signature (low): `undefined vfunc_252(PlayerCharacter * this, longlong param_1)`
-    pub slot_252: *const c_void,
+    #[doc(hidden)]
+    pub __slot_252: *const c_void,
     /// `PlayerCharacter::vfunc_253` at 0x75bc40 (rtti, high); signature (low): `undefined vfunc_253(PlayerCharacter * this, longlong param_1)`
-    pub slot_253: *const c_void,
+    #[doc(hidden)]
+    pub __slot_253: *const c_void,
     /// `PlayerCharacter::vfunc_254` at 0x75bd50 (rtti, high); signature (low): `undefined vfunc_254(PlayerCharacter * this, longlong param_1)`
-    pub slot_254: *const c_void,
+    #[doc(hidden)]
+    pub __slot_254: *const c_void,
     /// `Actor::vfunc_255` at 0x69f990 (rtti, medium); signature (high): `undefined1 vfunc_255(Actor * this)`
-    pub slot_255: *const c_void,
+    #[doc(hidden)]
+    pub __slot_255: *const c_void,
     /// `Actor::vfunc_256` at 0x69f9c0 (rtti, medium); signature (low): `undefined vfunc_256(Actor * this, byte param_1, undefined8 * param_2)`
-    pub slot_256: *const c_void,
+    #[doc(hidden)]
+    pub __slot_256: *const c_void,
     /// `PlayerCharacter::vfunc_257` at 0x75bf70 (rtti, high); signature (high): `undefined vfunc_257(PlayerCharacter * this)`
-    pub slot_257: *const c_void,
+    #[doc(hidden)]
+    pub __slot_257: *const c_void,
     /// `PlayerCharacter::vfunc_258` at 0x75d410 (rtti, high); signature (high): `undefined vfunc_258(PlayerCharacter * this)`
-    pub slot_258: *const c_void,
+    #[doc(hidden)]
+    pub __slot_258: *const c_void,
     /// `PlayerCharacter::vfunc_259` at 0x75d430 (rtti, high); signature (high): `bool vfunc_259(PlayerCharacter * this)`
-    pub slot_259: *const c_void,
+    #[doc(hidden)]
+    pub __slot_259: *const c_void,
     /// `Actor::vfunc_260` at 0x6cc3d0 (rtti, medium); signature (low): `undefined vfunc_260(Actor * this, longlong param_2, undefined4 param_3)`
-    pub slot_260: *const c_void,
+    #[doc(hidden)]
+    pub __slot_260: *const c_void,
     /// `PlayerCharacter::vfunc_261` at 0x778d80 (rtti, high); signature (low): `undefined vfunc_261(PlayerCharacter * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_261: *const c_void,
+    #[doc(hidden)]
+    pub __slot_261: *const c_void,
     /// `Actor::vfunc_262` at 0x6be2d0 (rtti, medium); signature (low): `undefined1 vfunc_262(void)`
-    pub slot_262: *const c_void,
+    #[doc(hidden)]
+    pub __slot_262: *const c_void,
     /// `Actor::vfunc_263` at 0x6c1180 (rtti, medium); signature (high): `uint vfunc_263(Actor * this)`
-    pub slot_263: *const c_void,
+    #[doc(hidden)]
+    pub __slot_263: *const c_void,
     /// `Actor::vfunc_264` at 0x6c2ce0 (rtti, medium); signature (low): `undefined vfunc_264(Actor * this, char param_1)`
-    pub slot_264: *const c_void,
+    #[doc(hidden)]
+    pub __slot_264: *const c_void,
     /// `PlayerCharacter::EnsureMovementController` at 0x75e410 (semantic, high); signature (low): `undefined EnsureMovementController(PlayerCharacter * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_265: *const c_void,
+    #[doc(hidden)]
+    pub __slot_265: *const c_void,
     /// `Actor::vfunc_266` at 0x6bde70 (rtti, medium); signature (high): `undefined4 vfunc_266(Actor * this)`
-    pub slot_266: *const c_void,
+    #[doc(hidden)]
+    pub __slot_266: *const c_void,
     /// `Actor::vfunc_267` at 0x6c2d00 (rtti, medium); signature (low): `undefined vfunc_267(Actor * this, undefined4 param_1)`
-    pub slot_267: *const c_void,
+    #[doc(hidden)]
+    pub __slot_267: *const c_void,
     /// `Actor::vfunc_268` at 0x6bde80 (rtti, medium); signature (high): `undefined4 vfunc_268(Actor * this)`
-    pub slot_268: *const c_void,
+    #[doc(hidden)]
+    pub __slot_268: *const c_void,
     /// `Actor::vfunc_269` at 0x6c2d10 (rtti, medium); signature (low): `undefined vfunc_269(Actor * this, undefined4 param_1)`
-    pub slot_269: *const c_void,
+    #[doc(hidden)]
+    pub __slot_269: *const c_void,
     /// `PlayerCharacter::vfunc_270` at 0x75e300 (rtti, high); signature (low): `undefined vfunc_270(PlayerCharacter * this, Actor * param_1, undefined8 param_2, ulonglong param_3, char param_4)`
-    pub slot_270: *const c_void,
+    #[doc(hidden)]
+    pub __slot_270: *const c_void,
     /// `PlayerCharacter::vfunc_271` at 0x75c250 (rtti, high); signature (low): `ulonglong vfunc_271(PlayerCharacter * this, longlong * param_1, undefined8 param_2, ulonglong param_3)`
-    pub slot_271: *const c_void,
+    #[doc(hidden)]
+    pub __slot_271: *const c_void,
     /// `PlayerCharacter::vfunc_272` at 0x7494c0 (rtti, high); signature (low): `undefined8 vfunc_272(PlayerCharacter * this, longlong * param_1, undefined1 param_2, int * param_3)`
-    pub slot_272: *const c_void,
+    #[doc(hidden)]
+    pub __slot_272: *const c_void,
     /// `Actor::vfunc_273` at 0x6bd600 (rtti, medium); signature (low): `undefined vfunc_273(void)`
-    pub slot_273: *const c_void,
+    #[doc(hidden)]
+    pub __slot_273: *const c_void,
     /// `PlayerCharacter::vfunc_274` at 0x7580c0 (rtti, high); signature (high): `ulonglong vfunc_274(PlayerCharacter * this)`
-    pub slot_274: *const c_void,
+    #[doc(hidden)]
+    pub __slot_274: *const c_void,
     /// `PlayerCharacter::vfunc_275` at 0x772b20 (rtti, high); signature (low): `undefined vfunc_275(PlayerCharacter * this, undefined4 * param_1)`
-    pub slot_275: *const c_void,
+    #[doc(hidden)]
+    pub __slot_275: *const c_void,
     /// `PlayerCharacter::vfunc_276` at 0x76f6f0 (rtti, high); signature (low): `undefined4 * vfunc_276(PlayerCharacter * this, undefined4 * param_1)`
-    pub slot_276: *const c_void,
+    #[doc(hidden)]
+    pub __slot_276: *const c_void,
     /// `Actor::vfunc_277` at 0x6acb10 (rtti, medium); signature (high): `undefined vfunc_277(Actor * this)`
-    pub slot_277: *const c_void,
+    #[doc(hidden)]
+    pub __slot_277: *const c_void,
     /// `Actor::RefreshNPCKeywordFlag` at 0x6acb90 (semantic, high); signature (high): `undefined RefreshNPCKeywordFlag(Actor * this)`
-    pub slot_278: *const c_void,
+    #[doc(hidden)]
+    pub __slot_278: *const c_void,
     /// `PlayerCharacter::FixUnplacedFirstPersonPoint` at 0x75bff0 (semantic, high); signature (untiered): `void FixUnplacedFirstPersonPoint(PlayerCharacter * this, NiPoint3 * point)`; `FixUnplacedFirstPersonPoint`: turns a point taken from the first-person skeleton into a world point when that skeleton has not been placed yet: in first person, if the first-person root's world translation is exactly zero, adds the player's position; otherwise leaves it (high); semantic signature: `void (PlayerCharacter* this, NiPoint3* point)`
-    pub slot_279: *const c_void,
+    #[doc(hidden)]
+    pub __slot_279: *const c_void,
     /// `PlayerCharacter::vfunc_280` at 0x749a40 (rtti, high); signature (low): `undefined vfunc_280(PlayerCharacter * this, undefined8 param_1, byte * param_2, byte * param_3)`
-    pub slot_280: *const c_void,
+    #[doc(hidden)]
+    pub __slot_280: *const c_void,
     /// `PlayerCharacter::vfunc_281` at 0x761470 (rtti, high); signature (low): `undefined * vfunc_281(void)`
-    pub slot_281: *const c_void,
+    #[doc(hidden)]
+    pub __slot_281: *const c_void,
     /// `PlayerCharacter::vfunc_282` at 0x746c30 (rtti, high); signature (low): `undefined vfunc_282(PlayerCharacter * this, undefined8 param_1, undefined4 * param_2, undefined4 * param_3)`
-    pub slot_282: *const c_void,
+    #[doc(hidden)]
+    pub __slot_282: *const c_void,
     /// `PlayerCharacter::vfunc_283` at 0x774d00 (rtti, high); signature (low): `undefined vfunc_283(void)`
-    pub slot_283: *const c_void,
+    #[doc(hidden)]
+    pub __slot_283: *const c_void,
     /// `PlayerCharacter::vfunc_284` at 0x774d10 (rtti, high); signature (low): `undefined vfunc_284(void)`
-    pub slot_284: *const c_void,
+    #[doc(hidden)]
+    pub __slot_284: *const c_void,
     /// `PlayerCharacter::vfunc_285` at 0x761660 (rtti, high); signature (low): `undefined8 vfunc_285(PlayerCharacter * this, float * param_1, float param_2, float * param_3)`
-    pub slot_285: *const c_void,
+    #[doc(hidden)]
+    pub __slot_285: *const c_void,
     /// `Actor::vfunc_286` at 0x6b16b0 (rtti, medium); signature (low): `bool vfunc_286(Actor * this, undefined4 * param_1)`
-    pub slot_286: *const c_void,
+    #[doc(hidden)]
+    pub __slot_286: *const c_void,
     /// `PlayerCharacter::SyncRootTransforms` at 0x760b50 (semantic, high); signature (low): `undefined SyncRootTransforms(PlayerCharacter * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`; `SyncRootTransforms`: writes both roots' local transforms from the reference: translation = position (+0x54..+0x5c), rotation = z rotation by the heading; the third-person root also gets the char controller's pitch (+0x24c) and roll (+0x250) when non-zero (the mount's controller when mounted) (high); semantic signature: `void (PlayerCharacter* this)`
-    pub slot_287: *const c_void,
+    #[doc(hidden)]
+    pub __slot_287: *const c_void,
     /// `Character::vfunc_288` at 0x73a9f0 (rtti, medium); signature (high): `undefined vfunc_288(Character * this)`
-    pub slot_288: *const c_void,
+    #[doc(hidden)]
+    pub __slot_288: *const c_void,
     /// `PlayerCharacter::vfunc_289` at 0x75d450 (rtti, high); signature (low): `undefined vfunc_289(PlayerCharacter * this, longlong * param_1, ulonglong param_2, float * param_3)`
-    pub slot_289: *const c_void,
+    #[doc(hidden)]
+    pub __slot_289: *const c_void,
     /// `Actor::UpdateHeadTracking` at 0x6b3f20 (runtime, high); signature (low): `undefined UpdateHeadTracking(Actor * this, float param_1, undefined8 param_2, Actor * param_3)`
-    pub slot_290: *const c_void,
+    #[doc(hidden)]
+    pub __slot_290: *const c_void,
     /// `Actor::vfunc_291` at 0x6b4780 (rtti, medium); signature (low): `undefined vfunc_291(Actor * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_291: *const c_void,
+    #[doc(hidden)]
+    pub __slot_291: *const c_void,
     /// `Actor::vfunc_292` at 0x6b5160 (rtti, medium); signature (low): `undefined vfunc_292(Actor * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_292: *const c_void,
+    #[doc(hidden)]
+    pub __slot_292: *const c_void,
     /// `Actor::vfunc_293` at 0x6b5200 (rtti, medium); signature (high): `undefined vfunc_293(Actor * this)`
-    pub slot_293: *const c_void,
+    #[doc(hidden)]
+    pub __slot_293: *const c_void,
     /// `PlayerCharacter::vfunc_294` at 0x7731b0 (rtti, high); signature (low): `undefined1 vfunc_294(void)`
-    pub slot_294: *const c_void,
+    #[doc(hidden)]
+    pub __slot_294: *const c_void,
     /// `PlayerCharacter::vfunc_295` at 0x75c0a0 (rtti, high); signature (low): `undefined vfunc_295(PlayerCharacter * this, int param_2, undefined8 param_3)`
-    pub slot_295: *const c_void,
+    #[doc(hidden)]
+    pub __slot_295: *const c_void,
     /// `Character::vfunc_296` at 0x73a560 (rtti, medium); signature (low): `undefined vfunc_296(Character * this, longlong * param_1, undefined8 param_2, undefined4 * param_3)`
-    pub slot_296: *const c_void,
+    #[doc(hidden)]
+    pub __slot_296: *const c_void,
     /// `PlayerCharacter::vfunc_297` at 0x773190 (rtti, high); signature (high): `undefined vfunc_297(PlayerCharacter * this)`
-    pub slot_297: *const c_void,
+    #[doc(hidden)]
+    pub __slot_297: *const c_void,
     /// `PlayerCharacter::vfunc_298` at 0x74e5c0 (rtti, high); signature (low): `undefined vfunc_298(PlayerCharacter * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_298: *const c_void,
+    #[doc(hidden)]
+    pub __slot_298: *const c_void,
     /// `PlayerCharacter::vfunc_299` at 0x759270 (rtti, high); signature (low): `ulonglong vfunc_299(PlayerCharacter * this, ulonglong param_1)`
-    pub slot_299: *const c_void,
+    #[doc(hidden)]
+    pub __slot_299: *const c_void,
     /// `PlayerCharacter::vfunc_300` at 0x759310 (rtti, high); signature (low): `ulonglong vfunc_300(PlayerCharacter * this, ulonglong param_1)`
-    pub slot_300: *const c_void,
+    #[doc(hidden)]
+    pub __slot_300: *const c_void,
     /// `PlayerCharacter::vfunc_301` at 0x759aa0 (rtti, high); signature (low): `undefined vfunc_301(PlayerCharacter * this, ulonglong param_1)`
-    pub slot_301: *const c_void,
+    #[doc(hidden)]
+    pub __slot_301: *const c_void,
     /// `PlayerCharacter::vfunc_302` at 0x761430 (rtti, high); signature (low): `undefined1 vfunc_302(void)`
-    pub slot_302: *const c_void,
+    #[doc(hidden)]
+    pub __slot_302: *const c_void,
 }
 impl PlayerCharacter_vtable {
     pub const ID: u64 = 208040;
@@ -6531,61 +7605,94 @@ impl PlayerCharacter_vtable {
     pub fn GetViewBipedHolder(&self) -> Option<PlayerCharacter_vtable_GetViewBipedHolder> {
         unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_GetViewBipedHolder>>(self.slot_128) }
     }
-    pub const SLOT_GetCurrent3DNoFallback: usize = 141;
+    /// The slot's index on the running game; 141 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetCurrent3DNoFallback() -> usize { slot_at!("PlayerCharacter", 0x0, 141) }
     /// Slot 141 as `PlayerCharacter_vtable_GetCurrent3DNoFallback`, `None` when the slot is null.
     #[must_use]
     pub fn GetCurrent3DNoFallback(&self) -> Option<PlayerCharacter_vtable_GetCurrent3DNoFallback> {
-        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_GetCurrent3DNoFallback>>(self.slot_141) }
+        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_GetCurrent3DNoFallback>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("PlayerCharacter", 0x0, 141))) }
     }
-    pub const SLOT_SetParentCell: usize = 152;
+    /// The slot's index on the running game; 152 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_SetParentCell() -> usize { slot_at!("PlayerCharacter", 0x0, 152) }
     /// Slot 152 as `PlayerCharacter_vtable_SetParentCell`, `None` when the slot is null.
     #[must_use]
     pub fn SetParentCell(&self) -> Option<PlayerCharacter_vtable_SetParentCell> {
-        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_SetParentCell>>(self.slot_152) }
+        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_SetParentCell>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("PlayerCharacter", 0x0, 152))) }
     }
-    pub const SLOT_CheckWaterContact: usize = 156;
-    pub const SLOT_GetProjectileLaunchAngles: usize = 160;
+    /// The slot's index on the running game; 156 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_CheckWaterContact() -> usize { slot_at!("PlayerCharacter", 0x0, 156) }
+    /// The slot's index on the running game; 160 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetProjectileLaunchAngles() -> usize { slot_at!("PlayerCharacter", 0x0, 160) }
     /// Slot 160 as `PlayerCharacter_vtable_GetProjectileLaunchAngles`, `None` when the slot is null.
     #[must_use]
     pub fn GetProjectileLaunchAngles(&self) -> Option<PlayerCharacter_vtable_GetProjectileLaunchAngles> {
-        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_GetProjectileLaunchAngles>>(self.slot_160) }
+        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_GetProjectileLaunchAngles>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("PlayerCharacter", 0x0, 160))) }
     }
-    pub const SLOT_GetHeading: usize = 164;
-    pub const SLOT_Resurrect: usize = 171;
+    /// The slot's index on the running game; 164 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_GetHeading() -> usize { slot_at!("PlayerCharacter", 0x0, 164) }
+    /// The slot's index on the running game; 171 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Resurrect() -> usize { slot_at!("PlayerCharacter", 0x0, 171) }
     /// Slot 171 as `PlayerCharacter_vtable_Resurrect`, `None` when the slot is null.
     #[must_use]
     pub fn Resurrect(&self) -> Option<PlayerCharacter_vtable_Resurrect> {
-        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_Resurrect>>(self.slot_171) }
+        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_Resurrect>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("PlayerCharacter", 0x0, 171))) }
     }
-    pub const SLOT_Update: usize = 173;
+    /// The slot's index on the running game; 173 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Update() -> usize { slot_at!("PlayerCharacter", 0x0, 173) }
     /// Slot 173 as `PlayerCharacter_vtable_Update`, `None` when the slot is null.
     #[must_use]
     pub fn Update(&self) -> Option<PlayerCharacter_vtable_Update> {
-        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_Update>>(self.slot_173) }
+        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_Update>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("PlayerCharacter", 0x0, 173))) }
     }
-    pub const SLOT_StartVampireFeed: usize = 192;
+    /// The slot's index on the running game; 192 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_StartVampireFeed() -> usize { slot_at!("PlayerCharacter", 0x0, 192) }
     /// Slot 192 as `PlayerCharacter_vtable_StartVampireFeed`, `None` when the slot is null.
     #[must_use]
     pub fn StartVampireFeed(&self) -> Option<PlayerCharacter_vtable_StartVampireFeed> {
-        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_StartVampireFeed>>(self.slot_192) }
+        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_StartVampireFeed>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("PlayerCharacter", 0x0, 192))) }
     }
-    pub const SLOT_UpdateAlpha: usize = 224;
+    /// The slot's index on the running game; 224 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_UpdateAlpha() -> usize { slot_at!("PlayerCharacter", 0x0, 224) }
     /// Slot 224 as `PlayerCharacter_vtable_UpdateAlpha`, `None` when the slot is null.
     #[must_use]
     pub fn UpdateAlpha(&self) -> Option<PlayerCharacter_vtable_UpdateAlpha> {
-        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_UpdateAlpha>>(self.slot_224) }
+        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_UpdateAlpha>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("PlayerCharacter", 0x0, 224))) }
     }
-    pub const SLOT_FixUnplacedFirstPersonPoint: usize = 279;
+    /// The slot's index on the running game; 279 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_FixUnplacedFirstPersonPoint() -> usize { slot_at!("PlayerCharacter", 0x0, 279) }
     /// Slot 279 as `PlayerCharacter_vtable_FixUnplacedFirstPersonPoint`, `None` when the slot is null.
     #[must_use]
     pub fn FixUnplacedFirstPersonPoint(&self) -> Option<PlayerCharacter_vtable_FixUnplacedFirstPersonPoint> {
-        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_FixUnplacedFirstPersonPoint>>(self.slot_279) }
+        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_FixUnplacedFirstPersonPoint>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("PlayerCharacter", 0x0, 279))) }
     }
-    pub const SLOT_SyncRootTransforms: usize = 287;
+    /// The slot's index on the running game; 287 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_SyncRootTransforms() -> usize { slot_at!("PlayerCharacter", 0x0, 287) }
     /// Slot 287 as `PlayerCharacter_vtable_SyncRootTransforms`, `None` when the slot is null.
     #[must_use]
     pub fn SyncRootTransforms(&self) -> Option<PlayerCharacter_vtable_SyncRootTransforms> {
-        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_SyncRootTransforms>>(self.slot_287) }
+        unsafe { core::mem::transmute::<*const c_void, Option<PlayerCharacter_vtable_SyncRootTransforms>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("PlayerCharacter", 0x0, 287))) }
     }
 }
 /// `PlayerCharacter::FinishLoad`, slot 17: post-load fix-up of the player: scale from the record (savedFlags bit 4), grab reference, flying mount, health heartbeat, camera and first-person state (high).
@@ -7001,7 +8108,8 @@ pub struct PlayerInputHandler_vtable {
     /// `PlayerInputHandler::Destroy` at 0x55d4b0 (semantic, high); signature (low): `PlayerInputHandler * Destroy(PlayerInputHandler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`; `Destroy`: destructor (high); semantic signature: `PlayerInputHandler* (PlayerInputHandler* this, u32 flags)`
     pub slot_0: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `PlayerInputHandler::ProcessMotionGesture` at 0x55d5d0 (semantic, high); signature (low): `undefined ProcessMotionGesture(void)`; `ProcessMotionGesture`: base: does nothing (high); semantic signature: `void (PlayerInputHandler* this, InputEvent* event, PlayerControlsData* data)`
     #[doc(hidden)]
     pub __slot_2: *const c_void,
@@ -7587,133 +8695,197 @@ pub struct Projectile_vtable {
     /// `TESObjectREFR::vfunc_129` at 0x2ef680 (rtti, medium); signature (low): `undefined vfunc_129(void)`
     pub slot_129: *const c_void,
     /// `TESObjectREFR::vfunc_130` at 0x2ef9d0 (rtti, medium); signature (low): `undefined vfunc_130(void)`
-    pub slot_130: *const c_void,
+    #[doc(hidden)]
+    pub __slot_130: *const c_void,
     /// `TESObjectREFR::vfunc_131` at 0x2fbdc0 (rtti, medium); signature (low): `undefined vfunc_131(void)`
-    pub slot_131: *const c_void,
+    #[doc(hidden)]
+    pub __slot_131: *const c_void,
     /// `TESObjectREFR::vfunc_132` at 0x2f0c00 (rtti, medium); signature (low): `undefined vfunc_132(TESObjectREFR * this, undefined8 param_1)`
-    pub slot_132: *const c_void,
+    #[doc(hidden)]
+    pub __slot_132: *const c_void,
     /// `Projectile::vfunc_133` at 0x7fa350 (rtti, medium); signature (low): `undefined vfunc_133(void)`
-    pub slot_133: *const c_void,
+    #[doc(hidden)]
+    pub __slot_133: *const c_void,
     /// `Projectile::vfunc_134` at 0x7fe5d0 (rtti, medium); signature (low): `undefined vfunc_134(Projectile * this, float * param_1)`
-    pub slot_134: *const c_void,
+    #[doc(hidden)]
+    pub __slot_134: *const c_void,
     /// `TESObjectREFR::vfunc_135` at 0x2fbd80 (rtti, medium); signature (low): `undefined vfunc_135(void)`
-    pub slot_135: *const c_void,
+    #[doc(hidden)]
+    pub __slot_135: *const c_void,
     /// `TESObjectREFR::vfunc_136` at 0x2fbdb0 (rtti, medium); signature (low): `undefined vfunc_136(void)`
-    pub slot_136: *const c_void,
+    #[doc(hidden)]
+    pub __slot_136: *const c_void,
     /// `TESObjectREFR::Disable` at 0x2f2d70 (semantic, high); signature (low): `undefined Disable(TESObjectREFR * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_137: *const c_void,
+    #[doc(hidden)]
+    pub __slot_137: *const c_void,
     /// `TESObjectREFR::vfunc_138` at 0x2f3330 (rtti, medium); signature (low): `undefined vfunc_138(TESObjectREFR * this, longlong * param_1, undefined8 param_2, longlong * param_3)`
-    pub slot_138: *const c_void,
+    #[doc(hidden)]
+    pub __slot_138: *const c_void,
     /// `Projectile::vfunc_139` at 0x7fe7b0 (rtti, medium); signature (low): `longlong vfunc_139(Projectile * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_139: *const c_void,
+    #[doc(hidden)]
+    pub __slot_139: *const c_void,
     /// `TESObjectREFR::vfunc_140` at 0x2fbda0 (rtti, medium); signature (low): `undefined vfunc_140(void)`
-    pub slot_140: *const c_void,
+    #[doc(hidden)]
+    pub __slot_140: *const c_void,
     /// `TESObjectREFR::vfunc_141` at 0x2f9f60 (rtti, medium); signature (high): `undefined vfunc_141(TESObjectREFR * this)`
-    pub slot_141: *const c_void,
+    #[doc(hidden)]
+    pub __slot_141: *const c_void,
     /// `TESObjectREFR::vfunc_142` at 0x2fa320 (rtti, medium); signature (low): `undefined8 vfunc_142(void)`
-    pub slot_142: *const c_void,
+    #[doc(hidden)]
+    pub __slot_142: *const c_void,
     /// `Projectile::vfunc_143` at 0x7fafb0 (rtti, medium); signature (high): `Projectile * vfunc_143(Projectile * this)`
-    pub slot_143: *const c_void,
+    #[doc(hidden)]
+    pub __slot_143: *const c_void,
     /// `Projectile::vfunc_144` at 0x7fafc0 (rtti, medium); signature (low): `undefined1 vfunc_144(void)`
-    pub slot_144: *const c_void,
+    #[doc(hidden)]
+    pub __slot_144: *const c_void,
     /// `TESObjectREFR::vfunc_145` at 0x2f9f10 (rtti, medium); signature (low): `undefined vfunc_145(void)`
-    pub slot_145: *const c_void,
+    #[doc(hidden)]
+    pub __slot_145: *const c_void,
     /// `TESObjectREFR::vfunc_146` at 0x2fbf30 (rtti, medium); signature (low): `undefined vfunc_146(void)`
-    pub slot_146: *const c_void,
+    #[doc(hidden)]
+    pub __slot_146: *const c_void,
     /// `TESObjectREFR::vfunc_147` at 0x2fbf20 (rtti, medium); signature (low): `undefined1 vfunc_147(void)`
-    pub slot_147: *const c_void,
+    #[doc(hidden)]
+    pub __slot_147: *const c_void,
     /// `TESObjectREFR::vfunc_148` at 0x2fbd90 (rtti, medium); signature (low): `undefined vfunc_148(void)`
-    pub slot_148: *const c_void,
+    #[doc(hidden)]
+    pub __slot_148: *const c_void,
     /// `TESObjectREFR::vfunc_149` at 0x2fbf40 (rtti, medium); signature (low): `undefined vfunc_149(void)`
-    pub slot_149: *const c_void,
+    #[doc(hidden)]
+    pub __slot_149: *const c_void,
     /// `TESObjectREFR::vfunc_150` at 0x2f39f0 (rtti, medium); signature (low): `undefined vfunc_150(TESObjectREFR * this, TESObjectREFR * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_150: *const c_void,
+    #[doc(hidden)]
+    pub __slot_150: *const c_void,
     /// `TESObjectREFR::vfunc_151` at 0x2f3e40 (rtti, medium); signature (high): `undefined vfunc_151(TESObjectREFR * this)`
-    pub slot_151: *const c_void,
+    #[doc(hidden)]
+    pub __slot_151: *const c_void,
     /// `TESObjectREFR::vfunc_152` at 0x2f3e70 (rtti, medium); signature (low): `undefined vfunc_152(TESObjectREFR * this, longlong param_1)`
-    pub slot_152: *const c_void,
+    #[doc(hidden)]
+    pub __slot_152: *const c_void,
     /// `TESObjectREFR::IsDead` at 0x2f4060 (slot_propagation, high); signature (high): `uint IsDead(TESObjectREFR * this)`
-    pub slot_153: *const c_void,
+    #[doc(hidden)]
+    pub __slot_153: *const c_void,
     /// `TESObjectREFR::vfunc_154` at 0x2f5520 (rtti, medium); signature (low): `longlong vfunc_154(TESObjectREFR * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_154: *const c_void,
+    #[doc(hidden)]
+    pub __slot_154: *const c_void,
     /// `TESObjectREFR::vfunc_155` at 0x2f56b0 (rtti, medium); signature (high): `longlong vfunc_155(TESObjectREFR * this)`
-    pub slot_155: *const c_void,
+    #[doc(hidden)]
+    pub __slot_155: *const c_void,
     /// `TESObjectREFR::vfunc_156` at 0x2f58a0 (rtti, medium); signature (low): `ulonglong vfunc_156(undefined8 param_1, longlong param_2, float param_3, undefined4 param_4)`
-    pub slot_156: *const c_void,
+    #[doc(hidden)]
+    pub __slot_156: *const c_void,
     /// `TESObjectREFR::vfunc_157` at 0x2f5920 (rtti, medium); signature (low): `undefined1 vfunc_157(void)`
-    pub slot_157: *const c_void,
+    #[doc(hidden)]
+    pub __slot_157: *const c_void,
     /// `TESObjectREFR::vfunc_158` at 0x2f9f70 (rtti, medium); signature (low): `undefined8 vfunc_158(void)`
-    pub slot_158: *const c_void,
+    #[doc(hidden)]
+    pub __slot_158: *const c_void,
     /// `TESObjectREFR::vfunc_159` at 0x2f6280 (rtti, medium); signature (high): `longlong vfunc_159(TESObjectREFR * this)`
-    pub slot_159: *const c_void,
+    #[doc(hidden)]
+    pub __slot_159: *const c_void,
     /// `TESObjectREFR::vfunc_160` at 0x2f62e0 (rtti, medium); signature (low): `undefined vfunc_160(TESObjectREFR * this, longlong param_1, float * param_2, uint * param_3)`
-    pub slot_160: *const c_void,
+    #[doc(hidden)]
+    pub __slot_160: *const c_void,
     /// `TESObjectREFR::vfunc_161` at 0x2f6410 (rtti, medium); signature (low): `undefined vfunc_161(void)`
-    pub slot_161: *const c_void,
+    #[doc(hidden)]
+    pub __slot_161: *const c_void,
     /// `Projectile::vfunc_162` at 0x7f92a0 (rtti, medium); signature (low): `undefined1 vfunc_162(void)`
-    pub slot_162: *const c_void,
+    #[doc(hidden)]
+    pub __slot_162: *const c_void,
     /// `Projectile::vfunc_163` at 0x7f92b0 (rtti, medium); signature (low): `undefined1 vfunc_163(void)`
-    pub slot_163: *const c_void,
+    #[doc(hidden)]
+    pub __slot_163: *const c_void,
     /// `Projectile::vfunc_164` at 0x7f92c0 (rtti, medium); signature (low): `undefined1 vfunc_164(void)`
-    pub slot_164: *const c_void,
+    #[doc(hidden)]
+    pub __slot_164: *const c_void,
     /// `Projectile::vfunc_165` at 0x7f92d0 (rtti, medium); signature (low): `undefined1 vfunc_165(void)`
-    pub slot_165: *const c_void,
+    #[doc(hidden)]
+    pub __slot_165: *const c_void,
     /// `Projectile::vfunc_166` at 0x7f92e0 (rtti, medium); signature (low): `undefined1 vfunc_166(void)`
-    pub slot_166: *const c_void,
+    #[doc(hidden)]
+    pub __slot_166: *const c_void,
     /// `Projectile::vfunc_167` at 0x7f92f0 (rtti, medium); signature (low): `undefined1 vfunc_167(void)`
-    pub slot_167: *const c_void,
+    #[doc(hidden)]
+    pub __slot_167: *const c_void,
     /// `Projectile::vfunc_168` at 0x7f9e30 (rtti, medium); signature (low): `undefined vfunc_168(void)`
-    pub slot_168: *const c_void,
+    #[doc(hidden)]
+    pub __slot_168: *const c_void,
     /// `Projectile::vfunc_169` at 0x7fa480 (rtti, medium); signature (low): `undefined vfunc_169(void)`
-    pub slot_169: *const c_void,
+    #[doc(hidden)]
+    pub __slot_169: *const c_void,
     /// `Projectile::vfunc_170` at 0x7fa510 (rtti, medium); signature (low): `undefined vfunc_170(Projectile * this, longlong param_1)`
-    pub slot_170: *const c_void,
+    #[doc(hidden)]
+    pub __slot_170: *const c_void,
     /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_171: *const c_void,
+    #[doc(hidden)]
+    pub __slot_171: *const c_void,
     /// `Projectile::vfunc_172` at 0x7fa910 (rtti, medium); signature (low): `undefined8 vfunc_172(Projectile * this, undefined8 param_1, Actor_vtbl * param_2, Actor_vtbl * param_3)`
-    pub slot_172: *const c_void,
+    #[doc(hidden)]
+    pub __slot_172: *const c_void,
     /// `Projectile::vfunc_173` at 0x7faf50 (rtti, medium); signature (high): `undefined vfunc_173(Projectile * this)`
-    pub slot_173: *const c_void,
+    #[doc(hidden)]
+    pub __slot_173: *const c_void,
     /// `Projectile::vfunc_174` at 0x7fafd0 (rtti, medium); signature (low): `undefined1 vfunc_174(void)`
-    pub slot_174: *const c_void,
+    #[doc(hidden)]
+    pub __slot_174: *const c_void,
     /// `Projectile::vfunc_175` at 0x7fc000 (rtti, medium); signature (low): `undefined4 vfunc_175(Projectile * this)`
-    pub slot_175: *const c_void,
+    #[doc(hidden)]
+    pub __slot_175: *const c_void,
     /// `Projectile::vfunc_176` at 0x7fc030 (rtti, medium); signature (low): `undefined4 vfunc_176(void)`
-    pub slot_176: *const c_void,
+    #[doc(hidden)]
+    pub __slot_176: *const c_void,
     /// `Projectile::vfunc_177` at 0x7fc130 (rtti, medium); signature (low): `undefined1 vfunc_177(void)`
-    pub slot_177: *const c_void,
+    #[doc(hidden)]
+    pub __slot_177: *const c_void,
     /// `Projectile::vfunc_178` at 0x7fc330 (rtti, medium); signature (low): `undefined vfunc_178(void)`
-    pub slot_178: *const c_void,
+    #[doc(hidden)]
+    pub __slot_178: *const c_void,
     /// `Projectile::vfunc_179` at 0x7fc340 (rtti, medium); signature (low): `undefined8 vfunc_179(Projectile * this, undefined8 param_1, char param_2)`
-    pub slot_179: *const c_void,
+    #[doc(hidden)]
+    pub __slot_179: *const c_void,
     /// `Projectile::vfunc_180` at 0x7fc440 (rtti, medium); signature (high): `bool vfunc_180(Projectile * this)`
-    pub slot_180: *const c_void,
+    #[doc(hidden)]
+    pub __slot_180: *const c_void,
     /// `Projectile::vfunc_181` at 0x7fc640 (rtti, medium); signature (low): `undefined4 vfunc_181(Projectile * this)`
-    pub slot_181: *const c_void,
+    #[doc(hidden)]
+    pub __slot_181: *const c_void,
     /// `Projectile::vfunc_182` at 0x7fcf80 (rtti, medium); signature (low): `undefined vfunc_182(Projectile * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_182: *const c_void,
+    #[doc(hidden)]
+    pub __slot_182: *const c_void,
     /// `Projectile::vfunc_183` at 0x7fd020 (rtti, medium); signature (low): `undefined1 * vfunc_183(Projectile * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_183: *const c_void,
+    #[doc(hidden)]
+    pub __slot_183: *const c_void,
     /// `Projectile::vfunc_184` at 0x7fe560 (rtti, medium); signature (low): `undefined1 vfunc_184(void)`
-    pub slot_184: *const c_void,
+    #[doc(hidden)]
+    pub __slot_184: *const c_void,
     /// `Projectile::vfunc_185` at 0x7fe570 (rtti, medium); signature (low): `undefined1 vfunc_185(void)`
-    pub slot_185: *const c_void,
+    #[doc(hidden)]
+    pub __slot_185: *const c_void,
     /// `Projectile::vfunc_186` at 0x7fe580 (rtti, medium); signature (low): `undefined1 vfunc_186(void)`
-    pub slot_186: *const c_void,
+    #[doc(hidden)]
+    pub __slot_186: *const c_void,
     /// `Projectile::vfunc_187` at 0x7ff590 (rtti, medium); signature (high): `ulonglong vfunc_187(Projectile * this)`
-    pub slot_187: *const c_void,
+    #[doc(hidden)]
+    pub __slot_187: *const c_void,
     /// `Projectile::vfunc_188` at 0x7ff6a0 (rtti, medium); signature (low): `bhkSphereShape * vfunc_188(Projectile * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_188: *const c_void,
+    #[doc(hidden)]
+    pub __slot_188: *const c_void,
     /// `Projectile::vfunc_189` at 0x800410 (rtti, medium); signature (low): `TESObjectREFR * vfunc_189(Projectile * this, TESObjectREFR * param_1, float * param_2, undefined4 * param_3, longlong * param_4, uint param_5, uint param_6)`
-    pub slot_189: *const c_void,
+    #[doc(hidden)]
+    pub __slot_189: *const c_void,
     /// `Projectile::vfunc_190` at 0x8009c0 (rtti, medium); signature (low): `undefined8 vfunc_190(Projectile * this, longlong param_1)`
-    pub slot_190: *const c_void,
+    #[doc(hidden)]
+    pub __slot_190: *const c_void,
     /// `Projectile::vfunc_191` at 0x801500 (rtti, medium); signature (low): `undefined vfunc_191(void)`
-    pub slot_191: *const c_void,
+    #[doc(hidden)]
+    pub __slot_191: *const c_void,
     /// `Projectile::vfunc_192` at 0x7dfd80 (rtti, medium); signature (low): `undefined vfunc_192(void)`
-    pub slot_192: *const c_void,
+    #[doc(hidden)]
+    pub __slot_192: *const c_void,
     /// `Projectile::vfunc_193` at 0x803a00 (rtti, medium); signature (low): `undefined1 vfunc_193(void)`
-    pub slot_193: *const c_void,
+    #[doc(hidden)]
+    pub __slot_193: *const c_void,
 }
 impl Projectile_vtable {
     pub const ID: u64 = 210006;
@@ -8605,7 +9777,8 @@ pub struct QuickSaveLoadHandler_vtable {
     /// `QuickSaveLoadHandler::vdtor` at 0x960c50 (layout_inference, medium); signature (low): `QuickSaveLoadHandler * vdtor(QuickSaveLoadHandler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
     pub slot_0: *const c_void,
     /// `QuickSaveLoadHandler::CanProcess` at 0x9622f0 (semantic, high); signature (low): `undefined8 CanProcess(QuickSaveLoadHandler * this, longlong * param_1)`; `CanProcess`: Quicksave/Quickload/NewSave (high); semantic signature: `bool (QuickSaveLoadHandler* this, InputEvent* event)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `MenuEventHandler::Unk2` at 0x5825e0 (semantic, low); signature (low): `undefined1 Unk2(void)`
     #[doc(hidden)]
     pub __slot_2: *const c_void,
@@ -8627,11 +9800,14 @@ pub struct QuickSaveLoadHandler_vtable {
 }
 impl QuickSaveLoadHandler_vtable {
     pub const ID: u64 = 215789;
-    pub const SLOT_CanProcess: usize = 1;
+    /// The slot's index on the running game; 1 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_CanProcess() -> usize { slot_at!("QuickSaveLoadHandler", 0x0, 1) }
     /// Slot 1 as `QuickSaveLoadHandler_vtable_CanProcess`, `None` when the slot is null.
     #[must_use]
     pub fn CanProcess(&self) -> Option<QuickSaveLoadHandler_vtable_CanProcess> {
-        unsafe { core::mem::transmute::<*const c_void, Option<QuickSaveLoadHandler_vtable_CanProcess>>(self.slot_1) }
+        unsafe { core::mem::transmute::<*const c_void, Option<QuickSaveLoadHandler_vtable_CanProcess>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("QuickSaveLoadHandler", 0x0, 1))) }
     }
     /// The slot's index on the running game; 7 on 1.7.104.
     #[inline]
@@ -8778,31 +9954,43 @@ impl REFREventCallbacks__IEventCallbackFactory_vtable {
 #[repr(C)]
 pub struct RaceSexCamera_vtable {
     /// `RaceSexCamera::Destroy` at 0x972ee0 (semantic, high); signature (low): `RaceSexCamera * Destroy(RaceSexCamera * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`; `Destroy` (high); semantic signature: `RaceSexCamera* (RaceSexCamera* this, u32 flags)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `RaceSexCamera::SetCameraRoot` at 0x9677d0 (runtime, high); signature (low): `undefined SetCameraRoot(RaceSexCamera * this, longlong * param_1)`; `SetCameraRoot`: stores the root, records its pose, offsets local y by a constant (high); semantic signature: `void (RaceSexCamera* this, NiNode* root)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `RaceSexCamera::Update` at 0x9678c0 (semantic, high); signature (high): `undefined Update(RaceSexCamera * this)`; `Update`: unless byte 0x20bb8d4: root local translation/rotation = eased interpolation 0x20bb890 (StartPlayerZoomInterpolation 0x971760, face/body targets 0x971640); then NiAVObject::UpdateNode(root, zero) (high); semantic signature: `void (RaceSexCamera* this)`
-    pub slot_2: *const c_void,
+    #[doc(hidden)]
+    pub __slot_2: *const c_void,
 }
 impl RaceSexCamera_vtable {
     pub const ID: u64 = 215883;
-    pub const SLOT_Destroy: usize = 0;
+    /// The slot's index on the running game; 0 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Destroy() -> usize { slot_at!("RaceSexCamera", 0x0, 0) }
     /// Slot 0 as `RaceSexCamera_vtable_Destroy`, `None` when the slot is null.
     #[must_use]
     pub fn Destroy(&self) -> Option<RaceSexCamera_vtable_Destroy> {
-        unsafe { core::mem::transmute::<*const c_void, Option<RaceSexCamera_vtable_Destroy>>(self.slot_0) }
+        unsafe { core::mem::transmute::<*const c_void, Option<RaceSexCamera_vtable_Destroy>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("RaceSexCamera", 0x0, 0))) }
     }
-    pub const SLOT_SetCameraRoot: usize = 1;
+    /// The slot's index on the running game; 1 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_SetCameraRoot() -> usize { slot_at!("RaceSexCamera", 0x0, 1) }
     /// Slot 1 as `RaceSexCamera_vtable_SetCameraRoot`, `None` when the slot is null.
     #[must_use]
     pub fn SetCameraRoot(&self) -> Option<RaceSexCamera_vtable_SetCameraRoot> {
-        unsafe { core::mem::transmute::<*const c_void, Option<RaceSexCamera_vtable_SetCameraRoot>>(self.slot_1) }
+        unsafe { core::mem::transmute::<*const c_void, Option<RaceSexCamera_vtable_SetCameraRoot>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("RaceSexCamera", 0x0, 1))) }
     }
-    pub const SLOT_Update: usize = 2;
+    /// The slot's index on the running game; 2 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_Update() -> usize { slot_at!("RaceSexCamera", 0x0, 2) }
     /// Slot 2 as `RaceSexCamera_vtable_Update`, `None` when the slot is null.
     #[must_use]
     pub fn Update(&self) -> Option<RaceSexCamera_vtable_Update> {
-        unsafe { core::mem::transmute::<*const c_void, Option<RaceSexCamera_vtable_Update>>(self.slot_2) }
+        unsafe { core::mem::transmute::<*const c_void, Option<RaceSexCamera_vtable_Update>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("RaceSexCamera", 0x0, 2))) }
     }
 }
 /// `RaceSexCamera::Destroy`, slot 0 (high).
@@ -8832,7 +10020,8 @@ pub struct RaceSexMenu_vtable {
     /// `IMenu::PreDisplay` at 0x116eee0 (semantic, high); signature (low): `undefined PreDisplay(void)`; `ProcessButton`: see functions (high); semantic signature: `bool (MenuEventHandler*, ButtonEvent*)`
     pub slot_7: *const c_void,
     /// `IMenu::RefreshPlatform` at 0x116eef0 (semantic, high); signature (low): `undefined RefreshPlatform(IMenu * this, undefined8 param_1, longlong param_2, undefined * param_3)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
 }
 impl RaceSexMenu_vtable {
     pub const ID: u64 = 215885;
@@ -8874,9 +10063,11 @@ pub type RaceSexMenu_vtable_ProcessButton = unsafe extern "C" fn(a0: *mut crate:
 #[repr(C)]
 pub struct RaceSexMenu_vtable_30 {
     /// `RaceSexMenu::MenuEventHandler_vdtor` at 0x972e08 (slot_propagation, medium); signature (high): `undefined MenuEventHandler_vdtor(RaceSexMenu * this)`
-    pub slot_0: *const c_void,
+    #[doc(hidden)]
+    pub __slot_0: *const c_void,
     /// `RaceSexMenu::CanProcess` at 0x96b0d0 (semantic, high); signature (low): `undefined8 CanProcess(RaceSexMenu * this, longlong * param_1)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `MenuEventHandler::Unk2` at 0x5825e0 (semantic, low); signature (low): `undefined1 Unk2(void)`
     #[doc(hidden)]
     pub __slot_2: *const c_void,
@@ -9036,7 +10227,8 @@ pub struct ReadyWeaponHandler_vtable {
     /// `ReadyWeaponHandler::vdtor` at 0x7b1c80 (layout_inference, medium); signature (low): `ReadyWeaponHandler * vdtor(ReadyWeaponHandler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
     pub slot_0: *const c_void,
     /// `ReadyWeaponHandler::CanProcess` at 0x7b5060 (semantic, high); signature (low): `bool CanProcess(ReadyWeaponHandler * this, longlong * param_1)`; `CanProcess`: Ready Weapon (high); semantic signature: `bool (ReadyWeaponHandler* this, InputEvent* event)`
-    pub slot_1: *const c_void,
+    #[doc(hidden)]
+    pub __slot_1: *const c_void,
     /// `PlayerInputHandler::ProcessMotionGesture` at 0x55d5d0 (semantic, high); signature (low): `undefined ProcessMotionGesture(void)`
     #[doc(hidden)]
     pub __slot_2: *const c_void,
@@ -9055,11 +10247,14 @@ pub struct ReadyWeaponHandler_vtable {
 }
 impl ReadyWeaponHandler_vtable {
     pub const ID: u64 = 208721;
-    pub const SLOT_CanProcess: usize = 1;
+    /// The slot's index on the running game; 1 on 1.7.104.
+    #[inline]
+    #[must_use]
+    pub fn SLOT_CanProcess() -> usize { slot_at!("ReadyWeaponHandler", 0x0, 1) }
     /// Slot 1 as `ReadyWeaponHandler_vtable_CanProcess`, `None` when the slot is null.
     #[must_use]
     pub fn CanProcess(&self) -> Option<ReadyWeaponHandler_vtable_CanProcess> {
-        unsafe { core::mem::transmute::<*const c_void, Option<ReadyWeaponHandler_vtable_CanProcess>>(self.slot_1) }
+        unsafe { core::mem::transmute::<*const c_void, Option<ReadyWeaponHandler_vtable_CanProcess>>(*core::ptr::from_ref(self).cast::<*const c_void>().add(slot_at!("ReadyWeaponHandler", 0x0, 1))) }
     }
 }
 /// `ReadyWeaponHandler::CanProcess`, slot 1: Ready Weapon (high).
@@ -9698,7 +10893,8 @@ pub struct SafeZoneMenu_vtable {
     /// `IMenu::PreDisplay` at 0x116eee0 (semantic, high); signature (low): `undefined PreDisplay(void)`
     pub slot_7: *const c_void,
     /// `IMenu::RefreshPlatform` at 0x116eef0 (semantic, high); signature (low): `undefined RefreshPlatform(IMenu * this, undefined8 param_1, longlong param_2, undefined * param_3)`
-    pub slot_8: *const c_void,
+    #[doc(hidden)]
+    pub __slot_8: *const c_void,
 }
 impl SafeZoneMenu_vtable {
     pub const ID: u64 = 215931;
@@ -9900,59 +11096,86 @@ pub struct SceneGraph_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiNode::vfunc_44` at 0xee24d0 (rtti, medium); signature (low): `undefined vfunc_44(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiNode::vfunc_45` at 0xee2680 (rtti, medium); signature (low): `undefined vfunc_45(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiNode::vfunc_46` at 0xee2a40 (rtti, medium); signature (low): `undefined vfunc_46(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiNode::vfunc_47` at 0xee2920 (rtti, medium); signature (high): `undefined vfunc_47(NiNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `NiNode::OnVisible` at 0xee2cc0 (semantic, high); signature (low): `undefined OnVisible(NiNode * this, longlong * param_1)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
     /// `SceneGraph::GetFarDistance` at 0x665740 (semantic, high); signature (untiered): `float GetFarDistance(SceneGraph * this)`
-    pub slot_62: *const c_void,
+    #[doc(hidden)]
+    pub __slot_62: *const c_void,
     /// `SceneGraph::GetNearDistance` at 0x665720 (semantic, high); signature (untiered): `float GetNearDistance(SceneGraph * this)`
-    pub slot_63: *const c_void,
+    #[doc(hidden)]
+    pub __slot_63: *const c_void,
     /// `BSSceneGraph::vfunc_64` at 0xff4bc0 (rtti, medium); signature (medium): `undefined vfunc_64(BSSceneGraph * this, float param_1)`
-    pub slot_64: *const c_void,
+    #[doc(hidden)]
+    pub __slot_64: *const c_void,
 }
 impl SceneGraph_vtable {
     pub const ID: u64 = 207194;
@@ -11237,53 +12460,77 @@ pub struct ShadowSceneNode_vtable {
     /// `NiNode::vfunc_37` at 0xee2420 (rtti, medium); signature (low): `undefined vfunc_37(NiNode * this, longlong param_1)`
     pub slot_37: *const c_void,
     /// `NiNode::vfunc_38` at 0xee2310 (rtti, medium); signature (low): `undefined vfunc_38(NiNode * this, longlong * param_1)`
-    pub slot_38: *const c_void,
+    #[doc(hidden)]
+    pub __slot_38: *const c_void,
     /// `NiNode::vfunc_39` at 0xee3010 (rtti, medium); signature (low): `undefined vfunc_39(NiNode * this, undefined8 param_1)`
-    pub slot_39: *const c_void,
+    #[doc(hidden)]
+    pub __slot_39: *const c_void,
     /// `NiAVObject::vfunc_40` at 0xee0a20 (rtti, medium); signature (low): `undefined vfunc_40(void)`
-    pub slot_40: *const c_void,
+    #[doc(hidden)]
+    pub __slot_40: *const c_void,
     /// `NiAVObject::vfunc_41` at 0xee0a30 (rtti, medium); signature (low): `undefined vfunc_41(void)`
-    pub slot_41: *const c_void,
+    #[doc(hidden)]
+    pub __slot_41: *const c_void,
     /// `NiNode::vfunc_42` at 0xee23a0 (rtti, medium); signature (low): `NiAVObject * vfunc_42(NiNode * this, longlong * param_1)`
-    pub slot_42: *const c_void,
+    #[doc(hidden)]
+    pub __slot_42: *const c_void,
     /// `NiNode::vfunc_43` at 0xee2e30 (rtti, medium); signature (low): `undefined vfunc_43(NiNode * this, char * param_1, char param_2, undefined1 * param_3)`
-    pub slot_43: *const c_void,
+    #[doc(hidden)]
+    pub __slot_43: *const c_void,
     /// `NiNode::vfunc_44` at 0xee24d0 (rtti, medium); signature (low): `undefined vfunc_44(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_44: *const c_void,
+    #[doc(hidden)]
+    pub __slot_44: *const c_void,
     /// `NiNode::vfunc_45` at 0xee2680 (rtti, medium); signature (low): `undefined vfunc_45(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_45: *const c_void,
+    #[doc(hidden)]
+    pub __slot_45: *const c_void,
     /// `NiNode::vfunc_46` at 0xee2a40 (rtti, medium); signature (low): `undefined vfunc_46(NiNode * this, longlong param_1, uint param_2)`
-    pub slot_46: *const c_void,
+    #[doc(hidden)]
+    pub __slot_46: *const c_void,
     /// `NiNode::vfunc_47` at 0xee2920 (rtti, medium); signature (high): `undefined vfunc_47(NiNode * this)`
-    pub slot_47: *const c_void,
+    #[doc(hidden)]
+    pub __slot_47: *const c_void,
     /// `NiAVObject::UpdateWorldData` at 0xeebf40 (semantic, high); signature (low): `undefined UpdateWorldData(NiAVObject * this, longlong param_1)`
-    pub slot_48: *const c_void,
+    #[doc(hidden)]
+    pub __slot_48: *const c_void,
     /// `NiNode::vfunc_49` at 0xee2b70 (rtti, medium); signature (low): `undefined vfunc_49(NiNode * this, undefined8 param_1)`
-    pub slot_49: *const c_void,
+    #[doc(hidden)]
+    pub __slot_49: *const c_void,
     /// `NiAVObject::UpdateDownwardPassUnderParent` at 0xee0e90 (semantic, medium); signature (low): `undefined UpdateDownwardPassUnderParent(NiAVObject * this, undefined8 param_1, undefined8 param_2)`
-    pub slot_50: *const c_void,
+    #[doc(hidden)]
+    pub __slot_50: *const c_void,
     /// `NiAVObject::UpdateUpwardPass` at 0xee0ed0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiAVObject * this)`
-    pub slot_51: *const c_void,
+    #[doc(hidden)]
+    pub __slot_51: *const c_void,
     /// `ShadowSceneNode::vfunc_52` at 0x150c280 (rtti, high); signature (low): `undefined vfunc_52(ShadowSceneNode * this, longlong * param_1, ulonglong param_2)`
-    pub slot_52: *const c_void,
+    #[doc(hidden)]
+    pub __slot_52: *const c_void,
     /// `NiNode::AttachChild` at 0xee1b00 (semantic, high); signature (low): `undefined AttachChild(NiNode * this, longlong * param_1, longlong param_2, undefined8 param_3)`
-    pub slot_53: *const c_void,
+    #[doc(hidden)]
+    pub __slot_53: *const c_void,
     /// `NiNode::InsertChildAt` at 0xee1c70 (semantic, high); signature (low): `undefined InsertChildAt(NiNode * this, undefined4 param_1, longlong * param_2, undefined8 param_3)`
-    pub slot_54: *const c_void,
+    #[doc(hidden)]
+    pub __slot_54: *const c_void,
     /// `NiNode::DetachChild` at 0xee1d60 (semantic, high); signature (low): `undefined DetachChild(NiNode * this, longlong * param_1, longlong * param_2)`
-    pub slot_55: *const c_void,
+    #[doc(hidden)]
+    pub __slot_55: *const c_void,
     /// `NiNode::DetachChild2` at 0xee1d10 (semantic, high); signature (low): `undefined DetachChild2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_56: *const c_void,
+    #[doc(hidden)]
+    pub __slot_56: *const c_void,
     /// `NiNode::DetachChildAt` at 0xee1f20 (semantic, high); signature (low): `undefined DetachChildAt(NiNode * this, uint param_1, longlong * param_2)`
-    pub slot_57: *const c_void,
+    #[doc(hidden)]
+    pub __slot_57: *const c_void,
     /// `NiNode::DetachChildAt2` at 0xee1ed0 (semantic, high); signature (low): `undefined DetachChildAt2(NiNode * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_58: *const c_void,
+    #[doc(hidden)]
+    pub __slot_58: *const c_void,
     /// `NiNode::SetAt` at 0xee2150 (semantic, high); signature (low): `undefined SetAt(NiNode * this, uint param_1, longlong * param_2, longlong * param_3)`
-    pub slot_59: *const c_void,
+    #[doc(hidden)]
+    pub __slot_59: *const c_void,
     /// `NiNode::SetAt2` at 0xee2100 (semantic, high); signature (high): `undefined SetAt2(NiNode * this)`
-    pub slot_60: *const c_void,
+    #[doc(hidden)]
+    pub __slot_60: *const c_void,
     /// `NiNode::UpdateUpwardPass` at 0xee28e0 (semantic, high); signature (high): `undefined UpdateUpwardPass(NiNode * this)`
-    pub slot_61: *const c_void,
+    #[doc(hidden)]
+    pub __slot_61: *const c_void,
 }
 impl ShadowSceneNode_vtable {
     pub const ID: u64 = 254646;
@@ -11820,775 +13067,5 @@ pub struct SkyEffectController_vtable {
 }
 impl SkyEffectController_vtable {
     pub const ID: u64 = 196496;
-}
-
-/// `SkyObject::vftable` at 0x1869ea0, id 196515 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct SkyObject_vtable {
-    /// `SkyObject::vdtor` at 0x41a320 (layout_inference, medium); signature (low): `SkyObject * vdtor(SkyObject * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyObject::vfunc_1` at 0x41a200 (rtti, medium); signature (high): `undefined8 vfunc_1(SkyObject * this)`
-    pub slot_1: *const c_void,
-    /// `SkyObject::vfunc_2` at 0x41a210 (rtti, medium); signature (low): `undefined vfunc_2(SkyObject * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_2: *const c_void,
-    /// `SkyObject::vfunc_3` at 0x41a2f0 (rtti, high); signature (low): `undefined vfunc_3(void)`
-    pub slot_3: *const c_void,
-}
-impl SkyObject_vtable {
-    pub const ID: u64 = 196515;
-}
-
-/// `SkyStaticFindFunctor::vftable` at 0x1869db8, id 196502 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct SkyStaticFindFunctor_vtable {
-    /// `SkyStaticFindFunctor::vfunc_0` at 0x419840 (rtti, high); signature (low): `undefined8 vfunc_0(SkyStaticFindFunctor * this, longlong param_1)`
-    pub slot_0: *const c_void,
-}
-impl SkyStaticFindFunctor_vtable {
-    pub const ID: u64 = 196502;
-}
-
-/// `SkyrimScript::BaseHandleReaderWriter::vftable` at 0x17fa1f8, id 187903 (rtti, high); 6 slots.
-#[repr(C)]
-pub struct SkyrimScript__BaseHandleReaderWriter_vtable {
-    /// `SkyrimScript::BaseHandleReaderWriter::vfunc_0` at 0x1e77c0 (rtti, high); signature (low): `BaseHandleReaderWriter * vfunc_0(BaseHandleReaderWriter * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::BaseHandleReaderWriter::vfunc_1` at 0x9ba870 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `BaseHandleReaderWriter::WriteHandle` at 0x9ba880 (semantic, high); signature (untiered): `undefined8 WriteHandle(void * this, longlong * param_1, ulonglong param_2)`
-    pub slot_2: *const c_void,
-    /// `BaseHandleReaderWriter::ReadHandle` at 0x9ba920 (semantic, high); signature (untiered): `undefined8 ReadHandle(void * this, longlong * param_1, ulonglong * param_2)`
-    pub slot_3: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_4: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_5: *const c_void,
-}
-impl SkyrimScript__BaseHandleReaderWriter_vtable {
-    pub const ID: u64 = 187903;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::AttachAshPileFunctor,14>::vftable` at 0x19937f8, id 217346 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_0D8D4B7E__AttachAshPileFunctor_14_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::AttachAshPileFunctor,14>::vdtor` at 0xa09180 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::AttachAshPileFunctor,14> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::AttachAshPileFunctor,14> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::AttachAshPileFunctor,14>::vfunc_1` at 0xa09090 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::AttachAshPileFunctor,14> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::AttachAshPileFunctor,14>::vfunc_2` at 0xa09170 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_0D8D4B7E__AttachAshPileFunctor_14_vtable {
-    pub const ID: u64 = 217346;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::MoveToPackLocFunctor,10>::vftable` at 0x1993cf8, id 217355 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_0D8D4B7E__MoveToPackLocFunctor_10_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::MoveToPackLocFunctor,10>::vdtor` at 0xa09500 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::MoveToPackLocFunctor,10> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::MoveToPackLocFunctor,10> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::MoveToPackLocFunctor,10>::vfunc_1` at 0xa09420 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::MoveToPackLocFunctor,10> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::MoveToPackLocFunctor,10>::vfunc_2` at 0xa094f0 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_0D8D4B7E__MoveToPackLocFunctor_10_vtable {
-    pub const ID: u64 = 217355;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::ResurrectFunctor,21>::vftable` at 0x1993c98, id 217351 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_0D8D4B7E__ResurrectFunctor_21_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::ResurrectFunctor,21>::vdtor` at 0xa09340 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::ResurrectFunctor,21> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::ResurrectFunctor,21> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::ResurrectFunctor,21>::vfunc_1` at 0xa09260 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::ResurrectFunctor,21> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_0D8D4B7E::ResurrectFunctor,21>::vfunc_2` at 0xa09330 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_0D8D4B7E__ResurrectFunctor_21_vtable {
-    pub const ID: u64 = 217351;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::AddItemFunctor,20>::vftable` at 0x19a7f88, id 218374 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__AddItemFunctor_20_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::AddItemFunctor,20>::vdtor` at 0xa4fb80 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::AddItemFunctor,20> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::AddItemFunctor,20> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::AddItemFunctor,20>::vfunc_1` at 0xa4fa90 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::AddItemFunctor,20> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::AddItemFunctor,20>::vfunc_2` at 0xa4fb70 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__AddItemFunctor_20_vtable {
-    pub const ID: u64 = 218374;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ApplyHavokImpulseFunctor,17>::vftable` at 0x19a8468, id 218349 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__ApplyHavokImpulseFunctor_17_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ApplyHavokImpulseFunctor,17>::vdtor` at 0xa512e0 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ApplyHavokImpulseFunctor,17> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ApplyHavokImpulseFunctor,17> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ApplyHavokImpulseFunctor,17>::vfunc_1` at 0xa511f0 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ApplyHavokImpulseFunctor,17> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ApplyHavokImpulseFunctor,17>::vfunc_2` at 0xa512d0 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__ApplyHavokImpulseFunctor_17_vtable {
-    pub const ID: u64 = 218349;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DamageObjectFunctor,2>::vftable` at 0x19a8108, id 218313 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__DamageObjectFunctor_2_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DamageObjectFunctor,2>::vdtor` at 0xa502a0 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DamageObjectFunctor,2> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DamageObjectFunctor,2> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DamageObjectFunctor,2>::vfunc_1` at 0xa501c0 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DamageObjectFunctor,2> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DamageObjectFunctor,2>::vfunc_2` at 0xa50290 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__DamageObjectFunctor_2_vtable {
-    pub const ID: u64 = 218313;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DeleteFunctor,5>::vftable` at 0x19a8228, id 218325 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__DeleteFunctor_5_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DeleteFunctor,5>::vdtor` at 0xa50820 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DeleteFunctor,5> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DeleteFunctor,5> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DeleteFunctor,5>::vfunc_1` at 0xa50740 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DeleteFunctor,5> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DeleteFunctor,5>::vfunc_2` at 0xa50810 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__DeleteFunctor_5_vtable {
-    pub const ID: u64 = 218325;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DisableFunctor,4>::vftable` at 0x19a81c8, id 218321 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__DisableFunctor_4_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DisableFunctor,4>::vdtor` at 0xa50660 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DisableFunctor,4> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DisableFunctor,4> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DisableFunctor,4>::vfunc_1` at 0xa50570 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DisableFunctor,4> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DisableFunctor,4>::vfunc_2` at 0xa50650 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__DisableFunctor_4_vtable {
-    pub const ID: u64 = 218321;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DropObjectFunctor,12>::vftable` at 0x19a83a8, id 218341 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__DropObjectFunctor_12_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DropObjectFunctor,12>::vdtor` at 0xa50f40 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DropObjectFunctor,12> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DropObjectFunctor,12> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DropObjectFunctor,12>::vfunc_1` at 0xa50e60 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DropObjectFunctor,12> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::DropObjectFunctor,12>::vfunc_2` at 0xa50f30 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__DropObjectFunctor_12_vtable {
-    pub const ID: u64 = 218341;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::EnableFunctor,3>::vftable` at 0x19a8168, id 218317 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__EnableFunctor_3_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::EnableFunctor,3>::vdtor` at 0xa50480 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::EnableFunctor,3> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::EnableFunctor,3> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::EnableFunctor,3>::vfunc_1` at 0xa50390 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::EnableFunctor,3> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::EnableFunctor,3>::vfunc_2` at 0xa50470 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__EnableFunctor_3_vtable {
-    pub const ID: u64 = 218317;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ForceAddRemoveRagdollFunctor,16>::vftable` at 0x19a8408, id 218345 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__ForceAddRemoveRagdollFunctor_16_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ForceAddRemoveRagdollFunctor,16>::vdtor` at 0xa51110 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ForceAddRemoveRagdollFunctor,16> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ForceAddRemoveRagdollFunctor,16> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ForceAddRemoveRagdollFunctor,16>::vfunc_1` at 0xa51020 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ForceAddRemoveRagdollFunctor,16> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ForceAddRemoveRagdollFunctor,16>::vfunc_2` at 0xa51100 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__ForceAddRemoveRagdollFunctor_16_vtable {
-    pub const ID: u64 = 218345;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::MoveToFunctor,0>::vftable` at 0x19a8048, id 218305 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__MoveToFunctor_0_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::MoveToFunctor,0>::vdtor` at 0xa4ff20 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::MoveToFunctor,0> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::MoveToFunctor,0> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::MoveToFunctor,0>::vfunc_1` at 0xa4fe30 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::MoveToFunctor,0> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::MoveToFunctor,0>::vfunc_2` at 0xa4ff10 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__MoveToFunctor_0_vtable {
-    pub const ID: u64 = 218305;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::MoveToOwnEditorLocFunctor,1>::vftable` at 0x19a80a8, id 218309 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__MoveToOwnEditorLocFunctor_1_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::MoveToOwnEditorLocFunctor,1>::vdtor` at 0xa500e0 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::MoveToOwnEditorLocFunctor,1> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::MoveToOwnEditorLocFunctor,1> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::MoveToOwnEditorLocFunctor,1>::vfunc_1` at 0xa50000 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::MoveToOwnEditorLocFunctor,1> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::MoveToOwnEditorLocFunctor,1>::vfunc_2` at 0xa500d0 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__MoveToOwnEditorLocFunctor_1_vtable {
-    pub const ID: u64 = 218309;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::NonLatentDeleteFunctor,9>::vftable` at 0x19a8288, id 218329 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__NonLatentDeleteFunctor_9_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::NonLatentDeleteFunctor,9>::vdtor` at 0xa509e0 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::NonLatentDeleteFunctor,9> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::NonLatentDeleteFunctor,9> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::NonLatentDeleteFunctor,9>::vfunc_1` at 0xa50900 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::NonLatentDeleteFunctor,9> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::NonLatentDeleteFunctor,9>::vfunc_2` at 0xa509d0 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__NonLatentDeleteFunctor_9_vtable {
-    pub const ID: u64 = 218329;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::RemoveItemFunctor,24>::vftable` at 0x19a7fe8, id 218378 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__RemoveItemFunctor_24_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::RemoveItemFunctor,24>::vdtor` at 0xa4fd50 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::RemoveItemFunctor,24> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::RemoveItemFunctor,24> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::RemoveItemFunctor,24>::vfunc_1` at 0xa4fc60 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::RemoveItemFunctor,24> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::RemoveItemFunctor,24>::vfunc_2` at 0xa4fd40 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__RemoveItemFunctor_24_vtable {
-    pub const ID: u64 = 218378;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ResetFunctor,18>::vftable` at 0x19a84c8, id 218353 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__ResetFunctor_18_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ResetFunctor,18>::vdtor` at 0xa514a0 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ResetFunctor,18> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ResetFunctor,18> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ResetFunctor,18>::vfunc_1` at 0xa513c0 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ResetFunctor,18> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::ResetFunctor,18>::vfunc_2` at 0xa51490 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__ResetFunctor_18_vtable {
-    pub const ID: u64 = 218353;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetAngleFunctor,7>::vftable` at 0x19a8348, id 218337 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__SetAngleFunctor_7_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetAngleFunctor,7>::vdtor` at 0xa50d80 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetAngleFunctor,7> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetAngleFunctor,7> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetAngleFunctor,7>::vfunc_1` at 0xa50c90 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetAngleFunctor,7> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetAngleFunctor,7>::vfunc_2` at 0xa50d70 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__SetAngleFunctor_7_vtable {
-    pub const ID: u64 = 218337;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetMotionTypeFunctor,8>::vftable` at 0x19a8f30, id 218364 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__SetMotionTypeFunctor_8_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetMotionTypeFunctor,8>::vdtor` at 0xa51aa0 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetMotionTypeFunctor,8> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetMotionTypeFunctor,8> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetMotionTypeFunctor,8>::vfunc_1` at 0xa519b0 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetMotionTypeFunctor,8> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetMotionTypeFunctor,8>::vfunc_2` at 0xa51a90 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__SetMotionTypeFunctor_8_vtable {
-    pub const ID: u64 = 218364;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetPositionFunctor,6>::vftable` at 0x19a82e8, id 218333 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__SetPositionFunctor_6_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetPositionFunctor,6>::vdtor` at 0xa50bb0 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetPositionFunctor,6> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetPositionFunctor,6> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetPositionFunctor,6>::vfunc_1` at 0xa50ac0 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetPositionFunctor,6> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetPositionFunctor,6>::vfunc_2` at 0xa50ba0 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__SetPositionFunctor_6_vtable {
-    pub const ID: u64 = 218333;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetScaleFunctor,11>::vftable` at 0x19a8fb0, id 218370 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__SetScaleFunctor_11_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetScaleFunctor,11>::vdtor` at 0xa51d40 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetScaleFunctor,11> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetScaleFunctor,11> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetScaleFunctor,11>::vfunc_1` at 0xa51c50 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetScaleFunctor,11> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::SetScaleFunctor,11>::vfunc_2` at 0xa51d30 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__SetScaleFunctor_11_vtable {
-    pub const ID: u64 = 218370;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::TetherFunctor,13>::vftable` at 0x19a8558, id 218358 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__TetherFunctor_13_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::TetherFunctor,13>::vdtor` at 0xa51770 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::TetherFunctor,13> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::TetherFunctor,13> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::TetherFunctor,13>::vfunc_1` at 0xa51690 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::TetherFunctor,13> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_A72C052E::TetherFunctor,13>::vfunc_2` at 0xa51760 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_A72C052E__TetherFunctor_13_vtable {
-    pub const ID: u64 = 218358;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_BCEAF3CE::ScrollCastFunctor,23>::vftable` at 0x19a2a20, id 218100 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_BCEAF3CE__ScrollCastFunctor_23_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_BCEAF3CE::ScrollCastFunctor,23>::vdtor` at 0xa322b0 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_BCEAF3CE::ScrollCastFunctor,23> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_BCEAF3CE::ScrollCastFunctor,23> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_BCEAF3CE::ScrollCastFunctor,23>::vfunc_1` at 0xa321c0 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_BCEAF3CE::ScrollCastFunctor,23> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_BCEAF3CE::ScrollCastFunctor,23>::vfunc_2` at 0xa322a0 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_BCEAF3CE__ScrollCastFunctor_23_vtable {
-    pub const ID: u64 = 218100;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_BDD43BCC::AddRemoveConstraintFunctor,15>::vftable` at 0x199e838, id 217880 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_BDD43BCC__AddRemoveConstraintFunctor_15_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_BDD43BCC::AddRemoveConstraintFunctor,15>::vdtor` at 0xa28ec0 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_BDD43BCC::AddRemoveConstraintFunctor,15> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_BDD43BCC::AddRemoveConstraintFunctor,15> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_BDD43BCC::AddRemoveConstraintFunctor,15>::vfunc_1` at 0xa28dc0 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_BDD43BCC::AddRemoveConstraintFunctor,15> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_BDD43BCC::AddRemoveConstraintFunctor,15>::vfunc_2` at 0xa28eb0 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_BDD43BCC__AddRemoveConstraintFunctor_15_vtable {
-    pub const ID: u64 = 217880;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_C56CCD02::CastFunctor,22>::vftable` at 0x19a2f00, id 218113 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_C56CCD02__CastFunctor_22_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_C56CCD02::CastFunctor,22>::vdtor` at 0xa33780 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_C56CCD02::CastFunctor,22> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_C56CCD02::CastFunctor,22> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_C56CCD02::CastFunctor,22>::vfunc_1` at 0xa33690 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_C56CCD02::CastFunctor,22> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_C56CCD02::CastFunctor,22>::vfunc_2` at 0xa33770 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_C56CCD02__CastFunctor_22_vtable {
-    pub const ID: u64 = 218113;
-}
-
-/// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_EF7C75B8::SendPlayerToJailFunctor,19>::vftable` at 0x19a3c20, id 218145 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_EF7C75B8__SendPlayerToJailFunctor_19_vtable {
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_EF7C75B8::SendPlayerToJailFunctor,19>::vdtor` at 0xa36030 (layout_inference, medium); signature (low): `ConcreteDelayFunctorFactory<SkyrimScript::_anon_EF7C75B8::SendPlayerToJailFunctor,19> * vdtor(ConcreteDelayFunctorFactory<SkyrimScript::_anon_EF7C75B8::SendPlayerToJailFunctor,19> * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_EF7C75B8::SendPlayerToJailFunctor,19>::vfunc_1` at 0xa35f40 (rtti, high); signature (low): `undefined vfunc_1(ConcreteDelayFunctorFactory<SkyrimScript::_anon_EF7C75B8::SendPlayerToJailFunctor,19> * this, longlong * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ConcreteDelayFunctorFactory<SkyrimScript::_anon_EF7C75B8::SendPlayerToJailFunctor,19>::vfunc_2` at 0xa36020 (rtti, high); signature (low): `undefined8 vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__ConcreteDelayFunctorFactory_SkyrimScript___anon_EF7C75B8__SendPlayerToJailFunctor_19_vtable {
-    pub const ID: u64 = 218145;
-}
-
-/// `SkyrimScript::DataFileHandleReaderWriter::vftable` at 0x17fa230, id 187910 (rtti, high); 6 slots.
-#[repr(C)]
-pub struct SkyrimScript__DataFileHandleReaderWriter_vtable {
-    /// `SkyrimScript::DataFileHandleReaderWriter::vfunc_0` at 0x1e7800 (rtti, high); signature (low): `DataFileHandleReaderWriter * vfunc_0(DataFileHandleReaderWriter * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::BaseHandleReaderWriter::vfunc_1` at 0x9ba870 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `BaseHandleReaderWriter::WriteHandle` at 0x9ba880 (semantic, high); signature (untiered): `undefined8 WriteHandle(void * this, longlong * param_1, ulonglong param_2)`
-    pub slot_2: *const c_void,
-    /// `BaseHandleReaderWriter::ReadHandle` at 0x9ba920 (semantic, high); signature (untiered): `undefined8 ReadHandle(void * this, longlong * param_1, ulonglong * param_2)`
-    pub slot_3: *const c_void,
-    /// `SkyrimScript::DataFileHandleReaderWriter::vfunc_4` at 0x9baa60 (rtti, high); signature (low): `bool vfunc_4(DataFileHandleReaderWriter * this, longlong * param_1, uint param_2)`
-    pub slot_4: *const c_void,
-    /// `SkyrimScript::DataFileHandleReaderWriter::vfunc_5` at 0x9baae0 (rtti, high); signature (low): `bool vfunc_5(DataFileHandleReaderWriter * this, longlong * param_1, uint * param_2)`
-    pub slot_5: *const c_void,
-}
-impl SkyrimScript__DataFileHandleReaderWriter_vtable {
-    pub const ID: u64 = 187910;
-}
-
-/// `SkyrimScript::DelayFunctor::vftable` at 0x198a5d8, id 216708 (rtti, high); 7 slots.
-#[repr(C)]
-pub struct SkyrimScript__DelayFunctor_vtable {
-    /// `SkyrimScript::DelayFunctor::vdtor` at 0x9b2a20 (layout_inference, medium); signature (low): `DelayFunctor * vdtor(DelayFunctor * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_2: *const c_void,
-    /// `SkyrimScript::DelayFunctor::vfunc_3` at 0x9b2670 (rtti, medium); signature (low): `undefined1 vfunc_3(void)`
-    pub slot_3: *const c_void,
-    /// `SkyrimScript::DelayFunctor::vfunc_4` at 0x9b2680 (rtti, high); signature (low): `undefined8 vfunc_4(DelayFunctor * this, longlong * param_1)`
-    pub slot_4: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_5: *const c_void,
-    /// `SkyrimScript::DelayFunctor::vfunc_6` at 0x9b2890 (rtti, high); signature (low): `bool vfunc_6(DelayFunctor * this, longlong * param_1)`
-    pub slot_6: *const c_void,
-}
-impl SkyrimScript__DelayFunctor_vtable {
-    pub const ID: u64 = 216708;
-}
-
-/// `SkyrimScript::DelayFunctorFactory::vftable` at 0x198a618, id 216710 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__DelayFunctorFactory_vtable {
-    /// `SkyrimScript::DelayFunctorFactory::vdtor` at 0x9b2a50 (layout_inference, medium); signature (low): `DelayFunctorFactory * vdtor(DelayFunctorFactory * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__DelayFunctorFactory_vtable {
-    pub const ID: u64 = 216710;
-}
-
-/// `SkyrimScript::HandlePolicy::vftable` at 0x1990f30, id 216935 (rtti, high); 12 slots.
-#[repr(C)]
-pub struct SkyrimScript__HandlePolicy_vtable {
-    /// `SkyrimScript::HandlePolicy::vdtor` at 0x9f0760 (layout_inference, medium); signature (low): `HandlePolicy * vdtor(HandlePolicy * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::HandlePolicy::HandleIsType` at 0x9b92f0 (runtime, high); signature (low): `bool HandleIsType(HandlePolicy * this, undefined8 param_1, ulonglong param_2, undefined8 param_3)`; `HandleIsType`: whether the handle names an object of typeID: form handles (bits 32-47 == 0xffff) compare the form's formType (0 accepts any form, 0x3d any reference, 0x18 armor/arms/outfit, 0x20 the container set); item handles (bit 48) accept 0 and 0x3d; effect handles (bit 49) accept 0x8e only, without looking the effect up; alias handles (bits 48-63 clear, bits 32-47 the alias id): 0x8b any alias id other than 0xffff, 0x8c only when the quest's alias of that id is a reference alias, 0x8d only a location alias (high); semantic signature: `bool (SkyrimScript::HandlePolicy* this, VMTypeID typeID, u64 handle)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::HandlePolicy::IsHandleObjectAvailable` at 0x9b9520 (runtime, high); signature (low): `undefined1 IsHandleObjectAvailable(HandlePolicy * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`; `IsHandleObjectAvailable`: whether the object behind the handle exists and is not marked unavailable (form flags bit 21 clear); the invalid handle returns true (its first test is handle == GetInvalidHandle), so callers test HandleIsType first (high); semantic signature: `bool (SkyrimScript::HandlePolicy* this, u64 handle)`
-    pub slot_2: *const c_void,
-    /// `SkyrimScript::HandlePolicy::GetInvalidHandle` at 0x9b95f0 (runtime, high); signature (low): `undefined8 GetInvalidHandle(void)`; `GetInvalidHandle`: 0xffff00000000: the form-handle pattern with form id 0 (high); semantic signature: `u64 (SkyrimScript::HandlePolicy* this)`
-    pub slot_3: *const c_void,
-    /// `SkyrimScript::HandlePolicy::GetHandleForObject` at 0x9b9610 (runtime, high); signature (low): `ulonglong GetHandleForObject(HandlePolicy * this, int param_1, longlong * param_2)`; `GetHandleForObject`: form: formID | 0xffff << 32 (a reference carrying an ExtraUniqueID instead gets formID | uniqueID << 32 | 1 << 48); 0x8b-0x8d alias: the quest's formID (alias+0x10, its +0x14) | the alias id (u16 at alias+0x18) << 32; 0x8e active effect: the target actor's formID (ActiveEffect+0x50 is the target's MagicTarget, the actor is 0xa0 before it) | uniqueID (u16 at +0x84) << 32 | 2 << 48, and the invalid handle when the target is null or not an actor or the uniqueID is 0 (request 4f corrected 'caster' to 'target'); null object: the invalid handle (high); semantic signature: `u64 (SkyrimScript::HandlePolicy* this, VMTypeID typeID, const void* object)`
-    pub slot_4: *const c_void,
-    /// `SkyrimScript::HandlePolicy::HandleIsReference` at 0x9b9740 (semantic, high); signature (low): `undefined HandleIsReference(HandlePolicy * this, undefined8 param_1)`; `HandleIsReference`: HandleIsType(0x3d, handle) (high); semantic signature: `bool (SkyrimScript::HandlePolicy* this, u64 handle)`
-    pub slot_5: *const c_void,
-    /// `SkyrimScript::HandlePolicy::GetBaseObjectHandle` at 0x9b9760 (semantic, medium); signature (low): `ulonglong GetBaseObjectHandle(HandlePolicy * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`; `GetBaseObjectHandle`: the handle of the base object: a reference's leveled base or baseObject, an item's base object, an active effect's effect setting; the invalid handle otherwise (medium); semantic signature: `u64 (SkyrimScript::HandlePolicy* this, u64 handle)`
-    pub slot_6: *const c_void,
-    /// `SkyrimScript::HandlePolicy::GetItemReferenceHandle` at 0x9b9900 (semantic, medium); signature (low): `ulonglong GetItemReferenceHandle(HandlePolicy * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`; `GetItemReferenceHandle`: for an item handle (bit 48), the handle of the reference the item itself is (FindRefrObjVisitor over the container's inventory changes); the invalid handle otherwise (medium); semantic signature: `u64 (SkyrimScript::HandlePolicy* this, u64 handle)`
-    pub slot_7: *const c_void,
-    /// `SkyrimScript::HandlePolicy::GetObjectForHandle` at 0x9b9970 (runtime, high); signature (low): `ulonglong GetObjectForHandle(HandlePolicy * this, undefined8 param_1, ulonglong param_2, undefined8 param_3)`; `GetObjectForHandle`: the object the handle names when HandleIsType holds: FindFormByID for form handles, the alias of the quest for 0x8b-0x8d, the inventory item reference for bit 48, the ActiveEffect found on the actor's magic target for bit 49; null otherwise (high); semantic signature: `void* (SkyrimScript::HandlePolicy* this, VMTypeID typeID, u64 handle)`
-    pub slot_8: *const c_void,
-    /// `SkyrimScript::HandlePolicy::PersistHandle` at 0x9b9b00 (semantic, medium); signature (low): `undefined PersistHandle(HandlePolicy * this, void * param_1)`; `PersistHandle`: keeps a reference handle alive while a script object holds it (the policy's handle table under its lock at +8); BSScript::Object::IncRef calls it when the count rises above 1 (medium); semantic signature: `void (SkyrimScript::HandlePolicy* this, u64 handle)`
-    pub slot_9: *const c_void,
-    /// `SkyrimScript::HandlePolicy::ReleaseHandle` at 0x9b9cc0 (semantic, medium); signature (low): `HandlePolicy_vtbl * ReleaseHandle(HandlePolicy * this, void * param_1)`; `ReleaseHandle`: the inverse of PersistHandle; BSScript::Object::DecRef calls it when the count drops back to 1 (medium); semantic signature: `void (SkyrimScript::HandlePolicy* this, u64 handle)`
-    pub slot_10: *const c_void,
-    /// `SkyrimScript::HandlePolicy::ConvertHandleToString` at 0x9b9ff0 (semantic, high); signature (low): `undefined ConvertHandleToString(HandlePolicy * this, ulonglong param_1, longlong * param_2, undefined8 param_3)`; `ConvertHandleToString`: the log form of a handle: None, 'Item %d in container %s (%08X)', 'Active effect %d on %s (%08X)', 'alias %s on quest %s (%08X)', the form's editor id, or 'Unknown handle (%016I64X)' (high); semantic signature: `void (SkyrimScript::HandlePolicy* this, u64 handle, BSFixedString* out)`
-    pub slot_11: *const c_void,
-}
-impl SkyrimScript__HandlePolicy_vtable {
-    pub const ID: u64 = 216935;
-    pub const SLOT_HandleIsType: usize = 1;
-    /// Slot 1 as `SkyrimScript__HandlePolicy_vtable_HandleIsType`, `None` when the slot is null.
-    #[must_use]
-    pub fn HandleIsType(&self) -> Option<SkyrimScript__HandlePolicy_vtable_HandleIsType> {
-        unsafe { core::mem::transmute::<*const c_void, Option<SkyrimScript__HandlePolicy_vtable_HandleIsType>>(self.slot_1) }
-    }
-    pub const SLOT_IsHandleObjectAvailable: usize = 2;
-    /// Slot 2 as `SkyrimScript__HandlePolicy_vtable_IsHandleObjectAvailable`, `None` when the slot is null.
-    #[must_use]
-    pub fn IsHandleObjectAvailable(&self) -> Option<SkyrimScript__HandlePolicy_vtable_IsHandleObjectAvailable> {
-        unsafe { core::mem::transmute::<*const c_void, Option<SkyrimScript__HandlePolicy_vtable_IsHandleObjectAvailable>>(self.slot_2) }
-    }
-    pub const SLOT_GetInvalidHandle: usize = 3;
-    /// Slot 3 as `SkyrimScript__HandlePolicy_vtable_GetInvalidHandle`, `None` when the slot is null.
-    #[must_use]
-    pub fn GetInvalidHandle(&self) -> Option<SkyrimScript__HandlePolicy_vtable_GetInvalidHandle> {
-        unsafe { core::mem::transmute::<*const c_void, Option<SkyrimScript__HandlePolicy_vtable_GetInvalidHandle>>(self.slot_3) }
-    }
-    pub const SLOT_GetHandleForObject: usize = 4;
-    /// Slot 4 as `SkyrimScript__HandlePolicy_vtable_GetHandleForObject`, `None` when the slot is null.
-    #[must_use]
-    pub fn GetHandleForObject(&self) -> Option<SkyrimScript__HandlePolicy_vtable_GetHandleForObject> {
-        unsafe { core::mem::transmute::<*const c_void, Option<SkyrimScript__HandlePolicy_vtable_GetHandleForObject>>(self.slot_4) }
-    }
-    pub const SLOT_HandleIsReference: usize = 5;
-    /// Slot 5 as `SkyrimScript__HandlePolicy_vtable_HandleIsReference`, `None` when the slot is null.
-    #[must_use]
-    pub fn HandleIsReference(&self) -> Option<SkyrimScript__HandlePolicy_vtable_HandleIsReference> {
-        unsafe { core::mem::transmute::<*const c_void, Option<SkyrimScript__HandlePolicy_vtable_HandleIsReference>>(self.slot_5) }
-    }
-    pub const SLOT_GetBaseObjectHandle: usize = 6;
-    pub const SLOT_GetItemReferenceHandle: usize = 7;
-    pub const SLOT_GetObjectForHandle: usize = 8;
-    /// Slot 8 as `SkyrimScript__HandlePolicy_vtable_GetObjectForHandle`, `None` when the slot is null.
-    #[must_use]
-    pub fn GetObjectForHandle(&self) -> Option<SkyrimScript__HandlePolicy_vtable_GetObjectForHandle> {
-        unsafe { core::mem::transmute::<*const c_void, Option<SkyrimScript__HandlePolicy_vtable_GetObjectForHandle>>(self.slot_8) }
-    }
-    pub const SLOT_PersistHandle: usize = 9;
-    pub const SLOT_ReleaseHandle: usize = 10;
-    pub const SLOT_ConvertHandleToString: usize = 11;
-    /// Slot 11 as `SkyrimScript__HandlePolicy_vtable_ConvertHandleToString`, `None` when the slot is null.
-    #[must_use]
-    pub fn ConvertHandleToString(&self) -> Option<SkyrimScript__HandlePolicy_vtable_ConvertHandleToString> {
-        unsafe { core::mem::transmute::<*const c_void, Option<SkyrimScript__HandlePolicy_vtable_ConvertHandleToString>>(self.slot_11) }
-    }
-}
-/// `SkyrimScript::HandlePolicy::HandleIsType`, slot 1: whether the handle names an object of typeID: form handles (bits 32-47 == 0xffff) compare the form's formType (0 accepts any form, 0x3d any reference, 0x18 armor/arms/outfit, 0x20 the container set); item handles (bit 48) accept 0 and 0x3d; effect handles (bit 49) accept 0x8e only, without looking the effect up; alias handles (bits 48-63 clear, bits 32-47 the alias id): 0x8b any alias id other than 0xffff, 0x8c only when the quest's alias of that id is a reference alias, 0x8d only a location alias (high).
-pub type SkyrimScript__HandlePolicy_vtable_HandleIsType = unsafe extern "C" fn(this: *mut crate::SkyrimScript__HandlePolicy, typeID: u32, handle: u64) -> bool;
-/// `SkyrimScript::HandlePolicy::IsHandleObjectAvailable`, slot 2: whether the object behind the handle exists and is not marked unavailable (form flags bit 21 clear); the invalid handle returns true (its first test is handle == GetInvalidHandle), so callers test HandleIsType first (high).
-pub type SkyrimScript__HandlePolicy_vtable_IsHandleObjectAvailable = unsafe extern "C" fn(this: *mut crate::SkyrimScript__HandlePolicy, handle: u64) -> bool;
-/// `SkyrimScript::HandlePolicy::GetInvalidHandle`, slot 3: 0xffff00000000: the form-handle pattern with form id 0 (high).
-pub type SkyrimScript__HandlePolicy_vtable_GetInvalidHandle = unsafe extern "C" fn(this: *mut crate::SkyrimScript__HandlePolicy) -> u64;
-/// `SkyrimScript::HandlePolicy::GetHandleForObject`, slot 4: form: formID | 0xffff << 32 (a reference carrying an ExtraUniqueID instead gets formID | uniqueID << 32 | 1 << 48); 0x8b-0x8d alias: the quest's formID (alias+0x10, its +0x14) | the alias id (u16 at alias+0x18) << 32; 0x8e active effect: the target actor's formID (ActiveEffect+0x50 is the target's MagicTarget, the actor is 0xa0 before it) | uniqueID (u16 at +0x84) << 32 | 2 << 48, and the invalid handle when the target is null or not an actor or the uniqueID is 0 (request 4f corrected 'caster' to 'target'); null object: the invalid handle (high).
-pub type SkyrimScript__HandlePolicy_vtable_GetHandleForObject = unsafe extern "C" fn(this: *mut crate::SkyrimScript__HandlePolicy, typeID: u32, object: *const c_void) -> u64;
-/// `SkyrimScript::HandlePolicy::HandleIsReference`, slot 5: HandleIsType(0x3d, handle) (high).
-pub type SkyrimScript__HandlePolicy_vtable_HandleIsReference = unsafe extern "C" fn(this: *mut crate::SkyrimScript__HandlePolicy, handle: u64) -> bool;
-/// `SkyrimScript::HandlePolicy::GetObjectForHandle`, slot 8: the object the handle names when HandleIsType holds: FindFormByID for form handles, the alias of the quest for 0x8b-0x8d, the inventory item reference for bit 48, the ActiveEffect found on the actor's magic target for bit 49; null otherwise (high).
-pub type SkyrimScript__HandlePolicy_vtable_GetObjectForHandle = unsafe extern "C" fn(this: *mut crate::SkyrimScript__HandlePolicy, typeID: u32, handle: u64) -> *mut c_void;
-/// `SkyrimScript::HandlePolicy::ConvertHandleToString`, slot 11: the log form of a handle: None, 'Item %d in container %s (%08X)', 'Active effect %d on %s (%08X)', 'alias %s on quest %s (%08X)', the form's editor id, or 'Unknown handle (%016I64X)' (high).
-pub type SkyrimScript__HandlePolicy_vtable_ConvertHandleToString = unsafe extern "C" fn(this: *mut crate::SkyrimScript__HandlePolicy, handle: u64, out: *mut crate::BSFixedString);
-
-/// `SkyrimScript::Internal::AnimationCallbacks::vftable` at 0x198a548, id 216706 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct SkyrimScript__Internal__AnimationCallbacks_vtable {
-    /// `SkyrimScript::Internal::AnimationCallbacks::vdtor` at 0x9b10d0 (layout_inference, medium); signature (low): `AnimationCallbacks * vdtor(AnimationCallbacks * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::Internal::AnimationCallbacks::vfunc_1` at 0x9ae6a0 (rtti, high); signature (low): `undefined8 vfunc_1(AnimationCallbacks * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl SkyrimScript__Internal__AnimationCallbacks_vtable {
-    pub const ID: u64 = 216706;
-}
-
-/// `SkyrimScript::Internal::CallbackList::vftable` at 0x198a538, id 216704 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct SkyrimScript__Internal__CallbackList_vtable {
-    /// `SkyrimScript::Internal::CallbackList::vfunc_0` at 0x9b1150 (rtti, high); signature (low): `CallbackList * vfunc_0(CallbackList * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-}
-impl SkyrimScript__Internal__CallbackList_vtable {
-    pub const ID: u64 = 216704;
-}
-
-/// `SkyrimScript::Internal::IProfileCallQuery::vftable` at 0x198c2b8, id 216762 (rtti, high); 4 slots.
-#[repr(C)]
-pub struct SkyrimScript__Internal__IProfileCallQuery_vtable {
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_0: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_1: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_2: *const c_void,
-    /// `_purecall_thunk` at 0x15a97c8 (os_api, high)
-    pub slot_3: *const c_void,
-}
-impl SkyrimScript__Internal__IProfileCallQuery_vtable {
-    pub const ID: u64 = 216762;
-}
-
-/// `SkyrimScript::Logger::vftable` at 0x198b170, id 216736 (rtti, high); 3 slots.
-#[repr(C)]
-pub struct SkyrimScript__Logger_vtable {
-    /// `SkyrimScript::Logger::vdtor` at 0x9bbe20 (layout_inference, medium); signature (low): `Logger * vdtor(Logger * this, ulonglong param_1, ulonglong param_2, ulonglong param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::Logger::vfunc_1` at 0x9bbca0 (rtti, high); signature (low): `undefined vfunc_1(Logger * this, longlong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-    /// `BSScript::ErrorLogger::vfunc_2` at 0x9bbeb0 (rtti, medium); signature (low): `undefined vfunc_2(void)`
-    pub slot_2: *const c_void,
-}
-impl SkyrimScript__Logger_vtable {
-    pub const ID: u64 = 216736;
-}
-
-/// `SkyrimScript::ObjectBindPolicy::vftable` at 0x1990fd0, id 216939 (rtti, high); 13 slots.
-#[repr(C)]
-pub struct SkyrimScript__ObjectBindPolicy_vtable {
-    /// `SkyrimScript::ObjectBindPolicy::vfunc_0` at 0x9f0aa0 (rtti, high); signature (low): `ObjectBindPolicy * vfunc_0(ObjectBindPolicy * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::ObjectBindPolicy::vfunc_1` at 0x9bc830 (rtti, high); signature (low): `ObjectBindPolicy_vtbl * vfunc_1(ObjectBindPolicy * this, void * param_1)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::ObjectBindPolicy::vfunc_2` at 0x9bc980 (rtti, high); signature (low): `undefined vfunc_2(ObjectBindPolicy * this, void * param_1)`
-    pub slot_2: *const c_void,
-    /// `SkyrimScript::ObjectBindPolicy::vfunc_3` at 0x9bcba0 (rtti, high); signature (low): `undefined vfunc_3(ObjectBindPolicy * this, void * param_1)`
-    pub slot_3: *const c_void,
-    /// `SkyrimScript::ObjectBindPolicy::vfunc_4` at 0x9bce70 (rtti, high); signature (low): `undefined vfunc_4(ObjectBindPolicy * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_4: *const c_void,
-    /// `SkyrimScript::ObjectBindPolicy::vfunc_5` at 0x9f1510 (rtti, high); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `SkyrimScript::ObjectBindPolicy::vfunc_6` at 0x9fb930 (rtti, high); signature (low): `undefined vfunc_6(void)`
-    pub slot_6: *const c_void,
-    /// `SkyrimScript::ObjectBindPolicy::vfunc_7` at 0x9bcf60 (rtti, high); signature (low): `undefined vfunc_7(ObjectBindPolicy * this, undefined8 param_1, ushort param_2, uint * param_3, ulonglong * param_4, undefined8 param_5)`
-    pub slot_7: *const c_void,
-    /// `SkyrimScript::ObjectBindPolicy::vfunc_8` at 0x9bd1a0 (rtti, high); signature (high): `undefined1 vfunc_8(ObjectBindPolicy * this)`
-    pub slot_8: *const c_void,
-    /// `SkyrimScript::ObjectBindPolicy::vfunc_9` at 0x9bd300 (rtti, high); signature (low): `undefined vfunc_9(ObjectBindPolicy * this, undefined8 param_1, undefined8 param_2, longlong * param_3)`
-    pub slot_9: *const c_void,
-    /// `SkyrimScript::ObjectBindPolicy::vfunc_10` at 0x9bd220 (rtti, high); signature (low): `undefined vfunc_10(ObjectBindPolicy * this, undefined8 param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_10: *const c_void,
-    /// `SkyrimScript::ObjectBindPolicy::vfunc_11` at 0x9bd620 (rtti, high); signature (low): `undefined vfunc_11(ObjectBindPolicy * this, int * param_1, int * * param_2, longlong * param_3, undefined4 * param_4)`
-    pub slot_11: *const c_void,
-    /// `SkyrimScript::ObjectBindPolicy::vfunc_12` at 0x9bd3b0 (rtti, high); signature (low): `undefined vfunc_12(ObjectBindPolicy * this, undefined8 param_1, longlong * param_2, ulonglong param_3, undefined4 * param_4)`
-    pub slot_12: *const c_void,
-}
-impl SkyrimScript__ObjectBindPolicy_vtable {
-    pub const ID: u64 = 216939;
-}
-
-/// `SkyrimScript::PathingCallbackMgr::vftable` at 0x198be40, id 216755 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct SkyrimScript__PathingCallbackMgr_vtable {
-    /// `SkyrimScript::PathingCallbackMgr::vdtor` at 0x9c2ab0 (layout_inference, medium); signature (low): `PathingCallbackMgr * vdtor(PathingCallbackMgr * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::PathingCallbackMgr::vfunc_1` at 0x9c2260 (rtti, high); signature (low): `undefined8 vfunc_1(PathingCallbackMgr * this, uint * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl SkyrimScript__PathingCallbackMgr_vtable {
-    pub const ID: u64 = 216755;
-}
-
-/// `SkyrimScript::Profiler::vftable` at 0x198c2e0, id 216767 (rtti, high); 5 slots.
-#[repr(C)]
-pub struct SkyrimScript__Profiler_vtable {
-    /// `SkyrimScript::Profiler::vdtor` at 0x9c55a0 (layout_inference, medium); signature (low): `Profiler * vdtor(Profiler * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::Profiler::vfunc_1` at 0x9c4030 (rtti, high); signature (low): `undefined vfunc_1(Profiler * this, uint param_1, uint param_2, longlong * param_3)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::Profiler::vfunc_2` at 0x9c4190 (rtti, high); signature (low): `undefined vfunc_2(Profiler * this, uint param_1, ulonglong param_2, ulonglong * param_3, longlong * param_4, longlong * param_5, longlong * param_6)`
-    pub slot_2: *const c_void,
-    /// `SkyrimScript::Profiler::vfunc_3` at 0x9c42c0 (rtti, high); signature (low): `undefined vfunc_3(Profiler * this, uint param_1, ulonglong param_2, ulonglong * param_3, longlong * param_4, longlong * param_5, longlong * param_6)`
-    pub slot_3: *const c_void,
-    /// `SkyrimScript::Profiler::vfunc_4` at 0x9c43f0 (rtti, high); signature (low): `undefined vfunc_4(Profiler * this, uint param_1, ulonglong param_2, ulonglong * param_3, longlong * param_4, longlong * param_5, longlong * param_6)`
-    pub slot_4: *const c_void,
-}
-impl SkyrimScript__Profiler_vtable {
-    pub const ID: u64 = 216767;
-}
-
-/// `SkyrimScript::QuestCallbackMgr::vftable` at 0x198c9f8, id 216789 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct SkyrimScript__QuestCallbackMgr_vtable {
-    /// `SkyrimScript::QuestCallbackMgr::vdtor` at 0x9cb120 (slot_propagation, medium); signature (low): `QuestCallbackMgr * vdtor(QuestCallbackMgr * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::QuestCallbackMgr::vfunc_1` at 0x9c6800 (rtti, high); signature (low): `undefined8 vfunc_1(QuestCallbackMgr * this, uint * param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_1: *const c_void,
-}
-impl SkyrimScript__QuestCallbackMgr_vtable {
-    pub const ID: u64 = 216789;
-}
-
-/// `SkyrimScript::QuestCallbackMgr::vftable_8` at 0x198ca10, id 216791 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct SkyrimScript__QuestCallbackMgr_vtable_8 {
-    /// `SkyrimScript::QuestCallbackMgr::BSTEventSink_TESQuestStartStopEvent_vdtor` at 0x9cb0d4 (slot_propagation, medium); signature (high): `undefined BSTEventSink_TESQuestStartStopEvent_vdtor(QuestCallbackMgr * this)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::QuestCallbackMgr::BSTEventSink_TESQuestStartStopEvent_vfunc_1` at 0x9c69e0 (rtti, high); signature (low): `undefined8 BSTEventSink_TESQuestStartStopEvent_vfunc_1(QuestCallbackMgr * this, uint * param_1, undefined8 param_2, ulonglong param_3)`
-    pub slot_1: *const c_void,
-}
-impl SkyrimScript__QuestCallbackMgr_vtable_8 {
-    pub const ID: u64 = 216791;
-}
-
-/// `SkyrimScript::QuestCallbackMgr::vftable_10` at 0x198ca28, id 216793 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct SkyrimScript__QuestCallbackMgr_vtable_10 {
-    /// `SkyrimScript::QuestCallbackMgr::BSTEventSink_BGSEventProcessedEvent_vdtor` at 0x9cb0e0 (slot_propagation, medium); signature (high): `undefined BSTEventSink_BGSEventProcessedEvent_vdtor(QuestCallbackMgr * this)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::QuestCallbackMgr::BSTEventSink_BGSEventProcessedEvent_vfunc_1` at 0x9c6d30 (rtti, high); signature (low): `undefined8 BSTEventSink_BGSEventProcessedEvent_vfunc_1(QuestCallbackMgr * this, uint * param_1, undefined8 param_2, longlong * param_3)`
-    pub slot_1: *const c_void,
-}
-impl SkyrimScript__QuestCallbackMgr_vtable_10 {
-    pub const ID: u64 = 216793;
-}
-
-/// `SkyrimScript::SaveFileHandleReaderWriter::vftable` at 0x1990f98, id 216937 (rtti, high); 6 slots.
-#[repr(C)]
-pub struct SkyrimScript__SaveFileHandleReaderWriter_vtable {
-    /// `SkyrimScript::SaveFileHandleReaderWriter::vfunc_0` at 0x9f0ba0 (rtti, high); signature (low): `SaveFileHandleReaderWriter * vfunc_0(SaveFileHandleReaderWriter * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::BaseHandleReaderWriter::vfunc_1` at 0x9ba870 (rtti, medium); signature (low): `undefined8 vfunc_1(void)`
-    pub slot_1: *const c_void,
-    /// `BaseHandleReaderWriter::WriteHandle` at 0x9ba880 (semantic, high); signature (untiered): `undefined8 WriteHandle(void * this, longlong * param_1, ulonglong param_2)`
-    pub slot_2: *const c_void,
-    /// `BaseHandleReaderWriter::ReadHandle` at 0x9ba920 (semantic, high); signature (untiered): `undefined8 ReadHandle(void * this, longlong * param_1, ulonglong * param_2)`
-    pub slot_3: *const c_void,
-    /// `SkyrimScript::SaveFileHandleReaderWriter::vfunc_4` at 0x9bab70 (rtti, high); signature (low): `undefined vfunc_4(SaveFileHandleReaderWriter * this, longlong * param_1, uint param_2)`
-    pub slot_4: *const c_void,
-    /// `SkyrimScript::SaveFileHandleReaderWriter::vfunc_5` at 0x9bab90 (rtti, high); signature (low): `undefined vfunc_5(SaveFileHandleReaderWriter * this, longlong * param_1, undefined4 * param_2)`
-    pub slot_5: *const c_void,
-}
-impl SkyrimScript__SaveFileHandleReaderWriter_vtable {
-    pub const ID: u64 = 216937;
-}
-
-/// `SkyrimScript::SavePatcher::vftable` at 0x198cae0, id 216795 (rtti, high); 2 slots.
-#[repr(C)]
-pub struct SkyrimScript__SavePatcher_vtable {
-    /// `SkyrimScript::SavePatcher::vdtor` at 0x9cd280 (layout_inference, medium); signature (low): `SavePatcher * vdtor(SavePatcher * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::SavePatcher::vfunc_1` at 0x9ccc50 (rtti, high); signature (low): `undefined vfunc_1(SavePatcher * this, uint * * param_1, uint * * param_2, ulonglong * param_3)`
-    pub slot_1: *const c_void,
-}
-impl SkyrimScript__SavePatcher_vtable {
-    pub const ID: u64 = 216795;
-}
-
-/// `SkyrimScript::SoundCallbackMgr::vftable` at 0x198cd18, id 216802 (rtti, high); 1 slots.
-#[repr(C)]
-pub struct SkyrimScript__SoundCallbackMgr_vtable {
-    /// `SkyrimScript::SoundCallbackMgr::vdtor` at 0x9ce300 (layout_inference, medium); signature (low): `SoundCallbackMgr * vdtor(SoundCallbackMgr * this, uint param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-}
-impl SkyrimScript__SoundCallbackMgr_vtable {
-    pub const ID: u64 = 216802;
-}
-
-/// `SkyrimScript::Store::vftable` at 0x198cf18, id 216811 (rtti, high); 12 slots.
-#[repr(C)]
-pub struct SkyrimScript__Store_vtable {
-    /// `SkyrimScript::Store::vdtor` at 0x9cf0a0 (slot_propagation, medium); signature (low): `Store * vdtor(Store * this, ulonglong param_1, undefined8 param_2, undefined8 param_3)`
-    pub slot_0: *const c_void,
-    /// `SkyrimScript::Store::vfunc_1` at 0x9cee30 (rtti, high); signature (high): `undefined4 vfunc_1(Store * this)`
-    pub slot_1: *const c_void,
-    /// `SkyrimScript::Store::vfunc_2` at 0x9cee70 (rtti, high); signature (high): `undefined4 vfunc_2(Store * this)`
-    pub slot_2: *const c_void,
-    /// `SkyrimScript::Store::vfunc_3` at 0x9ceeb0 (rtti, high); signature (low): `bool vfunc_3(Store * this, int param_1, int param_2)`
-    pub slot_3: *const c_void,
-    /// `SkyrimScript::Store::vfunc_4` at 0x9cef50 (rtti, high); signature (low): `bool vfunc_4(Store * this, uint param_1, void * param_2)`
-    pub slot_4: *const c_void,
-    /// `BSScript::IStore::vfunc_5` at 0x9cf200 (rtti, medium); signature (low): `undefined8 vfunc_5(void)`
-    pub slot_5: *const c_void,
-    /// `SkyrimScript::Store::vfunc_6` at 0x9ceac0 (rtti, high); signature (high): `undefined1 vfunc_6(Store * this)`
-    pub slot_6: *const c_void,
-    /// `SkyrimScript::Store::vfunc_7` at 0x9ceca0 (rtti, high); signature (low): `undefined vfunc_7(Store * this, undefined8 param_1, ulonglong param_2, undefined8 param_3)`
-    pub slot_7: *const c_void,
-    /// `SkyrimScript::Store::vfunc_8` at 0x9cf1f0 (rtti, high); signature (high): `Store * vfunc_8(Store * this)`
-    pub slot_8: *const c_void,
-    /// `SkyrimScript::Store::vfunc_9` at 0x9cf0f0 (rtti, high); signature (high): `undefined1 vfunc_9(Store * this)`
-    pub slot_9: *const c_void,
-    /// `SkyrimScript::Store::vfunc_10` at 0x9cf0e0 (rtti, high); signature (high): `undefined1 vfunc_10(Store * this)`
-    pub slot_10: *const c_void,
-    /// `SkyrimScript::Store::vfunc_11` at 0x9cede0 (rtti, high); signature (high): `undefined8 vfunc_11(Store * this)`
-    pub slot_11: *const c_void,
-}
-impl SkyrimScript__Store_vtable {
-    pub const ID: u64 = 216811;
 }
 

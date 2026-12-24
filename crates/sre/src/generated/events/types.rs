@@ -206,9 +206,11 @@ pub struct ButtonEvent {
     pub idCode: u32,
     unknown_24: [u8; 4],
     /// +0x28 `float`, semantic; button value (1 pressed, 0 released; axis value for triggers) (medium)
-    pub value: f32,
+    #[doc(hidden)]
+    pub __value: [u8; 4],
     /// +0x2C `float`, semantic; seconds held (medium)
-    pub heldDownSecs: f32,
+    #[doc(hidden)]
+    pub __heldDownSecs: [u8; 4],
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
@@ -219,8 +221,8 @@ const _: () = assert!(core::mem::offset_of!(ButtonEvent, __field_C) == 0xC);
 const _: () = assert!(core::mem::offset_of!(ButtonEvent, __field_10) == 0x10);
 const _: () = assert!(core::mem::offset_of!(ButtonEvent, userEvent) == 0x18);
 const _: () = assert!(core::mem::offset_of!(ButtonEvent, idCode) == 0x20);
-const _: () = assert!(core::mem::offset_of!(ButtonEvent, value) == 0x28);
-const _: () = assert!(core::mem::offset_of!(ButtonEvent, heldDownSecs) == 0x2C);
+const _: () = assert!(core::mem::offset_of!(ButtonEvent, __value) == 0x28);
+const _: () = assert!(core::mem::offset_of!(ButtonEvent, __heldDownSecs) == 0x2C);
 
 /// `EventSourceHolder_Input`: size 0xF8 (exact).
 /// Meaning: the input device manager and the InputEvent source (medium, events pass).
@@ -235,7 +237,8 @@ pub struct EventSourceHolder_Input {
     /// +0x68 `ptr:BSWin32MouseDevice`, semantic; device slot 1 (high)
     pub mouse: *mut crate::BSWin32MouseDevice,
     /// +0x70 `ptr:BSPCGamepadDeviceHandler`, semantic; device slot 2: owner of the current pad device (high)
-    pub gamepadHandler: *mut crate::BSPCGamepadDeviceHandler,
+    #[doc(hidden)]
+    pub __gamepadHandler: [u8; 8],
     /// +0x78 `undefined8`, semantic; device slot 3, null on PC (high)
     #[doc(hidden)]
     pub __device3: [u8; 8],
@@ -266,7 +269,7 @@ const _: () = assert!(size_of::<EventSourceHolder_Input>() == 0xF8);
 const _: () = assert!(core::mem::offset_of!(EventSourceHolder_Input, source_InputEvent) == 0x0);
 const _: () = assert!(core::mem::offset_of!(EventSourceHolder_Input, keyboard) == 0x60);
 const _: () = assert!(core::mem::offset_of!(EventSourceHolder_Input, mouse) == 0x68);
-const _: () = assert!(core::mem::offset_of!(EventSourceHolder_Input, gamepadHandler) == 0x70);
+const _: () = assert!(core::mem::offset_of!(EventSourceHolder_Input, __gamepadHandler) == 0x70);
 const _: () = assert!(core::mem::offset_of!(EventSourceHolder_Input, __device3) == 0x78);
 const _: () = assert!(core::mem::offset_of!(EventSourceHolder_Input, __device4) == 0x80);
 const _: () = assert!(core::mem::offset_of!(EventSourceHolder_Input, __virtualKeyboard) == 0x88);
@@ -317,15 +320,18 @@ pub struct EventSourceHolder_MenuOpenClose {
     #[doc(hidden)]
     pub __numMenus20000: [u8; 4],
     /// +0x17C `undefined1`, semantic; 1 after a menu with flag 0x10 (modal) is shown, 0 after one is hidden (high)
-    pub modalMenuOpen: u8,
+    #[doc(hidden)]
+    pub __modalMenuOpen: [u8; 1],
     unknown_17D: [u8; 3],
     /// +0x180 `undefined1`, semantic; UI frame timer; +0x19c (delta) and +0x1a0 (time) are passed to every open menu's slot 5 each frame (medium)
     #[doc(hidden)]
     pub __timer: [u8; 64],
     /// +0x1C0 `undefined1`, semantic; RenderMenuStack draws nothing while 0; the console command ToggleMenus flips it ('Menus -> %s'); 1 after construction (high)
-    pub menusVisible: u8,
+    #[doc(hidden)]
+    pub __menusVisible: [u8; 1],
     /// +0x1C1 `undefined1`, semantic; set by CloseAllMenus, cleared when ProcessMessages finds the queue empty (medium)
-    pub closingAllMenus: u8,
+    #[doc(hidden)]
+    pub __closingAllMenus: [u8; 1],
     unknown_1C2: [u8; 6],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -345,10 +351,10 @@ const _: () = assert!(core::mem::offset_of!(EventSourceHolder_MenuOpenClose, num
 const _: () = assert!(core::mem::offset_of!(EventSourceHolder_MenuOpenClose, __numMenus4000) == 0x170);
 const _: () = assert!(core::mem::offset_of!(EventSourceHolder_MenuOpenClose, __numMenus8000) == 0x174);
 const _: () = assert!(core::mem::offset_of!(EventSourceHolder_MenuOpenClose, __numMenus20000) == 0x178);
-const _: () = assert!(core::mem::offset_of!(EventSourceHolder_MenuOpenClose, modalMenuOpen) == 0x17C);
+const _: () = assert!(core::mem::offset_of!(EventSourceHolder_MenuOpenClose, __modalMenuOpen) == 0x17C);
 const _: () = assert!(core::mem::offset_of!(EventSourceHolder_MenuOpenClose, __timer) == 0x180);
-const _: () = assert!(core::mem::offset_of!(EventSourceHolder_MenuOpenClose, menusVisible) == 0x1C0);
-const _: () = assert!(core::mem::offset_of!(EventSourceHolder_MenuOpenClose, closingAllMenus) == 0x1C1);
+const _: () = assert!(core::mem::offset_of!(EventSourceHolder_MenuOpenClose, __menusVisible) == 0x1C0);
+const _: () = assert!(core::mem::offset_of!(EventSourceHolder_MenuOpenClose, __closingAllMenus) == 0x1C1);
 
 /// `EventSourceHolder_TES`: size 0x1340 (exact).
 /// Meaning: the holder of the 56 script event sources; one static instance (high, events pass).
