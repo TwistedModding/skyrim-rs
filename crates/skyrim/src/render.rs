@@ -419,8 +419,82 @@ pub fn set_cascade_settings(settings: CascadeSettings) {
     }
 }
 
+/// A camera's view volume: its sides at distance 1, the near and far planes, and whether it is orthographic.
+#[repr(C)]
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub struct Frustum {
+    pub left: f32,
+    pub right: f32,
+    pub top: f32,
+    pub bottom: f32,
+    pub near: f32,
+    pub far: f32,
+    pub ortho: u8,
+}
+
+/// Skyrim VR's cameras hold a frustum per eye behind a pointer, and the number of eyes.
+const VR_FRUSTA: usize = 0x180;
+const VR_EYES: usize = 0x1C8;
+
+/// The view volumes of `camera`: one, or on Skyrim VR one per eye.
+#[must_use]
+pub fn frusta(camera: &NiCamera) -> &[Frustum] {
+    let camera = core::ptr::from_ref(camera);
+    unsafe {
+        match sre::optional_member_offset!("NiCamera.frustumLeft") {
+            Some(at) => core::slice::from_ref(&*camera.byte_add(at).cast()),
+            None => core::slice::from_raw_parts(camera.byte_add(VR_FRUSTA).cast::<*const Frustum>().read(), camera.byte_add(VR_EYES).cast::<u32>().read() as usize),
+        }
+    }
+}
+
+/// One eye's view of the world this frame.
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub struct EyeView {
+    /// Rows as the engine stores them, for positions given from `eye`.
+    pub view_projection: [f32; 16],
+    pub eye: [f32; 3],
+}
+
+/// Skyrim VR's snapshot of a camera points at a set of matrices and at a position per eye, and counts the eyes.
+const VR_MATRICES: usize = 0x8;
+const VR_MATRICES_SIZE: usize = 0x250;
+const VR_VIEW_PROJECTION: usize = 0xB0;
+const VR_EYE_POSITIONS: usize = 0x20;
+const VR_SNAPSHOT_EYES: usize = 0x6C;
+
+/// How this frame's world draws see through `camera`, jittered where the frame is; empty before the
+/// frame snapshotted it. One view, or on Skyrim VR two: the left eye draws into the left half of
+/// the world's targets, the right eye into the right half.
+#[must_use]
+pub fn eye_views(camera: &NiCamera) -> Vec<EyeView> {
+    let snapshots = unsafe { &*core::ptr::from_ref(sre::g_frame_state()).byte_add(sre::member_offset!("FrameState.cameraMatrices")).cast::<sre::BSTArray>() };
+    let (size, of, jittered) = (sre::class_size!("CameraMatrixEntry", CameraMatrixEntry), sre::member_offset!("CameraMatrixEntry.camera"), sre::member_offset!("CameraMatrixEntry.jittered"));
+    let single = sre::optional_member_offset!("CameraMatrixEntry.viewProjection").zip(sre::optional_member_offset!("CameraMatrixEntry.eyePosition"));
+    unsafe {
+        let snapshot = (0..if snapshots.data.is_null() { 0 } else { snapshots.size as usize })
+            .map(|i| snapshots.data.cast_const().byte_add(i * size))
+            .filter(|entry| core::ptr::eq(entry.byte_add(of).cast::<*const NiCamera>().read(), camera))
+            .max_by_key(|entry| entry.byte_add(jittered).cast::<u8>().read());
+        snapshot.map_or(Vec::new(), |entry| snapshot_views(entry, single))
+    }
+}
+
+/// The views of one snapshot, `single` the offsets of its view-projection and eye where it holds them itself.
+unsafe fn snapshot_views(entry: *const c_void, single: Option<(usize, usize)>) -> Vec<EyeView> {
+    unsafe {
+        if let Some((view_projection, eye)) = single {
+            return vec![EyeView { view_projection: entry.byte_add(view_projection).cast::<[f32; 16]>().read_unaligned(), eye: entry.byte_add(eye).cast::<[f32; 3]>().read_unaligned() }];
+        }
+        let (matrices, eyes) = (entry.byte_add(VR_MATRICES).cast::<*const c_void>().read(), entry.byte_add(VR_EYE_POSITIONS).cast::<*const [f32; 3]>().read());
+        (0..entry.byte_add(VR_SNAPSHOT_EYES).cast::<u32>().read() as usize)
+            .map(|i| EyeView { view_projection: matrices.byte_add(i * VR_MATRICES_SIZE + VR_VIEW_PROJECTION).cast::<[f32; 16]>().read_unaligned(), eye: eyes.add(i).read_unaligned() })
+            .collect()
+    }
+}
+
 /// The cameras `g_FrameState` snapshotted for the GPU this frame: the frame camera twice (jitter 0
-/// and 1), the hands camera in first person.
+/// and 1), the hands camera in first person. Not on Skyrim VR, whose snapshots are of another shape; see [`eye_views`].
 #[must_use]
 pub fn camera_entries() -> &'static [CameraMatrixEntry] {
     let base = core::ptr::from_ref(sre::g_frame_state());
@@ -1054,7 +1128,29 @@ pub fn is_interior() -> bool {
 
 #[cfg(test)]
 mod tests {
-    use super::{Matrix3, Transform, axis_turn, depth_bias_pulls, depth_shift_constants, from_euler_xyz, from_euler_zxy, mul3, near_inverse_repartition, near_repartition, to_euler_xyz};
+    use super::{VR_EYE_POSITIONS, VR_MATRICES, VR_MATRICES_SIZE, VR_SNAPSHOT_EYES, VR_VIEW_PROJECTION, snapshot_views, Matrix3, Transform, axis_turn, depth_bias_pulls, depth_shift_constants, from_euler_xyz, from_euler_zxy, mul3, near_inverse_repartition, near_repartition, to_euler_xyz};
+
+    #[test]
+    fn a_vr_snapshot_gives_a_view_per_eye() {
+        let mut matrices = [0f32; 2 * VR_MATRICES_SIZE / 4];
+        matrices[VR_VIEW_PROJECTION / 4] = 1.0;
+        matrices[(VR_MATRICES_SIZE + VR_VIEW_PROJECTION) / 4] = 2.0;
+        let eyes = [[1.0f32, 2.0, 3.0], [4.0, 5.0, 6.0]];
+        let mut entry = [0usize; 0x70 / 8];
+        entry[VR_MATRICES / 8] = matrices.as_ptr() as usize;
+        entry[VR_EYE_POSITIONS / 8] = eyes.as_ptr() as usize;
+        entry[VR_SNAPSHOT_EYES / 8] = 2 << 32;
+        let views = unsafe { snapshot_views(entry.as_ptr().cast(), None) };
+        assert_eq!(views.iter().map(|view| (view.view_projection[0], view.eye)).collect::<Vec<_>>(), [(1.0, eyes[0]), (2.0, eyes[1])]);
+    }
+
+    #[test]
+    fn a_snapshot_elsewhere_gives_its_own_view() {
+        let mut entry = [0f32; 32];
+        entry.iter_mut().zip(0u8..).for_each(|(value, i)| *value = f32::from(i));
+        let views = unsafe { snapshot_views(entry.as_ptr().cast(), Some((0x10, 0x60))) };
+        assert_eq!((views.len(), views[0].view_projection[0], views[0].eye), (1, 4.0, [24.0, 25.0, 26.0]));
+    }
 
     #[test]
     fn the_depth_bias_pulls_scale_with_near() {

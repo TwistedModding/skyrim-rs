@@ -20908,6 +20908,7 @@ id 36837 35867
 id 36838 35868
 id 36840 35869
 id 36842 35871
+id 36843 35872
 id 36844 35873
 id 36847 35876
 id 36848 35877
@@ -46854,6 +46855,7 @@ id 70947 69563
 id 70948 69564
 id 70949 69565
 id 70950 69566
+id 70951 69567
 id 70952 69568
 id 70953 69569
 id 70954 69570
@@ -90859,6 +90861,7 @@ id 254809 304647
 id 254811 304648
 id 254813 304649
 id 254891 304799
+id 254902 304859
 id 254935 304934
 id 255053 305261
 id 255055 305262
@@ -96845,6 +96848,7 @@ id-unverified 411342
 id 411347 524728
 id 411348 524729
 id-unverified 411349
+id 411359 524744
 id-unverified 411384
 id 411391 524771
 id 411393 524907
@@ -98854,7 +98858,7 @@ member-unverified BSDynamicLines.vertexDesc
 member-unverified BSDynamicTriShape.alphaProperty
 member-unverified BSDynamicTriShape.dynamicVertices
 member-unverified BSDynamicTriShape.dynamicVerticesLock
-member-unverified BSDynamicTriShape.dynamicVerticesSize
+member BSDynamicTriShape.dynamicVerticesSize 1b0
 member-unverified BSDynamicTriShape.extraDataCapacity
 member-unverified BSDynamicTriShape.fadeAmount
 member-unverified BSDynamicTriShape.field_110
@@ -98870,11 +98874,11 @@ member-unverified BSDynamicTriShape.local
 member-unverified BSDynamicTriShape.previousWorldFrame
 member-unverified BSDynamicTriShape.shaderProperty
 member-unverified BSDynamicTriShape.skinInstance
-member-unverified BSDynamicTriShape.triangleCount
+member BSDynamicTriShape.triangleCount 198
 member-unverified BSDynamicTriShape.type
 member-unverified BSDynamicTriShape.unknown108
 member-unverified BSDynamicTriShape.unknownF8
-member-unverified BSDynamicTriShape.vertexCount
+member BSDynamicTriShape.vertexCount 19a
 member-unverified BSDynamicTriShape.vertexDesc
 member-unverified BSEffectShaderData.nodeFilter
 member-unverified BSEffectShaderData.refCount
@@ -99044,11 +99048,11 @@ member-unverified BSGeometry.flags2
 member-unverified BSGeometry.local
 member-unverified BSGeometry.previousWorldFrame
 member BSGeometry.shaderProperty 168
-member-unverified BSGeometry.skinInstance
+member BSGeometry.skinInstance 170
 member-unverified BSGeometry.type
 member-unverified BSGeometry.unknown108
 member-unverified BSGeometry.unknownF8
-member-unverified BSGeometry.vertexDesc
+member BSGeometry.vertexDesc 188
 member-unverified BSGeometryListCullingProcess.acceptFlag12Nodes
 member-unverified BSGeometryListCullingProcess.appendTag
 member-unverified BSGeometryListCullingProcess.cullMode
@@ -100480,7 +100484,9 @@ member-unverified BSResource::_anon_30629CF1::AsyncArchiveStream.field_20
 member-unverified BSResource::_anon_30629CF1::AsyncArchiveStream.field_28
 member-unverified BSResource::_anon_30629CF1::AsyncArchiveStream.field_30
 member-unverified BSResource::_anon_30629CF1::AsyncArchiveStream.field_8
+member-unverified BSResource::_anon_5F811FAA::LooseFileAsyncStream.__vftable
 member-unverified BSResource::_anon_5F811FAA::LooseFileAsyncStream.__vftable_30
+member-unverified BSResource::_anon_5F811FAA::LooseFileStream.__vftable
 member-unverified BSResource::_anon_5F811FAA::LooseFileStream.__vftable_30
 member-missing BSResource::_anon_5F811FAA::LooseFileStreamBase.__vftable
 member-unverified BSResource::_anon_AC99F91C::EventSources.field_108
@@ -103649,11 +103655,11 @@ member-unverified BSTriShape.local
 member-unverified BSTriShape.previousWorldFrame
 member-unverified BSTriShape.shaderProperty
 member-unverified BSTriShape.skinInstance
-member-unverified BSTriShape.triangleCount
+member BSTriShape.triangleCount 198
 member-unverified BSTriShape.type
 member-unverified BSTriShape.unknown108
 member-unverified BSTriShape.unknownF8
-member-unverified BSTriShape.vertexCount
+member BSTriShape.vertexCount 19a
 member-unverified BSTriShape.vertexDesc
 member-unverified BSTweenerModifier.field_108
 member-unverified BSTweenerModifier.field_110
@@ -104121,6 +104127,12 @@ member-unverified BookMenu.__vftable_30
 member-unverified BookMenu.__vftable_48
 member-unverified BookMenu.field_11
 member-unverified BookMenu.field_12
+member-unverified BookMenu.field_38
+member-unverified BookMenu.field_3C
+member-unverified BookMenu.field_40
+member-unverified BookMenu.field_50
+member-unverified BookMenu.field_54
+member-unverified BookMenu.field_58
 member-unverified ButtonEvent.field_10
 member-unverified ButtonEvent.field_C
 member ButtonEvent.heldDownSecs 34
@@ -104140,13 +104152,15 @@ member-unverified Calendar.gameMonth
 member-unverified Calendar.timeScale
 member-unverified CameraCasterHolder.castPhantom
 member-unverified CameraCasterHolder.overlapPhantom
-member CameraMatrixEntry.eyePosition 0
-member-unverified CameraMatrixEntry.previousViewProjection
-member CameraMatrixEntry.projection 70
-member CameraMatrixEntry.projectionUnjittered 1b0
-member-unverified CameraMatrixEntry.view
-member-unverified CameraMatrixEntry.viewProjectionUnjittered
-member CameraMatrixEntry.worldRotation 0
+member-missing CameraMatrixEntry.eyePosition
+member CameraMatrixEntry.jittered 68
+member-missing CameraMatrixEntry.previousViewProjection
+member-missing CameraMatrixEntry.projection
+member-missing CameraMatrixEntry.projectionUnjittered
+member-missing CameraMatrixEntry.view
+member-missing CameraMatrixEntry.viewProjection
+member-missing CameraMatrixEntry.viewProjectionUnjittered
+member-missing CameraMatrixEntry.worldRotation
 member-unverified CameraOverrideStartHandler.pad0C
 member-unverified CameraOverrideStartHandler.refCount
 member-unverified CameraOverrideStopHandler.pad0C
@@ -104631,13 +104645,13 @@ member-unverified CreditsMenu.field_E0
 member-unverified CreditsMenu.field_E4
 member-unverified CreditsMenu.field_E8
 member-unverified CreditsMenu.field_EC
-member-unverified CrosshairPickData.actorHandle
+member CrosshairPickData.actorHandle 10
 member-unverified CrosshairPickData.collisionGroup
-member-unverified CrosshairPickData.grabTargetHandle
-member-unverified CrosshairPickData.hitObject
-member-unverified CrosshairPickData.hitPoint
-member-unverified CrosshairPickData.phantom
-member-unverified CrosshairPickData.promptActive
+member CrosshairPickData.grabTargetHandle 1c
+member CrosshairPickData.hitObject 50
+member CrosshairPickData.hitPoint 28
+member CrosshairPickData.phantom 78
+member CrosshairPickData.promptActive 84
 member-unverified CubeMapRecord.faceRTV
 member-unverified CubeMapRecord.srv
 member-unverified CubeMapRecord.texture
@@ -104657,11 +104671,8 @@ member-unverified DepthStencilProperties.stencil
 member-unverified DepthStencilProperties.unknownC
 member-unverified DepthStencilProperties.use16BitDepth
 member-unverified DepthStencilProperties.width
-member-unverified DepthStencilRecord.dsv
-member-unverified DepthStencilRecord.readOnlyDsv
 member-unverified DepthStencilRecord.srv
 member-unverified DepthStencilRecord.stencilSRV
-member-unverified DepthStencilRecord.texture
 member-missing DescriptionBox.__vftable
 member-missing DescriptionBox.field_10
 member-missing DescriptionBox.field_14
@@ -104899,8 +104910,12 @@ member-unverified FaderMenu.field_BC
 member-unverified FavoritesMenu.__vftable_30
 member-unverified FavoritesMenu.field_11
 member-unverified FavoritesMenu.field_12
+member-unverified FavoritesMenu.field_38
+member-unverified FavoritesMenu.field_3C
+member-unverified FavoritesMenu.field_40
 member-unverified FavoritesMenu.field_72
 member-unverified FavoritesMenu.field_73
+member-unverified FavoritesMenu.field_7C
 member-unverified FavoritesMenu.field_BC
 member-missing FilterSideBar.__vftable
 member-missing FilterSideBar.field_10
@@ -105006,19 +105021,19 @@ member-unverified FleePackage.field_D8
 member-unverified FleePackage.field_DC
 member-unverified FrameState.backBufferHeight
 member-unverified FrameState.backBufferWidth
-member-unverified FrameState.cameraMatrices
+member FrameState.cameraMatrices a8
 member-unverified FrameState.decreaseRequested
-member-unverified FrameState.dynamicHeightRatio
-member-unverified FrameState.dynamicResolutionLock
-member-unverified FrameState.dynamicWidthRatio
+member FrameState.dynamicHeightRatio 108
+member FrameState.dynamicResolutionLock 118
+member FrameState.dynamicWidthRatio 104
 member-unverified FrameState.frameCounter
 member-unverified FrameState.frameStarted
 member-unverified FrameState.increaseRequested
 member-unverified FrameState.jitter
 member-unverified FrameState.jitterIndex
 member-unverified FrameState.manualRatio
-member-unverified FrameState.previousHeightRatio
-member-unverified FrameState.previousWidthRatio
+member FrameState.previousHeightRatio 110
+member FrameState.previousWidthRatio 10c
 member-unverified FrameState.ratioIncreaseCounter
 member-unverified FrameState.screenHeight
 member-unverified FrameState.screenWidth
@@ -105476,6 +105491,11 @@ member-unverified JournalMenu.__vftable_30
 member-unverified JournalMenu.__vftable_40
 member-unverified JournalMenu.field_11
 member-unverified JournalMenu.field_12
+member-unverified JournalMenu.field_38
+member-unverified JournalMenu.field_3C
+member-unverified JournalMenu.field_48
+member-unverified JournalMenu.field_4C
+member-unverified JournalMenu.field_50
 member-unverified JournalMenu.field_BC
 member-unverified JournalMenu.field_D0
 member-unverified JournalMenu.field_D8
@@ -105524,6 +105544,9 @@ member-unverified KinectEvent.idCode
 member-unverified KinectMenu.__vftable_30
 member-unverified KinectMenu.field_11
 member-unverified KinectMenu.field_12
+member-unverified KinectMenu.field_38
+member-unverified KinectMenu.field_3C
+member-unverified KinectMenu.field_40
 member-unverified KinectMenu.field_BC
 member-unverified LevelUpMenu.field_11
 member-unverified LevelUpMenu.field_12
@@ -105712,6 +105735,9 @@ member-unverified LoadWaitSpinner.__vftable_38
 member-unverified LoadWaitSpinner.__vftable_40
 member-unverified LoadWaitSpinner.field_11
 member-unverified LoadWaitSpinner.field_12
+member-unverified LoadWaitSpinner.field_48
+member-unverified LoadWaitSpinner.field_4C
+member-unverified LoadWaitSpinner.field_50
 member-unverified LoadWaitSpinner.field_BC
 member-unverified LoadingMenu.field_11
 member-unverified LoadingMenu.field_12
@@ -105738,6 +105764,11 @@ member-unverified LockpickingMenu.field_11C
 member-unverified LockpickingMenu.field_12
 member-unverified LockpickingMenu.field_120
 member-unverified LockpickingMenu.field_122
+member-unverified LockpickingMenu.field_38
+member-unverified LockpickingMenu.field_3C
+member-unverified LockpickingMenu.field_48
+member-unverified LockpickingMenu.field_4C
+member-unverified LockpickingMenu.field_50
 member-unverified LockpickingMenu.field_BC
 member-unverified LockpickingMenu.field_C0
 member-unverified LockpickingMenu.field_C8
@@ -105973,6 +106004,13 @@ member-unverified MapMenu.field_3057C
 member-unverified MapMenu.field_30584
 member-unverified MapMenu.field_30589
 member-unverified MapMenu.field_3058D
+member-unverified MapMenu.field_40
+member-unverified MapMenu.field_44
+member-unverified MapMenu.field_48
+member-unverified MapMenu.field_4C
+member-unverified MapMenu.field_50
+member-unverified MapMenu.field_54
+member-unverified MapMenu.field_58
 member-unverified MapMenu.field_BC
 member-unverified MapMenu.m_MapCamera_304A0
 member-missing MarketplaceBundleContent.__vftable
@@ -106224,6 +106262,12 @@ member-unverified MistMenu.field_120
 member-unverified MistMenu.field_130
 member-unverified MistMenu.field_134
 member-unverified MistMenu.field_138
+member-unverified MistMenu.field_38
+member-unverified MistMenu.field_3C
+member-unverified MistMenu.field_40
+member-unverified MistMenu.field_50
+member-unverified MistMenu.field_54
+member-unverified MistMenu.field_58
 member-unverified MistMenu.field_BC
 member-unverified MistMenu.field_C0
 member-unverified MistMenu.field_C8
@@ -106237,6 +106281,8 @@ member-unverified ModManagerMenu.__vftable_30
 member-unverified ModManagerMenu.__vftable_40
 member-unverified ModManagerMenu.field_11
 member-unverified ModManagerMenu.field_12
+member-unverified ModManagerMenu.field_38
+member-unverified ModManagerMenu.field_3C
 member-unverified ModManagerMenu.field_48
 member-unverified ModManagerMenu.field_4C
 member-unverified ModManagerMenu.field_50
@@ -106300,8 +106346,6 @@ member-missing MotionGestureEvent.unk28
 member-missing MotionGestureEvent.unk2C
 member-missing MotionGestureEvent.unk30
 member-missing MotionGestureEvent.unk34
-member MouseMoveEvent.dx 320
-member MouseMoveEvent.dy 324
 member-unverified MouseMoveEvent.idCode
 member-unverified MovementAgent.field_8
 member-unverified MovementAgentActorAvoider.field_8
@@ -106726,8 +106770,12 @@ member-unverified NiOBBLeaf.field_2C
 member-unverified NiOBBLeaf.field_34
 member-unverified NiOBBLeaf.field_38
 member-unverified NiOBBLeaf.field_40
+member-unverified NiOBBLeaf.field_44
+member-unverified NiOBBLeaf.field_48
+member-unverified NiOBBLeaf.field_4C
 member-unverified NiOBBLeaf.field_50
 member-unverified NiOBBLeaf.field_58
+member-unverified NiOBBLeaf.field_60
 member-unverified NiOBBLeaf.field_68
 member-unverified NiOBBLeaf.field_70
 member-unverified NiOBBLeaf.field_8
@@ -106743,8 +106791,12 @@ member-unverified NiOBBNode.field_2C
 member-unverified NiOBBNode.field_34
 member-unverified NiOBBNode.field_38
 member-unverified NiOBBNode.field_40
+member-unverified NiOBBNode.field_44
+member-unverified NiOBBNode.field_48
+member-unverified NiOBBNode.field_4C
 member-unverified NiOBBNode.field_50
 member-unverified NiOBBNode.field_58
+member-unverified NiOBBNode.field_60
 member-unverified NiOBBNode.field_68
 member-unverified NiOBBNode.field_70
 member-unverified NiOBBNode.field_8
@@ -107746,6 +107798,9 @@ member-unverified RaceSexMenu.field_19C
 member-unverified RaceSexMenu.field_19E
 member-unverified RaceSexMenu.field_1A0
 member-unverified RaceSexMenu.field_1A1
+member-unverified RaceSexMenu.field_38
+member-unverified RaceSexMenu.field_3C
+member-unverified RaceSexMenu.field_40
 member-unverified RaceSexMenu.field_BC
 member-unverified RaceSexMenu.lookInputActive
 member-missing RaceSexMenu.m_RaceSexCamera_E8
@@ -107766,7 +107821,6 @@ member-unverified RenderStateCache.cubeMapRenderTarget
 member-unverified RenderStateCache.depthStencil
 member-unverified RenderStateCache.depthStencilMode
 member-unverified RenderStateCache.depthStencilSlice
-member-unverified RenderStateCache.dirty
 member-unverified RenderStateCache.dirtySamplers
 member-unverified RenderStateCache.dirtyShaderResources
 member-unverified RenderStateCache.renderTargetModes
@@ -107786,7 +107840,6 @@ member-unverified RenderTargetProperties.unknown18
 member-unverified RenderTargetProperties.width
 member-unverified RenderTargetRecord.copySRV
 member-unverified RenderTargetRecord.copyTexture
-member-unverified RenderTargetRecord.rtv
 member-unverified RenderTargetRecord.srv
 member-unverified RenderTargetRecord.texture
 member-unverified RenderTargetRecord.uav
@@ -107799,7 +107852,7 @@ member-unverified Renderer.adapterIndex
 member-unverified Renderer.borderless
 member-unverified Renderer.clearColor
 member-unverified Renderer.cubeMapTargets
-member-unverified Renderer.depthStencilTargets
+member Renderer.depthStencilTargets 21d0
 member-unverified Renderer.device
 member-unverified Renderer.fullscreen
 member-unverified Renderer.hInstance
@@ -107841,8 +107894,8 @@ member-unverified SceneGraph.fadeAmount
 member-unverified SceneGraph.field_128
 member-unverified SceneGraph.field_130
 member-unverified SceneGraph.field_138
-member-unverified SceneGraph.field_140
-member-unverified SceneGraph.field_148
+member SceneGraph.field_140 168
+member SceneGraph.field_148 170
 member-unverified SceneGraph.flags
 member-unverified SceneGraph.flags2
 member-unverified SceneGraph.local
@@ -108238,6 +108291,7 @@ member-unverified SpellItem.field_28
 member-unverified SpellItem.field_2A
 member-unverified Stars.field_18
 member-unverified StatsMenu.__vftable_30
+member-unverified StatsMenu.camera
 member-unverified StatsMenu.field_100
 member-unverified StatsMenu.field_108
 member-unverified StatsMenu.field_11
@@ -108308,6 +108362,13 @@ member-unverified StatsMenu.field_314
 member-unverified StatsMenu.field_318
 member-unverified StatsMenu.field_31C
 member-unverified StatsMenu.field_324
+member-unverified StatsMenu.field_38
+member-unverified StatsMenu.field_3C
+member-unverified StatsMenu.field_48
+member-unverified StatsMenu.field_4C
+member-unverified StatsMenu.field_50
+member-unverified StatsMenu.field_54
+member-unverified StatsMenu.field_58
 member-unverified StatsMenu.field_BC
 member-unverified StatsMenu.field_C0
 member-unverified StatsMenu.field_C8
@@ -108836,9 +108897,6 @@ member-unverified ThirdPersonState.recoveryStart
 member-unverified ThirdPersonState.toggleToFirstPerson
 member-unverified ThirdPersonState.useShoulderOffsets
 member-unverified ThirdPersonState.zoomSinceTogglePress
-member ThumbstickEvent.idCode 348
-member ThumbstickEvent.x 350
-member ThumbstickEvent.y 354
 member-unverified TitleSequenceMenu.field_11
 member-unverified TitleSequenceMenu.field_12
 member-unverified TitleSequenceMenu.field_BC
@@ -108852,6 +108910,9 @@ member-unverified TogglePOVHandler.releasePending
 member-unverified TrainingMenu.__vftable_30
 member-unverified TrainingMenu.field_11
 member-unverified TrainingMenu.field_12
+member-unverified TrainingMenu.field_38
+member-unverified TrainingMenu.field_3C
+member-unverified TrainingMenu.field_40
 member-unverified TrainingMenu.field_BC
 member-unverified TrainingMenu.field_C0
 member-unverified TrainingMenu.field_C8
@@ -130622,7 +130683,7 @@ size-missing CCallbackImpl<8>
 size-unverified CachedRaycastData
 size-unverified Calendar
 size-unverified CameraCasterHolder
-size-unverified CameraMatrixEntry
+size CameraMatrixEntry 70
 size-unverified CameraOverrideStartHandler
 size-unverified CameraOverrideStopHandler
 size-unverified CameraShakeHandler

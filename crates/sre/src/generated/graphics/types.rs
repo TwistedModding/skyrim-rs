@@ -25,7 +25,8 @@ pub struct CameraMatrixEntry {
     #[doc(hidden)]
     pub __projection: [u8; 64],
     /// +0xC0 `undefined1`, semantic; view * projection (jittered) (medium)
-    pub viewProjection: [u8; 64],
+    #[doc(hidden)]
+    pub __viewProjection: [u8; 64],
     /// +0x100 `undefined1`, semantic; unjittered view-projection of the previous update (low)
     #[doc(hidden)]
     pub __previousViewProjection: [u8; 64],
@@ -42,7 +43,8 @@ pub struct CameraMatrixEntry {
     pub __eyePosition: [u8; 12],
     unknown_26C: [u8; 24],
     /// +0x284 `u8`, semantic; second lookup key: entry built with TAA jitter (high)
-    pub jittered: u8,
+    #[doc(hidden)]
+    pub __jittered: [u8; 1],
     unknown_285: [u8; 11],
     #[doc(hidden)]
     pub __engine: crate::Engine,
@@ -52,12 +54,12 @@ const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, camera) == 0x0);
 const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __worldRotation) == 0x10);
 const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __view) == 0x40);
 const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __projection) == 0x80);
-const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, viewProjection) == 0xC0);
+const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __viewProjection) == 0xC0);
 const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __previousViewProjection) == 0x100);
 const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __viewProjectionUnjittered) == 0x140);
 const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __projectionUnjittered) == 0x1C0);
 const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __eyePosition) == 0x260);
-const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, jittered) == 0x284);
+const _: () = assert!(core::mem::offset_of!(CameraMatrixEntry, __jittered) == 0x284);
 
 /// `CurrentCameraState`: size 0x250 (exact).
 /// Meaning: the bound camera's matrices, viewport and depth range, uploaded by UploadPerFrameConstants (high, graphics pass).

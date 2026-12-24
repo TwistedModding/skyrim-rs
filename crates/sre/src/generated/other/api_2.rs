@@ -7,6 +7,98 @@
 
 use core::ffi::{c_char, c_void};
 
+impl crate::Json__FastWriter {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::Json__FastWriter_vtable { unsafe { member!(this, "Json::FastWriter.__vftable", 0x0, *const crate::raw::vtables::Json__FastWriter_vtable) } }
+    /// `Json::FastWriter::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::Json__FastWriter_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::Json__FastWriter_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::Json__FastWriter_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
+}
+
+impl crate::Json__LogicError {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::Json__LogicError_vtable { unsafe { member!(this, "Json::LogicError.__vftable", 0x0, *const crate::raw::vtables::Json__LogicError_vtable) } }
+    /// `Json::LogicError::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::Json__LogicError_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::Json__LogicError_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::Json__LogicError_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_10(this: *const Self) -> *mut u64 { unsafe { member!(this, "Json::LogicError.field_10", 0x10, u64) } }
+    /// `Json::LogicError::field_10`, at +0x10 on 1.7.104.
+    #[inline]
+    pub fn field_10(&self) -> u64 { unsafe { Self::__member_field_10(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_10(&mut self, value: u64) { unsafe { Self::__member_field_10(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_10_ptr(&self) -> *mut u64 { Self::__member_field_10(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_8(this: *const Self) -> *mut u64 { unsafe { member!(this, "Json::LogicError.field_8", 0x8, u64) } }
+    /// `Json::LogicError::field_8`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn field_8(&self) -> u64 { unsafe { Self::__member_field_8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_8(&mut self, value: u64) { unsafe { Self::__member_field_8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_8_ptr(&self) -> *mut u64 { Self::__member_field_8(core::ptr::from_ref(self)) }
+}
+
+impl crate::Json__OurCharReader {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::Json__OurCharReader_vtable { unsafe { member!(this, "Json::OurCharReader.__vftable", 0x0, *const crate::raw::vtables::Json__OurCharReader_vtable) } }
+    /// `Json::OurCharReader::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::Json__OurCharReader_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::Json__OurCharReader_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::Json__OurCharReader_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
+}
+
+impl crate::Json__RuntimeError {
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::Json__RuntimeError_vtable { unsafe { member!(this, "Json::RuntimeError.__vftable", 0x0, *const crate::raw::vtables::Json__RuntimeError_vtable) } }
+    /// `Json::RuntimeError::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::Json__RuntimeError_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::Json__RuntimeError_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::Json__RuntimeError_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_10(this: *const Self) -> *mut u64 { unsafe { member!(this, "Json::RuntimeError.field_10", 0x10, u64) } }
+    /// `Json::RuntimeError::field_10`, at +0x10 on 1.7.104.
+    #[inline]
+    pub fn field_10(&self) -> u64 { unsafe { Self::__member_field_10(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_10(&mut self, value: u64) { unsafe { Self::__member_field_10(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_10_ptr(&self) -> *mut u64 { Self::__member_field_10(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_8(this: *const Self) -> *mut u64 { unsafe { member!(this, "Json::RuntimeError.field_8", 0x8, u64) } }
+    /// `Json::RuntimeError::field_8`, at +0x8 on 1.7.104.
+    #[inline]
+    pub fn field_8(&self) -> u64 { unsafe { Self::__member_field_8(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_8(&mut self, value: u64) { unsafe { Self::__member_field_8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_8_ptr(&self) -> *mut u64 { Self::__member_field_8(core::ptr::from_ref(self)) }
+}
+
 impl crate::Json__StreamWriter {
     #[doc(hidden)]
     #[inline]
@@ -296,6 +388,36 @@ impl crate::KinectMenu {
     pub fn set_field_12(&mut self, value: u16) { unsafe { Self::__member_field_12(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_12_ptr(&self) -> *mut u16 { Self::__member_field_12(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u8 { unsafe { member!(this, "KinectMenu.field_38", 0x38, u8) } }
+    /// `KinectMenu::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u8 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u8) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u8 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_3C(this: *const Self) -> *mut u32 { unsafe { member!(this, "KinectMenu.field_3C", 0x3C, u32) } }
+    /// `KinectMenu::field_3C`, at +0x3C on 1.7.104.
+    #[inline]
+    pub fn field_3C(&self) -> u32 { unsafe { Self::__member_field_3C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_3C(&mut self, value: u32) { unsafe { Self::__member_field_3C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_3C_ptr(&self) -> *mut u32 { Self::__member_field_3C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_40(this: *const Self) -> *mut u8 { unsafe { member!(this, "KinectMenu.field_40", 0x40, u8) } }
+    /// `KinectMenu::field_40`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn field_40(&self) -> u8 { unsafe { Self::__member_field_40(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_40(&mut self, value: u8) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_40_ptr(&self) -> *mut u8 { Self::__member_field_40(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_field_BC(this: *const Self) -> *mut u32 { unsafe { member!(this, "KinectMenu.field_BC", 0xBC, u32) } }
@@ -2182,6 +2304,36 @@ impl crate::LoadWaitSpinner {
     pub fn field_12_ptr(&self) -> *mut u16 { Self::__member_field_12(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_field_48(this: *const Self) -> *mut u8 { unsafe { member!(this, "LoadWaitSpinner.field_48", 0x48, u8) } }
+    /// `LoadWaitSpinner::field_48`, at +0x48 on 1.7.104.
+    #[inline]
+    pub fn field_48(&self) -> u8 { unsafe { Self::__member_field_48(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_48(&mut self, value: u8) { unsafe { Self::__member_field_48(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_48_ptr(&self) -> *mut u8 { Self::__member_field_48(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_4C(this: *const Self) -> *mut u32 { unsafe { member!(this, "LoadWaitSpinner.field_4C", 0x4C, u32) } }
+    /// `LoadWaitSpinner::field_4C`, at +0x4C on 1.7.104.
+    #[inline]
+    pub fn field_4C(&self) -> u32 { unsafe { Self::__member_field_4C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_4C(&mut self, value: u32) { unsafe { Self::__member_field_4C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_4C_ptr(&self) -> *mut u32 { Self::__member_field_4C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_50(this: *const Self) -> *mut u16 { unsafe { member!(this, "LoadWaitSpinner.field_50", 0x50, u16) } }
+    /// `LoadWaitSpinner::field_50`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn field_50(&self) -> u16 { unsafe { Self::__member_field_50(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_50(&mut self, value: u16) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_50_ptr(&self) -> *mut u16 { Self::__member_field_50(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_field_BC(this: *const Self) -> *mut u32 { unsafe { member!(this, "LoadWaitSpinner.field_BC", 0xBC, u32) } }
     /// `LoadWaitSpinner::field_BC`, at +0xBC on 1.7.104.
     #[inline]
@@ -2328,6 +2480,56 @@ impl crate::LockpickingMenu {
     pub fn set_field_122(&mut self, value: u8) { unsafe { Self::__member_field_122(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_122_ptr(&self) -> *mut u8 { Self::__member_field_122(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u8 { unsafe { member!(this, "LockpickingMenu.field_38", 0x38, u8) } }
+    /// `LockpickingMenu::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u8 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u8) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u8 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_3C(this: *const Self) -> *mut u32 { unsafe { member!(this, "LockpickingMenu.field_3C", 0x3C, u32) } }
+    /// `LockpickingMenu::field_3C`, at +0x3C on 1.7.104.
+    #[inline]
+    pub fn field_3C(&self) -> u32 { unsafe { Self::__member_field_3C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_3C(&mut self, value: u32) { unsafe { Self::__member_field_3C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_3C_ptr(&self) -> *mut u32 { Self::__member_field_3C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_48(this: *const Self) -> *mut u8 { unsafe { member!(this, "LockpickingMenu.field_48", 0x48, u8) } }
+    /// `LockpickingMenu::field_48`, at +0x48 on 1.7.104.
+    #[inline]
+    pub fn field_48(&self) -> u8 { unsafe { Self::__member_field_48(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_48(&mut self, value: u8) { unsafe { Self::__member_field_48(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_48_ptr(&self) -> *mut u8 { Self::__member_field_48(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_4C(this: *const Self) -> *mut u32 { unsafe { member!(this, "LockpickingMenu.field_4C", 0x4C, u32) } }
+    /// `LockpickingMenu::field_4C`, at +0x4C on 1.7.104.
+    #[inline]
+    pub fn field_4C(&self) -> u32 { unsafe { Self::__member_field_4C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_4C(&mut self, value: u32) { unsafe { Self::__member_field_4C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_4C_ptr(&self) -> *mut u32 { Self::__member_field_4C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_50(this: *const Self) -> *mut u16 { unsafe { member!(this, "LockpickingMenu.field_50", 0x50, u16) } }
+    /// `LockpickingMenu::field_50`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn field_50(&self) -> u16 { unsafe { Self::__member_field_50(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_50(&mut self, value: u16) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_50_ptr(&self) -> *mut u16 { Self::__member_field_50(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_field_BC(this: *const Self) -> *mut u32 { unsafe { member!(this, "LockpickingMenu.field_BC", 0xBC, u32) } }
@@ -3987,6 +4189,76 @@ impl crate::MapMenu {
     pub fn set_field_3058D(&mut self, value: u32) { unsafe { Self::__member_field_3058D(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_3058D_ptr(&self) -> *mut u32 { Self::__member_field_3058D(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_40(this: *const Self) -> *mut u8 { unsafe { member!(this, "MapMenu.field_40", 0x40, u8) } }
+    /// `MapMenu::field_40`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn field_40(&self) -> u8 { unsafe { Self::__member_field_40(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_40(&mut self, value: u8) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_40_ptr(&self) -> *mut u8 { Self::__member_field_40(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_44(this: *const Self) -> *mut u32 { unsafe { member!(this, "MapMenu.field_44", 0x44, u32) } }
+    /// `MapMenu::field_44`, at +0x44 on 1.7.104.
+    #[inline]
+    pub fn field_44(&self) -> u32 { unsafe { Self::__member_field_44(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_44(&mut self, value: u32) { unsafe { Self::__member_field_44(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_44_ptr(&self) -> *mut u32 { Self::__member_field_44(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_48(this: *const Self) -> *mut u8 { unsafe { member!(this, "MapMenu.field_48", 0x48, u8) } }
+    /// `MapMenu::field_48`, at +0x48 on 1.7.104.
+    #[inline]
+    pub fn field_48(&self) -> u8 { unsafe { Self::__member_field_48(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_48(&mut self, value: u8) { unsafe { Self::__member_field_48(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_48_ptr(&self) -> *mut u8 { Self::__member_field_48(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_4C(this: *const Self) -> *mut u32 { unsafe { member!(this, "MapMenu.field_4C", 0x4C, u32) } }
+    /// `MapMenu::field_4C`, at +0x4C on 1.7.104.
+    #[inline]
+    pub fn field_4C(&self) -> u32 { unsafe { Self::__member_field_4C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_4C(&mut self, value: u32) { unsafe { Self::__member_field_4C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_4C_ptr(&self) -> *mut u32 { Self::__member_field_4C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_50(this: *const Self) -> *mut u16 { unsafe { member!(this, "MapMenu.field_50", 0x50, u16) } }
+    /// `MapMenu::field_50`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn field_50(&self) -> u16 { unsafe { Self::__member_field_50(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_50(&mut self, value: u16) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_50_ptr(&self) -> *mut u16 { Self::__member_field_50(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_54(this: *const Self) -> *mut u32 { unsafe { member!(this, "MapMenu.field_54", 0x54, u32) } }
+    /// `MapMenu::field_54`, at +0x54 on 1.7.104.
+    #[inline]
+    pub fn field_54(&self) -> u32 { unsafe { Self::__member_field_54(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_54(&mut self, value: u32) { unsafe { Self::__member_field_54(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_54_ptr(&self) -> *mut u32 { Self::__member_field_54(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut f32 { unsafe { member!(this, "MapMenu.field_58", 0x58, f32) } }
+    /// `MapMenu::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> f32 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: f32) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut f32 { Self::__member_field_58(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_field_BC(this: *const Self) -> *mut u32 { unsafe { member!(this, "MapMenu.field_BC", 0xBC, u32) } }
@@ -6360,6 +6632,66 @@ impl crate::MistMenu {
     pub fn field_138_ptr(&self) -> *mut u32 { Self::__member_field_138(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u8 { unsafe { member!(this, "MistMenu.field_38", 0x38, u8) } }
+    /// `MistMenu::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u8 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u8) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u8 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_3C(this: *const Self) -> *mut u32 { unsafe { member!(this, "MistMenu.field_3C", 0x3C, u32) } }
+    /// `MistMenu::field_3C`, at +0x3C on 1.7.104.
+    #[inline]
+    pub fn field_3C(&self) -> u32 { unsafe { Self::__member_field_3C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_3C(&mut self, value: u32) { unsafe { Self::__member_field_3C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_3C_ptr(&self) -> *mut u32 { Self::__member_field_3C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_40(this: *const Self) -> *mut u8 { unsafe { member!(this, "MistMenu.field_40", 0x40, u8) } }
+    /// `MistMenu::field_40`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn field_40(&self) -> u8 { unsafe { Self::__member_field_40(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_40(&mut self, value: u8) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_40_ptr(&self) -> *mut u8 { Self::__member_field_40(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_50(this: *const Self) -> *mut u16 { unsafe { member!(this, "MistMenu.field_50", 0x50, u16) } }
+    /// `MistMenu::field_50`, at +0x50 on 1.7.104.
+    #[inline]
+    pub fn field_50(&self) -> u16 { unsafe { Self::__member_field_50(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_50(&mut self, value: u16) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_50_ptr(&self) -> *mut u16 { Self::__member_field_50(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_54(this: *const Self) -> *mut u32 { unsafe { member!(this, "MistMenu.field_54", 0x54, u32) } }
+    /// `MistMenu::field_54`, at +0x54 on 1.7.104.
+    #[inline]
+    pub fn field_54(&self) -> u32 { unsafe { Self::__member_field_54(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_54(&mut self, value: u32) { unsafe { Self::__member_field_54(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_54_ptr(&self) -> *mut u32 { Self::__member_field_54(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_58(this: *const Self) -> *mut f32 { unsafe { member!(this, "MistMenu.field_58", 0x58, f32) } }
+    /// `MistMenu::field_58`, at +0x58 on 1.7.104.
+    #[inline]
+    pub fn field_58(&self) -> f32 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_58(&mut self, value: f32) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_58_ptr(&self) -> *mut f32 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_field_BC(this: *const Self) -> *mut u32 { unsafe { member!(this, "MistMenu.field_BC", 0xBC, u32) } }
     /// `MistMenu::field_BC`, at +0xBC on 1.7.104.
     #[inline]
@@ -6509,6 +6841,26 @@ impl crate::ModManagerMenu {
     pub fn set_field_12(&mut self, value: u16) { unsafe { Self::__member_field_12(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_12_ptr(&self) -> *mut u16 { Self::__member_field_12(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u8 { unsafe { member!(this, "ModManagerMenu.field_38", 0x38, u8) } }
+    /// `ModManagerMenu::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u8 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u8) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u8 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_3C(this: *const Self) -> *mut u32 { unsafe { member!(this, "ModManagerMenu.field_3C", 0x3C, u32) } }
+    /// `ModManagerMenu::field_3C`, at +0x3C on 1.7.104.
+    #[inline]
+    pub fn field_3C(&self) -> u32 { unsafe { Self::__member_field_3C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_3C(&mut self, value: u32) { unsafe { Self::__member_field_3C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_3C_ptr(&self) -> *mut u32 { Self::__member_field_3C(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_field_48(this: *const Self) -> *mut u8 { unsafe { member!(this, "ModManagerMenu.field_48", 0x48, u8) } }
@@ -12891,6 +13243,36 @@ impl crate::TrainingMenu {
     pub fn field_12_ptr(&self) -> *mut u16 { Self::__member_field_12(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_field_38(this: *const Self) -> *mut u8 { unsafe { member!(this, "TrainingMenu.field_38", 0x38, u8) } }
+    /// `TrainingMenu::field_38`, at +0x38 on 1.7.104.
+    #[inline]
+    pub fn field_38(&self) -> u8 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_38(&mut self, value: u8) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_38_ptr(&self) -> *mut u8 { Self::__member_field_38(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_3C(this: *const Self) -> *mut u32 { unsafe { member!(this, "TrainingMenu.field_3C", 0x3C, u32) } }
+    /// `TrainingMenu::field_3C`, at +0x3C on 1.7.104.
+    #[inline]
+    pub fn field_3C(&self) -> u32 { unsafe { Self::__member_field_3C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_3C(&mut self, value: u32) { unsafe { Self::__member_field_3C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_3C_ptr(&self) -> *mut u32 { Self::__member_field_3C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_40(this: *const Self) -> *mut u8 { unsafe { member!(this, "TrainingMenu.field_40", 0x40, u8) } }
+    /// `TrainingMenu::field_40`, at +0x40 on 1.7.104.
+    #[inline]
+    pub fn field_40(&self) -> u8 { unsafe { Self::__member_field_40(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_40(&mut self, value: u8) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_40_ptr(&self) -> *mut u8 { Self::__member_field_40(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_field_BC(this: *const Self) -> *mut u32 { unsafe { member!(this, "TrainingMenu.field_BC", 0xBC, u32) } }
     /// `TrainingMenu::field_BC`, at +0xBC on 1.7.104.
     #[inline]
@@ -15299,299 +15681,6 @@ impl crate::UI_Text {
     #[inline]
     pub fn __member_field_E0(this: *const Self) -> *mut u8 { unsafe { member!(this, "UI_Text.field_E0", 0xE0, u8) } }
     /// `UI_Text::field_E0`, at +0xE0 on 1.7.104.
-    #[inline]
-    pub fn field_E0(&self) -> u8 { unsafe { Self::__member_field_E0(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_E0(&mut self, value: u8) { unsafe { Self::__member_field_E0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_E0_ptr(&self) -> *mut u8 { Self::__member_field_E0(core::ptr::from_ref(self)) }
-}
-
-impl crate::UI_Text2 {
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::UI_Text2_vtable { unsafe { member!(this, "UI_Text2.__vftable", 0x0, *const crate::raw::vtables::UI_Text2_vtable) } }
-    /// `UI_Text2::__vftable`, at +0x0 on 1.7.104.
-    #[inline]
-    pub fn __vftable(&self) -> *const crate::raw::vtables::UI_Text2_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::UI_Text2_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::UI_Text2_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_10(this: *const Self) -> *mut f32 { unsafe { member!(this, "UI_Text2.field_10", 0x10, f32) } }
-    /// `UI_Text2::field_10`, at +0x10 on 1.7.104.
-    #[inline]
-    pub fn field_10(&self) -> f32 { unsafe { Self::__member_field_10(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_10(&mut self, value: f32) { unsafe { Self::__member_field_10(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_10_ptr(&self) -> *mut f32 { Self::__member_field_10(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_14(this: *const Self) -> *mut f32 { unsafe { member!(this, "UI_Text2.field_14", 0x14, f32) } }
-    /// `UI_Text2::field_14`, at +0x14 on 1.7.104.
-    #[inline]
-    pub fn field_14(&self) -> f32 { unsafe { Self::__member_field_14(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_14(&mut self, value: f32) { unsafe { Self::__member_field_14(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_14_ptr(&self) -> *mut f32 { Self::__member_field_14(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_18(this: *const Self) -> *mut f32 { unsafe { member!(this, "UI_Text2.field_18", 0x18, f32) } }
-    /// `UI_Text2::field_18`, at +0x18 on 1.7.104.
-    #[inline]
-    pub fn field_18(&self) -> f32 { unsafe { Self::__member_field_18(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_18(&mut self, value: f32) { unsafe { Self::__member_field_18(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_18_ptr(&self) -> *mut f32 { Self::__member_field_18(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_20(this: *const Self) -> *mut u64 { unsafe { member!(this, "UI_Text2.field_20", 0x20, u64) } }
-    /// `UI_Text2::field_20`, at +0x20 on 1.7.104.
-    #[inline]
-    pub fn field_20(&self) -> u64 { unsafe { Self::__member_field_20(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_20(&mut self, value: u64) { unsafe { Self::__member_field_20(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_20_ptr(&self) -> *mut u64 { Self::__member_field_20(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_28(this: *const Self) -> *mut u32 { unsafe { member!(this, "UI_Text2.field_28", 0x28, u32) } }
-    /// `UI_Text2::field_28`, at +0x28 on 1.7.104.
-    #[inline]
-    pub fn field_28(&self) -> u32 { unsafe { Self::__member_field_28(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_28(&mut self, value: u32) { unsafe { Self::__member_field_28(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_28_ptr(&self) -> *mut u32 { Self::__member_field_28(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_30(this: *const Self) -> *mut u64 { unsafe { member!(this, "UI_Text2.field_30", 0x30, u64) } }
-    /// `UI_Text2::field_30`, at +0x30 on 1.7.104.
-    #[inline]
-    pub fn field_30(&self) -> u64 { unsafe { Self::__member_field_30(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_30(&mut self, value: u64) { unsafe { Self::__member_field_30(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_30_ptr(&self) -> *mut u64 { Self::__member_field_30(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_38(this: *const Self) -> *mut u64 { unsafe { member!(this, "UI_Text2.field_38", 0x38, u64) } }
-    /// `UI_Text2::field_38`, at +0x38 on 1.7.104.
-    #[inline]
-    pub fn field_38(&self) -> u64 { unsafe { Self::__member_field_38(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_38(&mut self, value: u64) { unsafe { Self::__member_field_38(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_38_ptr(&self) -> *mut u64 { Self::__member_field_38(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_40(this: *const Self) -> *mut u64 { unsafe { member!(this, "UI_Text2.field_40", 0x40, u64) } }
-    /// `UI_Text2::field_40`, at +0x40 on 1.7.104.
-    #[inline]
-    pub fn field_40(&self) -> u64 { unsafe { Self::__member_field_40(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_40(&mut self, value: u64) { unsafe { Self::__member_field_40(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_40_ptr(&self) -> *mut u64 { Self::__member_field_40(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_48(this: *const Self) -> *mut u64 { unsafe { member!(this, "UI_Text2.field_48", 0x48, u64) } }
-    /// `UI_Text2::field_48`, at +0x48 on 1.7.104.
-    #[inline]
-    pub fn field_48(&self) -> u64 { unsafe { Self::__member_field_48(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_48(&mut self, value: u64) { unsafe { Self::__member_field_48(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_48_ptr(&self) -> *mut u64 { Self::__member_field_48(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_50(this: *const Self) -> *mut u32 { unsafe { member!(this, "UI_Text2.field_50", 0x50, u32) } }
-    /// `UI_Text2::field_50`, at +0x50 on 1.7.104.
-    #[inline]
-    pub fn field_50(&self) -> u32 { unsafe { Self::__member_field_50(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_50(&mut self, value: u32) { unsafe { Self::__member_field_50(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_50_ptr(&self) -> *mut u32 { Self::__member_field_50(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_58(this: *const Self) -> *mut u8 { unsafe { member!(this, "UI_Text2.field_58", 0x58, u8) } }
-    /// `UI_Text2::field_58`, at +0x58 on 1.7.104.
-    #[inline]
-    pub fn field_58(&self) -> u8 { unsafe { Self::__member_field_58(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_58(&mut self, value: u8) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_58_ptr(&self) -> *mut u8 { Self::__member_field_58(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_68(this: *const Self) -> *mut u64 { unsafe { member!(this, "UI_Text2.field_68", 0x68, u64) } }
-    /// `UI_Text2::field_68`, at +0x68 on 1.7.104.
-    #[inline]
-    pub fn field_68(&self) -> u64 { unsafe { Self::__member_field_68(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_68(&mut self, value: u64) { unsafe { Self::__member_field_68(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_68_ptr(&self) -> *mut u64 { Self::__member_field_68(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_70(this: *const Self) -> *mut u64 { unsafe { member!(this, "UI_Text2.field_70", 0x70, u64) } }
-    /// `UI_Text2::field_70`, at +0x70 on 1.7.104.
-    #[inline]
-    pub fn field_70(&self) -> u64 { unsafe { Self::__member_field_70(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_70(&mut self, value: u64) { unsafe { Self::__member_field_70(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_70_ptr(&self) -> *mut u64 { Self::__member_field_70(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_78(this: *const Self) -> *mut u8 { unsafe { member!(this, "UI_Text2.field_78", 0x78, u8) } }
-    /// `UI_Text2::field_78`, at +0x78 on 1.7.104.
-    #[inline]
-    pub fn field_78(&self) -> u8 { unsafe { Self::__member_field_78(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_78(&mut self, value: u8) { unsafe { Self::__member_field_78(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_78_ptr(&self) -> *mut u8 { Self::__member_field_78(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_8(this: *const Self) -> *mut u8 { unsafe { member!(this, "UI_Text2.field_8", 0x8, u8) } }
-    /// `UI_Text2::field_8`, at +0x8 on 1.7.104.
-    #[inline]
-    pub fn field_8(&self) -> u8 { unsafe { Self::__member_field_8(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_8(&mut self, value: u8) { unsafe { Self::__member_field_8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_8_ptr(&self) -> *mut u8 { Self::__member_field_8(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_88(this: *const Self) -> *mut u64 { unsafe { member!(this, "UI_Text2.field_88", 0x88, u64) } }
-    /// `UI_Text2::field_88`, at +0x88 on 1.7.104.
-    #[inline]
-    pub fn field_88(&self) -> u64 { unsafe { Self::__member_field_88(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_88(&mut self, value: u64) { unsafe { Self::__member_field_88(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_88_ptr(&self) -> *mut u64 { Self::__member_field_88(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_9(this: *const Self) -> *mut u8 { unsafe { member!(this, "UI_Text2.field_9", 0x9, u8) } }
-    /// `UI_Text2::field_9`, at +0x9 on 1.7.104.
-    #[inline]
-    pub fn field_9(&self) -> u8 { unsafe { Self::__member_field_9(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_9(&mut self, value: u8) { unsafe { Self::__member_field_9(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_9_ptr(&self) -> *mut u8 { Self::__member_field_9(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_90(this: *const Self) -> *mut u64 { unsafe { member!(this, "UI_Text2.field_90", 0x90, u64) } }
-    /// `UI_Text2::field_90`, at +0x90 on 1.7.104.
-    #[inline]
-    pub fn field_90(&self) -> u64 { unsafe { Self::__member_field_90(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_90(&mut self, value: u64) { unsafe { Self::__member_field_90(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_90_ptr(&self) -> *mut u64 { Self::__member_field_90(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_98(this: *const Self) -> *mut u32 { unsafe { member!(this, "UI_Text2.field_98", 0x98, u32) } }
-    /// `UI_Text2::field_98`, at +0x98 on 1.7.104.
-    #[inline]
-    pub fn field_98(&self) -> u32 { unsafe { Self::__member_field_98(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_98(&mut self, value: u32) { unsafe { Self::__member_field_98(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_98_ptr(&self) -> *mut u32 { Self::__member_field_98(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_9C(this: *const Self) -> *mut u32 { unsafe { member!(this, "UI_Text2.field_9C", 0x9C, u32) } }
-    /// `UI_Text2::field_9C`, at +0x9C on 1.7.104.
-    #[inline]
-    pub fn field_9C(&self) -> u32 { unsafe { Self::__member_field_9C(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_9C(&mut self, value: u32) { unsafe { Self::__member_field_9C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_9C_ptr(&self) -> *mut u32 { Self::__member_field_9C(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_A(this: *const Self) -> *mut u8 { unsafe { member!(this, "UI_Text2.field_A", 0xA, u8) } }
-    /// `UI_Text2::field_A`, at +0xA on 1.7.104.
-    #[inline]
-    pub fn field_A(&self) -> u8 { unsafe { Self::__member_field_A(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_A(&mut self, value: u8) { unsafe { Self::__member_field_A(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_A_ptr(&self) -> *mut u8 { Self::__member_field_A(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_A4(this: *const Self) -> *mut u32 { unsafe { member!(this, "UI_Text2.field_A4", 0xA4, u32) } }
-    /// `UI_Text2::field_A4`, at +0xA4 on 1.7.104.
-    #[inline]
-    pub fn field_A4(&self) -> u32 { unsafe { Self::__member_field_A4(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_A4(&mut self, value: u32) { unsafe { Self::__member_field_A4(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_A4_ptr(&self) -> *mut u32 { Self::__member_field_A4(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_A8(this: *const Self) -> *mut u32 { unsafe { member!(this, "UI_Text2.field_A8", 0xA8, u32) } }
-    /// `UI_Text2::field_A8`, at +0xA8 on 1.7.104.
-    #[inline]
-    pub fn field_A8(&self) -> u32 { unsafe { Self::__member_field_A8(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_A8(&mut self, value: u32) { unsafe { Self::__member_field_A8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_A8_ptr(&self) -> *mut u32 { Self::__member_field_A8(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_B9(this: *const Self) -> *mut u16 { unsafe { member!(this, "UI_Text2.field_B9", 0xB9, u16) } }
-    /// `UI_Text2::field_B9`, at +0xB9 on 1.7.104.
-    #[inline]
-    pub fn field_B9(&self) -> u16 { unsafe { Self::__member_field_B9(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_B9(&mut self, value: u16) { unsafe { Self::__member_field_B9(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_B9_ptr(&self) -> *mut u16 { Self::__member_field_B9(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_C(this: *const Self) -> *mut u32 { unsafe { member!(this, "UI_Text2.field_C", 0xC, u32) } }
-    /// `UI_Text2::field_C`, at +0xC on 1.7.104.
-    #[inline]
-    pub fn field_C(&self) -> u32 { unsafe { Self::__member_field_C(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_C(&mut self, value: u32) { unsafe { Self::__member_field_C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_C_ptr(&self) -> *mut u32 { Self::__member_field_C(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_D0(this: *const Self) -> *mut u32 { unsafe { member!(this, "UI_Text2.field_D0", 0xD0, u32) } }
-    /// `UI_Text2::field_D0`, at +0xD0 on 1.7.104.
-    #[inline]
-    pub fn field_D0(&self) -> u32 { unsafe { Self::__member_field_D0(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_D0(&mut self, value: u32) { unsafe { Self::__member_field_D0(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_D0_ptr(&self) -> *mut u32 { Self::__member_field_D0(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_D8(this: *const Self) -> *mut u64 { unsafe { member!(this, "UI_Text2.field_D8", 0xD8, u64) } }
-    /// `UI_Text2::field_D8`, at +0xD8 on 1.7.104.
-    #[inline]
-    pub fn field_D8(&self) -> u64 { unsafe { Self::__member_field_D8(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_field_D8(&mut self, value: u64) { unsafe { Self::__member_field_D8(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn field_D8_ptr(&self) -> *mut u64 { Self::__member_field_D8(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_field_E0(this: *const Self) -> *mut u8 { unsafe { member!(this, "UI_Text2.field_E0", 0xE0, u8) } }
-    /// `UI_Text2::field_E0`, at +0xE0 on 1.7.104.
     #[inline]
     pub fn field_E0(&self) -> u8 { unsafe { Self::__member_field_E0(core::ptr::from_ref(self)).read_unaligned() } }
     #[inline]

@@ -3918,12 +3918,15 @@ pub struct RaceSexMenu {
     #[doc(hidden)]
     pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
-    pub field_38: u8,
+    #[doc(hidden)]
+    pub __field_38: [u8; 1],
     unknown_39: [u8; 3],
     /// +0x3C `undefined4`, base GRefCountImplCore
-    pub field_3C: u32,
+    #[doc(hidden)]
+    pub __field_3C: [u8; 4],
     /// +0x40 `undefined1`, base GRefCountImplCore
-    pub field_40: u8,
+    #[doc(hidden)]
+    pub __field_40: [u8; 1],
     unknown_41: [u8; 3],
     /// +0x44 `undefined4`, base GRefCountImplCore
     pub field_44: u32,
@@ -4068,9 +4071,9 @@ const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_2C) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, ____vftable_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_3C) == 0x3C);
-const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __field_3C) == 0x3C);
+const _: () = assert!(core::mem::offset_of!(RaceSexMenu, __field_40) == 0x40);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_44) == 0x44);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_48) == 0x48);
 const _: () = assert!(core::mem::offset_of!(RaceSexMenu, field_4C) == 0x4C);
@@ -4324,24 +4327,32 @@ pub struct StatsMenu {
     #[doc(hidden)]
     pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
-    pub field_38: u8,
+    #[doc(hidden)]
+    pub __field_38: [u8; 1],
     unknown_39: [u8; 3],
     /// +0x3C `undefined4`, base GRefCountImplCore
-    pub field_3C: u32,
+    #[doc(hidden)]
+    pub __field_3C: [u8; 4],
     /// +0x40 `ptr:NiCamera`, base GRefCountImplCore, semantic; the menu's own NiCamera (StatsMenu::CreateCamera 0x97bd30); its local translation is refreshed from +0x288 during the intro and outro (high)
-    pub camera: *mut crate::NiCamera,
+    #[doc(hidden)]
+    pub __camera: [u8; 8],
     /// +0x48 `undefined1`, base GRefCountImplCore
-    pub field_48: u8,
+    #[doc(hidden)]
+    pub __field_48: [u8; 1],
     unknown_49: [u8; 3],
     /// +0x4C `undefined4`, base GRefCountImplCore
-    pub field_4C: u32,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 4],
     /// +0x50 `undefined2`, base GRefCountImplCore
-    pub field_50: u16,
+    #[doc(hidden)]
+    pub __field_50: [u8; 2],
     unknown_52: [u8; 2],
     /// +0x54 `undefined4`, base GRefCountImplCore
-    pub field_54: u32,
+    #[doc(hidden)]
+    pub __field_54: [u8; 4],
     /// +0x58 `float`, base GRefCountImplCore
-    pub field_58: f32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     /// +0x5C `float`, base GRefCountImplCore
     pub field_5C: f32,
     /// +0x60 `undefined1`, base GRefCountImplCore
@@ -4662,14 +4673,14 @@ const _: () = assert!(core::mem::offset_of!(StatsMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, field_2C) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, ____vftable_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_3C) == 0x3C);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, camera) == 0x40);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(StatsMenu, field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_3C) == 0x3C);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __camera) == 0x40);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(StatsMenu, __field_58) == 0x58);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, field_5C) == 0x5C);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, field_60) == 0x60);
 const _: () = assert!(core::mem::offset_of!(StatsMenu, field_64) == 0x64);

@@ -56,6 +56,25 @@ impl RefHandle {
     }
 }
 
+/// What the crosshair is on.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct Crosshair {
+    /// What the player would activate.
+    pub target: RefHandle,
+    /// The actor the pick hit, which outlives a stale target.
+    pub actor: RefHandle,
+}
+
+/// What the player points at: the crosshair, or on Skyrim VR each of the three things that can point there.
+pub fn crosshairs() -> impl Iterator<Item = Crosshair> {
+    let sources = if crate::is_vr() { 3 } else { 1 };
+    sre::CrosshairPickData::singleton().into_iter().flat_map(move |pick| {
+        let handle = |at: usize, source: usize| RefHandle(unsafe { core::ptr::from_ref(pick).byte_add(at).cast::<u32>().add(source).read_volatile() });
+        let (target, actor) = (sre::member_offset!("CrosshairPickData.targetHandle"), sre::member_offset!("CrosshairPickData.actorHandle"));
+        (0..sources).map(move |source| Crosshair { target: handle(target, source), actor: handle(actor, source) })
+    })
+}
+
 impl fmt::Display for RefHandle {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         write!(f, "{:08X}", self.0)

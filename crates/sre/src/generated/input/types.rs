@@ -1249,19 +1249,17 @@ pub struct MouseMoveEvent {
     pub __idCode: [u8; 4],
     unknown_24: [u8; 4],
     /// +0x28 `undefined4`, semantic; int lX (high)
-    #[doc(hidden)]
-    pub __dx: [u8; 4],
+    pub dx: u32,
     /// +0x2C `undefined4`, semantic; int lY (high)
-    #[doc(hidden)]
-    pub __dy: [u8; 4],
+    pub dy: u32,
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<MouseMoveEvent>() == 0x30);
 const _: () = assert!(core::mem::offset_of!(MouseMoveEvent, __vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(MouseMoveEvent, __idCode) == 0x20);
-const _: () = assert!(core::mem::offset_of!(MouseMoveEvent, __dx) == 0x28);
-const _: () = assert!(core::mem::offset_of!(MouseMoveEvent, __dy) == 0x2C);
+const _: () = assert!(core::mem::offset_of!(MouseMoveEvent, dx) == 0x28);
+const _: () = assert!(core::mem::offset_of!(MouseMoveEvent, dy) == 0x2C);
 
 /// `MovementHandler`: size 0x10 (exact, medium); primary base `PlayerInputHandler`.
 /// Meaning: user events Forward, Back, Strafe Left, Strafe Right (buttons, slot 6 0x7b37c0) and Move (thumbstick, slot 4 0x7b38c0) -> moveInput (high, input pass).
@@ -1845,30 +1843,27 @@ const _: () = assert!(core::mem::offset_of!(SprintHandler, __vftable) == 0x0);
 /// Meaning: stick position (high, input pass).
 /// Evidence: input pass (semantic): ctor 0x972660: device 2, type 3; AddThumbstickEvent 0xcfb510; size: pool stride 0x30.
 /// Bases: `IDEvent`@0x0, `InputEvent`@0x0.
-#[repr(C, align(8))]
+#[repr(C)]
 pub struct ThumbstickEvent {
     /// +0x0 `vtbl:ThumbstickEvent:0`, rtti
     #[doc(hidden)]
     pub __vftable: *const crate::raw::vtables::ThumbstickEvent_vtable,
-    unknown_8: [u8; 24],
+    pub unknown_8: [u8; 24],
     /// +0x20 `undefined4`, semantic; 0xb left, 0xc right (high)
-    #[doc(hidden)]
-    pub __idCode: [u8; 4],
-    unknown_24: [u8; 4],
+    pub idCode: u32,
+    pub unknown_24: [u8; 4],
     /// +0x28 `float`, semantic (high)
-    #[doc(hidden)]
-    pub __x: [u8; 4],
+    pub x: f32,
     /// +0x2C `float`, semantic (high)
-    #[doc(hidden)]
-    pub __y: [u8; 4],
+    pub y: f32,
     #[doc(hidden)]
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<ThumbstickEvent>() == 0x30);
 const _: () = assert!(core::mem::offset_of!(ThumbstickEvent, __vftable) == 0x0);
-const _: () = assert!(core::mem::offset_of!(ThumbstickEvent, __idCode) == 0x20);
-const _: () = assert!(core::mem::offset_of!(ThumbstickEvent, __x) == 0x28);
-const _: () = assert!(core::mem::offset_of!(ThumbstickEvent, __y) == 0x2C);
+const _: () = assert!(core::mem::offset_of!(ThumbstickEvent, idCode) == 0x20);
+const _: () = assert!(core::mem::offset_of!(ThumbstickEvent, x) == 0x28);
+const _: () = assert!(core::mem::offset_of!(ThumbstickEvent, y) == 0x2C);
 
 /// `TogglePOVHandler`: size 0x20 (exact, medium); primary base `HeldStateHandler`.
 /// Meaning: user event Toggle POV (slot 6 0x7b3bc0); held-state (high, input pass).

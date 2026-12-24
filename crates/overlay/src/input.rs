@@ -335,13 +335,13 @@ impl Reported {
     fn record(&mut self, list: &InputEventList) {
         for event in list.iter() {
             match (InputDevice::from_engine(event.device), event.as_button(), event.as_mouse_move()) {
-                (Some(InputDevice::Mouse), _, Some(m)) => self.mouse.moved(m.dx().cast_signed(), m.dy().cast_signed()),
+                (Some(InputDevice::Mouse), _, Some(m)) => self.mouse.moved(m.dx.cast_signed(), m.dy.cast_signed()),
                 (Some(InputDevice::Mouse), Some(b), _) => self.mouse.button(b.idCode, b.value(), b.heldDownSecs()),
                 (Some(InputDevice::Keyboard), Some(b), _) => self.key(b.idCode, b.value(), b.heldDownSecs()),
                 (Some(InputDevice::Gamepad), Some(b), _) => self.pad.button(b.idCode, b.value(), b.heldDownSecs()),
                 (Some(InputDevice::Gamepad), _, _) => {
                     if let Some(s) = event.as_thumbstick() {
-                        self.pad.stick(s.idCode(), s.x(), s.y());
+                        self.pad.stick(s.idCode, s.x, s.y);
                     }
                 }
                 _ => {}
@@ -638,7 +638,7 @@ impl Pending {
         let modifiers = self.modifiers;
         if let Some(m) = event.as_mouse_move() {
             self.pointer = crate::pointer::position(self.screen).unwrap_or_else(|| {
-                let (dx, dy) = (m.dx().cast_signed(), m.dy().cast_signed());
+                let (dx, dy) = (m.dx.cast_signed(), m.dy.cast_signed());
                 let scale = menu_cursor_speed() / self.pixels_per_point;
                 (self.pointer + egui::vec2(dx as f32, dy as f32) * scale).clamp(Pos2::ZERO, self.screen.to_pos2())
             });

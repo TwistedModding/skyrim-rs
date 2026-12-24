@@ -4610,11 +4610,14 @@ pub struct NiOBBLeaf {
     #[doc(hidden)]
     pub __field_40: [u8; 4],
     /// +0x44 `float`, base NiOBBNode
-    pub field_44: f32,
+    #[doc(hidden)]
+    pub __field_44: [u8; 4],
     /// +0x48 `float`, base NiOBBNode
-    pub field_48: f32,
+    #[doc(hidden)]
+    pub __field_48: [u8; 4],
     /// +0x4C `float`, base NiOBBNode
-    pub field_4C: f32,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 4],
     /// +0x50 `undefined8`, base NiOBBNode
     #[doc(hidden)]
     pub __field_50: [u8; 8],
@@ -4622,7 +4625,8 @@ pub struct NiOBBLeaf {
     #[doc(hidden)]
     pub __field_58: [u8; 8],
     /// +0x60 `undefined8`, base NiOBBNode
-    pub field_60: u64,
+    #[doc(hidden)]
+    pub __field_60: [u8; 8],
     /// +0x68 `undefined8`, base NiOBBNode
     #[doc(hidden)]
     pub __field_68: [u8; 8],
@@ -4667,12 +4671,12 @@ const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, __field_2C) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, __field_34) == 0x34);
 const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, __field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, __field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, field_44) == 0x44);
-const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, __field_44) == 0x44);
+const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, __field_4C) == 0x4C);
 const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, __field_50) == 0x50);
 const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, __field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, field_60) == 0x60);
+const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, __field_60) == 0x60);
 const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, __field_68) == 0x68);
 const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, __field_70) == 0x70);
 const _: () = assert!(core::mem::offset_of!(NiOBBLeaf, field_74) == 0x74);
@@ -4723,11 +4727,14 @@ pub struct NiOBBNode {
     #[doc(hidden)]
     pub __field_40: [u8; 4],
     /// +0x44 `float`, ctor store
-    pub field_44: f32,
+    #[doc(hidden)]
+    pub __field_44: [u8; 4],
     /// +0x48 `float`, ctor store
-    pub field_48: f32,
+    #[doc(hidden)]
+    pub __field_48: [u8; 4],
     /// +0x4C `float`, ctor store
-    pub field_4C: f32,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 4],
     /// +0x50 `undefined8`, ctor store
     #[doc(hidden)]
     pub __field_50: [u8; 8],
@@ -4735,7 +4742,8 @@ pub struct NiOBBNode {
     #[doc(hidden)]
     pub __field_58: [u8; 8],
     /// +0x60 `undefined8`, ctor store
-    pub field_60: u64,
+    #[doc(hidden)]
+    pub __field_60: [u8; 8],
     /// +0x68 `undefined8`, ctor store
     #[doc(hidden)]
     pub __field_68: [u8; 8],
@@ -4771,12 +4779,12 @@ const _: () = assert!(core::mem::offset_of!(NiOBBNode, __field_2C) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(NiOBBNode, __field_34) == 0x34);
 const _: () = assert!(core::mem::offset_of!(NiOBBNode, __field_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(NiOBBNode, __field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(NiOBBNode, field_44) == 0x44);
-const _: () = assert!(core::mem::offset_of!(NiOBBNode, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(NiOBBNode, field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(NiOBBNode, __field_44) == 0x44);
+const _: () = assert!(core::mem::offset_of!(NiOBBNode, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(NiOBBNode, __field_4C) == 0x4C);
 const _: () = assert!(core::mem::offset_of!(NiOBBNode, __field_50) == 0x50);
 const _: () = assert!(core::mem::offset_of!(NiOBBNode, __field_58) == 0x58);
-const _: () = assert!(core::mem::offset_of!(NiOBBNode, field_60) == 0x60);
+const _: () = assert!(core::mem::offset_of!(NiOBBNode, __field_60) == 0x60);
 const _: () = assert!(core::mem::offset_of!(NiOBBNode, __field_68) == 0x68);
 const _: () = assert!(core::mem::offset_of!(NiOBBNode, __field_70) == 0x70);
 const _: () = assert!(core::mem::offset_of!(NiOBBNode, field_74) == 0x74);

@@ -744,14 +744,11 @@ const _: () = assert!(core::mem::offset_of!(DepthStencilProperties, __use16BitDe
 #[repr(C, align(8))]
 pub struct DepthStencilRecord {
     /// +0x0 `pointer`, semantic; depth texture (array of properties.slices) (high)
-    #[doc(hidden)]
-    pub __texture: [u8; 8],
+    pub texture: *mut c_void,
     /// +0x8 `pointer`, semantic; 8 writable DSVs, one per slice (high)
-    #[doc(hidden)]
-    pub __dsv: [u8; 64],
+    pub dsv: [u8; 64],
     /// +0x48 `pointer`, semantic; 8 read-only DSVs (high)
-    #[doc(hidden)]
-    pub __readOnlyDsv: [u8; 64],
+    pub readOnlyDsv: [u8; 64],
     /// +0x88 `pointer`, semantic; depth SRV (Texture2D or Texture2DArray) (high)
     #[doc(hidden)]
     pub __srv: [u8; 8],
@@ -762,9 +759,9 @@ pub struct DepthStencilRecord {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<DepthStencilRecord>() == 0x98);
-const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, __texture) == 0x0);
-const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, __dsv) == 0x8);
-const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, __readOnlyDsv) == 0x48);
+const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, texture) == 0x0);
+const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, dsv) == 0x8);
+const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, readOnlyDsv) == 0x48);
 const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, __srv) == 0x88);
 const _: () = assert!(core::mem::offset_of!(DepthStencilRecord, __stencilSRV) == 0x90);
 
@@ -1518,8 +1515,7 @@ const _: () = assert!(core::mem::offset_of!(RenderPass, __poolIndex) == 0x40);
 #[repr(C, align(4))]
 pub struct RenderStateCache {
     /// +0x0 `undefined4`, semantic; dirty bits, applied by the next flush; see the flag rows (high)
-    #[doc(hidden)]
-    pub __dirty: [u8; 4],
+    pub dirty: u32,
     /// +0x4 `undefined4`, semantic; 16-bit per-slot dirty mask (medium)
     #[doc(hidden)]
     pub __dirtyShaderResources: [u8; 4],
@@ -1559,7 +1555,7 @@ pub struct RenderStateCache {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<RenderStateCache>() == 0x340);
-const _: () = assert!(core::mem::offset_of!(RenderStateCache, __dirty) == 0x0);
+const _: () = assert!(core::mem::offset_of!(RenderStateCache, dirty) == 0x0);
 const _: () = assert!(core::mem::offset_of!(RenderStateCache, __dirtyShaderResources) == 0x4);
 const _: () = assert!(core::mem::offset_of!(RenderStateCache, __dirtySamplers) == 0x8);
 const _: () = assert!(core::mem::offset_of!(RenderStateCache, __renderTargets) == 0x18);
@@ -1655,8 +1651,7 @@ pub struct RenderTargetRecord {
     #[doc(hidden)]
     pub __copyTexture: [u8; 8],
     /// +0x10 `pointer`, semantic; RTV bound by FlushDirtyRenderState (high)
-    #[doc(hidden)]
-    pub __rtv: [u8; 8],
+    pub rtv: *mut c_void,
     /// +0x18 `pointer`, semantic; SRV (high)
     #[doc(hidden)]
     pub __srv: [u8; 8],
@@ -1672,7 +1667,7 @@ pub struct RenderTargetRecord {
 const _: () = assert!(size_of::<RenderTargetRecord>() == 0x30);
 const _: () = assert!(core::mem::offset_of!(RenderTargetRecord, __texture) == 0x0);
 const _: () = assert!(core::mem::offset_of!(RenderTargetRecord, __copyTexture) == 0x8);
-const _: () = assert!(core::mem::offset_of!(RenderTargetRecord, __rtv) == 0x10);
+const _: () = assert!(core::mem::offset_of!(RenderTargetRecord, rtv) == 0x10);
 const _: () = assert!(core::mem::offset_of!(RenderTargetRecord, __srv) == 0x18);
 const _: () = assert!(core::mem::offset_of!(RenderTargetRecord, __copySRV) == 0x20);
 const _: () = assert!(core::mem::offset_of!(RenderTargetRecord, __uav) == 0x28);

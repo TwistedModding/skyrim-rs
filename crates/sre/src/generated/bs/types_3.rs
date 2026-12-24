@@ -3020,7 +3020,7 @@ const _: () = assert!(core::mem::offset_of!(BSResource___anon_5F811FAA__LooseFil
 pub struct BSResource___anon_5F811FAA__LooseFileAsyncStream {
     /// +0x0 `vtbl:BSResource::_anon_5F811FAA::LooseFileAsyncStream:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileAsyncStream_vtable,
+    pub ____vftable: [u8; 8],
     unknown_8: [u8; 40],
     /// +0x30 `vtbl:BSResource::_anon_5F811FAA::LooseFileAsyncStream:30`, rtti
     #[doc(hidden)]
@@ -3030,7 +3030,7 @@ pub struct BSResource___anon_5F811FAA__LooseFileAsyncStream {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<BSResource___anon_5F811FAA__LooseFileAsyncStream>() == 0x98);
-const _: () = assert!(core::mem::offset_of!(BSResource___anon_5F811FAA__LooseFileAsyncStream, __vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(BSResource___anon_5F811FAA__LooseFileAsyncStream, ____vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(BSResource___anon_5F811FAA__LooseFileAsyncStream, ____vftable_30) == 0x30);
 
 /// `BSResource::_anon_5F811FAA::LooseFileSBTraits::AsyncFunctor`: size >= 0x8 (lower bound); partial, the struct stops at the lower bound; primary base `BSSystemFileAsyncFunctor`.
@@ -3053,7 +3053,7 @@ const _: () = assert!(core::mem::offset_of!(BSResource___anon_5F811FAA__LooseFil
 pub struct BSResource___anon_5F811FAA__LooseFileStream {
     /// +0x0 `vtbl:BSResource::_anon_5F811FAA::LooseFileStream:0`, rtti
     #[doc(hidden)]
-    pub __vftable: *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileStream_vtable,
+    pub ____vftable: [u8; 8],
     unknown_8: [u8; 40],
     /// +0x30 `vtbl:BSResource::_anon_5F811FAA::LooseFileStream:30`, rtti
     #[doc(hidden)]
@@ -3063,7 +3063,7 @@ pub struct BSResource___anon_5F811FAA__LooseFileStream {
     pub __engine: crate::Engine,
 }
 const _: () = assert!(size_of::<BSResource___anon_5F811FAA__LooseFileStream>() == 0x60);
-const _: () = assert!(core::mem::offset_of!(BSResource___anon_5F811FAA__LooseFileStream, __vftable) == 0x0);
+const _: () = assert!(core::mem::offset_of!(BSResource___anon_5F811FAA__LooseFileStream, ____vftable) == 0x0);
 const _: () = assert!(core::mem::offset_of!(BSResource___anon_5F811FAA__LooseFileStream, ____vftable_30) == 0x30);
 
 /// `BSResource::_anon_5F811FAA::LooseFileStreamBase`: size >= 0x8 (lower bound, upper bound 0x30); partial, the struct stops at the lower bound.

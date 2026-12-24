@@ -938,26 +938,6 @@ impl crate::DepthStencilProperties {
 impl crate::DepthStencilRecord {
     #[doc(hidden)]
     #[inline]
-    pub fn __member_dsv(this: *const Self) -> *mut [u8; 64] { unsafe { member!(this, "DepthStencilRecord.dsv", 0x8, [u8; 64]) } }
-    /// `DepthStencilRecord::dsv`, at +0x8 on 1.7.104.
-    #[inline]
-    pub fn dsv(&self) -> [u8; 64] { unsafe { Self::__member_dsv(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_dsv(&mut self, value: [u8; 64]) { unsafe { Self::__member_dsv(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn dsv_ptr(&self) -> *mut [u8; 64] { Self::__member_dsv(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_readOnlyDsv(this: *const Self) -> *mut [u8; 64] { unsafe { member!(this, "DepthStencilRecord.readOnlyDsv", 0x48, [u8; 64]) } }
-    /// `DepthStencilRecord::readOnlyDsv`, at +0x48 on 1.7.104.
-    #[inline]
-    pub fn readOnlyDsv(&self) -> [u8; 64] { unsafe { Self::__member_readOnlyDsv(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_readOnlyDsv(&mut self, value: [u8; 64]) { unsafe { Self::__member_readOnlyDsv(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn readOnlyDsv_ptr(&self) -> *mut [u8; 64] { Self::__member_readOnlyDsv(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
     pub fn __member_srv(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "DepthStencilRecord.srv", 0x88, *mut c_void) } }
     /// `DepthStencilRecord::srv`, at +0x88 on 1.7.104.
     #[inline]
@@ -976,16 +956,6 @@ impl crate::DepthStencilRecord {
     pub fn set_stencilSRV(&mut self, value: *mut c_void) { unsafe { Self::__member_stencilSRV(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn stencilSRV_ptr(&self) -> *mut *mut c_void { Self::__member_stencilSRV(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_texture(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "DepthStencilRecord.texture", 0x0, *mut c_void) } }
-    /// `DepthStencilRecord::texture`, at +0x0 on 1.7.104.
-    #[inline]
-    pub fn texture(&self) -> *mut c_void { unsafe { Self::__member_texture(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_texture(&mut self, value: *mut c_void) { unsafe { Self::__member_texture(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn texture_ptr(&self) -> *mut *mut c_void { Self::__member_texture(core::ptr::from_ref(self)) }
 }
 
 impl crate::FrameState {
@@ -2369,16 +2339,6 @@ impl crate::RenderStateCache {
     pub fn depthStencilSlice_ptr(&self) -> *mut u32 { Self::__member_depthStencilSlice(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
-    pub fn __member_dirty(this: *const Self) -> *mut u32 { unsafe { member!(this, "RenderStateCache.dirty", 0x0, u32) } }
-    /// `RenderStateCache::dirty`, at +0x0 on 1.7.104.
-    #[inline]
-    pub fn dirty(&self) -> u32 { unsafe { Self::__member_dirty(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_dirty(&mut self, value: u32) { unsafe { Self::__member_dirty(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn dirty_ptr(&self) -> *mut u32 { Self::__member_dirty(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
     pub fn __member_dirtySamplers(this: *const Self) -> *mut u32 { unsafe { member!(this, "RenderStateCache.dirtySamplers", 0x8, u32) } }
     /// `RenderStateCache::dirtySamplers`, at +0x8 on 1.7.104.
     #[inline]
@@ -2604,16 +2564,6 @@ impl crate::RenderTargetRecord {
     pub fn set_copyTexture(&mut self, value: *mut c_void) { unsafe { Self::__member_copyTexture(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn copyTexture_ptr(&self) -> *mut *mut c_void { Self::__member_copyTexture(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_rtv(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "RenderTargetRecord.rtv", 0x10, *mut c_void) } }
-    /// `RenderTargetRecord::rtv`, at +0x10 on 1.7.104.
-    #[inline]
-    pub fn rtv(&self) -> *mut c_void { unsafe { Self::__member_rtv(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_rtv(&mut self, value: *mut c_void) { unsafe { Self::__member_rtv(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn rtv_ptr(&self) -> *mut *mut c_void { Self::__member_rtv(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_srv(this: *const Self) -> *mut *mut c_void { unsafe { member!(this, "RenderTargetRecord.srv", 0x18, *mut c_void) } }

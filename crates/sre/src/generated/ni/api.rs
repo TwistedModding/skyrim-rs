@@ -3685,6 +3685,36 @@ impl crate::NiOBBLeaf {
     pub fn field_40_ptr(&self) -> *mut u32 { Self::__member_field_40(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_field_44(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiOBBLeaf.field_44", 0x44, f32) } }
+    /// `NiOBBLeaf::field_44`, at +0x44 on 1.7.104.
+    #[inline]
+    pub fn field_44(&self) -> f32 { unsafe { Self::__member_field_44(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_44(&mut self, value: f32) { unsafe { Self::__member_field_44(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_44_ptr(&self) -> *mut f32 { Self::__member_field_44(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_48(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiOBBLeaf.field_48", 0x48, f32) } }
+    /// `NiOBBLeaf::field_48`, at +0x48 on 1.7.104.
+    #[inline]
+    pub fn field_48(&self) -> f32 { unsafe { Self::__member_field_48(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_48(&mut self, value: f32) { unsafe { Self::__member_field_48(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_48_ptr(&self) -> *mut f32 { Self::__member_field_48(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_4C(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiOBBLeaf.field_4C", 0x4C, f32) } }
+    /// `NiOBBLeaf::field_4C`, at +0x4C on 1.7.104.
+    #[inline]
+    pub fn field_4C(&self) -> f32 { unsafe { Self::__member_field_4C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_4C(&mut self, value: f32) { unsafe { Self::__member_field_4C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_4C_ptr(&self) -> *mut f32 { Self::__member_field_4C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_field_50(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiOBBLeaf.field_50", 0x50, u64) } }
     /// `NiOBBLeaf::field_50`, at +0x50 on 1.7.104.
     #[inline]
@@ -3703,6 +3733,16 @@ impl crate::NiOBBLeaf {
     pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_60(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiOBBLeaf.field_60", 0x60, u64) } }
+    /// `NiOBBLeaf::field_60`, at +0x60 on 1.7.104.
+    #[inline]
+    pub fn field_60(&self) -> u64 { unsafe { Self::__member_field_60(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_60(&mut self, value: u64) { unsafe { Self::__member_field_60(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_60_ptr(&self) -> *mut u64 { Self::__member_field_60(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_field_68(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiOBBLeaf.field_68", 0x68, u64) } }
@@ -3858,6 +3898,36 @@ impl crate::NiOBBNode {
     pub fn field_40_ptr(&self) -> *mut u32 { Self::__member_field_40(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
+    pub fn __member_field_44(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiOBBNode.field_44", 0x44, f32) } }
+    /// `NiOBBNode::field_44`, at +0x44 on 1.7.104.
+    #[inline]
+    pub fn field_44(&self) -> f32 { unsafe { Self::__member_field_44(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_44(&mut self, value: f32) { unsafe { Self::__member_field_44(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_44_ptr(&self) -> *mut f32 { Self::__member_field_44(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_48(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiOBBNode.field_48", 0x48, f32) } }
+    /// `NiOBBNode::field_48`, at +0x48 on 1.7.104.
+    #[inline]
+    pub fn field_48(&self) -> f32 { unsafe { Self::__member_field_48(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_48(&mut self, value: f32) { unsafe { Self::__member_field_48(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_48_ptr(&self) -> *mut f32 { Self::__member_field_48(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_4C(this: *const Self) -> *mut f32 { unsafe { member!(this, "NiOBBNode.field_4C", 0x4C, f32) } }
+    /// `NiOBBNode::field_4C`, at +0x4C on 1.7.104.
+    #[inline]
+    pub fn field_4C(&self) -> f32 { unsafe { Self::__member_field_4C(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_4C(&mut self, value: f32) { unsafe { Self::__member_field_4C(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_4C_ptr(&self) -> *mut f32 { Self::__member_field_4C(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member_field_50(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiOBBNode.field_50", 0x50, u64) } }
     /// `NiOBBNode::field_50`, at +0x50 on 1.7.104.
     #[inline]
@@ -3876,6 +3946,16 @@ impl crate::NiOBBNode {
     pub fn set_field_58(&mut self, value: u64) { unsafe { Self::__member_field_58(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
     #[inline]
     pub fn field_58_ptr(&self) -> *mut u64 { Self::__member_field_58(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member_field_60(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiOBBNode.field_60", 0x60, u64) } }
+    /// `NiOBBNode::field_60`, at +0x60 on 1.7.104.
+    #[inline]
+    pub fn field_60(&self) -> u64 { unsafe { Self::__member_field_60(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set_field_60(&mut self, value: u64) { unsafe { Self::__member_field_60(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn field_60_ptr(&self) -> *mut u64 { Self::__member_field_60(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member_field_68(this: *const Self) -> *mut u64 { unsafe { member!(this, "NiOBBNode.field_68", 0x68, u64) } }

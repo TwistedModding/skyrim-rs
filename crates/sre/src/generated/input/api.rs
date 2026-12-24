@@ -2404,26 +2404,6 @@ impl crate::MotionGestureEvent {
 impl crate::MouseMoveEvent {
     #[doc(hidden)]
     #[inline]
-    pub fn __member_dx(this: *const Self) -> *mut u32 { unsafe { member!(this, "MouseMoveEvent.dx", 0x28, u32) } }
-    /// `MouseMoveEvent::dx`, at +0x28 on 1.7.104.
-    #[inline]
-    pub fn dx(&self) -> u32 { unsafe { Self::__member_dx(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_dx(&mut self, value: u32) { unsafe { Self::__member_dx(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn dx_ptr(&self) -> *mut u32 { Self::__member_dx(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_dy(this: *const Self) -> *mut u32 { unsafe { member!(this, "MouseMoveEvent.dy", 0x2C, u32) } }
-    /// `MouseMoveEvent::dy`, at +0x2C on 1.7.104.
-    #[inline]
-    pub fn dy(&self) -> u32 { unsafe { Self::__member_dy(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_dy(&mut self, value: u32) { unsafe { Self::__member_dy(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn dy_ptr(&self) -> *mut u32 { Self::__member_dy(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
     pub fn __member_idCode(this: *const Self) -> *mut u32 { unsafe { member!(this, "MouseMoveEvent.idCode", 0x20, u32) } }
     /// `MouseMoveEvent::idCode`, at +0x20 on 1.7.104.
     #[inline]
@@ -3320,39 +3300,6 @@ impl crate::SprintHandler {
     /// A class parameter without a null mark had no null test in the overrides read; that does not prove the engine never passes null to one.
     #[inline]
     pub fn can_process(&self, event: &crate::InputEvent) -> bool { unsafe { virtual_function!(self, "SprintHandler", 0x0, 1, (*const Self, *const crate::InputEvent) -> bool)(core::ptr::from_ref(self), core::ptr::from_ref(event)) } }
-}
-
-impl crate::ThumbstickEvent {
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_idCode(this: *const Self) -> *mut u32 { unsafe { member!(this, "ThumbstickEvent.idCode", 0x20, u32) } }
-    /// `ThumbstickEvent::idCode`, at +0x20 on 1.7.104.
-    #[inline]
-    pub fn idCode(&self) -> u32 { unsafe { Self::__member_idCode(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_idCode(&mut self, value: u32) { unsafe { Self::__member_idCode(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn idCode_ptr(&self) -> *mut u32 { Self::__member_idCode(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_x(this: *const Self) -> *mut f32 { unsafe { member!(this, "ThumbstickEvent.x", 0x28, f32) } }
-    /// `ThumbstickEvent::x`, at +0x28 on 1.7.104.
-    #[inline]
-    pub fn x(&self) -> f32 { unsafe { Self::__member_x(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_x(&mut self, value: f32) { unsafe { Self::__member_x(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn x_ptr(&self) -> *mut f32 { Self::__member_x(core::ptr::from_ref(self)) }
-    #[doc(hidden)]
-    #[inline]
-    pub fn __member_y(this: *const Self) -> *mut f32 { unsafe { member!(this, "ThumbstickEvent.y", 0x2C, f32) } }
-    /// `ThumbstickEvent::y`, at +0x2C on 1.7.104.
-    #[inline]
-    pub fn y(&self) -> f32 { unsafe { Self::__member_y(core::ptr::from_ref(self)).read_unaligned() } }
-    #[inline]
-    pub fn set_y(&mut self, value: f32) { unsafe { Self::__member_y(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
-    #[inline]
-    pub fn y_ptr(&self) -> *mut f32 { Self::__member_y(core::ptr::from_ref(self)) }
 }
 
 impl crate::TogglePOVHandler {

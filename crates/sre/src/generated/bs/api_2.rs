@@ -7496,6 +7496,16 @@ impl crate::BSResource___anon_5F811FAA__LooseFileAsyncStream {
     pub fn as_bs_resource__stream_base(&self) -> &crate::BSResource__StreamBase { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("BSResource::_anon_5F811FAA::LooseFileAsyncStream:BSResource::AsyncStream", 0x30)).cast() } }
     #[doc(hidden)]
     #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileAsyncStream_vtable { unsafe { member!(this, "BSResource::_anon_5F811FAA::LooseFileAsyncStream.__vftable", 0x0, *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileAsyncStream_vtable) } }
+    /// `BSResource::_anon_5F811FAA::LooseFileAsyncStream::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileAsyncStream_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileAsyncStream_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileAsyncStream_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
+    #[doc(hidden)]
+    #[inline]
     pub fn __member___vftable_30(this: *const Self) -> *mut *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileAsyncStream_vtable_30 { unsafe { member!(this, "BSResource::_anon_5F811FAA::LooseFileAsyncStream.__vftable_30", 0x30, *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileAsyncStream_vtable_30) } }
     /// `BSResource::_anon_5F811FAA::LooseFileAsyncStream::__vftable_30`, at +0x30 on 1.7.104.
     #[inline]
@@ -7513,6 +7523,16 @@ impl crate::BSResource___anon_5F811FAA__LooseFileStream {
     /// The `BSResource::StreamBase` base at +0x30.
     #[inline]
     pub fn as_bs_resource__stream_base(&self) -> &crate::BSResource__StreamBase { unsafe { &*core::ptr::from_ref(self).byte_add(base_at!("BSResource::_anon_5F811FAA::LooseFileStream:BSResource::Stream", 0x30)).cast() } }
+    #[doc(hidden)]
+    #[inline]
+    pub fn __member___vftable(this: *const Self) -> *mut *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileStream_vtable { unsafe { member!(this, "BSResource::_anon_5F811FAA::LooseFileStream.__vftable", 0x0, *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileStream_vtable) } }
+    /// `BSResource::_anon_5F811FAA::LooseFileStream::__vftable`, at +0x0 on 1.7.104.
+    #[inline]
+    pub fn __vftable(&self) -> *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileStream_vtable { unsafe { Self::__member___vftable(core::ptr::from_ref(self)).read_unaligned() } }
+    #[inline]
+    pub fn set___vftable(&mut self, value: *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileStream_vtable) { unsafe { Self::__member___vftable(core::ptr::from_mut(self).cast_const()).write_unaligned(value) } }
+    #[inline]
+    pub fn __vftable_ptr(&self) -> *mut *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileStream_vtable { Self::__member___vftable(core::ptr::from_ref(self)) }
     #[doc(hidden)]
     #[inline]
     pub fn __member___vftable_30(this: *const Self) -> *mut *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileStream_vtable_30 { unsafe { member!(this, "BSResource::_anon_5F811FAA::LooseFileStream.__vftable_30", 0x30, *const crate::raw::vtables::BSResource___anon_5F811FAA__LooseFileStream_vtable_30) } }

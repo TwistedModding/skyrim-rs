@@ -46,20 +46,25 @@ pub struct JournalMenu {
     #[doc(hidden)]
     pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
-    pub field_38: u8,
+    #[doc(hidden)]
+    pub __field_38: [u8; 1],
     unknown_39: [u8; 3],
     /// +0x3C `undefined4`, base GRefCountImplCore
-    pub field_3C: u32,
+    #[doc(hidden)]
+    pub __field_3C: [u8; 4],
     /// +0x40 `vtbl:JournalMenu:40`, rtti
     #[doc(hidden)]
     pub ____vftable_40: [u8; 8],
     /// +0x48 `undefined1`, base GRefCountImplCore
-    pub field_48: u8,
+    #[doc(hidden)]
+    pub __field_48: [u8; 1],
     unknown_49: [u8; 3],
     /// +0x4C `undefined4`, base GRefCountImplCore
-    pub field_4C: u32,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 4],
     /// +0x50 `undefined2`, base GRefCountImplCore
-    pub field_50: u16,
+    #[doc(hidden)]
+    pub __field_50: [u8; 2],
     unknown_52: [u8; 2],
     /// +0x54 `undefined4`, base GRefCountImplCore
     pub field_54: u32,
@@ -156,12 +161,12 @@ const _: () = assert!(core::mem::offset_of!(JournalMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_2C) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, ____vftable_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(JournalMenu, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(JournalMenu, field_3C) == 0x3C);
+const _: () = assert!(core::mem::offset_of!(JournalMenu, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(JournalMenu, __field_3C) == 0x3C);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, ____vftable_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(JournalMenu, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(JournalMenu, field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(JournalMenu, field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(JournalMenu, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(JournalMenu, __field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(JournalMenu, __field_50) == 0x50);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_54) == 0x54);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_58) == 0x58);
 const _: () = assert!(core::mem::offset_of!(JournalMenu, field_5C) == 0x5C);
@@ -1402,12 +1407,15 @@ pub struct KinectMenu {
     #[doc(hidden)]
     pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
-    pub field_38: u8,
+    #[doc(hidden)]
+    pub __field_38: [u8; 1],
     unknown_39: [u8; 3],
     /// +0x3C `undefined4`, base GRefCountImplCore
-    pub field_3C: u32,
+    #[doc(hidden)]
+    pub __field_3C: [u8; 4],
     /// +0x40 `undefined1`, base GRefCountImplCore
-    pub field_40: u8,
+    #[doc(hidden)]
+    pub __field_40: [u8; 1],
     unknown_41: [u8; 3],
     /// +0x44 `undefined4`, base GRefCountImplCore
     pub field_44: u32,
@@ -1502,9 +1510,9 @@ const _: () = assert!(core::mem::offset_of!(KinectMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(KinectMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(KinectMenu, field_2C) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(KinectMenu, ____vftable_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(KinectMenu, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(KinectMenu, field_3C) == 0x3C);
-const _: () = assert!(core::mem::offset_of!(KinectMenu, field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(KinectMenu, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(KinectMenu, __field_3C) == 0x3C);
+const _: () = assert!(core::mem::offset_of!(KinectMenu, __field_40) == 0x40);
 const _: () = assert!(core::mem::offset_of!(KinectMenu, field_44) == 0x44);
 const _: () = assert!(core::mem::offset_of!(KinectMenu, field_48) == 0x48);
 const _: () = assert!(core::mem::offset_of!(KinectMenu, field_4C) == 0x4C);
@@ -2881,12 +2889,15 @@ pub struct LoadWaitSpinner {
     #[doc(hidden)]
     pub ____vftable_40: [u8; 8],
     /// +0x48 `undefined1`, base GRefCountImplCore
-    pub field_48: u8,
+    #[doc(hidden)]
+    pub __field_48: [u8; 1],
     unknown_49: [u8; 3],
     /// +0x4C `undefined4`, base GRefCountImplCore
-    pub field_4C: u32,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 4],
     /// +0x50 `undefined2`, base GRefCountImplCore
-    pub field_50: u16,
+    #[doc(hidden)]
+    pub __field_50: [u8; 2],
     unknown_52: [u8; 2],
     /// +0x54 `undefined4`, base GRefCountImplCore
     pub field_54: u32,
@@ -2973,9 +2984,9 @@ const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, field_2C) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, ____vftable_30) == 0x30);
 const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, ____vftable_38) == 0x38);
 const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, ____vftable_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, __field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, __field_50) == 0x50);
 const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, field_54) == 0x54);
 const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, field_58) == 0x58);
 const _: () = assert!(core::mem::offset_of!(LoadWaitSpinner, field_5C) == 0x5C);
@@ -3231,20 +3242,25 @@ pub struct LockpickingMenu {
     #[doc(hidden)]
     pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
-    pub field_38: u8,
+    #[doc(hidden)]
+    pub __field_38: [u8; 1],
     unknown_39: [u8; 3],
     /// +0x3C `undefined4`, base GRefCountImplCore
-    pub field_3C: u32,
+    #[doc(hidden)]
+    pub __field_3C: [u8; 4],
     /// +0x40 `vtbl:LockpickingMenu:40`, rtti
     #[doc(hidden)]
     pub ____vftable_40: [u8; 8],
     /// +0x48 `undefined1`, base GRefCountImplCore
-    pub field_48: u8,
+    #[doc(hidden)]
+    pub __field_48: [u8; 1],
     unknown_49: [u8; 3],
     /// +0x4C `undefined4`, base GRefCountImplCore
-    pub field_4C: u32,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 4],
     /// +0x50 `undefined2`, base GRefCountImplCore
-    pub field_50: u16,
+    #[doc(hidden)]
+    pub __field_50: [u8; 2],
     unknown_52: [u8; 2],
     /// +0x54 `undefined4`, base GRefCountImplCore
     pub field_54: u32,
@@ -3391,12 +3407,12 @@ const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_2C) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, ____vftable_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_3C) == 0x3C);
+const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_3C) == 0x3C);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, ____vftable_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(LockpickingMenu, __field_50) == 0x50);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_54) == 0x54);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_58) == 0x58);
 const _: () = assert!(core::mem::offset_of!(LockpickingMenu, field_5C) == 0x5C);
@@ -4353,22 +4369,29 @@ pub struct MapMenu {
     #[doc(hidden)]
     pub ____vftable_38: [u8; 8],
     /// +0x40 `undefined1`, base GRefCountImplCore
-    pub field_40: u8,
+    #[doc(hidden)]
+    pub __field_40: [u8; 1],
     unknown_41: [u8; 3],
     /// +0x44 `undefined4`, base GRefCountImplCore
-    pub field_44: u32,
+    #[doc(hidden)]
+    pub __field_44: [u8; 4],
     /// +0x48 `undefined1`, base GRefCountImplCore
-    pub field_48: u8,
+    #[doc(hidden)]
+    pub __field_48: [u8; 1],
     unknown_49: [u8; 3],
     /// +0x4C `undefined4`, base GRefCountImplCore
-    pub field_4C: u32,
+    #[doc(hidden)]
+    pub __field_4C: [u8; 4],
     /// +0x50 `undefined2`, base GRefCountImplCore
-    pub field_50: u16,
+    #[doc(hidden)]
+    pub __field_50: [u8; 2],
     unknown_52: [u8; 2],
     /// +0x54 `undefined4`, base GRefCountImplCore
-    pub field_54: u32,
+    #[doc(hidden)]
+    pub __field_54: [u8; 4],
     /// +0x58 `float`, base GRefCountImplCore
-    pub field_58: f32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     /// +0x5C `float`, base GRefCountImplCore
     pub field_5C: f32,
     /// +0x60 `undefined1`, base GRefCountImplCore
@@ -4524,13 +4547,13 @@ const _: () = assert!(core::mem::offset_of!(MapMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(MapMenu, field_2C) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(MapMenu, ____vftable_30) == 0x30);
 const _: () = assert!(core::mem::offset_of!(MapMenu, ____vftable_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_40) == 0x40);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_44) == 0x44);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_4C) == 0x4C);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(MapMenu, field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_44) == 0x44);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_48) == 0x48);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_4C) == 0x4C);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(MapMenu, __field_58) == 0x58);
 const _: () = assert!(core::mem::offset_of!(MapMenu, field_5C) == 0x5C);
 const _: () = assert!(core::mem::offset_of!(MapMenu, field_60) == 0x60);
 const _: () = assert!(core::mem::offset_of!(MapMenu, field_64) == 0x64);
@@ -5925,12 +5948,15 @@ pub struct MistMenu {
     #[doc(hidden)]
     pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
-    pub field_38: u8,
+    #[doc(hidden)]
+    pub __field_38: [u8; 1],
     unknown_39: [u8; 3],
     /// +0x3C `undefined4`, base GRefCountImplCore
-    pub field_3C: u32,
+    #[doc(hidden)]
+    pub __field_3C: [u8; 4],
     /// +0x40 `undefined1`, base GRefCountImplCore
-    pub field_40: u8,
+    #[doc(hidden)]
+    pub __field_40: [u8; 1],
     unknown_41: [u8; 3],
     /// +0x44 `undefined4`, base GRefCountImplCore
     pub field_44: u32,
@@ -5938,12 +5964,15 @@ pub struct MistMenu {
     #[doc(hidden)]
     pub ____vftable_48: [u8; 8],
     /// +0x50 `undefined2`, base GRefCountImplCore
-    pub field_50: u16,
+    #[doc(hidden)]
+    pub __field_50: [u8; 2],
     unknown_52: [u8; 2],
     /// +0x54 `undefined4`, base GRefCountImplCore
-    pub field_54: u32,
+    #[doc(hidden)]
+    pub __field_54: [u8; 4],
     /// +0x58 `float`, base GRefCountImplCore
-    pub field_58: f32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     /// +0x5C `float`, base GRefCountImplCore
     pub field_5C: f32,
     /// +0x60 `undefined1`, base GRefCountImplCore
@@ -6074,14 +6103,14 @@ const _: () = assert!(core::mem::offset_of!(MistMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_2C) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(MistMenu, ____vftable_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_3C) == 0x3C);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_3C) == 0x3C);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_40) == 0x40);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_44) == 0x44);
 const _: () = assert!(core::mem::offset_of!(MistMenu, ____vftable_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(MistMenu, field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(MistMenu, __field_58) == 0x58);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_5C) == 0x5C);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_60) == 0x60);
 const _: () = assert!(core::mem::offset_of!(MistMenu, field_64) == 0x64);
@@ -6281,10 +6310,12 @@ pub struct ModManagerMenu {
     #[doc(hidden)]
     pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
-    pub field_38: u8,
+    #[doc(hidden)]
+    pub __field_38: [u8; 1],
     unknown_39: [u8; 3],
     /// +0x3C `undefined4`, base GRefCountImplCore
-    pub field_3C: u32,
+    #[doc(hidden)]
+    pub __field_3C: [u8; 4],
     /// +0x40 `vtbl:ModManagerMenu:40`, rtti
     #[doc(hidden)]
     pub ____vftable_40: [u8; 8],
@@ -6468,8 +6499,8 @@ const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_2C) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, ____vftable_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(ModManagerMenu, field_3C) == 0x3C);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_3C) == 0x3C);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, ____vftable_40) == 0x40);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_48) == 0x48);
 const _: () = assert!(core::mem::offset_of!(ModManagerMenu, __field_4C) == 0x4C);
@@ -14843,12 +14874,15 @@ pub struct TrainingMenu {
     #[doc(hidden)]
     pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
-    pub field_38: u8,
+    #[doc(hidden)]
+    pub __field_38: [u8; 1],
     unknown_39: [u8; 3],
     /// +0x3C `undefined4`, base GRefCountImplCore
-    pub field_3C: u32,
+    #[doc(hidden)]
+    pub __field_3C: [u8; 4],
     /// +0x40 `undefined1`, base GRefCountImplCore
-    pub field_40: u8,
+    #[doc(hidden)]
+    pub __field_40: [u8; 1],
     unknown_41: [u8; 3],
     /// +0x44 `undefined4`, base GRefCountImplCore
     pub field_44: u32,
@@ -14958,9 +14992,9 @@ const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_2C) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, ____vftable_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_3C) == 0x3C);
-const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(TrainingMenu, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(TrainingMenu, __field_3C) == 0x3C);
+const _: () = assert!(core::mem::offset_of!(TrainingMenu, __field_40) == 0x40);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_44) == 0x44);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_48) == 0x48);
 const _: () = assert!(core::mem::offset_of!(TrainingMenu, field_4C) == 0x4C);

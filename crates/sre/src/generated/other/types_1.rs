@@ -4207,12 +4207,15 @@ pub struct BookMenu {
     #[doc(hidden)]
     pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
-    pub field_38: u8,
+    #[doc(hidden)]
+    pub __field_38: [u8; 1],
     unknown_39: [u8; 3],
     /// +0x3C `undefined4`, base GRefCountImplCore
-    pub field_3C: u32,
+    #[doc(hidden)]
+    pub __field_3C: [u8; 4],
     /// +0x40 `undefined1`, base GRefCountImplCore
-    pub field_40: u8,
+    #[doc(hidden)]
+    pub __field_40: [u8; 1],
     unknown_41: [u8; 3],
     /// +0x44 `undefined4`, base GRefCountImplCore
     pub field_44: u32,
@@ -4220,12 +4223,15 @@ pub struct BookMenu {
     #[doc(hidden)]
     pub ____vftable_48: [u8; 8],
     /// +0x50 `undefined2`, base GRefCountImplCore
-    pub field_50: u16,
+    #[doc(hidden)]
+    pub __field_50: [u8; 2],
     unknown_52: [u8; 2],
     /// +0x54 `undefined4`, base GRefCountImplCore
-    pub field_54: u32,
+    #[doc(hidden)]
+    pub __field_54: [u8; 4],
     /// +0x58 `float`, base GRefCountImplCore
-    pub field_58: f32,
+    #[doc(hidden)]
+    pub __field_58: [u8; 4],
     /// +0x5C `float`, base GRefCountImplCore
     pub field_5C: f32,
     /// +0x60 `undefined1`, base GRefCountImplCore
@@ -4291,14 +4297,14 @@ const _: () = assert!(core::mem::offset_of!(BookMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(BookMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(BookMenu, field_2C) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(BookMenu, ____vftable_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(BookMenu, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(BookMenu, field_3C) == 0x3C);
-const _: () = assert!(core::mem::offset_of!(BookMenu, field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(BookMenu, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(BookMenu, __field_3C) == 0x3C);
+const _: () = assert!(core::mem::offset_of!(BookMenu, __field_40) == 0x40);
 const _: () = assert!(core::mem::offset_of!(BookMenu, field_44) == 0x44);
 const _: () = assert!(core::mem::offset_of!(BookMenu, ____vftable_48) == 0x48);
-const _: () = assert!(core::mem::offset_of!(BookMenu, field_50) == 0x50);
-const _: () = assert!(core::mem::offset_of!(BookMenu, field_54) == 0x54);
-const _: () = assert!(core::mem::offset_of!(BookMenu, field_58) == 0x58);
+const _: () = assert!(core::mem::offset_of!(BookMenu, __field_50) == 0x50);
+const _: () = assert!(core::mem::offset_of!(BookMenu, __field_54) == 0x54);
+const _: () = assert!(core::mem::offset_of!(BookMenu, __field_58) == 0x58);
 const _: () = assert!(core::mem::offset_of!(BookMenu, field_5C) == 0x5C);
 const _: () = assert!(core::mem::offset_of!(BookMenu, field_60) == 0x60);
 const _: () = assert!(core::mem::offset_of!(BookMenu, field_64) == 0x64);
@@ -10935,12 +10941,15 @@ pub struct FavoritesMenu {
     #[doc(hidden)]
     pub ____vftable_30: [u8; 8],
     /// +0x38 `undefined1`, base GRefCountImplCore
-    pub field_38: u8,
+    #[doc(hidden)]
+    pub __field_38: [u8; 1],
     unknown_39: [u8; 3],
     /// +0x3C `undefined4`, base GRefCountImplCore
-    pub field_3C: u32,
+    #[doc(hidden)]
+    pub __field_3C: [u8; 4],
     /// +0x40 `undefined1`, base GRefCountImplCore
-    pub field_40: u8,
+    #[doc(hidden)]
+    pub __field_40: [u8; 1],
     unknown_41: [u8; 3],
     /// +0x44 `undefined4`, base GRefCountImplCore
     pub field_44: u32,
@@ -10985,7 +10994,8 @@ pub struct FavoritesMenu {
     /// +0x7A `undefined2`, base GRefCountImplCore
     pub field_7A: u16,
     /// +0x7C `undefined4`, base GRefCountImplCore
-    pub field_7C: u32,
+    #[doc(hidden)]
+    pub __field_7C: [u8; 4],
     /// +0x80 `undefined1`, base GRefCountImplCore
     pub field_80: u8,
     unknown_81: [u8; 3],
@@ -11041,9 +11051,9 @@ const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_24) == 0x24);
 const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_28) == 0x28);
 const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_2C) == 0x2C);
 const _: () = assert!(core::mem::offset_of!(FavoritesMenu, ____vftable_30) == 0x30);
-const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_38) == 0x38);
-const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_3C) == 0x3C);
-const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_40) == 0x40);
+const _: () = assert!(core::mem::offset_of!(FavoritesMenu, __field_38) == 0x38);
+const _: () = assert!(core::mem::offset_of!(FavoritesMenu, __field_3C) == 0x3C);
+const _: () = assert!(core::mem::offset_of!(FavoritesMenu, __field_40) == 0x40);
 const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_44) == 0x44);
 const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_48) == 0x48);
 const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_4C) == 0x4C);
@@ -11061,7 +11071,7 @@ const _: () = assert!(core::mem::offset_of!(FavoritesMenu, __field_73) == 0x73);
 const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_74) == 0x74);
 const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_78) == 0x78);
 const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_7A) == 0x7A);
-const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_7C) == 0x7C);
+const _: () = assert!(core::mem::offset_of!(FavoritesMenu, __field_7C) == 0x7C);
 const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_80) == 0x80);
 const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_84) == 0x84);
 const _: () = assert!(core::mem::offset_of!(FavoritesMenu, field_88) == 0x88);
